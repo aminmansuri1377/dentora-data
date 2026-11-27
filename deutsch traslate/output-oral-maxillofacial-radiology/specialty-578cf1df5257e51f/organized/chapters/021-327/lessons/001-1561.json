@@ -1,0 +1,1276 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1561/lesson.json",
+  "id": "1561",
+  "title": "Lektion 1: Entstehung der Computertomographie und die Schritte der Datenakquisition",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "327",
+    "title": "Einheit 21: Computertomographie und Mehrzeilen-CT",
+    "position": 21
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:cd8df9b163d188b83f99a7899aa41f87771062bb89a3ed4c3ed9c04ea3834da8",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "62284ad3a2f7452174e7728e4687f65d1405bf7323c551d0278a65661c99f762",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Wie aus überlagerten Projektionen Tomographie wurde"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Godfrey Hounsfield**, ein Ingenieur, stellte die Computertomographie **1972** vor. Die mathematischen Grundlagen der Rekonstruktion hatte **Allan Cormack** schon ungefähr zwei Jahrzehnte zuvor erarbeitet. **1979 erhielten beide gemeinsam den Nobelpreis.** „Tomographie“ leitet sich vom griechischen **tomos (Schnitt)** und **graphe (Darstellung/Zeichnung)** ab. Die Bezeichnung **CAT scan – Computerized Axial Tomography** verweist auf die ursprünglichen **axialen Schnitte senkrecht zur kraniokaudalen Achse**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das bildgebende Verfahren bewältigte zwei klassische Probleme: Bei einer **einzelnen Projektionsradiographie** überlagern sich anatomische Strukturen; bei älterer **Film-Tomographie** werden außerhalb der Schichtebene gelegene Strukturen nur unscharf verwischt. CT gewinnt aus zahlreichen Projektionen eine rechnerisch **dreidimensionale Verteilung der Röntgenschwächung**. MDCT und dentale **DVT/CBCT** sind technisch eigenständige CT-Varianten und dürfen nicht allein wegen des gemeinsamen Begriffes gleichgesetzt werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-4.webp",
+              "alt": "Axiale MDCT-Bilder des dentoalveolären Oberkieferbogens",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/a3828e9d1ee9593618a2562688d2ab1164662a8c1aa05f11453f34ac6f2aadec.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Axiale MDCT-Bilder des dentoalveolären Oberkieferbogens"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.4)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:ef7c774f47a1f0c8e163b3098ae2bb79368bc901319f33e06aa916b76cb3db4b",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "f7555a19a90d95018b877f6e2a3484a119208c686ded7157fdf3c098ed3f3410",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Sechs Schritte, drei Arten von Bildelementen"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Röntgenquelle und elektronischer Detektor** bewegen sich um den Patienten auf einer Rotationsbahn."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Kollimation** begrenzt den Strahlengang so, dass er auf den aktiven Detektor trifft. Art und Ausmaß unterscheiden sich bei MDCT und DVT."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Der Detektor erfasst die **Röntgenschwächung** aus **mehreren Hundert Projektionswinkeln**."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Der Detektor besitzt einzelne elektronische **Detektorelemente (Dixel)**."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Jeder Winkel liefert einen **Summenwert der Absorption aller Strukturen entlang des jeweiligen Strahlweges**; er ist noch keine Darstellung eines einzelnen Schnittes."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Software rekonstruiert aus den Schwächungsprojektionen **einen dreidimensionalen Datensatz** mit **Voxeln**, die jeweils eine räumliche Lage und einen Schwächungswert besitzen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Dixel – Voxel – Pixel:** Ein **Dixel** sitzt im Detektor. Ein **Voxel** ist ein Volumenelement innerhalb des untersuchten Patienten. Ein **Pixel** ist das zweidimensionale Bildelement **auf dem Bildschirm** und stellt den Grauwert des zugeordneten Volumenelements dar."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "MDCT und DVT unterscheiden sich in **Anlage und Röntgenquelle, Detektortechnologie, FOV und Belichtungsparametern, Rekonstruktionsalgorithmus und Kontrastmittelanwendung**. Diese Unterschiede beeinflussen die **Bildcharakteristika und Patientendosis**."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-2.webp",
+              "alt": "Kegelstrahlgeometrie: divergierender Röntgenstrahl und Detektor",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/edbd26a9f7037ed25801e1d89abf6df767dba502c5fc3b8a1696984835c580b0.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kegelstrahlgeometrie: divergierender Röntgenstrahl und Detektor"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.2)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:27685",
+      "sourceId": "27685",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "c8602496217a8584f7a3e30f2254276da81881f951ea27bbb8b3e94e34526a70",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Aus welchen griechischen Wörtern stammt „Tomographie“, und wie hieß die Methode ursprünglich?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Aus welchen griechischen Wörtern stammt „Tomographie“, und wie hieß die Methode ursprünglich?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aus dem Erfindernamen Thomas Grafton; ursprünglich Grafton-Scan."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aus lateinisch tomus (Band) und graphia; ursprünglich Computer-Volumenradiographie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aus griechisch tomos (Schnitt) und graphe (Darstellung); ursprünglich Computerized Axial Tomography (CAT-Scan)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aus tomos (Volumen); ursprünglich elektronische Querschnittsbildgebung ohne Abkürzung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "32e7a08ac3a4b0bb73cd285bee2dd4fc21adc23773aff7ac7987f9e84bb2ade1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Aus dem Erfindernamen Thomas Grafton; ursprünglich Grafton-Scan.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aus dem Erfindernamen Thomas Grafton; ursprünglich Grafton-Scan."
+            }
+          ]
+        },
+        {
+          "id": "81f5f83ecac499af03fe686a0bb0191a83ccc8df4b45d90aa41470584c14ac8e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Aus lateinisch tomus (Band) und graphia; ursprünglich Computer-Volumenradiographie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aus lateinisch tomus (Band) und graphia; ursprünglich Computer-Volumenradiographie."
+            }
+          ]
+        },
+        {
+          "id": "05ea812ef0e5cabad2e191f1c375af98bf9ff8cdb8ea5af8c5e1fd3197576872",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Aus griechisch tomos (Schnitt) und graphe (Darstellung); ursprünglich Computerized Axial Tomography (CAT-Scan).",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aus griechisch tomos (Schnitt) und graphe (Darstellung); ursprünglich Computerized Axial Tomography (CAT-Scan)."
+            }
+          ]
+        },
+        {
+          "id": "dbb320160985e4533aebe9fb47ef9da64b9d50a1278602db06f54bafcc669eab",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Aus tomos (Volumen); ursprünglich elektronische Querschnittsbildgebung ohne Abkürzung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aus tomos (Volumen); ursprünglich elektronische Querschnittsbildgebung ohne Abkürzung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "05ea812ef0e5cabad2e191f1c375af98bf9ff8cdb8ea5af8c5e1fd3197576872"
+        ],
+        "explanation": "Die historische Bezeichnung „axial“ bezog sich auf Schnitte senkrecht zur kraniokaudalen Achse.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die historische Bezeichnung „axial“ bezog sich auf Schnitte senkrecht zur kraniokaudalen Achse."
+          }
+        ],
+        "observedAt": "2026-11-17T17:15:07.042Z"
+      }
+    },
+    {
+      "id": "question:27688",
+      "sourceId": "27688",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "a6b0f09a4ac4bd4cf8e9bb0028d31d8824c75d0a327281cde587c47902839f9f",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Worin unterscheiden sich MDCT und DVT/CBCT und was ist die Folge?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Worin unterscheiden sich MDCT und DVT/CBCT und was ist die Folge?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur in Preis und Geräteabmessung, ohne Einfluss auf die Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "In Geometrie, Quelle, Detektor, FOV/Exposition, Rekonstruktion und Kontrastmitteln; dies beeinflusst Bildmerkmale und Patientendosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur in der Softwareanzeige bei identischen Rohdaten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur in der Patientenlagerung; alle übrigen technischen Parameter sind identisch."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4c461e8dbd6e31adb43abadbb8f78138fabd566a0a4e67de040784dd139845bc",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur in Preis und Geräteabmessung, ohne Einfluss auf die Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur in Preis und Geräteabmessung, ohne Einfluss auf die Dosis."
+            }
+          ]
+        },
+        {
+          "id": "c92bcce4f716de8e03be046b89b994a265c881dafa2b452ac70240ba893e49c2",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "In Geometrie, Quelle, Detektor, FOV/Exposition, Rekonstruktion und Kontrastmitteln; dies beeinflusst Bildmerkmale und Patientendosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In Geometrie, Quelle, Detektor, FOV/Exposition, Rekonstruktion und Kontrastmitteln; dies beeinflusst Bildmerkmale und Patientendosis."
+            }
+          ]
+        },
+        {
+          "id": "c15870355d3bcdf882bcffd3913a0c64cd3f86d94b879423fb2395c2ebb62017",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur in der Softwareanzeige bei identischen Rohdaten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur in der Softwareanzeige bei identischen Rohdaten."
+            }
+          ]
+        },
+        {
+          "id": "ad8e5a1144eb62f098678e467ef097ae1609c37131184df8c0c793447dcaeaa5",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur in der Patientenlagerung; alle übrigen technischen Parameter sind identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur in der Patientenlagerung; alle übrigen technischen Parameter sind identisch."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c92bcce4f716de8e03be046b89b994a265c881dafa2b452ac70240ba893e49c2"
+        ],
+        "explanation": "Die sechs technischen Vergleichsbereiche bestimmen unter anderem Bildqualität und Strahlenexposition.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die sechs technischen Vergleichsbereiche bestimmen unter anderem Bildqualität und Strahlenexposition."
+          }
+        ],
+        "observedAt": "2026-11-17T17:15:13.810Z"
+      }
+    },
+    {
+      "id": "question:27691",
+      "sourceId": "27691",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "5d2342062cbab5bacc3c40da24a058ff2eb9998cbc506b70a1e935302e8b8a06",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welcher Begriff gehört an welchen Ort?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Begriff gehört an welchen Ort?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei bezeichnen dasselbe Bildelement."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dixel auf dem Monitor, Voxel im Detektor und Pixel als 3D-Element im Patienten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dixel im Detektor, Voxel als 3D-Volumenelement im Patienten, Pixel als 2D-Anzeigeelement."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dixel und Voxel befinden sich beide im Detektor; Pixel kommen bei CT nicht vor."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "5bad9e087a041ebcf67e29df2466929344d607440f15a7ce5e01d7142c2588b7",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Alle drei bezeichnen dasselbe Bildelement.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei bezeichnen dasselbe Bildelement."
+            }
+          ]
+        },
+        {
+          "id": "885e89c5263bd96bfde92c8780acff67eaf72454fc094aed5bfc95cb53cc1a97",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Dixel auf dem Monitor, Voxel im Detektor und Pixel als 3D-Element im Patienten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dixel auf dem Monitor, Voxel im Detektor und Pixel als 3D-Element im Patienten."
+            }
+          ]
+        },
+        {
+          "id": "05494874f33b848705e8d2240b8dea11513aea3b25da9b1dc64af2a0373898d2",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Dixel im Detektor, Voxel als 3D-Volumenelement im Patienten, Pixel als 2D-Anzeigeelement.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dixel im Detektor, Voxel als 3D-Volumenelement im Patienten, Pixel als 2D-Anzeigeelement."
+            }
+          ]
+        },
+        {
+          "id": "1a5830e1c7d5a31f68af1fe713d1d7103225100074a7a5adea9f66ef095b22ad",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Dixel und Voxel befinden sich beide im Detektor; Pixel kommen bei CT nicht vor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dixel und Voxel befinden sich beide im Detektor; Pixel kommen bei CT nicht vor."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "05494874f33b848705e8d2240b8dea11513aea3b25da9b1dc64af2a0373898d2"
+        ],
+        "explanation": "Dixel – Detektor; Voxel – Volumen; Pixel – Bildschirm.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Dixel – Detektor; Voxel – Volumen; Pixel – Bildschirm."
+          }
+        ],
+        "observedAt": "2026-11-17T17:15:20.605Z"
+      }
+    },
+    {
+      "id": "question:27694",
+      "sourceId": "27694",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "0e54a7ac33a40bc9602f5e13bec8e9d1976efbcd94326f4dffd3b79a40166400",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie wird die Strahlenquelle während der CT-Projektion betrieben?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie wird die Strahlenquelle während der CT-Projektion betrieben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie wird so weit kollimiert, dass der Strahl auf den Detektor projiziert wird; das Ausmaß der Kollimation ist modalitätsabhängig."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie arbeitet grundsätzlich ohne Kollimation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein bleistiftdünner Strahl belichtet zu jedem Zeitpunkt ausschließlich ein Dixel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich hinter dem Patienten wird kollimiert."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e2548976732fe46aa20111759e85aa4f324843d546b3113af27f803ffcca5a72",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie wird so weit kollimiert, dass der Strahl auf den Detektor projiziert wird; das Ausmaß der Kollimation ist modalitätsabhängig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie wird so weit kollimiert, dass der Strahl auf den Detektor projiziert wird; das Ausmaß der Kollimation ist modalitätsabhängig."
+            }
+          ]
+        },
+        {
+          "id": "2c40e7eff0d41474c0dc88b9eded4478f7239e3f92a75a57517225c7de6706a3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie arbeitet grundsätzlich ohne Kollimation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie arbeitet grundsätzlich ohne Kollimation."
+            }
+          ]
+        },
+        {
+          "id": "1d31861d63abe6dfe74a70ba4262925fabedd9ea1e9a67fe622d7e3ee48805d3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ein bleistiftdünner Strahl belichtet zu jedem Zeitpunkt ausschließlich ein Dixel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein bleistiftdünner Strahl belichtet zu jedem Zeitpunkt ausschließlich ein Dixel."
+            }
+          ]
+        },
+        {
+          "id": "223f8a895633650325fe0af095c22883e93f0b9a53d3ae78e356dab445d96250",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ausschließlich hinter dem Patienten wird kollimiert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich hinter dem Patienten wird kollimiert."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e2548976732fe46aa20111759e85aa4f324843d546b3113af27f803ffcca5a72"
+        ],
+        "explanation": "Die Quellformulierung „zu einem gewissen Grad kollimiert“ beschreibt die unterschiedliche Geometrie korrekt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Quellformulierung „zu einem gewissen Grad kollimiert“ beschreibt die unterschiedliche Geometrie korrekt."
+          }
+        ],
+        "observedAt": "2026-11-17T17:15:27.026Z"
+      }
+    },
+    {
+      "id": "question:27697",
+      "sourceId": "27697",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "245358e9bd3bbd1b783b3ba37011ea04998af164e977f69a797574320be72832",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum genügt eine einzige Röntgenprojektion nicht für die CT-Schnittdarstellung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum genügt eine einzige Röntgenprojektion nicht für die CT-Schnittdarstellung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Allein wegen der heute zu langsamen Detektorauslesung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil eine Einzelaufnahme nicht genügend Energie für ein ganzes Volumen besitzt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil ein Projektionswert die Schwächung sämtlicher Strukturen entlang des Strahls summiert und zur Trennung zahlreiche Winkel plus mathematische Rekonstruktion benötigt werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil bei einer Einzelaufnahme immer ausschließlich Streustrahlung gemessen wird."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ce5d44e3b72cabe7c5016a0930d0962f8ea41fe5e2c32d30f27c5b94bec2da87",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Allein wegen der heute zu langsamen Detektorauslesung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein wegen der heute zu langsamen Detektorauslesung."
+            }
+          ]
+        },
+        {
+          "id": "3476a9be3dc1bf06e40dd32f6f43bdf72eeb916fc86b66fbbebd125d93cf2b7b",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil eine Einzelaufnahme nicht genügend Energie für ein ganzes Volumen besitzt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil eine Einzelaufnahme nicht genügend Energie für ein ganzes Volumen besitzt."
+            }
+          ]
+        },
+        {
+          "id": "b64472d3bad3985d5398cf113c120da67e3eca29507bfbc4be7a8a5f74c73e82",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil ein Projektionswert die Schwächung sämtlicher Strukturen entlang des Strahls summiert und zur Trennung zahlreiche Winkel plus mathematische Rekonstruktion benötigt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil ein Projektionswert die Schwächung sämtlicher Strukturen entlang des Strahls summiert und zur Trennung zahlreiche Winkel plus mathematische Rekonstruktion benötigt werden."
+            }
+          ]
+        },
+        {
+          "id": "c0cbc777329961b7581b847a0b55614f31c20b6116c9dcd18e9c11e2a54fe7d2",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil bei einer Einzelaufnahme immer ausschließlich Streustrahlung gemessen wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil bei einer Einzelaufnahme immer ausschließlich Streustrahlung gemessen wird."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "b64472d3bad3985d5398cf113c120da67e3eca29507bfbc4be7a8a5f74c73e82"
+        ],
+        "explanation": "Die zentrale Einschränkung ist die mathematische Überlagerung der Schwächungsanteile.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die zentrale Einschränkung ist die mathematische Überlagerung der Schwächungsanteile."
+          }
+        ],
+        "observedAt": "2026-11-17T17:15:33.627Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:cd8df9b163d188b83f99a7899aa41f87771062bb89a3ed4c3ed9c04ea3834da8",
+      "at": "2026-11-17T17:14:38.670Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:ef7c774f47a1f0c8e163b3098ae2bb79368bc901319f33e06aa916b76cb3db4b",
+      "at": "2026-11-17T17:14:40.791Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:27685",
+      "at": "2026-11-17T17:14:42.403Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:27688",
+      "at": "2026-11-17T17:15:08.656Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:27691",
+      "at": "2026-11-17T17:15:15.423Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:27694",
+      "at": "2026-11-17T17:15:22.231Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:27697",
+      "at": "2026-11-17T17:15:28.628Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

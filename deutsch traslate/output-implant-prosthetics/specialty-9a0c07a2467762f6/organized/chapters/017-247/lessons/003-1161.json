@@ -1,0 +1,898 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1161/lesson.json",
+  "id": "1161",
+  "title": "Lektion 3: Schraubenwerkstoffe und Verbindungsgeometrie",
+  "specialtyKey": "9a0c07a2467762f6",
+  "chapter": {
+    "id": "247",
+    "title": "Komplikationen festsitzender implantatgetragener Versorgungen",
+    "position": 17
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:f827773d04ae2841bbd8806744dd7e0586876d88eeb2a6ca829eef367b74a0ae",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "a15f1b57255e2071961243f20e9dc645ef6a787ed5a2fe75499f0ad301531319",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Schraubenmaterial, Schraubenkopf und Komponentenpassung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Vorspannung (Preload) und Klemmkraft entstehen durch elastische Dehnung der Schraube. Damit bestimmt das Material, wie weit sie sich sicher dehnen lässt. Bei ansonsten gleichen Bedingungen nennt die Quelle einen großen Unterschied der Streckgrenzbelastung: 12,4 N für eine Goldschraube und 83,8 N für eine Titanlegierungsschraube, fast Faktor sieben."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Titanlegierungen besitzen ungefähr die vierfache Biegebruchfestigkeit von Titan Grad 1; Abutmentschrauben aus Titan Grad 1 verformen sich und brechen leichter. Gegenüber Titan Grad 4 wird eine 2,4-fach höhere Festigkeit angegeben. Daraus ergibt sich die zulässige Drehmomentreihenfolge: Titanlegierung am höchsten, dann Titan Grad 4, dann Grad 1, am niedrigsten Goldschrauben. Die jeweilige weibliche Gewindekomponente im Implantatkörper muss dazu passen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Trotz unterschiedlicher Festigkeit ist der Elastizitätsmodul der Titanqualitäten Grad 1 bis 4 ähnlich; bei entsprechender Belastung ist die elastische Dehnung vergleichbar, nicht aber die sichere Bruchlast. Titanlegierung Grad 5 hat einen etwas höheren Modul. Goldschrauben können sich stärker verlängern als Titanlegierungsschrauben, weisen aber die geringere Streckgrenze auf."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Einige Hersteller fertigen den Drehmomentschlüssel-Einsatz aus Titanlegierung und die Schraube aus Gold oder Titan. Dadurch beschädigt der harte Einsatz seinen Sechskant weniger. Die Quelle hält das nicht für ideal: Der Einsatz ist einfacher auszuwechseln als ein beschädigtes Abutment oder eine Prothetikschraube. Vorgeschlagen werden deshalb ein Titaneinsatz und eine Schraube aus Titanlegierung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Schraubenköpfe besitzen meist eine sechskantige Mitnahmegeometrie. Mit mehr Flächen steigt nach der Quelle die Möglichkeit, den Kopf auszudrehen; Schlitz oder Dreikant sollen weniger zum Ausreißen neigen. Ein ausgedrehter Kopf lässt sich weder normal festziehen noch lösen. Eine größere Zahl tragender Gewindegänge wird außerdem mit geringerer Lockerungswahrscheinlichkeit verbunden. Wegen höherer Lockerungs- und Bruchraten von Goldlegierungsschrauben wird die Titanlegierung bevorzugt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Auch industrielle Fertigungstoleranzen beeinflussen den Kraftschluss. Ein nominell 4,00 mm durchmessendes Implantat kann tatsächlich zwischen 3,99 und 4,01 mm liegen. Die Quelle nennt als bei vielen Herstellern zugelassene Verdrehbarkeit des Abutments gegenüber dem Implantat bis ±10° und horizontale Differenzen bis 99 µm. Präzisere Passung reduziert die auf die Abutment- beziehungsweise Prothetikschraube wirkende Kraft."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Für externe Sechskantverbindungen werden durchschnittliche Flach-zu-Flach-Abstände unter 0,005 mm sowie Werte für die Gesamtstichprobe unter 0,05 mm mit stabileren Schraubverbindungen assoziiert. Kunststoff-Ausbrennkappen zeigen vertikale Passungsfehler bis 66 µm und größere zahntechnische Streuung. Sie sind günstiger und lassen Kappe sowie Suprakonstruktion aus derselben Legierung gießen, was Trennungs- bzw. Korrosionsrisiken vermindern kann, doch ihre Passung ist oft schlechter."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Tabelle 16.1, statische Bruchlasten: externer Sechskant 1,0 mm bei Implantatdurchmesser 4 mm: 966 N; gleicher Sechskant bei 5 mm: 1955 N; externer Sechskant 0,7 mm: 756 N; internes Oktagon 0,6 mm: 587 N; interner Sechskant 1,7 mm: 814 N. Ein Millimeter mehr Durchmesser erhöhte in dieser Versuchsanordnung die Bruchlast auf mehr als das Doppelte. Quelle: Resnik & Misch, Avoiding Complications in Oral Implantology, Tab. 16.1, S. 637."
+            }
+          ]
+        },
+        {
+          "tag": "img",
+          "src": "https://app.dentigoapp.com/storage/slides/attachments/pf132-75e688e582f8a8c2.webp",
+          "alt": "",
+          "attributes": {
+            "width": "",
+            "height": ""
+          },
+          "assetPath": "assets/c5d8eb37cc963cd410bcf89d2d3a74bb93ea5d6b20ba457f561fc1a08f480fd6.webp"
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:690588db4da5584b2e40b1894837b085570504e9db712fc40a0da6c62a04303d",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "f90b5bbcb55d80873b60d9651945989c54a2086f288c5d1842eca6f5912debdd",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Sechskanthöhe, Plattformdurchmesser und interne/externe Verbindung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die statischen Bruchlasten aus Tabelle 16.1 betragen: externer Sechskant 1,0 mm/Implantat 4 mm: 966 N; 1,0 mm/Implantat 5 mm: 1955 N; externer Sechskant 0,7 mm: 756 N; internes Oktagon 0,6 mm: 587 N; interner Sechskant 1,7 mm: 814 N. Der Durchmesseranstieg von 4 auf 5 mm verdoppelt die Last annähernd, während die Erhöhung der äußeren Sechskanthöhe von 0,7 auf 1,0 mm 756 auf 966 N erhöht. In diesen Daten hält der 1-mm-Außensechskant mehr als der 1,7-mm-Innensechskant aus; den höchsten Wert weist der größere Implantatdurchmesser auf."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Mit zunehmender Höhe bzw. Tiefe der Rotationssicherung und mit größerem Implantatplattformdurchmesser nimmt die Kraft auf die Abutmentschraube ab. Seitliche Kronenkräfte erzeugen am Abutment ein Kippmoment. Dagegen wirken Sechskantgeometrie, Implantatplattform und Schraube. Liegt der Drehpunkt über der Sechskanthöhe, wird die Kraft vor allem auf die Schraube übertragen. Die Quelle fordert für ein 4-mm-Implantat mindestens 1 mm Sechskanthöhe, obwohl 0,7 mm seit der Einführung durch Nobel Biocare als industrieller Standard beschrieben wird."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wichtiger als die Sechskanthöhe sei laut Abb. 16.10 der Plattformdurchmesser. In einem klinischen Bericht betrug die Lockerung innerhalb von drei Jahren bei 4-mm-Implantaten rund 15 %, bei 5-mm-Implantaten weniger als 6 %. Eine Vergrößerung von 3,75 auf 5,0 mm wird mit 20 % mehr Festigkeit, auf 6,0 mm mit 33 % mehr Festigkeit beschrieben."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Für externe Verbindungen (EC) wurden 18,3 % Komplikationen bei durchschnittlich 5,3 Jahren (217/1183 Versorgungen; maximal 59,9 %) genannt; bei internen Verbindungen (IC) 2,7 % über durchschnittlich 4,5 Jahre (142/5235; maximal 31,6 %). Nach Abutmentwerkstoff: metallisch/extern (MA-EC) 15,1 %, Zirkonoxid/extern (Zr-EC) 6,8 %, metallisch/intern (MA-IC) 1,5 %, Zirkonoxid/intern (Zr-IC) 0,9 %. In diesen Studiengruppen schneiden interne Verbindungen und Zirkonoxid statistisch günstiger ab; Unterschiede in Fallauswahl und Beobachtungsdauer sind gesondert zu berücksichtigen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Weitere Quellangaben: verschraubte Versorgungen zeigten 8,5 % Schraubenlockerung gegenüber 3,1 % bei zementierten, was mit der größeren Passivität zementierter Konstruktionen erklärt wird. Verschraubung kann jedoch bei kurzem Abutment mit geringer Retentionshöhe oder bei stark divergierenden Implantatachsen über 30° und notwendiger Verblockung angezeigt sein. Sie vermeidet außerdem das Risiko zurückgebliebenen Zements im Sulkus. Die Abwägung wird in Einheit 5.3 fortgesetzt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Abb. 16.9: Höhere bzw. tiefere Anti-Rotationsgeometrien vermindern die auf die Schraube wirkende Kraft; 0,7 mm wird als historischer Standard angegeben, 1,0 mm als günstiger. Abb. 16.10: Ein größerer Plattformdurchmesser ist zur Kraftreduktion wirksamer als die bloße Vergrößerung der Sechskanthöhe. Quelle: Resnik & Misch, Avoiding Complications in Oral Implantology, Abb. 16.9 und 16.10, S. 637."
+            }
+          ]
+        },
+        {
+          "tag": "img",
+          "src": "https://app.dentigoapp.com/storage/slides/attachments/pf133-988f0334010071d3.webp",
+          "alt": "",
+          "attributes": {
+            "width": "",
+            "height": ""
+          },
+          "assetPath": "assets/6c565e68142bbbadaa1ecbac94859ced5bd730913a6ef2b2c159d97e2bf472ac.webp"
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:18477",
+      "sourceId": "18477",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "edcd8bc5c5a3677a6d1ddadfc7d0c019e1a5f652deac82274d28ccbed8643ef8",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie lautet die Reihenfolge der maximal zulässigen Anzugsmomente nach Schraubenwerkstoff, vom höchsten zum niedrigsten?",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie lautet die Reihenfolge der maximal zulässigen Anzugsmomente nach Schraubenwerkstoff, vom höchsten zum niedrigsten?"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Goldschrauben, Titan Grad 1, Titan Grad 4, Titanlegierung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Für alle Werkstoffe gilt dasselbe zulässige Anzugsmoment."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Titan Grad 1, Titanlegierung, Gold, Titan Grad 4"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Titanlegierung, Titan Grad 4, Titan Grad 1, Goldschrauben"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "df4166510f444e24ff3e17935d8e13b3ccd70b74d73d4b7dc73e643c4aca5afc",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Goldschrauben, Titan Grad 1, Titan Grad 4, Titanlegierung",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Goldschrauben, Titan Grad 1, Titan Grad 4, Titanlegierung"
+            }
+          ]
+        },
+        {
+          "id": "440a9fce21772b061f2b4aa3cfc27dc09c2c39bf7140f5c9f746eb8afd8c4a0c",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Für alle Werkstoffe gilt dasselbe zulässige Anzugsmoment.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Für alle Werkstoffe gilt dasselbe zulässige Anzugsmoment."
+            }
+          ]
+        },
+        {
+          "id": "b6c4eb950a5b3ee83c0da6e9a49f64eebf567f739185e524d3eeb22700dcf1fb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Titan Grad 1, Titanlegierung, Gold, Titan Grad 4",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Titan Grad 1, Titanlegierung, Gold, Titan Grad 4"
+            }
+          ]
+        },
+        {
+          "id": "a29908c8268b87f095635e4bfbc755c0e99e2d17d1ff7979771a45f751ebc3bf",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Titanlegierung, Titan Grad 4, Titan Grad 1, Goldschrauben",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Titanlegierung, Titan Grad 4, Titan Grad 1, Goldschrauben"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a29908c8268b87f095635e4bfbc755c0e99e2d17d1ff7979771a45f751ebc3bf"
+        ],
+        "explanation": "Die Reihenfolge gilt ebenso für das Innengewinde der weiblichen Komponente im Implantatkörper.",
+        "content": [
+          {
+            "tag": "h2",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Reihenfolge gilt ebenso für das Innengewinde der weiblichen Komponente im Implantatkörper."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T11:40:34.448Z"
+      }
+    },
+    {
+      "id": "question:18481",
+      "sourceId": "18481",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "0e172351bc61bc8fd9dd6cca818452caf933e681b8e3733870e56a8047813592",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welches Material wird für eine Abutmentschraube empfohlen, und warum?",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welches Material wird für eine Abutmentschraube empfohlen, und warum?"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Goldlegierung, weil sie sich weicher an die Gewinde anpasst."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Edelstahl, da er die größte Härte besitzt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Titan Grad 1 wegen des geringeren Preises"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Titanlegierung, da Goldlegierungsschrauben häufiger locker werden oder brechen."
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "cb16de359a2f918d7ebafc150b906503b33d22052e32839127ceb7bf2fd7dd66",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Goldlegierung, weil sie sich weicher an die Gewinde anpasst.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Goldlegierung, weil sie sich weicher an die Gewinde anpasst."
+            }
+          ]
+        },
+        {
+          "id": "64742de199c27f0a5e204efdbf9bce694eb2a011a1025c4aa0143eb7085288e2",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Edelstahl, da er die größte Härte besitzt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Edelstahl, da er die größte Härte besitzt."
+            }
+          ]
+        },
+        {
+          "id": "f59e4bc74d6f31a5bf698ff7d3b5bca01d6725b4b5987ec023eb3b252a6c2c6e",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Titan Grad 1 wegen des geringeren Preises",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Titan Grad 1 wegen des geringeren Preises"
+            }
+          ]
+        },
+        {
+          "id": "e62c5aeac15e339909bf27c204bc0977bbb589c612a12d96dcdfc89efd361404",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Titanlegierung, da Goldlegierungsschrauben häufiger locker werden oder brechen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Titanlegierung, da Goldlegierungsschrauben häufiger locker werden oder brechen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e62c5aeac15e339909bf27c204bc0977bbb589c612a12d96dcdfc89efd361404"
+        ],
+        "explanation": "Die Begründung kombiniert Werkstoffmechanik und berichtete klinische Erfahrungen.",
+        "content": [
+          {
+            "tag": "h2",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Begründung kombiniert Werkstoffmechanik und berichtete klinische Erfahrungen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T11:40:10.584Z"
+      }
+    },
+    {
+      "id": "question:18484",
+      "sourceId": "18484",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "6e9afe5686d355210ff517683941bd50802a9d48f80eaa0168b9f537a30df44e",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie hängt die Zahl der Abutmentschrauben-Gewindegänge mit einer Lockerung zusammen?",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie hängt die Zahl der Abutmentschrauben-Gewindegänge mit einer Lockerung zusammen?"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Zahl spielt keine Rolle, nur der Durchmesser ist entscheidend."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Mehr Gewindegänge führen zu mehr Lockerung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Je mehr tragende Gewindegänge, desto geringer die Lockerungswahrscheinlichkeit."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nur die Gewindetiefe, nicht die Zahl, ist relevant."
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "b4b00c6a6778979b487a9d9398e6c568cb15b0530edb987bea726b8a85fe811a",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Zahl spielt keine Rolle, nur der Durchmesser ist entscheidend.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Zahl spielt keine Rolle, nur der Durchmesser ist entscheidend."
+            }
+          ]
+        },
+        {
+          "id": "09868643bc23bb530adde4fa63f2dfb63b9f80f4330aae66f64e2845b9d6b07a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Mehr Gewindegänge führen zu mehr Lockerung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mehr Gewindegänge führen zu mehr Lockerung."
+            }
+          ]
+        },
+        {
+          "id": "ce4b6cedd3835637b8aa9f9527c6a8bbd7bf41459bcb4a4eaa9e6c6783286982",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Je mehr tragende Gewindegänge, desto geringer die Lockerungswahrscheinlichkeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Je mehr tragende Gewindegänge, desto geringer die Lockerungswahrscheinlichkeit."
+            }
+          ]
+        },
+        {
+          "id": "daad95ff2152584762d81e19778c3a8f30f3128353424f7b28c72dbbd54cb067",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur die Gewindetiefe, nicht die Zahl, ist relevant.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die Gewindetiefe, nicht die Zahl, ist relevant."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ce4b6cedd3835637b8aa9f9527c6a8bbd7bf41459bcb4a4eaa9e6c6783286982"
+        ],
+        "explanation": "Eine größere Zahl ineinandergreifender Gewindegänge verbessert den mechanischen Eingriff.",
+        "content": [
+          {
+            "tag": "h2",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Eine größere Zahl ineinandergreifender Gewindegänge verbessert den mechanischen Eingriff."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T11:40:17.113Z"
+      }
+    },
+    {
+      "id": "question:18485",
+      "sourceId": "18485",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "8703c493f7c38bdaa97c782e7a6a68994ee87ba5261d7f7fb441428a87abc558",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aussage zu Fertigungstoleranzen von Implantatkomponenten entspricht der Quelle?",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage zu Fertigungstoleranzen von Implantatkomponenten entspricht der Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Alle Bauteile sind absolut maßgenau; jede Abweichung bedeutet Fälschung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nur billige Implantate weisen Toleranzen auf."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Zulässig sind höchstens ±1° und 1 µm Horizontalfehler."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein nominell 4-mm-Implantat kann 3,99–4,01 mm messen; bis ±10° Rotationsspiel wird berichtet."
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "22b4ff6b269f761915bd34be949a6cfb41eadd2bbba38d9228eef18748f7ab12",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Alle Bauteile sind absolut maßgenau; jede Abweichung bedeutet Fälschung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Bauteile sind absolut maßgenau; jede Abweichung bedeutet Fälschung."
+            }
+          ]
+        },
+        {
+          "id": "61b5f772e1f797d988c4c9a18f00896a2000cbea95c12f2fadd5ead22475631a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur billige Implantate weisen Toleranzen auf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur billige Implantate weisen Toleranzen auf."
+            }
+          ]
+        },
+        {
+          "id": "e2357a7e305212e7448c0caf179792054107312079ddeef4cbc19b7a1348e03f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Zulässig sind höchstens ±1° und 1 µm Horizontalfehler.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zulässig sind höchstens ±1° und 1 µm Horizontalfehler."
+            }
+          ]
+        },
+        {
+          "id": "543234b74693e84cc34a4207076f084a5f8b77276bf4e1b08b42fd32b06c2afe",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ein nominell 4-mm-Implantat kann 3,99–4,01 mm messen; bis ±10° Rotationsspiel wird berichtet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein nominell 4-mm-Implantat kann 3,99–4,01 mm messen; bis ±10° Rotationsspiel wird berichtet."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "543234b74693e84cc34a4207076f084a5f8b77276bf4e1b08b42fd32b06c2afe"
+        ],
+        "explanation": "Industrielle Passung hat messbare Toleranzen; horizontale Differenzen bis 99 µm werden erwähnt.",
+        "content": [
+          {
+            "tag": "h2",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Industrielle Passung hat messbare Toleranzen; horizontale Differenzen bis 99 µm werden erwähnt."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T11:40:23.969Z"
+      }
+    },
+    {
+      "id": "question:18490",
+      "sourceId": "18490",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "04c26fa579ce37e0f935bd36c2fa914d5ea6119dd8d0195043a16e0437c769ab",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was reduziert Kräfte an der Abutmentschraube stärker: Plattformdurchmesser oder Sechskanthöhe?",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was reduziert Kräfte an der Abutmentschraube stärker: Plattformdurchmesser oder Sechskanthöhe?"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Plattformdurchmesser; nach drei Jahren lagen Lockerungen bei etwa 15 % für 4 mm und unter 6 % für 5 mm."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Sechskanthöhe; bei 4 mm waren es 6 %, bei 5 mm über 15 %."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Beide Faktoren sind unerheblich."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nur der Schraubenwerkstoff zählt; der Durchmesser hatte keinen Einfluss."
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "842d7a7c852aa3d91388366f992818356ec0df1a6114fa7945fcdfaf66144f11",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Der Plattformdurchmesser; nach drei Jahren lagen Lockerungen bei etwa 15 % für 4 mm und unter 6 % für 5 mm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Plattformdurchmesser; nach drei Jahren lagen Lockerungen bei etwa 15 % für 4 mm und unter 6 % für 5 mm."
+            }
+          ]
+        },
+        {
+          "id": "0e791963d9e23ae0eb416d01687051cd3ff3ad37af36360398f8cdd3b397b0ec",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die Sechskanthöhe; bei 4 mm waren es 6 %, bei 5 mm über 15 %.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Sechskanthöhe; bei 4 mm waren es 6 %, bei 5 mm über 15 %."
+            }
+          ]
+        },
+        {
+          "id": "0c9f347f9750f0995d831020029837673bcc0b8feb0fefb54530d82e647a5db7",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide Faktoren sind unerheblich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide Faktoren sind unerheblich."
+            }
+          ]
+        },
+        {
+          "id": "baffe57832d07f6e4bceae950d212e9d099ae2b97523875de589b505d406ff73",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur der Schraubenwerkstoff zählt; der Durchmesser hatte keinen Einfluss.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur der Schraubenwerkstoff zählt; der Durchmesser hatte keinen Einfluss."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "842d7a7c852aa3d91388366f992818356ec0df1a6114fa7945fcdfaf66144f11"
+        ],
+        "explanation": "Von 3,75 auf 5,0 mm wird 20 % mehr Festigkeit und auf 6,0 mm 33 % mehr Festigkeit genannt.",
+        "content": [
+          {
+            "tag": "h2",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Von 3,75 auf 5,0 mm wird 20 % mehr Festigkeit und auf 6,0 mm 33 % mehr Festigkeit genannt."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T11:40:30.995Z"
+      }
+    }
+  ],
+  "visits": [],
+  "extraVerifiedQuestions": []
+}

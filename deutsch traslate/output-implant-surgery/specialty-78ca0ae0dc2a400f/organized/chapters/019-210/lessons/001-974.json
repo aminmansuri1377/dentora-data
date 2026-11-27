@@ -1,0 +1,1150 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/974/lesson.json",
+  "id": "974",
+  "title": "Lektion 1: Komplikationen schon vor der Implantatoperation erkennen",
+  "specialtyKey": "78ca0ae0dc2a400f",
+  "chapter": {
+    "id": "210",
+    "title": "Kapitel 19: Komplikationsklassifikation und intraoperative Probleme",
+    "position": 19
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:c33d4637aa9dbbcfa8dadfdf4b4ea21046aba01c0c2c4d9bd782f8687285f82c",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "ef56503b8a4fc699bc3d87a86febd75ba29213b84f0bdbc45bbafe4935461c81",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Zwei Hauptgruppen von Komplikationen – und eine Definitionsfrage"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Trotz der hohen Bedeutung der Qualitätskontrolle in der Implantologie bestand laut Ausgangslehrbuch **kein einheitlich akzeptierter Konsens zur Definition und Quantifizierung einer „Komplikation“**. Bei einer publizierten „Komplikationsrate von 5 %“ muss man daher prüfen, **welche Ereignisse überhaupt gezählt** wurden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Chirurgische Komplikationen** können Implantatverlust, neurologische Sensibilitätsstörungen, Infektion, stärkere Blutungen und in extremen Fällen lebensbedrohliche Ereignisse umfassen. **Prothetische Komplikationen** können dazu führen, dass funktionelles oder ästhetisches Ergebnis den Zielen nicht entspricht, etwa wegen Fehlpositionierung, mangelhafter Diagnose oder ungünstiger Kräfte auf Komponenten."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Beide Gruppen können **denselben Ursprung in der Planung** haben. In einer frühen Lernphase ist die Versuchung groß, einen Behandlungsplan so zu wählen, dass unbekannte oder nicht beherrschte Verfahren wie Knochenaugmentation vermieden werden. Dann wird das Implantat möglicherweise **in einer prothetisch suboptimalen Position** eingesetzt. Folgeschäden sind ungünstige Implantatachsen, schwierige Emergenzprofile, überkonturierte Kronen, biomechanische Probleme bis zum Schrauben- und Implantatbruch oder neurologische Risiken."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Lehrschluss:** Die Komplikation entsteht häufig **bereits bei einer unzureichenden Behandlungsentscheidung**, nicht erst bei der eigentlichen Insertion. Bei fehlender eigener Expertise ist eine fachgerechte Überweisung oder interdisziplinäre Planung vorzuziehen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/if145-75c47a51361be812.webp",
+              "alt": "Panoramaschichtaufnahme mit mehreren ungünstig positionierten und angulierten Implantaten",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/0d91f7d7f0bf23327f180a29b64a9fe0f82d7edaf013e9de13476f5bd683fb25.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Beispiele prothetisch ungünstiger Implantatpositionen mit potenziell erhöhter Morbidität; ein solcher Befund ist häufig bereits durch Entscheidungen der Behandlungsplanung bedingt. Bildquelle: Resnik & Misch, Avoiding Complications in Oral Implantology, Kapitel 6, Abb. 6.1, S. 235"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:b3118f5d5fb2ee5f54abbef005e491f7ea5bc98c9aca74e23f580045885d9268",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "48e59ab986c8126a3d03057f6d141d29ea8c8d1a3a5a86b1c91e9da17c6be7da",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Prävention, Frühdiagnostik und engmaschige Nachkontrolle"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Vorbeugung** und **rechtzeitiges Erkennen und Behandeln einer Komplikation** sind zwei unterschiedliche Fähigkeiten und gleich wichtige Säulen der Implantatbehandlung. Das beginnt mit einer **umfassenden Anamnese und klinischen Evaluation**: Sie bilden die Grundlage für die chirurgischen, anästhesiologischen und prothetischen Risiken."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Jede positive Antwort im medizinischen Fragebogen** verlangt eine gezielte Einschätzung des entsprechenden Risikos; ein angekreuztes „Ja“ darf nicht ohne Klärung abgelegt werden. Bei relevanten Vorerkrankungen sind **ärztliche Rücksprache, geeignete Befunde und eine dokumentierte informierte Einwilligung** wichtig. Die konkreten rechtlichen Anforderungen sind national verschieden; die US-amerikanisch formulierte „medical clearance“ ist **nicht unverändert deutsches Recht**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Eine strukturierte Nachsorge** dient nicht nur der Patientenzufriedenheit, sondern ermöglicht die frühe Erkennung von **Wundheilungsstörungen, Druck durch Provisorien, Wundrandöffnung, Infektion** und späteren **prothetischen Problemen**. Schon vor der Operation muss klar sein, welche Risiken auftreten könnten und wie bei Warnzeichen reagiert wird."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das Lernziel ist deshalb die Kombination aus **kompetenter Planung, Erkennung von Risikosignalen und angemessenem Reaktionsweg**. Ein Implantologe benötigt dafür Wissen über Chirurgie **und** Prothetik; eine Arbeitsteilung mit Prothetikerinnen oder Prothetikern ersetzt diese Kompetenz nicht."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/if146-068045268d0b5855.webp",
+              "alt": "Dreidimensionale virtuelle Implantatplanung zwischen den Wurzeln benachbarter Zähne",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/9228b9664ae167e3481f36640c04f82b5d06c12ab5eed6f04b1de0737de4dfae.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Interaktive dreidimensionale Planung: Umfassende präoperative Diagnostik beeinflusst chirurgische, anästhesiologische und prothetische Risiken. Bildquelle: Resnik & Misch, Avoiding Complications in Oral Implantology, Kapitel 6, S. 237"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:14808",
+      "sourceId": "14808",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "6ae2fd7ee48d13f52fa24bd10a836ed27591a4a4fbd646aa6db6ceb6bfd0f9b5",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Folgen können chirurgische Komplikationen bei Implantaten nach der Quelle haben?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Folgen können chirurgische Komplikationen bei Implantaten nach der Quelle haben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Implantatverlust, Nervensensibilitätsstörung, Infektion, signifikante Blutung und in Extremfällen Lebensgefahr."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur eine unbefriedigende Kronenform und Gingivafarbe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich mehr Kontrolltermine und verlängerte Behandlungsdauer."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lediglich erhöhte Kosten für die Implantatmaterialien."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "96b35ebfd75bce3c0172d68e6b93eb1ba788eb83e5b501c0cefe996665f997d1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Implantatverlust, Nervensensibilitätsstörung, Infektion, signifikante Blutung und in Extremfällen Lebensgefahr.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Implantatverlust, Nervensensibilitätsstörung, Infektion, signifikante Blutung und in Extremfällen Lebensgefahr."
+            }
+          ]
+        },
+        {
+          "id": "d5023a0262b3d898088b8cf732b6242f9265827c0cf48424d96da5bfb877957a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur eine unbefriedigende Kronenform und Gingivafarbe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur eine unbefriedigende Kronenform und Gingivafarbe."
+            }
+          ]
+        },
+        {
+          "id": "63d8ab43eb5634ce1b9bd365efb19c3c334fd80a82163178ddb0a3ec54534393",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich mehr Kontrolltermine und verlängerte Behandlungsdauer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich mehr Kontrolltermine und verlängerte Behandlungsdauer."
+            }
+          ]
+        },
+        {
+          "id": "870b75191c14e8e7beb68a4552e02b5aca39870d36e9baa4c367d28455987800",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Lediglich erhöhte Kosten für die Implantatmaterialien.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lediglich erhöhte Kosten für die Implantatmaterialien."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "96b35ebfd75bce3c0172d68e6b93eb1ba788eb83e5b501c0cefe996665f997d1"
+        ],
+        "explanation": "Die chirurgische Risikoaufklärung muss auch ernste, wenn auch seltene Ereignisse berücksichtigen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die chirurgische Risikoaufklärung muss auch ernste, wenn auch seltene Ereignisse berücksichtigen."
+          }
+        ],
+        "observedAt": "2026-11-17T07:47:18.131Z"
+      }
+    },
+    {
+      "id": "question:14809",
+      "sourceId": "14809",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "fff6f9bdd35ca3425120d95de685e1af24506201ffe38a6f49eeca03c1def923",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum entstehen bei unerfahrenen Behandelnden häufiger Probleme durch die Implantatpositionierung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum entstehen bei unerfahrenen Behandelnden häufiger Probleme durch die Implantatpositionierung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hauptursache ist stets eine minderwertige Implantatmarke."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Plan vermeidet nicht beherrschte Zusatzverfahren und führt dadurch zur Implantation an ungünstiger Stelle."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es werden grundsätzlich mehr Knochenaufbauten als erforderlich durchgeführt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Diese Komplikationen sind zufällig und durch Planung nicht beeinflussbar."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "199824bb986819b4891d93df62e15bd8d36748847f44745b5cc6a650c29ae2c7",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Hauptursache ist stets eine minderwertige Implantatmarke.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hauptursache ist stets eine minderwertige Implantatmarke."
+            }
+          ]
+        },
+        {
+          "id": "df5a007f9304e450a13559c901c57e83d3c3302d4f46bf294d00548e22064e6d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Der Plan vermeidet nicht beherrschte Zusatzverfahren und führt dadurch zur Implantation an ungünstiger Stelle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Plan vermeidet nicht beherrschte Zusatzverfahren und führt dadurch zur Implantation an ungünstiger Stelle."
+            }
+          ]
+        },
+        {
+          "id": "ca5b0d900a9d2464981971f75577bf1dcbc278066f6e293ed457fa489f41335c",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Es werden grundsätzlich mehr Knochenaufbauten als erforderlich durchgeführt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es werden grundsätzlich mehr Knochenaufbauten als erforderlich durchgeführt."
+            }
+          ]
+        },
+        {
+          "id": "771af82a27f857f3a1fed3e09e49999d01b6794519e28d8a54f51789e2b15ea0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Diese Komplikationen sind zufällig und durch Planung nicht beeinflussbar.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Diese Komplikationen sind zufällig und durch Planung nicht beeinflussbar."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "df5a007f9304e450a13559c901c57e83d3c3302d4f46bf294d00548e22064e6d"
+        ],
+        "explanation": "Das Auslassen fachlich notwendiger Planungsschritte kann die spätere Ästhetik und Prothetik schädigen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das Auslassen fachlich notwendiger Planungsschritte kann die spätere Ästhetik und Prothetik schädigen."
+          }
+        ],
+        "observedAt": "2026-11-17T07:47:24.634Z"
+      }
+    },
+    {
+      "id": "question:14812",
+      "sourceId": "14812",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "02216c19a90b2f964c68e18372c2c192fc69cf3291bb5628e888acc2ac73bc43",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was ist außer der Verhütung einer Komplikation gleichermaßen wichtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was ist außer der Verhütung einer Komplikation gleichermaßen wichtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schnellere Werbung für die Behandlung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine kürzere administrative Dokumentation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Frühzeitige Erkennung und fachgerechte zeitnahe Behandlung auftretender Komplikationen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur eine Verringerung der Materialkosten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "c61456592ea5629a00fb9dadd5e03e619c26887e93fa0d88339e40bb64c2cf60",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Schnellere Werbung für die Behandlung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schnellere Werbung für die Behandlung."
+            }
+          ]
+        },
+        {
+          "id": "8fbced4c3e5b7f765b140aafc30175aaa62873d72ad9ab025ceb009e4b6d7bea",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Eine kürzere administrative Dokumentation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine kürzere administrative Dokumentation."
+            }
+          ]
+        },
+        {
+          "id": "02a50d49daf584485bce6eac2e53b14d5d007eeada51a9dcefc4e6175aba73cf",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Frühzeitige Erkennung und fachgerechte zeitnahe Behandlung auftretender Komplikationen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Frühzeitige Erkennung und fachgerechte zeitnahe Behandlung auftretender Komplikationen."
+            }
+          ]
+        },
+        {
+          "id": "6bbb28ca841dbf4764ef97a082204a8b29cf86959a90f357fed79ba7b1080cde",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur eine Verringerung der Materialkosten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur eine Verringerung der Materialkosten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "02a50d49daf584485bce6eac2e53b14d5d007eeada51a9dcefc4e6175aba73cf"
+        ],
+        "explanation": "Prävention und schnelle Reaktion auf Ereignisse sind zwei notwendige Fähigkeiten.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Prävention und schnelle Reaktion auf Ereignisse sind zwei notwendige Fähigkeiten."
+          }
+        ],
+        "observedAt": "2026-11-17T07:47:30.657Z"
+      }
+    },
+    {
+      "id": "question:14817",
+      "sourceId": "14817",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "382e088d4c697c3efa1e52b3fd45627ab952614e47b8259a6c04939ca338b9af",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Befunde gehören zur strukturierten postoperativen Untersuchung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Befunde gehören zur strukturierten postoperativen Untersuchung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich Schmerz und Analgetikaverbrauch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur die ästhetische Zufriedenheit mit dem Provisorium."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Wundheilung, Passung der temporären Prothese, Wundrandverschluss, Infektionszeichen und späterer prothetischer Verlauf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur ein radiologischer Kontrolltermin unabhängig vom klinischen Zustand."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "457a803dfbed274a86c204a27b1cf9477ea8e4e42cd231b3c1a2c7e26356ae65",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ausschließlich Schmerz und Analgetikaverbrauch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich Schmerz und Analgetikaverbrauch."
+            }
+          ]
+        },
+        {
+          "id": "c68385f0c6ecbc001493e910d908931ce2b00e520fc384f3974610f36d5518ff",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur die ästhetische Zufriedenheit mit dem Provisorium.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die ästhetische Zufriedenheit mit dem Provisorium."
+            }
+          ]
+        },
+        {
+          "id": "086771d08b61bdae9f6b3ceab7165eaf0e16f7f2f218cb69f76f7a245508194e",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Wundheilung, Passung der temporären Prothese, Wundrandverschluss, Infektionszeichen und späterer prothetischer Verlauf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wundheilung, Passung der temporären Prothese, Wundrandverschluss, Infektionszeichen und späterer prothetischer Verlauf."
+            }
+          ]
+        },
+        {
+          "id": "629d6c94ab7e69ddb84b871241563250519c088272a35ed702798338fb5e012c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur ein radiologischer Kontrolltermin unabhängig vom klinischen Zustand.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur ein radiologischer Kontrolltermin unabhängig vom klinischen Zustand."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "086771d08b61bdae9f6b3ceab7165eaf0e16f7f2f218cb69f76f7a245508194e"
+        ],
+        "explanation": "Ein zu stark drückendes Provisorium kann selbst Wundheilungsstörungen auslösen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein zu stark drückendes Provisorium kann selbst Wundheilungsstörungen auslösen."
+          }
+        ],
+        "observedAt": "2026-11-17T07:47:37.008Z"
+      }
+    },
+    {
+      "id": "question:14819",
+      "sourceId": "14819",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "42dd69f025fe7eb1bf5a30bb01521d7f00b3ed59b27732f78b923372affeea0e",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Für die Implantatchirurgie genügt dauerhaftes chirurgisches Wissen; prothetische Kenntnisse können vollständig an einen anderen Behandler delegiert werden.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Für die Implantatchirurgie genügt dauerhaftes chirurgisches Wissen; prothetische Kenntnisse können vollständig an einen anderen Behandler delegiert werden."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Falsch: Die Quelle verlangt die Weiterentwicklung chirurgischer und prothetischer Kompetenzen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Die Quelle verlangt die Weiterentwicklung chirurgischer und prothetischer Kompetenzen."
+          }
+        ],
+        "observedAt": "2026-11-17T07:47:42.612Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:c33d4637aa9dbbcfa8dadfdf4b4ea21046aba01c0c2c4d9bd782f8687285f82c",
+      "at": "2026-11-17T07:46:50.259Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:b3118f5d5fb2ee5f54abbef005e491f7ea5bc98c9aca74e23f580045885d9268",
+      "at": "2026-11-17T07:46:52.327Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:14808",
+      "at": "2026-11-17T07:46:53.923Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:14809",
+      "at": "2026-11-17T07:47:19.738Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:14812",
+      "at": "2026-11-17T07:47:26.250Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:14817",
+      "at": "2026-11-17T07:47:32.246Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:14819",
+      "at": "2026-11-17T07:47:38.548Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

@@ -1,0 +1,1557 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/840/lesson.json",
+  "id": "840",
+  "title": "Lektion 2: Kortikosteroide, NSAID und patientenspezifische Risiken",
+  "specialtyKey": "78ca0ae0dc2a400f",
+  "chapter": {
+    "id": "183",
+    "title": "Kapitel 5: Arzneimittel, Infektionsprophylaxe und perioperative Betreuung",
+    "position": 5
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:96d07a47c906c20073b1e075e5a074e75e0a3e80a3676fba7ff20d03bddaff7a",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "4c7acc467931f821d156a8c926c7deb78555b2acb5dcac102806ff3bd20cc779",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Kortikosteroide bei Implantatoperationen: Nutzen und Risiken"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Systemische **Kortikosteroide** besitzen eine ausgeprägte entzündungshemmende Wirkung. Sie können postoperative Schwellung vermindern; bei chronischer Einnahme muss vor einem operativen Eingriff zusätzlich an eine mögliche **Suppression der Hypothalamus-Hypophysen-Nebennierenrinden-Achse** gedacht werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die persische Vorlage nennt ein historisches pauschales Schema einer **Verdoppelung der bestehenden Steroiddosis** bis zu **60 mg Prednison beziehungsweise 10 mg Dexamethason**. **Dies ist keine universell sichere oder zeitgemäße Stressdosis-Anweisung**. Ob eine Ergänzungsdosis erforderlich ist, richtet sich nach Umfang und Belastung des Eingriffs, aktueller Glukokortikoiddosis, Dauer der Vorbehandlung, endokrinem Risiko und interdisziplinärer Einschätzung. Eine willkürliche Unterbrechung einer chronischen Therapie kann ebenfalls gefährlich sein."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Dexamethason, Prednison und Methylprednisolon können den Blutzucker erhöhen.** Bei Diabetes muss der potenzielle ödemhemmende Vorteil gegen Hyperglykämie und Wundheilungsrisiken abgewogen und der Glukoseverlauf entsprechend überwacht werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "svg",
+              "attributes": {
+                "viewBox": "0 0 880 400",
+                "width": "100%",
+                "role": "img",
+                "aria-label": "Oralchirurgische schematische Darstellung"
+              },
+              "children": [
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "856",
+                    "y": "32",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kortikosteroide: Nutzen und Risiken"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#2E9E6B",
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "1.8",
+                    "x": "470",
+                    "y": "62",
+                    "width": "386",
+                    "height": "140"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "92",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Patient unter chronischer Steroidtherapie"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "122",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kann auf den operativen Stress"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "146",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "unzureichend reagieren"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "176",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Historische Empfehlung: Verdoppelung der Dosis – keine heutige Standardregel"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "stroke": "#E4572E",
+                    "stroke-width": "1.8",
+                    "x": "24",
+                    "y": "62",
+                    "width": "386",
+                    "height": "140"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "x": "386",
+                    "y": "92",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Vorsicht bei Diabetes mellitus"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "386",
+                    "y": "122",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dexamethason, Prednison"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "386",
+                    "y": "146",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "und Methylprednisolon"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "x": "386",
+                    "y": "176",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "können den Blutzucker erhöhen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#D6A756",
+                    "stroke": "#D6A756",
+                    "stroke-width": "1.8",
+                    "x": "200",
+                    "y": "232",
+                    "width": "480",
+                    "height": "76"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "656",
+                    "y": "260",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Historisch genannte Dosisobergrenze"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "656",
+                    "y": "288",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bis 60 mg Prednison oder äquivalent 10 mg Dexamethason – individuelle Fachprüfung erforderlich"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "440",
+                    "y": "350",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Arzneimittel gegen Ödeme kann zugleich die Blutzuckereinstellung verschlechtern"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kortikosteroide bei Patienten vor Implantatoperationen. Nach Misch, Contemporary Implant Dentistry, 4. Aufl., Kap. 14"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:980f5c2dafb7324e34c27498620085cada30f18f4e795d7183d75ffe86fec44e",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "7e0301b491aa10a0f14ff3115e60e333fedb07cf3ded567b336f83922c1e15b4",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# NSAID: Thrombozytenfunktion und Blutdrucktherapie"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Nicht steroidale Antirheumatika (NSAR, NSAID)** wie Ibuprofen oder Naproxen können postoperative Schmerzen lindern, aber mit Begleiterkrankungen und Arzneimitteln wechselwirken."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Plättchenfunktion:** Die Quelle nennt historische Zeitfenster von bis zu **zwei Wochen für ASS** und **zehn Tagen für andere NSAID** hinsichtlich verlängerter Blutungszeit. Diese Gleichsetzung ist pharmakologisch zu grob: **ASS hemmt die Thrombozyten-COX irreversibel**, viele andere NSAR reversibel, mit wesentlich substanzabhängiger Dauer. Die angegebenen Zahlen sind als Lernquellenangaben und nicht als verlässliche aktuelle Absetzfristen zu verstehen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Blutdruck:** Durch Prostaglandinhemmung können NSAR die Wirkung bestimmter **Antihypertensiva** mindern und Blutdruck sowie renal-kardiovaskuläre Risiken beeinflussen. Bei behandelten Hypertonikern sollte die Analgesie unter Berücksichtigung der Komedikation, Nierenfunktion und möglichst kurzer geeigneter Dauer gewählt werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Schmerzlinderung und Ödemkontrolle sind nicht nur Komfortmaßnahmen; sie beeinflussen Ernährung, Mundhygiene und Kooperation im postoperativen Verlauf."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "svg",
+              "attributes": {
+                "viewBox": "0 0 880 380",
+                "width": "100%",
+                "role": "img",
+                "aria-label": "Oralchirurgische schematische Darstellung"
+              },
+              "children": [
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "856",
+                    "y": "32",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zwei perioperativ relevante Wechselwirkungen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "stroke": "#E4572E",
+                    "stroke-width": "1.8",
+                    "x": "470",
+                    "y": "62",
+                    "width": "386",
+                    "height": "160"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "x": "832",
+                    "y": "92",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Thrombozytenwirkung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "120",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hemmung der Plättchenaggregation"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "146",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bis zu einer Woche"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "176",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Verlängerung der Blutungszeit"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "202",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Historische Angabe: ASS bis zwei Wochen; andere NSAR bis zehn Tage – substanzabhängig zu prüfen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#D6A756",
+                    "stroke": "#D6A756",
+                    "stroke-width": "1.8",
+                    "x": "24",
+                    "y": "62",
+                    "width": "386",
+                    "height": "160"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "386",
+                    "y": "92",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Blutdruckwirkung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "386",
+                    "y": "120",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hemmung der Prostaglandinsynthese"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "386",
+                    "y": "146",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Abschwächung bestimmter Antihypertensiva"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "386",
+                    "y": "176",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mögliche hypertensive Episode während der OP"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#7A8BD6",
+                    "stroke": "#7A8BD6",
+                    "stroke-width": "1.8",
+                    "x": "200",
+                    "y": "252",
+                    "width": "480",
+                    "height": "66"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "656",
+                    "y": "280",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hinweis zu Laborwerten"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "656",
+                    "y": "306",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die kürzliche Einnahme dieser Medikamente kann auch Gerinnungsuntersuchungen beeinflussen"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zwei wichtige Wechselwirkungen nicht steroidaler Antirheumatika in der Chirurgie. Nach Misch CID, 4. Aufl., Kap. 10 und 14"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:11257",
+      "sourceId": "11257",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "3f67bcd799dd3243efe631602e3653bf8552e9d6ee9823b1522d3afb7371bdb5",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Maßnahme empfiehlt die historische Vorlage bei chronischer Steroideinnahme vor Implantatchirurgie?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Maßnahme empfiehlt die historische Vorlage bei chronischer Steroideinnahme vor Implantatchirurgie?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Steroide am Operationstag vollständig absetzen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dosis verdoppeln, bis zur im Lehrtext angegebenen Obergrenze von 60 mg Prednisonäquivalent."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dosis ohne Untersuchung halbieren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jede orale Einnahme zwangsläufig durch topische Steroide ersetzen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ff0b77421689c9eb9958e180fc236028d14fe4190a5b527e50a0ced82b60289b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Steroide am Operationstag vollständig absetzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Steroide am Operationstag vollständig absetzen."
+            }
+          ]
+        },
+        {
+          "id": "fdd1e315cd77b630d939620bd071c4001b3fa9b7ae1b0fa700062d5b0b983530",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Dosis verdoppeln, bis zur im Lehrtext angegebenen Obergrenze von 60 mg Prednisonäquivalent.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dosis verdoppeln, bis zur im Lehrtext angegebenen Obergrenze von 60 mg Prednisonäquivalent."
+            }
+          ]
+        },
+        {
+          "id": "9138141a8c893c1f08f671761fe1eefa9c6c4c408643635398fffabb23c63e3c",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Dosis ohne Untersuchung halbieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dosis ohne Untersuchung halbieren."
+            }
+          ]
+        },
+        {
+          "id": "b3a1fd34fe45c80372a672d1de0a5602e684fbef12f3f6e8ca0704b31f5490ff",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Jede orale Einnahme zwangsläufig durch topische Steroide ersetzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jede orale Einnahme zwangsläufig durch topische Steroide ersetzen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "fdd1e315cd77b630d939620bd071c4001b3fa9b7ae1b0fa700062d5b0b983530"
+        ],
+        "explanation": "Dies ist **nur die historische Originalantwort**, nicht eine allgemeine heutige Stressdosis-Regel. Die Entscheidung erfordert individuelle endokrinologische Risikoeinschätzung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Dies ist **nur die historische Originalantwort**, nicht eine allgemeine heutige Stressdosis-Regel. Die Entscheidung erfordert individuelle endokrinologische Risikoeinschätzung."
+          }
+        ],
+        "observedAt": "2026-11-17T06:19:03.669Z"
+      }
+    },
+    {
+      "id": "question:11261",
+      "sourceId": "11261",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "f4cb6f9048b7af5683267dafff1b16bcadd2c87abe302ba302e02eff957a3a51",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Die historische Vorlage nennt für ASS eine kürzere Blutungszeitverlängerung als für andere NSAID.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die historische Vorlage nennt für ASS eine kürzere Blutungszeitverlängerung als für andere NSAID."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Falsch. Sie nennt bis zu zwei Wochen für ASS und zehn Tage für NSAID. Diese Zeitangaben sind substanz- und methodenabhängig und klinisch nicht unbesehen anzuwenden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch. Sie nennt bis zu zwei Wochen für ASS und zehn Tage für NSAID. Diese Zeitangaben sind substanz- und methodenabhängig und klinisch nicht unbesehen anzuwenden."
+          }
+        ],
+        "observedAt": "2026-11-17T06:19:29.276Z"
+      }
+    },
+    {
+      "id": "question:11263",
+      "sourceId": "11263",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "f84f60906a128fa4b65892797fb82c5defb2adf1a410af0c7d489eadb9c60261",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie können NSAID die Wirksamkeit bestimmter Antihypertensiva verändern?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie können NSAID die Wirksamkeit bestimmter Antihypertensiva verändern?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es bestehen grundsätzlich keinerlei Interaktionen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie steigern die gastrointestinale Aufnahme des Antihypertensivums."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie erhöhen überwiegend die freie Wirkstofffraktion im Plasma."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch Hemmung der Prostaglandinsynthese können sie die blutdrucksenkende Wirkung vermindern."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "d1920e325523fe9da2174ed19febfb91ca8e4c9f07000a1f05cf82f4074e55d2",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es bestehen grundsätzlich keinerlei Interaktionen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es bestehen grundsätzlich keinerlei Interaktionen."
+            }
+          ]
+        },
+        {
+          "id": "bbb8fc8883f1cd104f9d73660adf153bd309730ad27bed8d23449c7f2f5b3493",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie steigern die gastrointestinale Aufnahme des Antihypertensivums.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie steigern die gastrointestinale Aufnahme des Antihypertensivums."
+            }
+          ]
+        },
+        {
+          "id": "f0abefc9312e49ea90c4f02ab0e587cc648396a74dadbb8777f8092a419a683e",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie erhöhen überwiegend die freie Wirkstofffraktion im Plasma.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie erhöhen überwiegend die freie Wirkstofffraktion im Plasma."
+            }
+          ]
+        },
+        {
+          "id": "9d6b97643681d6bfd50dcf6de6524042cb6dcccc40e531c3b404824d656bd4af",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Durch Hemmung der Prostaglandinsynthese können sie die blutdrucksenkende Wirkung vermindern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch Hemmung der Prostaglandinsynthese können sie die blutdrucksenkende Wirkung vermindern."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "9d6b97643681d6bfd50dcf6de6524042cb6dcccc40e531c3b404824d656bd4af"
+        ],
+        "explanation": "Bei Hypertonie müssen Begleittherapie und Blutdruckkontrolle in die postoperative Analgesieplanung eingehen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bei Hypertonie müssen Begleittherapie und Blutdruckkontrolle in die postoperative Analgesieplanung eingehen."
+          }
+        ],
+        "observedAt": "2026-11-17T06:19:14.625Z"
+      }
+    },
+    {
+      "id": "question:11268",
+      "sourceId": "11268",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "daddb01dc494f0bb4a3532ea498b3dafe2cf5dca24ac04fc57c0f5370f554452",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche zwei Patientengruppen benötigen bei routinemäßig gleichen Steroid-/NSAID-Schemata besondere Vorsicht?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche zwei Patientengruppen benötigen bei routinemäßig gleichen Steroid-/NSAID-Schemata besondere Vorsicht?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Keine; das Schema eignet sich ausnahmslos für alle."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Diabetespatienten wegen steroidbedingter Hyperglykämie und Hypertoniker wegen NSAR-Wechselwirkungen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Patienten mit besonders kurzen Implantaten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Jugendliche mit sehr guter Mundhygiene."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "943b93e16f0140dcc3738e95ea77e5a28a14df6c4b3b8b368fbad05bf740eda4",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Keine; das Schema eignet sich ausnahmslos für alle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keine; das Schema eignet sich ausnahmslos für alle."
+            }
+          ]
+        },
+        {
+          "id": "174881f302eaf19adc9b36144afbdd05a52453d272dc158533ad923b3a3260e9",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Diabetespatienten wegen steroidbedingter Hyperglykämie und Hypertoniker wegen NSAR-Wechselwirkungen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Diabetespatienten wegen steroidbedingter Hyperglykämie und Hypertoniker wegen NSAR-Wechselwirkungen."
+            }
+          ]
+        },
+        {
+          "id": "4abea5c2b470583922cfd87f7e0fa8962cd73bac8bfdbe7305a54fd221d4fdec",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur Patienten mit besonders kurzen Implantaten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Patienten mit besonders kurzen Implantaten."
+            }
+          ]
+        },
+        {
+          "id": "5662eb2d7f933ed6d93ef728af467df1e5605e3eb708061848ca1587d1f661ec",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur Jugendliche mit sehr guter Mundhygiene.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Jugendliche mit sehr guter Mundhygiene."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "174881f302eaf19adc9b36144afbdd05a52453d272dc158533ad923b3a3260e9"
+        ],
+        "explanation": "Indikationen und Begleiterkrankungen müssen die Medikationsentscheidung verändern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Indikationen und Begleiterkrankungen müssen die Medikationsentscheidung verändern."
+          }
+        ],
+        "observedAt": "2026-11-17T06:19:20.453Z"
+      }
+    },
+    {
+      "id": "question:11270",
+      "sourceId": "11270",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "2dcb154f83008623e5cdfee56adef59b63e1ca664a1648f18742578e234e8bf8",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine angemessene postoperative Schmerz- und Schwellungsbehandlung kann die Einhaltung der Mundhygiene- und Nachsorgeanweisungen verbessern.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine angemessene postoperative Schmerz- und Schwellungsbehandlung kann die Einhaltung der Mundhygiene- und Nachsorgeanweisungen verbessern."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Richtig. Schmerzen können Kooperationsbereitschaft, Ernährung und Hygienefähigkeit beeinträchtigen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Schmerzen können Kooperationsbereitschaft, Ernährung und Hygienefähigkeit beeinträchtigen."
+          }
+        ],
+        "observedAt": "2026-11-17T06:19:25.778Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:96d07a47c906c20073b1e075e5a074e75e0a3e80a3676fba7ff20d03bddaff7a",
+      "at": "2026-11-17T06:18:54.194Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:980f5c2dafb7324e34c27498620085cada30f18f4e795d7183d75ffe86fec44e",
+      "at": "2026-11-17T06:18:55.641Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:11257",
+      "at": "2026-11-17T06:18:57.260Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:11261",
+      "at": "2026-11-17T06:19:05.282Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:11263",
+      "at": "2026-11-17T06:19:10.525Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:11268",
+      "at": "2026-11-17T06:19:16.242Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:11270",
+      "at": "2026-11-17T06:19:22.025Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:11261",
+      "at": "2026-11-17T06:19:27.379Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

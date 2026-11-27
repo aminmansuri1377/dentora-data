@@ -1,0 +1,1011 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/2076/lesson.json",
+  "id": "2076",
+  "title": "Lektion 154: Wichtige Arzneimittelinteraktionen",
+  "specialtyKey": "d6dd39db909ba710",
+  "chapter": {
+    "id": "428",
+    "title": "Medizinische Anamnese, Laborwerte und ärztliche Konsultation",
+    "position": 31
+  },
+  "position": 4,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:fd6c82dcb94f3d29e62d4d186cb5e6a00bea57a8719147fe944e4da7b2c145f4",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "6ce011c1fbe457a2ce4e7e5f0def99bd3b7dbc7385ab2cfaa3aa69eda4d621b3",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Makrolide, Azole und CYP-System"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein 66-Jähriger nimmt Simvastatin, Amlodipin und Warfarin und berichtet eine Penicillinallergie. Wegen eines Zahnabszesses wird Clarithromycin vorgeschlagen. Dies könnte mehrere relevante Interaktionen auslösen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das Cytochrom-P450-System, insbesondere CYP3A4, metabolisiert zahlreiche Arzneimittel. Hemmung kann Wirkstoffspiegel erhöhen, Enzyminduktion sie verringern."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "CYP3A4-Hemmer: Clarithromycin, Erythromycin, bestimmte Azolantimykotika, Verapamil, Diltiazem, Ritonavir sowie Grapefruitsaft; Wechselwirkungen sind substanz- und dosisabhängig."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Induktoren: Rifampicin, Carbamazepin, Phenytoin, Phenobarbital, Johanniskraut."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Unter bestimmten Statinen wie Simvastatin können starke CYP3A4-Hemmer schwere Myopathie und Rhabdomyolyse mit Nierenschädigung auslösen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei Calciumkanalblockern kann eine Makrolidkombination zu erheblicher Hypotonie führen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Unter Triazolam oder oralem Midazolam droht übermäßige Sedierung; Carbamazepin, Theophyllin und Digoxin haben ebenfalls wichtige Interaktionen, jedoch nicht ausschließlich über CYP3A4."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Warfarinantikoagulation kann sich unter Antibiotika und Azolen verändern; INR zeitnah beobachten."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Azithromycin hemmt CYP3A4 deutlich schwächer als Clarithromycin/Erythromycin, hat aber eigene QT-Risiken. Die Quellenvereinfachung „gleiches CYP bedeutet immer Wechselwirkung“ ist nicht in jedem Fall korrekt."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:c224ea1196c7e62e0ab2d2b30884323908c86fb20980da3847723b2c16bd2c48",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "ec86a94e34586b24fb915bd4d2f34867c78b321d45ba5134ecf0748c83addf7e",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Analgetika, Metronidazol und pflanzliche Mittel"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "NSAR können Lithiumspiegel steigern. Zusammen mit Warfarin, Thrombozytenhemmern, SSRI oder hohem Alkoholkonsum können Blutungs-/Magen-Darm-Risiken zunehmen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "NSAR können die Wirksamkeit einiger Antihypertensiva abschwächen und das Nierenrisiko erhöhen; auch kurzzeitige Einnahme ist bei besonders vulnerablen Personen nicht generell gefahrlos."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Paracetamol in höherer kumulativer Dosis plus Fehlernährung und chronische Lebererkrankung erhöht Hepatotoxizität; regelmäßiger Gebrauch kann auch Warfarin-INR beeinflussen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Metronidazol kann Warfarin stark beeinflussen und zusammen mit Lithium problematische Wirkspiegel bewirken."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Quelle nennt mit Alkohol eine Disulfiram-ähnliche Reaktion; die Evidenz für eine zwingende Reaktion bei Metronidazol ist uneinheitlich. Entsprechende Fachinformation beachten."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Tetracycline können mit Antazida, Milchkalzium und Eisen Komplexe bilden und dadurch schlechter resorbiert werden."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Pflanzliche Präparate wie Ginkgo, Knoblauch, Ginseng oder Glucosamin können Gerinnungswirkungen beeinflussen; die Evidenz ist je nach Zubereitung verschieden."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Johanniskraut induziert CYP3A4/P-Glykoprotein und kann Wirkungen von Ciclosporin, antiviralen Mitteln und hormoneller Kontrazeption abschwächen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Ephedra steigert kardiale Risiken; Kava kann die Leber schädigen, Baldrian sedierende Medikamente verstärken."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "„Natürlich“ bedeutet nicht automatisch sicher: auch Pflanzenprodukte können kontaminiert oder in Dosis und Qualität uneinheitlich sein."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:39343",
+      "sourceId": "39343",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "472a8cea7f9a30eaae5861ebcbc51fc9ed86b35cdbb9c16dae9fc725be6b814b",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Patient unter Carbamazepin wird nach Erythromycinbeginn benommen, schwindelig und übel. Was ist wahrscheinlich?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Patient unter Carbamazepin wird nach Erythromycinbeginn benommen, schwindelig und übel. Was ist wahrscheinlich?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Hemmung des Carbamazepinabbaus durch Erythromycin mit erhöhter Wirkstoffexposition.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hemmung des Carbamazepinabbaus durch Erythromycin mit erhöhter Wirkstoffexposition."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Erythromycin hat die Konzentration sofort auf null gesenkt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Erythromycin hat die Konzentration sofort auf null gesenkt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Die Symptome beweisen ausschließlich einen frischen Schlaganfall.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Symptome beweisen ausschließlich einen frischen Schlaganfall."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Carbamazepin hat keine Wechselwirkungen mit Makroliden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Carbamazepin hat keine Wechselwirkungen mit Makroliden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "25a73efd3f91639978ff4eadf9b71b54709b161c6d985c8e23c8fff17a57d924"
+        ],
+        "correctOptionTexts": [
+          "Hemmung des Carbamazepinabbaus durch Erythromycin mit erhöhter Wirkstoffexposition."
+        ],
+        "explanation": "Die Kombination kann eine Carbamazepintoxizität auslösen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Kombination kann eine Carbamazepintoxizität auslösen."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Hemmung des Carbamazepinabbaus durch Erythromycin mit erhöhter Wirkstoffexposition.",
+            "isCorrect": true
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Erythromycin hat die Konzentration sofort auf null gesenkt.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Die Symptome beweisen ausschließlich einen frischen Schlaganfall.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Carbamazepin hat keine Wechselwirkungen mit Makroliden.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T16:33:12.563Z",
+        "sourceCorrectOptionHashes": [
+          "c05857199a4b9bd025a764b82c18ac89750a2727ab2c78ba38f33a77465c70b2"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "fd6e1246d426d98429795f977f3b3b233d785b891d9946dc370e46a63eeedb18"
+        ]
+      }
+    },
+    {
+      "id": "question:39346",
+      "sourceId": "39346",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "56b225dd819afaaa38951bd30b53e678f75f81e7d63a36fa2cf54eeae67870ad",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Unter Simvastatin entstehen fünf Tage nach Clarithromycinbeginn starke Muskelschmerzen. Was ist dringend zu prüfen?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Unter Simvastatin entstehen fünf Tage nach Clarithromycinbeginn starke Muskelschmerzen. Was ist dringend zu prüfen?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Eine reine Gingivitis als einzige Ursache.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine reine Gingivitis als einzige Ursache."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Statinspiegelerhöhung und mögliche Rhabdomyolyse: sofort medizinisch beurteilen lassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Statinspiegelerhöhung und mögliche Rhabdomyolyse: sofort medizinisch beurteilen lassen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Eine normale harmlose Erscheinung, die keine Abklärung benötigt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine normale harmlose Erscheinung, die keine Abklärung benötigt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Die sichere vollständige Schutzwirkung des Antibiotikums gegen Statinmyopathie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die sichere vollständige Schutzwirkung des Antibiotikums gegen Statinmyopathie."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "6c8eee84569928d7548dfa9edc4433c0dfb7349f35e0ca05c27d2a52b878e620"
+        ],
+        "correctOptionTexts": [
+          "Statinspiegelerhöhung und mögliche Rhabdomyolyse: sofort medizinisch beurteilen lassen."
+        ],
+        "explanation": "Starke CYP3A4-Hemmung kann Simvastatintoxizität bewirken.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Starke CYP3A4-Hemmung kann Simvastatintoxizität bewirken."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Eine reine Gingivitis als einzige Ursache.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Statinspiegelerhöhung und mögliche Rhabdomyolyse: sofort medizinisch beurteilen lassen.",
+            "isCorrect": true
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Eine normale harmlose Erscheinung, die keine Abklärung benötigt.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Die sichere vollständige Schutzwirkung des Antibiotikums gegen Statinmyopathie.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T16:33:17.820Z",
+        "sourceCorrectOptionHashes": [
+          "823330b31c6595bdf2bbaea57b0a600b50540dd6731f4e891e54b3d3da008c02"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "0a1980cd8fb12e8224a7fee82d1ff70fd48608340e05cb2bbcaf9336a6210f2d"
+        ]
+      }
+    },
+    {
+      "id": "question:39348",
+      "sourceId": "39348",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "1e82ead1f3cccf808cc0bcf28992dd04df5fbf4f011ccd8ee82c732127d29c40",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Das Quellskript beurteilt kurzzeitige NSAR-Einnahme bei Hypertonie als eher unproblematisch, während längerer Gebrauch Blutdruckkontrolle beeinträchtigen kann.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das Quellskript beurteilt kurzzeitige NSAR-Einnahme bei Hypertonie als eher unproblematisch, während längerer Gebrauch Blutdruckkontrolle beeinträchtigen kann."
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "true"
+        ],
+        "correctOptionHashes": [
+          "3e67097258355f4deec6b7162f5ed40477763d7ed34a040ffe26bda1b97ad8b0"
+        ],
+        "correctOptionTexts": [
+          "Richtig"
+        ],
+        "explanation": "Richtig als historische Allgemeinaussage; bei individueller Nieren- und Kreislaufgefährdung sind auch kurze Gaben nicht pauschal sicher.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Richtig als historische Allgemeinaussage; bei individueller Nieren- und Kreislaufgefährdung sind auch kurze Gaben nicht pauschal sicher."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": true
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T16:33:22.754Z",
+        "sourceCorrectOptionHashes": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "2b826b8b72243405b48fdd0d74a9422a9a2db9c432988cb5c77e4c644507cbdb"
+        ]
+      }
+    },
+    {
+      "id": "question:39352",
+      "sourceId": "39352",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "5c985cb4186f9b1f93cf176840b6ecaf55745f08e71460af0fea43bcf6b364ae",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Patient unter Lithium benötigt wegen Perikoronitis ein Antibiotikum; Metronidazol wird erwogen. Was beachten?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Patient unter Lithium benötigt wegen Perikoronitis ein Antibiotikum; Metronidazol wird erwogen. Was beachten?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Metronidazol macht jede Lithiumspiegelmessung überflüssig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Metronidazol macht jede Lithiumspiegelmessung überflüssig."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Metronidazol wirkt als Lithiumantagonist ohne Risiko.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Metronidazol wirkt als Lithiumantagonist ohne Risiko."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Es kann die Lithiumexposition erhöhen; eine geeignete Alternative und ärztliche Abstimmung prüfen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es kann die Lithiumexposition erhöhen; eine geeignete Alternative und ärztliche Abstimmung prüfen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Die Lithiumtherapie ohne Rückfrage sofort dauerhaft stoppen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Lithiumtherapie ohne Rückfrage sofort dauerhaft stoppen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "0cd8dc772553642273a817e6f65af663cf3dda24ead1fd836377ee73298adbf7"
+        ],
+        "correctOptionTexts": [
+          "Es kann die Lithiumexposition erhöhen; eine geeignete Alternative und ärztliche Abstimmung prüfen."
+        ],
+        "explanation": "Mögliche Lithiumtoxizität wegen Wechselwirkung beachten.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Mögliche Lithiumtoxizität wegen Wechselwirkung beachten."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Metronidazol macht jede Lithiumspiegelmessung überflüssig.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Metronidazol wirkt als Lithiumantagonist ohne Risiko.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Es kann die Lithiumexposition erhöhen; eine geeignete Alternative und ärztliche Abstimmung prüfen.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Die Lithiumtherapie ohne Rückfrage sofort dauerhaft stoppen.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T16:33:37.319Z",
+        "sourceCorrectOptionHashes": [
+          "da4a22168b82881118466c6926ea1f27437acfdfaf0d3dd5d5142dab47b4a033"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "88325abc5993784f9dd68f6109f68279eb3134ab3e309d78ce158b56cb48b09a"
+        ]
+      }
+    },
+    {
+      "id": "question:39353",
+      "sourceId": "39353",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "78ad4d3c5643f02086b2f70e5dcdd684d7f1823a1c604ba1dd3409a8494ba23e",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine 70-Jährige nimmt Warfarin und Ginkgo; nach Extraktion besteht Analgesiebedarf. Was ist sinnvoll?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine 70-Jährige nimmt Warfarin und Ginkgo; nach Extraktion besteht Analgesiebedarf. Was ist sinnvoll?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Ein langes zusätzliches ASS-Schema ohne Rücksprache.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein langes zusätzliches ASS-Schema ohne Rücksprache."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Bei Eignung begrenztes Paracetamol, sorgfältige lokale Hämostase sowie die mögliche Ginkgo-Warfarin-Wechselwirkung beachten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei Eignung begrenztes Paracetamol, sorgfältige lokale Hämostase sowie die mögliche Ginkgo-Warfarin-Wechselwirkung beachten."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Alle Antithrombotika absetzen und die Wunde offen lassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Antithrombotika absetzen und die Wunde offen lassen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Ginkgo ist garantiert ohne Einfluss auf Blutung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ginkgo ist garantiert ohne Einfluss auf Blutung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "c71f990aad930f6b76a1932e1847e984faad311f33d026da35baf36318322a8e"
+        ],
+        "correctOptionTexts": [
+          "Bei Eignung begrenztes Paracetamol, sorgfältige lokale Hämostase sowie die mögliche Ginkgo-Warfarin-Wechselwirkung beachten."
+        ],
+        "explanation": "Mehrfach wirkende gerinnungsrelevante Substanzen erfordern individuelle Prüfung.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Mehrfach wirkende gerinnungsrelevante Substanzen erfordern individuelle Prüfung."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Ein langes zusätzliches ASS-Schema ohne Rücksprache.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Bei Eignung begrenztes Paracetamol, sorgfältige lokale Hämostase sowie die mögliche Ginkgo-Warfarin-Wechselwirkung beachten.",
+            "isCorrect": true
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Alle Antithrombotika absetzen und die Wunde offen lassen.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Ginkgo ist garantiert ohne Einfluss auf Blutung.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T16:33:33.970Z",
+        "sourceCorrectOptionHashes": [
+          "932a31d9ebe8d1c8b76d5479a2f86f6038c33d39a9c1df18818ca356ac99fc6d"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "3e973a8a935b7ca556f66820840c4daec0c6d685339427ce23429c5420931650"
+        ]
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:fd6c82dcb94f3d29e62d4d186cb5e6a00bea57a8719147fe944e4da7b2c145f4",
+      "at": "2026-11-19T16:33:02.074Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:c224ea1196c7e62e0ab2d2b30884323908c86fb20980da3847723b2c16bd2c48",
+      "at": "2026-11-19T16:33:03.691Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:39343",
+      "at": "2026-11-19T16:33:05.302Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:39346",
+      "at": "2026-11-19T16:33:14.182Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:39348",
+      "at": "2026-11-19T16:33:19.413Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:39352",
+      "at": "2026-11-19T16:33:24.383Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:39353",
+      "at": "2026-11-19T16:33:29.782Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:39352",
+      "at": "2026-11-19T16:33:35.566Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

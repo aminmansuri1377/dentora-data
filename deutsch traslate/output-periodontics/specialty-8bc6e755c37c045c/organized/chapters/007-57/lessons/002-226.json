@@ -1,0 +1,2108 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/226/lesson.json",
+  "id": "226",
+  "title": "Lektion 2: Adaptive Immunität – T- und B-Lymphozyten und das Zytokinnetzwerk",
+  "specialtyKey": "8bc6e755c37c045c",
+  "chapter": {
+    "id": "57",
+    "title": "Wirtsantwort und Immunpathogenese",
+    "position": 7
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:3d1a3486b452b84fb55f387350d5f9c43f39586f170e07b4b2ea67d34b127c96",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "b749294b29e606f335750b1657234a1acfb4f9c56d7dd54583faccc8a85e368d",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "h2",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "🎓 Adaptive Immunität – erlernte Abwehr"
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Antigenpräsentation"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Langerhans-Zellen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " und dendritischen Zellen nehmen bakterielle Antigene auf, transportieren sie in die Lymphknoten und präsentieren sie den Lymphozyten. Hier werden angeborene und adaptive Immunität miteinander verknüpft."
+                }
+              ]
+            },
+            {
+              "tag": "figure",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "img",
+                  "src": "https://app.dentigoapp.com/storage/slides/attachments/ENvrjRRPSMXtvTnYaL39Z6Ga54VMgOV5OtPK9hpy.webp",
+                  "alt": "Immunhistochemische Färbung mit Anreicherung von T-Lymphozyten in einer Gingivitisläsion",
+                  "attributes": {
+                    "width": "",
+                    "height": ""
+                  },
+                  "assetPath": "assets/d273adf95725a633a44ad7de30f1f7e1b83652ad50d8f0cedcc0d60083e8acfc.webp"
+                },
+                {
+                  "tag": "figcaption",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Abbildung 45 – Gingivitisläsion nach 21 Tagen; eine spezifische Färbung zeigt das Überwiegen von T-Lymphozyten; Lindhe, 7. Auflage, Abb. 10-7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Untergruppen der T-Lymphozyten"
+                }
+              ]
+            },
+            {
+              "tag": "table",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tbody",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "th",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Untergruppe"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "th",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Charakteristisches Zytokin"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "th",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Rolle im Parodont"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Th1"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "IFN-γ"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Zelluläre Immunität; überwiegend "
+                            },
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "protektiv"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Th2"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "IL-4, IL-5"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Unterstützung der Antikörperbildung"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Th17"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "IL-17"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "destruktiv"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "text": "; starke Stimulation von RANKL und Knochenresorption"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Treg"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "IL-10, TGF-β"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Regulation und Hemmung"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "text": " der Entzündung"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "📌 Entscheidend: Das Gewebeschicksal wird durch das "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gleichgewicht zwischen Th17 und Treg"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " bestimmt. Ein Überwiegen von Th17 bedeutet Destruktion, ein Überwiegen von Treg Hemmung."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:0dde5e3ec281daf766b8d1f03ffeae49c06bd84aaf64b872c4fac1ae1c5a7654",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 12.5%;",
+      "contentKey": "ce62a3156fcfec74b8a92b4ea86276fe848651d5361c54a51010919d562eae2f",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "🅱️ B-Lymphozyten und Plasmazellen"
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Nach ihrer Aktivierung differenzieren sich B-Lymphozyten zu "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Plasmazellen"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " und bilden Antikörper."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Plasmazellen überwiegen in der etablierten und fortgeschrittenen Läsion"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": "; ihr zahlreiches Vorkommen weist auf eine chronische Entzündung hin."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "⚠️ Wichtig: Auch B-Lymphozyten und Plasmazellen "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "produzieren RANKL"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": "; Immunzellen sind somit unmittelbar an der Knochenresorption beteiligt."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "🕸️ Das Zytokinnetzwerk"
+                }
+              ]
+            },
+            {
+              "tag": "table",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tbody",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "th",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Proinflammatorisch (destruktiv)"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "th",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Antiinflammatorisch (regulatorisch)"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "IL-1β"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "text": " – starker Stimulator der Knochenresorption"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "IL-10"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "TNF-α"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "TGF-β"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "IL-6"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "IL-4"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "IL-17"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "text": " (aus Th17-Zellen)"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "📌 Die Erkrankung schreitet fort, wenn sich das "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gleichgewicht zugunsten proinflammatorischer Faktoren"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " verschiebt."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:fd9aad187e234101141f2337e389f0eea5d62e6c2686e06a06e5252c29f49eb7",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 25%;",
+      "contentKey": "c7aed39736b7dd03c30ebe11a030967b89624a5c8600dccf7b2163216189ca84",
+      "position": 3,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "⚖️ Protektive oder destruktive Immunität?"
+                }
+              ]
+            },
+            {
+              "tag": "figure",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "svg",
+                  "attributes": {
+                    "viewBox": "0 0 640 220",
+                    "width": "100%"
+                  },
+                  "children": [
+                    {
+                      "tag": "g",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "g",
+                          "attributes": {
+                            "fill": "none",
+                            "stroke": "currentColor",
+                            "stroke-width": "1.6"
+                          },
+                          "children": [
+                            {
+                              "tag": "path",
+                              "attributes": {
+                                "d": "M60 176 H600"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "path",
+                          "attributes": {
+                            "d": "M60 176 C170 176 210 60 320 58 C430 56 486 122 600 168",
+                            "fill": "none",
+                            "stroke": "#5B8DEF",
+                            "stroke-width": "3"
+                          },
+                          "children": []
+                        },
+                        {
+                          "tag": "path",
+                          "attributes": {
+                            "d": "M60 176 C170 176 210 60 320 58 L320 176 Z",
+                            "fill": "#D9534F"
+                          },
+                          "children": []
+                        },
+                        {
+                          "tag": "path",
+                          "attributes": {
+                            "d": "M320 58 C430 56 486 122 600 168 L600 176 L320 176 Z",
+                            "fill": "#2E9E6B"
+                          },
+                          "children": []
+                        },
+                        {
+                          "tag": "g",
+                          "attributes": {
+                            "stroke": "currentColor",
+                            "stroke-width": "1.4"
+                          },
+                          "children": [
+                            {
+                              "tag": "path",
+                              "attributes": {
+                                "d": "M320 46 V186"
+                              },
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "g",
+                          "attributes": {
+                            "fill": "currentColor"
+                          },
+                          "children": [
+                            {
+                              "tag": "text",
+                              "attributes": {
+                                "fill": "#2E9E6B",
+                                "x": "580",
+                                "y": "110",
+                                "text-anchor": "end",
+                                "font-family": "Arial, sans-serif",
+                                "font-size": "18.0"
+                              },
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Protektive Antwort"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "attributes": {
+                                "x": "580",
+                                "y": "132",
+                                "text-anchor": "end",
+                                "font-family": "Arial, sans-serif",
+                                "font-size": "9.5"
+                              },
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Neutrophile Granulozyten, Antikörper und Bakterienkontrolle"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "attributes": {
+                                "fill": "#D9534F",
+                                "x": "300",
+                                "y": "110",
+                                "text-anchor": "end",
+                                "font-family": "Arial, sans-serif",
+                                "font-size": "18.0"
+                              },
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Destruktive Antwort"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "attributes": {
+                                "x": "300",
+                                "y": "132",
+                                "text-anchor": "end",
+                                "font-family": "Arial, sans-serif",
+                                "font-size": "16.5"
+                              },
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "MMP, RANKL und Knochenresorption"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "attributes": {
+                                "x": "390",
+                                "y": "36",
+                                "text-anchor": "end",
+                                "font-family": "Arial, sans-serif",
+                                "font-size": "15.4"
+                              },
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Wendepunkt: chronische, unkontrollierte Entzündung"
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "text",
+                              "attributes": {
+                                "x": "330",
+                                "y": "204",
+                                "text-anchor": "end",
+                                "font-family": "Arial, sans-serif",
+                                "font-size": "17.1"
+                              },
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Intensität und Dauer der Wirtsantwort →"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "figcaption",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Abbildung 89 – Dieselbe Immunantwort, die anfangs schützt, wird bei chronischem, unkontrolliertem Verlauf selbst zur Ursache der Destruktion; der überwiegende Gewebeverlust geht auf den Wirt zurück, nicht unmittelbar auf die Bakterien. Dentigo-Darstellung nach Page und Kornman sowie Lindhe, 7. Auflage."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die wichtigste Aussage dieser Einheit: Eine Immunantwort ist "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "nicht grundsätzlich gut oder schlecht"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "; "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ihre Regulation"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " ist entscheidend."
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Eine "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "angemessene, kontrollierte Antwort"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": ": Die Bakterien werden kontrolliert, und das Gewebe bleibt intakt. Dies entspricht Gesundheit."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Eine "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "übermäßige oder unausgewogene Antwort"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": ": Die Bakterien bleiben bestehen, während körpereigenes Gewebe zerstört wird. Dies entspricht Parodontitis."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "🔑 Warum verläuft die Erkrankung bei zwei Personen mit vergleichbarer Plaque unterschiedlich?"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Antwort liegt im "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Muster der Wirtsantwort"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Dieses wird durch Genetik, Rauchen, Diabetes, Stress und Ernährung bestimmt. Damit wird die Verbindung zum Thema Risikofaktoren hergestellt."
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "📌 Häufige Fehler"
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "⚠️ "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Häufiger Fehler 1:"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " Plasmazellen sind die vorherrschenden Zellen der "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "etablierten Läsion"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": ", nicht der initialen Läsion."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "⚠️ "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Häufiger Fehler 2:"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Th17"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " wirkt destruktiv, "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Treg"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " dagegen hemmend; diese Rollen dürfen nicht vertauscht werden."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "⚠️ "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Häufiger Fehler 3:"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " Auch B-Lymphozyten und Plasmazellen bilden RANKL; Knochenresorption wird nicht ausschließlich über Osteoblasten vermittelt."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:1793",
+      "sourceId": "1793",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "35cbb35342f3be48f6545527c43406105553a59244697de79c12e61f5da0113f",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aussage zur adaptiven Immunität ist\nfalsch\n?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage zur adaptiven Immunität ist "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "falsch"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie ist spezifisch und erzeugt ein immunologisches Gedächtnis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "T- und B-Lymphozyten sind ihre wichtigsten Zellen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie wird unmittelbar und ohne Verzögerung aktiviert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Für ihren Beginn ist eine Antigenpräsentation erforderlich."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "342a87a0ae0917a6835b0eb38dcf547b2672267b0c55ca013ee247ecd5178788",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie ist spezifisch und erzeugt ein immunologisches Gedächtnis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie ist spezifisch und erzeugt ein immunologisches Gedächtnis."
+            }
+          ]
+        },
+        {
+          "id": "ec52796ea5a438f03227dd51b37db39a81c924520d54fee9d4197ac49b005aee",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "T- und B-Lymphozyten sind ihre wichtigsten Zellen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "T- und B-Lymphozyten sind ihre wichtigsten Zellen."
+            }
+          ]
+        },
+        {
+          "id": "dcb9222d5ff4d3b0b5590d1458ab9a0065ac7778d3e98d8e80cbb37d2cfa61df",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie wird unmittelbar und ohne Verzögerung aktiviert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie wird unmittelbar und ohne Verzögerung aktiviert."
+            }
+          ]
+        },
+        {
+          "id": "7bb6a6ada9fd9a6522d97f083beaeb04610e200c5b5c4eb665481235662fa484",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Für ihren Beginn ist eine Antigenpräsentation erforderlich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Für ihren Beginn ist eine Antigenpräsentation erforderlich."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "dcb9222d5ff4d3b0b5590d1458ab9a0065ac7778d3e98d8e80cbb37d2cfa61df"
+        ],
+        "explanation": "Genau! Adaptive Immunität benötigt Zeit; die unmittelbare Aktivierung ist ein Merkmal der angeborenen Immunität.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Genau! Adaptive Immunität benötigt Zeit; die unmittelbare Aktivierung ist ein Merkmal der angeborenen Immunität."
+          }
+        ],
+        "observedAt": "2026-11-16T13:12:27.648Z"
+      }
+    },
+    {
+      "id": "question:1796",
+      "sourceId": "1796",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 44.4444%;",
+      "contentKey": "142af47b83c00a70081f9e2d9a14b76a1d1e16adb31bd5f3e20e14ee4588cc93",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum ist das Gleichgewicht zwischen Th17 und Treg für das Schicksal des parodontalen Gewebes entscheidend?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum ist das Gleichgewicht zwischen Th17 und Treg für das Schicksal des parodontalen Gewebes entscheidend?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Th17 die Knochenresorption fördert und Treg die Entzündung hemmt; das Überwiegen der jeweiligen Population bestimmt den Gewebeverlauf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil beide Antikörper bilden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil beide unmittelbar Bakterien phagozytieren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil beide Kollagen bilden und ihr Gleichgewicht bestimmt, ob das gingivale Bindegewebe regeneriert oder abgebaut wird."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "6fb2c80cb1b4081dff6b2dba41c33df8135d768e4d44d3a1d8f36f7511e378c4",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil Th17 die Knochenresorption fördert und Treg die Entzündung hemmt; das Überwiegen der jeweiligen Population bestimmt den Gewebeverlauf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Th17 die Knochenresorption fördert und Treg die Entzündung hemmt; das Überwiegen der jeweiligen Population bestimmt den Gewebeverlauf."
+            }
+          ]
+        },
+        {
+          "id": "36dae593085a7039fa3e46925f592d7676fd73d278ec91d534c16b08499a9850",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil beide Antikörper bilden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil beide Antikörper bilden."
+            }
+          ]
+        },
+        {
+          "id": "5beb35cf8a1eabd0a36fc2872bf2fbd76f389121b1f44d13191adb6bff2e409b",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil beide unmittelbar Bakterien phagozytieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil beide unmittelbar Bakterien phagozytieren."
+            }
+          ]
+        },
+        {
+          "id": "514e25876133ad2aee0139ed19a843ad0c09af01c9494702593dd96dda36f195",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil beide Kollagen bilden und ihr Gleichgewicht bestimmt, ob das gingivale Bindegewebe regeneriert oder abgebaut wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil beide Kollagen bilden und ihr Gleichgewicht bestimmt, ob das gingivale Bindegewebe regeneriert oder abgebaut wird."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "6fb2c80cb1b4081dff6b2dba41c33df8135d768e4d44d3a1d8f36f7511e378c4"
+        ],
+        "explanation": "Richtig begründet! Diese beiden Untergruppen bilden die entgegengesetzten Seiten eines Gleichgewichts: Die eine beschleunigt die Destruktion, die andere bremst sie.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig begründet! Diese beiden Untergruppen bilden die entgegengesetzten Seiten eines Gleichgewichts: Die eine beschleunigt die Destruktion, die andere bremst sie."
+          }
+        ],
+        "observedAt": "2026-11-16T13:12:08.678Z"
+      }
+    },
+    {
+      "id": "question:1798",
+      "sourceId": "1798",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 55.5556%;",
+      "contentKey": "c933bd47959c0e140d764e6d736bd3bd110b91c0f719ac497bc4056ae0d17cfe",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Auch B-Lymphozyten und Plasmazellen produzieren RANKL und sind unmittelbar an der Knochenresorption beteiligt.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Auch B-Lymphozyten und Plasmazellen produzieren RANKL und sind unmittelbar an der Knochenresorption beteiligt."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Genau. Dies ist entscheidend: RANKL stammt nicht nur aus Osteoblasten; auch Immunzellen aktivieren unmittelbar Osteoklasten.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Genau. Dies ist entscheidend: RANKL stammt nicht nur aus Osteoblasten; auch Immunzellen aktivieren unmittelbar Osteoklasten."
+          }
+        ],
+        "observedAt": "2026-11-16T13:12:13.880Z"
+      }
+    },
+    {
+      "id": "question:1801",
+      "sourceId": "1801",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 66.6667%;",
+      "contentKey": "4f37301d5ea7687db0c40e0c81ea26f207563d08f43932c98725ca68ee203ed2",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Die Erkrankung schreitet fort, wenn sich das Zytokingleichgewicht zugunsten proinflammatorischer Faktoren verschiebt.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Erkrankung schreitet fort, wenn sich das Zytokingleichgewicht zugunsten proinflammatorischer Faktoren verschiebt."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig. Sowohl Gesundheit als auch Erkrankung gehen mit Bakterienbesiedlung einher; der Unterschied liegt in der Ausrichtung dieses Gleichgewichts.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Sowohl Gesundheit als auch Erkrankung gehen mit Bakterienbesiedlung einher; der Unterschied liegt in der Ausrichtung dieses Gleichgewichts."
+          }
+        ],
+        "observedAt": "2026-11-16T13:12:19.272Z"
+      }
+    },
+    {
+      "id": "question:1804",
+      "sourceId": "1804",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 77.7778%;",
+      "contentKey": "2da8d4f7f0363345086c6120a02d6ed887aadcdc7e17bb507bb6e38309ad4eaf",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine vollständige Unterdrückung der Immunantwort ist eine geeignete therapeutische Strategie bei Parodontitis.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine vollständige Unterdrückung der Immunantwort ist eine geeignete therapeutische Strategie bei Parodontitis."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Gut verstanden. Diese Aussage ist falsch. Eine vollständige Immunsuppression lässt den Patienten gegenüber Infektionen schutzlos; das Ziel ist die Modulation der Antwort, nicht ihre Abschaltung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Gut verstanden. Diese Aussage ist falsch. Eine vollständige Immunsuppression lässt den Patienten gegenüber Infektionen schutzlos; das Ziel ist die "
+          },
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Modulation"
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " der Antwort, nicht ihre Abschaltung."
+          }
+        ],
+        "observedAt": "2026-11-16T13:12:24.307Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:3d1a3486b452b84fb55f387350d5f9c43f39586f170e07b4b2ea67d34b127c96",
+      "at": "2026-11-16T13:11:43.051Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:0dde5e3ec281daf766b8d1f03ffeae49c06bd84aaf64b872c4fac1ae1c5a7654",
+      "at": "2026-11-16T13:11:44.682Z",
+      "progress": "width: 12.5%;"
+    },
+    {
+      "stepId": "theory:fd9aad187e234101141f2337e389f0eea5d62e6c2686e06a06e5252c29f49eb7",
+      "at": "2026-11-16T13:11:46.296Z",
+      "progress": "width: 25%;"
+    },
+    {
+      "stepId": "question:1793",
+      "at": "2026-11-16T13:11:47.905Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:1796",
+      "at": "2026-11-16T13:12:03.956Z",
+      "progress": "width: 44.4444%;"
+    },
+    {
+      "stepId": "question:1798",
+      "at": "2026-11-16T13:12:10.302Z",
+      "progress": "width: 55.5556%;"
+    },
+    {
+      "stepId": "question:1801",
+      "at": "2026-11-16T13:12:15.466Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:1804",
+      "at": "2026-11-16T13:12:20.855Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:1793",
+      "at": "2026-11-16T13:12:25.923Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

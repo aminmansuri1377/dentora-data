@@ -1,0 +1,1149 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1994/lesson.json",
+  "id": "1994",
+  "title": "Lektion 2: Der Scanbody als geometrische Referenz für die Kronengestaltung",
+  "specialtyKey": "4ed2aa7d30e2a50c",
+  "chapter": {
+    "id": "412",
+    "title": "Scanbody und Ti-Base: Genauigkeit und Systemkompatibilität",
+    "position": 23
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:6a8604f3218b8cac77d7f7a0eb0dfa1dbecd6178e38a80feb1975c77cbb2395c",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "49bcc50dbb693442d40822d92ee19761cfa7aad514dd23a2ee9a704f8bd103b2",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bruch des Verbinders zwischen Implantateinheiten 6 und 7"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei einer "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "verblockten implantatgetragenen Versorgung"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " bricht der "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Verbinder zwischen den Einheiten 6 und 7"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Ältere Bilder zeigen, dass die Krone der Einheit "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "7 nicht vollständig auf ihrem Abutment saß"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Die Restauration wurde zuvor digital gescannt, konstruiert und gefertigt. Der Fehler muss deshalb auch in der "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "digitalen Übertragungskette"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " gesucht werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/dcst-insight-insight26.webp",
+              "alt": "Röntgenaufnahme einer verblockten implantatgetragenen Restauration im hinteren Unterkiefer",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/7d889b8a99a1d94768cab759356993e12b5c1a6d86339b785d82f3db2318eed1.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Röntgenaufnahme einer verblockten implantatgetragenen Restauration im hinteren Unterkiefer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Zwei grundlegende digitale Fehlerquellen sind:"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Fehlerhafte Übertragung beziehungsweise digitale Registrierung der Scanbody-Geometrie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Unzutreffende Komponentenbibliothek"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " im Konstruktionsprogramm des Labors."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Bibliothek, die einen "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "kurzen statt langen Scanbody"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " identifiziert, kann beispielsweise eine falsche geometrische oder vertikale Implantatreferenz erzeugen. Daraus wird ein Abutment mit ungeeigneter Position beziehungsweise Höhe konstruiert."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Warum fällt das in einer Verblockung nicht sofort auf?"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " Eine zusammenhängende Versorgung verteilt bei Probe und Zementierung die mechanischen Kontakte über mehrere Einheiten. Dass "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "eine Krone keine tragfähige Abutmentauflage hat"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", kann dadurch verborgen bleiben. Die fehlende Unterstützung erzeugt "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Spannungskonzentration im Verbinder"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " und kann dort einen späteren Bruch begünstigen."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:7f033af8e4f5edd9bd7e6b78bacbf2cafba5a5773384416dcc357e3af2d001f8",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "34d69391f844e125d043227c77b5e59c1300a14a6b881c3c037a86ec8ca1605e",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Zurück zur richtigen Referenz – und eine bewusste Ausnahme beim Scanumfang"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei unklarer Passung nicht nur den Verbinder reparieren: Die ursprüngliche digitale Referenz ist zu prüfen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/dcst-insight-insight33.webp",
+              "alt": "Oberkiefer-Intraoralscan mit Scanbody am ersten Prämolaren und Scanerweiterung zur Gegenseite",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/a2225888c88b440540e9b7022a4d68c879d7068695fa46049fe6620e9650668c.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Oberkiefer-Intraoralscan mit Scanbody am ersten Prämolaren und Scanerweiterung zur Gegenseite"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Korrekturweg:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " (1) Neuaufnahme mit dem tatsächlich passenden "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Scanbody"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "; (2) Prüfung der übereinstimmenden "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Originalkomponentenbibliothek"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "; (3) Neuanfertigung auf Grundlage der korrigierten Geometriedaten."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Scanbody ist nicht nur ein scanbares Objekt, sondern die "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "geometrische Grundlage des Designs"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Fehler bei ihm oder in der Komponentenbibliothek können aus einer scheinbar passgenauen Versorgung eine Struktur mit verborgenem Stress machen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine differenzierte Ausnahme vom möglichst kleinen Scanbereich: Im Fall eines Implantats an der Stelle des "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ersten oberen Prämolaren"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " war der "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "benachbarte zweite Prämolar morphologisch unzureichend"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " und bot keine geeignete Referenz für das Kronendesign. Deshalb wurde der Scan gezielt "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "bis zum gesunden ersten Prämolaren der Gegenseite"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " erweitert."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Techniker konnte die Kronenform damit am "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "kontralateralen anatomischen Vorbild"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " ausrichten, statt das unpassende Nachbarzahnmodell zu kopieren. Die Vorlage beschreibt dies als bewusstes Abwägen: eine mögliche "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "kleine Einbuße numerischer Scangenauigkeit"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " zugunsten der ästhetisch und morphologisch korrekteren Restaurationsform."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:37752",
+      "sourceId": "37752",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "a605c74da96852e85617feb7bd01c6525ce95eea3cd03f59b44a0ff30de688fd",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine digitale Bibliothek für den kurzen statt den langen Scanbody kann eine falsche Höhe oder Geometrie des Abutments erzeugen.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine digitale Bibliothek für den kurzen statt den langen Scanbody kann eine falsche Höhe oder Geometrie des Abutments erzeugen."
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Richtig"
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig: Der Computer konstruiert dann nach einer falschen geometrischen Referenz.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig: Der Computer konstruiert dann nach einer falschen geometrischen Referenz."
+          }
+        ],
+        "observedAt": "2026-11-18T07:29:38.417Z"
+      }
+    },
+    {
+      "id": "question:37754",
+      "sourceId": "37754",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "e9c88ccdba2214eb895acda1638a71a61ee5ee4cc88bea3197a6c802790a8cd3",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum kann eine nicht vollständig aufgesetzte Einheit innerhalb einer verblockten Versorgung bei der Zementierung übersehen werden?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum kann eine nicht vollständig aufgesetzte Einheit innerhalb einer verblockten Versorgung bei der Zementierung übersehen werden?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Gesamtstruktur verteilt Kontakte, sodass die fehlerhafte Einzelauflage optisch und funktionell teilweise maskiert werden kann."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zusätzlicher Zement ersetzt stets vollständig die fehlende Abutmentabstützung."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Verblockte Einheiten sind auf Röntgenbildern grundsätzlich unsichtbar."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei einer Verblockung wird jede Einheit immer einzeln zementiert."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8d88cbc631317e37818533ef2e117d21272a9bab28298ef7f66bad6e9b66e25f",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Gesamtstruktur verteilt Kontakte, sodass die fehlerhafte Einzelauflage optisch und funktionell teilweise maskiert werden kann.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Gesamtstruktur verteilt Kontakte, sodass die fehlerhafte Einzelauflage optisch und funktionell teilweise maskiert werden kann."
+            }
+          ]
+        },
+        {
+          "id": "12bb35f4dae7716544a3d6f874e600382bbeaaf3505caf1a3d36b3e1d7b20148",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zusätzlicher Zement ersetzt stets vollständig die fehlende Abutmentabstützung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zusätzlicher Zement ersetzt stets vollständig die fehlende Abutmentabstützung."
+            }
+          ]
+        },
+        {
+          "id": "2675c029ac00431806be8ba6227f5fac5e784dbe1905a70304d00b66ab7d39d3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Verblockte Einheiten sind auf Röntgenbildern grundsätzlich unsichtbar.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Verblockte Einheiten sind auf Röntgenbildern grundsätzlich unsichtbar."
+            }
+          ]
+        },
+        {
+          "id": "c0f1786166166bc828c0e6e467e18e7bce01d875de8ef1f173934ac25f99da56",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bei einer Verblockung wird jede Einheit immer einzeln zementiert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei einer Verblockung wird jede Einheit immer einzeln zementiert."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8d88cbc631317e37818533ef2e117d21272a9bab28298ef7f66bad6e9b66e25f"
+        ],
+        "explanation": "Eine verblockte Krone kann ohne vollständige Auflage den Verbinder zusätzlich belasten.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Eine verblockte Krone kann ohne vollständige Auflage den Verbinder zusätzlich belasten."
+          }
+        ],
+        "observedAt": "2026-11-18T07:29:51.420Z"
+      }
+    },
+    {
+      "id": "question:37759",
+      "sourceId": "37759",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "275a74d6ce50d3ea5da80c22e7e3c5602a591d6a2d86ab6a555e6074a25298cd",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was ist falsch am Plan, nach Erkennen eines Scanbody-Fehlers zwar erneut zu scannen, aber dieselbe fehlerhafte Bibliothek beizubehalten?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was ist falsch am Plan, nach Erkennen eines Scanbody-Fehlers zwar erneut zu scannen, aber dieselbe fehlerhafte Bibliothek beizubehalten?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Bibliothekszuordnung muss ebenfalls korrigiert werden, sonst bleibt die falsche geometrische Referenz bestehen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Ein erneuter Scan ist stets unnötig; die alte Krone kann durch Innenbeschleifen angepasst werden."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die digitale Bibliothek beeinflusst nur die Optik, nicht die Passung."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Wiederholung muss zwingend mit maximal heller Behandlungsleuchte erfolgen."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "2c9ad217e55588ce47c96f6b31915ef255a41563d1921a75c208168aa1279e03",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Bibliothekszuordnung muss ebenfalls korrigiert werden, sonst bleibt die falsche geometrische Referenz bestehen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Bibliothekszuordnung muss ebenfalls korrigiert werden, sonst bleibt die falsche geometrische Referenz bestehen."
+            }
+          ]
+        },
+        {
+          "id": "b5604cb21ca15f1ae5ce23799c587d4ef156e739c0ace13ba6b4a10bc2d41853",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ein erneuter Scan ist stets unnötig; die alte Krone kann durch Innenbeschleifen angepasst werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein erneuter Scan ist stets unnötig; die alte Krone kann durch Innenbeschleifen angepasst werden."
+            }
+          ]
+        },
+        {
+          "id": "9cdfc55c354f6e5ef4f1ea78e016af3ac1cb3442796ba439789b086b876fe335",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die digitale Bibliothek beeinflusst nur die Optik, nicht die Passung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die digitale Bibliothek beeinflusst nur die Optik, nicht die Passung."
+            }
+          ]
+        },
+        {
+          "id": "29c1497204308ccfb7c367c1a5949808fdc47f98aa1ceff38d1f8f904317f6db",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Wiederholung muss zwingend mit maximal heller Behandlungsleuchte erfolgen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Wiederholung muss zwingend mit maximal heller Behandlungsleuchte erfolgen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "2c9ad217e55588ce47c96f6b31915ef255a41563d1921a75c208168aa1279e03"
+        ],
+        "explanation": "Re-Scan, passende Bibliothek und neue Konstruktion gehören zusammen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Re-Scan, passende Bibliothek und neue Konstruktion gehören zusammen."
+          }
+        ],
+        "observedAt": "2026-11-18T07:29:57.701Z"
+      }
+    },
+    {
+      "id": "question:37762",
+      "sourceId": "37762",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "09dd2488f2ac6a66c5b461906245e6ec709d0589663b2d3794f07f331ecc5467",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum wurde beim ersten oberen Prämolaren trotz Stitching-Nachteil auch die Gegenseite gescannt?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum wurde beim ersten oberen Prämolaren trotz Stitching-Nachteil auch die Gegenseite gescannt?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Weil ein größeres Scanareal immer die numerische Präzision erhöht."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Weil der Techniker den gesunden kontralateralen Prämolaren als anatomisch korrekte Formvorlage benötigt."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Weil der schlecht geformte zweite Prämolar zugleich neu überkront werden musste."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Weil Software ohne Gegenseitenscan das Implantat niemals registriert."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1a53093266721a1385dfd8c773492b2c64810300f84be5d87e996a083c69f8e4",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil ein größeres Scanareal immer die numerische Präzision erhöht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil ein größeres Scanareal immer die numerische Präzision erhöht."
+            }
+          ]
+        },
+        {
+          "id": "30f529a5346e24b6ebb8e82fd61ea298e46ee1e8e888b71097b0df6cf7181e28",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil der Techniker den gesunden kontralateralen Prämolaren als anatomisch korrekte Formvorlage benötigt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil der Techniker den gesunden kontralateralen Prämolaren als anatomisch korrekte Formvorlage benötigt."
+            }
+          ]
+        },
+        {
+          "id": "92c37068ca41a974998a6d442f3c73212a0bbac6c95044e229de6301d882953c",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil der schlecht geformte zweite Prämolar zugleich neu überkront werden musste.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil der schlecht geformte zweite Prämolar zugleich neu überkront werden musste."
+            }
+          ]
+        },
+        {
+          "id": "261e09d27956632c8a74ba53e954e32cd309988ad58c14e9164b63e76ea66588",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil Software ohne Gegenseitenscan das Implantat niemals registriert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Software ohne Gegenseitenscan das Implantat niemals registriert."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "30f529a5346e24b6ebb8e82fd61ea298e46ee1e8e888b71097b0df6cf7181e28"
+        ],
+        "explanation": "Die Erweiterung diente einer gesunden anatomischen Referenz für die Kronenform.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Erweiterung diente einer gesunden anatomischen Referenz für die Kronenform."
+          }
+        ],
+        "observedAt": "2026-11-18T07:30:14.136Z"
+      }
+    },
+    {
+      "id": "question:37763",
+      "sourceId": "37763",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "346124d52bc2959c9f3581db79943977b9343f3b77b1761fe9e80915a46dc2d2",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Abwägung ging die erweiterte Scanaufnahme ein?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Abwägung ging die erweiterte Scanaufnahme ein?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die numerische Genauigkeit blieb völlig gleich, die Kronenform wurde ohne Referenz gestaltet."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Ein größerer Scan hat keinerlei Genauigkeitskosten und nutzt den näheren unpassenden Prämolaren als Vorlage."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eine geringe numerische Einbuße wurde akzeptiert, die Krone aber weiterhin nach dem unpassenden Nachbarzahn geformt."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eine mögliche geringe Einbuße an numerischer Genauigkeit wurde zugunsten einer besseren Kronenform nach gesundem kontralateralem Prämolar akzeptiert."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "f18e7a9069325068abe8f14d0c213d3702b1cb860d304083cbd7c081838b148c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die numerische Genauigkeit blieb völlig gleich, die Kronenform wurde ohne Referenz gestaltet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die numerische Genauigkeit blieb völlig gleich, die Kronenform wurde ohne Referenz gestaltet."
+            }
+          ]
+        },
+        {
+          "id": "016e158d8fc74ca6873590516823aebd55603fafc45479203b46740fcd69b94e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ein größerer Scan hat keinerlei Genauigkeitskosten und nutzt den näheren unpassenden Prämolaren als Vorlage.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein größerer Scan hat keinerlei Genauigkeitskosten und nutzt den näheren unpassenden Prämolaren als Vorlage."
+            }
+          ]
+        },
+        {
+          "id": "4700c8dbe2a3cb634a32ff6cb52510e378343742f9b0e50d6ba42e625d545e81",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Eine geringe numerische Einbuße wurde akzeptiert, die Krone aber weiterhin nach dem unpassenden Nachbarzahn geformt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine geringe numerische Einbuße wurde akzeptiert, die Krone aber weiterhin nach dem unpassenden Nachbarzahn geformt."
+            }
+          ]
+        },
+        {
+          "id": "f60f6f6b23919025da17a2650cbc055ad9c4730be4d5efe94de60f3720d58cde",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Eine mögliche geringe Einbuße an numerischer Genauigkeit wurde zugunsten einer besseren Kronenform nach gesundem kontralateralem Prämolar akzeptiert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine mögliche geringe Einbuße an numerischer Genauigkeit wurde zugunsten einer besseren Kronenform nach gesundem kontralateralem Prämolar akzeptiert."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f60f6f6b23919025da17a2650cbc055ad9c4730be4d5efe94de60f3720d58cde"
+        ],
+        "explanation": "Die Anatomievorlage der Gegenseite war der konkrete Grund der erweiterten Aufnahme.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Anatomievorlage der Gegenseite war der konkrete Grund der erweiterten Aufnahme."
+          }
+        ],
+        "observedAt": "2026-11-18T07:30:10.619Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:6a8604f3218b8cac77d7f7a0eb0dfa1dbecd6178e38a80feb1975c77cbb2395c",
+      "at": "2026-11-18T07:29:09.122Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:7f033af8e4f5edd9bd7e6b78bacbf2cafba5a5773384416dcc357e3af2d001f8",
+      "at": "2026-11-18T07:29:13.426Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:37752",
+      "at": "2026-11-18T07:29:14.996Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:37754",
+      "at": "2026-11-18T07:29:40.027Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:37759",
+      "at": "2026-11-18T07:29:53.013Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:37762",
+      "at": "2026-11-18T07:29:59.265Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:37763",
+      "at": "2026-11-18T07:30:05.577Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:37762",
+      "at": "2026-11-18T07:30:12.245Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

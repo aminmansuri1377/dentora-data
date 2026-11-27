@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1608/lesson.json",
+  "id": "1608",
+  "title": "Lektion 3: Wann ist eine dentale digitale Volumentomographie sinnvoll?",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "336",
+    "title": "Einheit 28: Rechtfertigende Indikation diagnostischer Bildgebung",
+    "position": 28
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:4ff6eb4ad04a938242ee4925ce3780134c0d2375173a84c523c3a96238e05e42",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "9877d98fdb39252ec817ad3e49becf05483dd4ba16fcac570a82237a50be5a30",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# SEDENTEXCT: Rechtfertigung jeder einzelnen dreidimensionalen Untersuchung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das europäische Projekt **SEDENTEXCT** hat Grundsätze zur **DVT/CBCT-Verordnung** beschrieben. Drei zentrale Bedingungen des Quellentextes: 1. **Keine CBCT-Verordnung ohne klinische Anamnese und Untersuchung.** 2. **Für jeden Patienten eine eigene Rechtfertigung:** zu erwartender Nutzen muss potenzielle Strahlenrisiken überwiegen. 3. **Zusätzlicher diagnostischer Informationswert:** Das CBCT muss potenziell neue Informationen für **Diagnose oder Patientenmanagement** liefern."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Diese Grundsätze entsprechen den allgemeineren Kriterien der zahnärztlichen Bildauswahl: zuerst klinische Frage und bisherige Information, dann Modalität und FOV wählen. Routinemäßige DVT ohne konkrete Fragestellung ist unangemessen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Endodontie:** Kleinvolumige DVT kann bei klinischem Verdacht auf **nicht heilende apikale Erkrankung**, unklarer komplexer Anatomie, Perforation, Wurzelfrakturverdacht oder fehlender Erklärung an 2-D-Aufnahmen erwogen werden. Eine bereits früher mit DVT versorgte Wurzelbehandlung rechtfertigt nicht automatisch eine neue DVT zur asymptomatischen Routinekontrolle. Bei **erneuten Symptomen** und unklarer Heilung kann die kleinere FOV-DVT die weitere Therapieplanung beeinflussen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Dosisoptimierung:** Bei erreichbarem diagnostischem Ziel sind **kleinste ausreichende FOV**, passende Voxelgröße, Belichtungsparameter und nur erforderliche Rekonstruktionen zu verwenden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-35.webp",
+              "alt": "CBCT bei maxillofazialen Läsionen – wann 3-D-Bildgebung gerechtfertigt ist",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/a83ee68e72449b7c67e9c316ba01da909ba45fbe5de916fb72d8b449a5631232.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "CBCT bei maxillofazialen Läsionen – wann 3-D-Bildgebung gerechtfertigt ist"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.35)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:f14c671daab657e5362cf0682cd081b2b30785f67511b62a27c535942690316a",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "e6493303600fba71b991787565fdf72fa29618bacd90e9cf964a1a45062cf01f",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Fachgebietsspezifische Modalitätsentscheidung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kieferorthopädie:** Die Quelle nennt DVT bei konkreten Problemen wie **Zahnanomalien und Durchbruchsstörungen**, **dentoalveolären Grenzen**, **skelettalen Asymmetrien und maxillomandibulärer Dysgnathie**, **Kiefergelenk**, **Atemweg**, **orthognather Planung**, **temporären Verankerungselementen (TADs)** und möglicher Analyse von **Gaumennahterweiterung**. Nicht jeder kieferorthopädische Patient benötigt dafür ein DVT."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kiefergelenk / TMJ:** - **Hartgewebe**, knöcherne Kondylusveränderungen und Arthritis: **CT**, für geeignete Knochenfragen bevorzugt **CBCT**. - **Weichgewebe**, **Diskusposition und Diskusverlagerung**: **MRT**. - **Erstorientierung** und begrenztes Unterkiefertrauma: **Panoramaschichtaufnahme**. - **Kondylusfrakturen**: bei erforderlicher 3-D-Abklärung **CBCT**. - **Malignitätsverdacht** mit Weichgewebsausdehnung: **MDCT und/oder MRT**, je nach klinischer Frage."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Implantatplanung:** DVT dient der lokalisationsbezogenen dreidimensionalen Bewertung von Knochenangebot, Nervkanal und Nachbarstrukturen, wenn Querschnittsinformation relevant ist. CT und CBCT sind nicht automatisch austauschbar; Kontrastmittelbedarf, Metallartefakte und Weichgewebsanteil sind zu berücksichtigen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Originalempfehlungen können historische Produkt- und Leitlinienfassungen betreffen; die aktuelle Indikation richtet sich nach geltenden nationalen Leitlinien."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-32.webp",
+              "alt": "DVT zur Beurteilung eines dritten Molaren",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/2330ccf441d1ede8c8eb0e73ea4cdc5aaaf4003a9e0c1a23e745fe925bcc0f8e.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "DVT zur Beurteilung eines dritten Molaren"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.32)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28920",
+      "sourceId": "28920",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "84ce53cc43cb2b61fc0ba90944956777c17775b0ea9488831660278cda78aace",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche drei Grundbedingungen verlangt SEDENTEXCT für CBCT?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche drei Grundbedingungen verlangt SEDENTEXCT für CBCT?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Geräteverfügbarkeit, gewünschte Bildauflösung und Patientenzahl."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Vorher Anamnese und Untersuchung, individuell gerechtfertigter Nutzen über Risiko und potenziell neue Informationen für Diagnose oder Behandlung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CBCT bei jeder Neuaufnahme ohne vorherige Untersuchung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle zwei Jahre ein CT unabhängig vom klinischen Befund."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "02cab5a534bc479bab16bc8d901c3d1bd96632d25ae3626b6c2c04f47b818c81",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur Geräteverfügbarkeit, gewünschte Bildauflösung und Patientenzahl.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Geräteverfügbarkeit, gewünschte Bildauflösung und Patientenzahl."
+            }
+          ]
+        },
+        {
+          "id": "286a89f37e188f7ddb54153ba1cf17ec55e89135f50d1e29e2ebb95693db0978",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Vorher Anamnese und Untersuchung, individuell gerechtfertigter Nutzen über Risiko und potenziell neue Informationen für Diagnose oder Behandlung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vorher Anamnese und Untersuchung, individuell gerechtfertigter Nutzen über Risiko und potenziell neue Informationen für Diagnose oder Behandlung."
+            }
+          ]
+        },
+        {
+          "id": "2a40e76e740926055adde1684eb66c1d4ec502dbdd256e2df5769bb6e6918fba",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "CBCT bei jeder Neuaufnahme ohne vorherige Untersuchung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "CBCT bei jeder Neuaufnahme ohne vorherige Untersuchung."
+            }
+          ]
+        },
+        {
+          "id": "dec3b37298cfd344cd71fb467b5e8d97a9ea19a273f9b7e533f4d3ef03414124",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Alle zwei Jahre ein CT unabhängig vom klinischen Befund.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle zwei Jahre ein CT unabhängig vom klinischen Befund."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "02cab5a534bc479bab16bc8d901c3d1bd96632d25ae3626b6c2c04f47b818c81"
+        ],
+        "explanation": "Der potenzielle diagnostische Zusatznutzen ist ein Kernkriterium der DVT-Rechtfertigung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der potenzielle diagnostische Zusatznutzen ist ein Kernkriterium der DVT-Rechtfertigung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:06:57.182Z"
+      }
+    },
+    {
+      "id": "question:28924",
+      "sourceId": "28924",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "a112c08d847f520e1705e4447a3fa5e32d1e5866e5d0f84a8e548e4fd7419800",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Worin entsprechen SEDENTEXCT-Kriterien allgemeinen zahnärztlichen Bildauswahlregeln?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Worin entsprechen SEDENTEXCT-Kriterien allgemeinen zahnärztlichen Bildauswahlregeln?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide ersetzen klinische Untersuchung durch routinemäßige DVT."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide verlangen immer das größtmögliche Sichtfeld."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide richten sich ausschließlich nach Versicherungsanforderungen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide fordern vorausgehende Anamnese/Untersuchung, patientenbezogene Rechtfertigung und zusätzlichen diagnostischen Wert."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "c1ed7936b3995ef6e1a77a5ad05e8f0db52f7fff3c3420eedb1ca57462db2a50",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Beide ersetzen klinische Untersuchung durch routinemäßige DVT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide ersetzen klinische Untersuchung durch routinemäßige DVT."
+            }
+          ]
+        },
+        {
+          "id": "1354d6f76b60dbdde1c74f7a5b1af612cd4e0296655b6b8bdaaf362e4a350e82",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Beide verlangen immer das größtmögliche Sichtfeld.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide verlangen immer das größtmögliche Sichtfeld."
+            }
+          ]
+        },
+        {
+          "id": "652a7923bb865ac962a7ff3c26a6cfa15f9d567e682d307100f98f11be62ee31",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide richten sich ausschließlich nach Versicherungsanforderungen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide richten sich ausschließlich nach Versicherungsanforderungen."
+            }
+          ]
+        },
+        {
+          "id": "8210edd656badd6985362f410ef20cd075c2b8efc5589e702611b82c6ce5f5a0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beide fordern vorausgehende Anamnese/Untersuchung, patientenbezogene Rechtfertigung und zusätzlichen diagnostischen Wert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide fordern vorausgehende Anamnese/Untersuchung, patientenbezogene Rechtfertigung und zusätzlichen diagnostischen Wert."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c1ed7936b3995ef6e1a77a5ad05e8f0db52f7fff3c3420eedb1ca57462db2a50"
+        ],
+        "explanation": "CBCT soll keine allgemeinen klinischen Auswahlregeln umgehen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "CBCT soll keine allgemeinen klinischen Auswahlregeln umgehen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:07:03.741Z"
+      }
+    },
+    {
+      "id": "question:28927",
+      "sourceId": "28927",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "8ecb2492199f9c0a4e6d227d14cdd5310f8ee78bc9564b1ce23f31cc22e3e21f",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein endodontisch mit kleinem CBCT untersuchter Patient kehrt mit Beschwerden zurück. Was kann sinnvoll sein?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein endodontisch mit kleinem CBCT untersuchter Patient kehrt mit Beschwerden zurück. Was kann sinnvoll sein?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die bereits bekannte DVT darf unter keinen Umständen erneut gemacht werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sofort Ganzschädel-CBCT ohne klinische Befunderhebung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei Verdacht auf fehlende Heilung und therapeutischen Konsequenzen eine begründete erneute DVT mit kleinem Sichtfeld; asymptomatische Routinekontrolle ist etwas anderes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jährlich identische DVT auch ohne Symptome, weil beim ersten Mal DVT genutzt wurde."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "b681b99114ad4dc41bc50715e0068ce0633a6e5ade05b0828f62e405c7de3314",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die bereits bekannte DVT darf unter keinen Umständen erneut gemacht werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die bereits bekannte DVT darf unter keinen Umständen erneut gemacht werden."
+            }
+          ]
+        },
+        {
+          "id": "88aa7ef5c7a3f3cb3001f77aa8c67f229e2f232a51b4b120d5a250139e7431ee",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sofort Ganzschädel-CBCT ohne klinische Befunderhebung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sofort Ganzschädel-CBCT ohne klinische Befunderhebung."
+            }
+          ]
+        },
+        {
+          "id": "700de13fb8eb32b5e6d77ec457412d8ef7cf42831eff9df313d883ec75bb5044",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Bei Verdacht auf fehlende Heilung und therapeutischen Konsequenzen eine begründete erneute DVT mit kleinem Sichtfeld; asymptomatische Routinekontrolle ist etwas anderes.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei Verdacht auf fehlende Heilung und therapeutischen Konsequenzen eine begründete erneute DVT mit kleinem Sichtfeld; asymptomatische Routinekontrolle ist etwas anderes."
+            }
+          ]
+        },
+        {
+          "id": "d178215729392d6277c5032ef2adbd88c9002958168d515c5e3b6591c5feb27e",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Jährlich identische DVT auch ohne Symptome, weil beim ersten Mal DVT genutzt wurde.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jährlich identische DVT auch ohne Symptome, weil beim ersten Mal DVT genutzt wurde."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "b681b99114ad4dc41bc50715e0068ce0633a6e5ade05b0828f62e405c7de3314"
+        ],
+        "explanation": "Symptome und konkrete Fragestellung können eine weiterführende 3-D-Abklärung rechtfertigen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Symptome und konkrete Fragestellung können eine weiterführende 3-D-Abklärung rechtfertigen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:07:10.833Z"
+      }
+    },
+    {
+      "id": "question:28928",
+      "sourceId": "28928",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "074a67bc72cdeeedd11c1d2fb07eaa4278777bf9e3cbd22df2ab74143c1735a2",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Fragestellungen gehören zu möglichen kieferorthopädischen CBCT-Indikationen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Fragestellungen gehören zu möglichen kieferorthopädischen CBCT-Indikationen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jeder normale kieferorthopädische Verlauf ohne Problem."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zahn- und Durchbruchsanomalien, alveoläre Grenzen, Asymmetrie/Dysgnathie, TMJ, Atemweg, orthognathe Planung, TAD-Position und Gaumennahterweiterung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich die Suche nach unsichtbarer Oberflächenplaque."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur die routinemäßige Kontrolle der Zahnfarbe."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "49833f908f0f6acfd0d7584c21d94e4c7cf3ed9f77f3e6a8ff8038a6e2198dbd",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Jeder normale kieferorthopädische Verlauf ohne Problem.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jeder normale kieferorthopädische Verlauf ohne Problem."
+            }
+          ]
+        },
+        {
+          "id": "80dd5fcfe3e4e6562a7b2745c240b801ac43c7e87d0e21a9fbf92fda72b0d09f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zahn- und Durchbruchsanomalien, alveoläre Grenzen, Asymmetrie/Dysgnathie, TMJ, Atemweg, orthognathe Planung, TAD-Position und Gaumennahterweiterung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zahn- und Durchbruchsanomalien, alveoläre Grenzen, Asymmetrie/Dysgnathie, TMJ, Atemweg, orthognathe Planung, TAD-Position und Gaumennahterweiterung."
+            }
+          ]
+        },
+        {
+          "id": "877f206982b7b9ac40221c512c73001738c8f1ff94dda9cde1562d6ddea071a0",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich die Suche nach unsichtbarer Oberflächenplaque.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich die Suche nach unsichtbarer Oberflächenplaque."
+            }
+          ]
+        },
+        {
+          "id": "660b810bd565cc6ec714be9dc00257e228b2a6f65a5ecf7470d8e097c88b4ef0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur die routinemäßige Kontrolle der Zahnfarbe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die routinemäßige Kontrolle der Zahnfarbe."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "660b810bd565cc6ec714be9dc00257e228b2a6f65a5ecf7470d8e097c88b4ef0"
+        ],
+        "explanation": "Die dreidimensionale Darstellung ist auf Fälle mit plausibler Zusatzinformation beschränkt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die dreidimensionale Darstellung ist auf Fälle mit plausibler Zusatzinformation beschränkt."
+          }
+        ],
+        "observedAt": "2026-11-17T18:07:17.645Z"
+      }
+    },
+    {
+      "id": "question:28931",
+      "sourceId": "28931",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "6c7bccf432920e5152afb2c556da266b2c619d4ed737bc12252bc8eebb84dc3c",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Modalität passt grundsätzlich zu welcher TMJ-Frage?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Modalität passt grundsätzlich zu welcher TMJ-Frage?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jede Diskusverlagerung nur mit Panoramaschichtaufnahme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Knöcherne Kondyluspathologie immer nur mit Ultraschall."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weichgewebstumoren ausschließlich mit intraoralem Bissflügelbild."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Knochen/Arthritis mit CT bzw. CBCT, Diskus mit MRT, begrenztes Unterkiefertrauma zunächst ggf. Panorama, Malignität mit CT/MRT."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1e7513b1b9754c77715d823e28d33eb915a06c4c3174ccd047b49b1331ab3700",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Jede Diskusverlagerung nur mit Panoramaschichtaufnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jede Diskusverlagerung nur mit Panoramaschichtaufnahme."
+            }
+          ]
+        },
+        {
+          "id": "481b8a5bbb9363a5a83abbc9d9f2b725303139e0a0c421994a58ca05fd610b8d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Knöcherne Kondyluspathologie immer nur mit Ultraschall.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Knöcherne Kondyluspathologie immer nur mit Ultraschall."
+            }
+          ]
+        },
+        {
+          "id": "0b5d83d2cc302489560a0772dc0e76c271951c1b5e434bc13a8dabb14a47fd6f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weichgewebstumoren ausschließlich mit intraoralem Bissflügelbild.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weichgewebstumoren ausschließlich mit intraoralem Bissflügelbild."
+            }
+          ]
+        },
+        {
+          "id": "437217c437eef7349a48492fdf850704faba5c1738a048e4593ff9d69261d995",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Knochen/Arthritis mit CT bzw. CBCT, Diskus mit MRT, begrenztes Unterkiefertrauma zunächst ggf. Panorama, Malignität mit CT/MRT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Knochen/Arthritis mit CT bzw. CBCT, Diskus mit MRT, begrenztes Unterkiefertrauma zunächst ggf. Panorama, Malignität mit CT/MRT."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "437217c437eef7349a48492fdf850704faba5c1738a048e4593ff9d69261d995"
+        ],
+        "explanation": "Die Modalität folgt der Frage, ob Knochen, Diskus, Trauma oder Tumorausdehnung beurteilt werden soll.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Modalität folgt der Frage, ob Knochen, Diskus, Trauma oder Tumorausdehnung beurteilt werden soll."
+          }
+        ],
+        "observedAt": "2026-11-17T18:07:24.520Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:4ff6eb4ad04a938242ee4925ce3780134c0d2375173a84c523c3a96238e05e42",
+      "at": "2026-11-17T18:06:19.874Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:f14c671daab657e5362cf0682cd081b2b30785f67511b62a27c535942690316a",
+      "at": "2026-11-17T18:06:21.802Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28920",
+      "at": "2026-11-17T18:06:23.414Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28924",
+      "at": "2026-11-17T18:06:58.799Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28927",
+      "at": "2026-11-17T18:07:05.373Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28928",
+      "at": "2026-11-17T18:07:12.441Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28931",
+      "at": "2026-11-17T18:07:19.249Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

@@ -1,0 +1,3 @@
+# Implantatprothetik – Übergabe
+
+100/100 Unterrichtseinheiten in einem kumulativen DRAFT-Archiv: output-implant-prosthetics-DE-lessons-001-100-DRAFT.zip. Die letzten Original-IDs sind 1174–1178. 180 Lehrseiten und 660 Fragen als deutscher bearbeiteter Text. Nächster Arbeitsschritt ist **nicht** eine weitere nicht existente Lektion, sondern: 1) alle Quelltexte zeilenweise vergleichen; 2) Texte in 160 WebP-Bilddateien prüfen/ersetzen; 3) alle Antwort-Hashes und Wortpuzzle prüfen; 4) wissenschaftliches Review nach aktuellen deutschen/europäischen Leitlinien; 5) echten Import und Anwendungstest. Erst danach bei Erfolg COMPLETE kennzeichnen.

@@ -1,0 +1,2212 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1648/lesson.json",
+  "id": "1648",
+  "title": "Lektion 3: Matrizensysteme – Zirkumferenzmatrize oder Teilmatrize?",
+  "specialtyKey": "019606470d1aa4da",
+  "chapter": {
+    "id": "344",
+    "title": "Matrizen, Keile und Wiederherstellung des Approximalkontakts",
+    "position": 3
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:99a8560f99aa891f48ea51188ba4c0fb2452d058f732b490b04fbc585bf48a8a",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "b681c74e0a7413d34b2aa32d8d28f2bc8120e7c17cb1eb0aad787ed261b4af78",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wozu dient eine Matrize überhaupt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "warning"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zwei Patienten: Bei einem soll eine MO-Restauration an einem zweiten Prämolaren mit zwei intakten Nachbarzähnen gelegt werden, beim anderen eine DO-Restauration an einem zweiten Prämolaren, dessen benachbarter erster Molar bereits extrahiert wurde."
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Im ersten Fall ist ein Teilmatrizensystem mit Separierring gut geeignet. Wie ist es im zweiten Fall? Der Ring findet keinen Halt, weil distal kein Zahn vorhanden ist, der eine Embrasure begrenzt. "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das Matrizensystem muss für den jeweiligen Zahn ausgewählt werden; eine gewohnheitsmäßige Auswahl reicht nicht aus."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zunächst jedoch: Welche Aufgaben erfüllt eine Matrize?"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zum Kondensieren von Amalgam muss die Kavität "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "kastenförmig"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " sein, also begrenzende Wände und einen Boden aufweisen. Eine okklusale Klasse-I-Kavität besitzt diese Form bereits. Erstreckt sich die Präparation jedoch von einer Fläche auf eine weitere, "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "drückt die Kondensationskraft das Material ohne Matrize aus der Kavität, anstatt es zu verdichten"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Fünf Aufgaben der Matrize:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ol",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Begrenzung des Materials"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": ", damit eine ausreichende Kondensationskraft ausgeübt werden kann."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Ermöglichung der Wiederherstellung des Kontakts"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": " zum Nachbarzahn."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Verhinderung von Materialaustritt und Überhängen"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": " an verdeckten Rändern, beispielsweise am während der Behandlung nicht einsehbaren gingivalen Approximalrand."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Herstellung einer natürlichen Kontur"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": " der Approximalfläche der Restauration."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Herstellung einer glatten, klinisch akzeptablen Oberfläche"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": " im Kontaktbereich, der nach Abschluss weder ausgearbeitet noch anpoliert werden kann."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "warning"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Auswahlregel:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Zu wählen ist das einfachste und schnellste Verfahren, das die Aufgabe zuverlässig erfüllt. Mitunter genügt beispielsweise bei einer okklusolingualen Restauration eines Oberkiefermolaren die Klinge eines an der Lingualfläche gehaltenen Handinstruments. Bei mehrflächigen Klasse-II-Restaurationen ist jedoch "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "nahezu immer"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " ein Matrizensystem erforderlich."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:55698d8ac1b37ead5177579d1ac3b3e195d34d27fc1d6fbd7205a893116bbbc6",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "ba7fafb4027d7292e63f730a2947ab2016a0be49010df3f983a9a24bd9677d8f",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Tofflemire-Matrize, transparente Matrize und Teilmatrize mit Separierring"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "1) Tofflemire: das am häufigsten verwendete System"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Tofflemire-Matrizenspanner besitzt vier Bestandteile: "
+                    }
+                  ]
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kopf"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " mit einer offenen Seite und zwei Führungsnuten, "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schieber"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " mit einer schrägen Nut, "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Drehspindel"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zur Einstellung des Abstands zwischen Schieber und Kopf und damit der Größe der Bandschlaufe sowie "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stellschraube"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zum Festklemmen und Lösen des Bands im Schieber."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "warning"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Drei entscheidende Hinweise zur Ausrichtung, deren Missachtung das Ergebnis beeinträchtigt:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beim Einlegen des Bands zeigt die offene Seite des Kopfs nach "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "oben"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": ". Wird das Band um den Zahn gelegt, muss die offene Kopfseite dagegen nach "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "gingival"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": " zeigen und nicht nach okklusal."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Bandschlaufe hat die Form eines "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Trichters"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": ": Die "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "weitere Öffnung"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": " zeigt nach "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "okklusal"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die beiden abgerundeten Bandenden müssen bündig liegen und mindestens "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "1 bis 2 mm"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": " aus der seitlichen Nut des Schiebers herausragen. Dieser Überstand ist "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "bei Prämolaren größer als bei Molaren"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Bandschlaufe kann den Spanner in drei Richtungen verlassen:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " gerade, nach links oder nach rechts. Die "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "gerade"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " eignet sich für weiter anterior gelegene Restaurationen; die linke und rechte Ausrichtung ermöglichen es, den Spanner im Seitenzahnbereich "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "parallel zum Zahnbogen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zu positionieren."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Matrizenbänder:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Sie sind in drei Stärken erhältlich: "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "0,0010, 0,0015 und 0,0020 Zoll"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Ein dickeres Band ist steifer und verformt sich beim Kondensieren weniger; ein dünneres Band erleichtert die Herstellung eines straffen Kontakts. Mit allen drei Stärken sind ausgezeichnete Ergebnisse möglich; die Auswahl hängt überwiegend von persönlichen Präferenzen ab. Die am häufigsten verwendete Form ist das Band "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nr. 1 (Universalband)"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nr. 2"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " besitzt zwei gingivale Verlängerungen für sehr tiefe Ränder und eignet sich für "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Molaren"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "; gewöhnlich wird eine der beiden Verlängerungen mit der Schere entfernt. "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nr. 3"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " besitzt dieselben Verlängerungen, ist jedoch kleiner und wird gewöhnlich bei "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Prämolaren"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " eingesetzt."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "warning"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beim Anlegen:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Lässt sich das Band nicht durch den intakten Kontakt auf der Gegenseite führen, wird die Klinge eines Kunststofffüllungsinstruments in die "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "gingivale Embrasure"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " eingebracht, nach okklusal bis zum Kontakt vorgeschoben und "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "geringfügig gedreht"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "; gleichzeitig wird das Band durch den Kontakt geführt. Das Band "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "fest, jedoch nicht übermäßig straff"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " anziehen, denn "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "eine zu straff angezogene Matrize verformt den Zahn"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Jedes Band wird nur "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "einmal"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " verwendet."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beim Entfernen nach einer Amalgamrestauration:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Nach der ersten okklusalen Ausarbeitung zunächst den Schieber und dann die Stellschraube lösen und den Spanner nach okklusal entfernen. Ein auf der Randleiste gehaltenes Stopfinstrument kann verhindern, dass diese beim Herausziehen des Bands abbricht. Das Band überwiegend nach fazial oder lingual und gleichzeitig nach okklusal aus dem Kontakt herausführen. Ein vorkonturiertes Band so drehen, dass seine nachlaufende Kante die Randleiste weder abbricht noch verformt."
+                }
+              ]
+            },
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "2) Transparente Matrize"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eine transparente Matrize wird gewöhnlich zusammen mit einem "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "transparenten Kunststoffkeil"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " verwendet und ermöglicht die Polymerisation der Kompositschichten auch von approximal und gingival. Sie ist jedoch "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "dicker als die dünnsten Metallmatrizen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " und lässt sich wegen ihrer geringen Steifigkeit nur schwer durch straffe Kontakte führen. Außerdem gilt: "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Da transparente Kunststoffkeile hart und glatt sind, bewirken sie die erforderliche geringe Zahnseparation weniger wirksam als Holzkeile"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Deshalb bevorzugen die meisten Zahnärzte Metallmatrizen und Holzkeile."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eine Metallmatrize, die die faziale und linguale Fläche umschließt, ermöglicht zunächst dagegen nur die Polymerisation von okklusal. Nach Entfernen der Matrize sollte das approximale Komposit deshalb zusätzlich von fazial und lingual nachpolymerisiert werden."
+                }
+              ]
+            },
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "3) Teilmatrize mit Separierring"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Arbeitsreihenfolge:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Zunächst Teilmatrize und Holzkeil, anschließend den Ring einsetzen. Der Ring wird mit einer Kofferdam-Klammerzange so positioniert, dass seine senkrechten Enden in den "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "fazialen und lingualen Embrasuren neben dem approximalen Kasten"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zu liegen kommen. Der Ring erfüllt gleichzeitig zwei Aufgaben: "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er presst die beiden Enden der Matrize fest an den Zahn"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " und "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "übt eine kontinuierliche Separationskraft"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zwischen den Zähnen aus."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "warning"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein häufiger, schwerwiegender Fehler:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Die Matrizen dieser Systeme bestehen gewöhnlich aus weichem Metall ohne elastisches Formgedächtnis ("
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "dead-soft"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "). "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kräftiges Anpolieren erzeugt Rillen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ", die sich auf die Restauration übertragen. Es entsteht ein rauer, unregelmäßiger Kontakt, an dem "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "die Zahnseide des Patienten auffasert oder reißt"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Deshalb diese Matrize "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "nur vorsichtig anpolieren"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Vorteile des Ringsystems:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Zahnseparation zur Herstellung eines guten Kontakts; eine bessere approximale Kontur als bei herkömmlichen Matrizen; einfacheres Anlegen bei Restaurationen mit nur einer Approximalfläche als mit einem Zirkumferenzband sowie "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ein strafferer, dauerhafterer Kontakt bei Kompositrestaurationen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " als mit einer herkömmlichen Tofflemire-Matrize."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Warnhinweis:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Der Ring bewirkt die Separation "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "allmählich und fortschreitend"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Bleibt er lange angelegt, kann eine übermäßige Separation und dadurch "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ein übermäßig straffer Kontakt"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " entstehen."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:30130",
+      "sourceId": "30130",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "fe87e96686ee824966029d3c30e86c7d43e89abf2e90dc3a64352499381a64f5",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "An einem Oberkiefermolaren soll eine okklusolinguale Restauration gelegt werden. Welche Wahl entspricht am ehesten der Regel, das einfachste und schnellste zuverlässig funktionierende Verfahren zu verwenden?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "An einem Oberkiefermolaren soll eine okklusolinguale Restauration gelegt werden. Welche Wahl entspricht am ehesten der Regel, das einfachste und schnellste zuverlässig funktionierende Verfahren zu verwenden?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es muss eine individuell punktgeschweißte Matrize hergestellt werden, weil Restaurationen an Lingualflächen mit keinem vorgefertigten System möglich sind."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "In jedem Fall ist ein vollständiges Tofflemire-System mit Spanner und Band erforderlich, weil jede mehrflächige Restauration ausnahmslos eine Zirkumferenzmatrize benötigt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die an der Lingualfläche gehaltene Klinge eines Handinstruments kann ausreichen; ein vollständiges Matrizensystem ist nicht zwingend erforderlich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es muss eine Teilmatrize mit Separierring verwendet werden, weil ein Ring in jeder Situation die beste Separation und Kontur gewährleistet."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "5e847a0b3aa9b2db83daffcc0ce3ceae5daaec438e6d8dd7672378be6e410757",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es muss eine individuell punktgeschweißte Matrize hergestellt werden, weil Restaurationen an Lingualflächen mit keinem vorgefertigten System möglich sind.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es muss eine individuell punktgeschweißte Matrize hergestellt werden, weil Restaurationen an Lingualflächen mit keinem vorgefertigten System möglich sind."
+            }
+          ]
+        },
+        {
+          "id": "cd995109f28a14e8c25a1994658c275e44462f76ea10085ec7ca4c4b946f4c22",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "In jedem Fall ist ein vollständiges Tofflemire-System mit Spanner und Band erforderlich, weil jede mehrflächige Restauration ausnahmslos eine Zirkumferenzmatrize benötigt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In jedem Fall ist ein vollständiges Tofflemire-System mit Spanner und Band erforderlich, weil jede mehrflächige Restauration ausnahmslos eine Zirkumferenzmatrize benötigt."
+            }
+          ]
+        },
+        {
+          "id": "468246c75691813ae0063dfed639b6aeac9c7d23782b266505d012a783730f2a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die an der Lingualfläche gehaltene Klinge eines Handinstruments kann ausreichen; ein vollständiges Matrizensystem ist nicht zwingend erforderlich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die an der Lingualfläche gehaltene Klinge eines Handinstruments kann ausreichen; ein vollständiges Matrizensystem ist nicht zwingend erforderlich."
+            }
+          ]
+        },
+        {
+          "id": "c2199bf9226b142434fc91f75d37292b52fc130ab249b73a93cce3bed71028ae",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Es muss eine Teilmatrize mit Separierring verwendet werden, weil ein Ring in jeder Situation die beste Separation und Kontur gewährleistet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es muss eine Teilmatrize mit Separierring verwendet werden, weil ein Ring in jeder Situation die beste Separation und Kontur gewährleistet."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "468246c75691813ae0063dfed639b6aeac9c7d23782b266505d012a783730f2a"
+        ],
+        "explanation": "Eine Matrize wird durch ihre Funktion definiert, nicht durch ein bestimmtes Produkt. Alles, was das Material in dieser Situation begrenzt, erfüllt die Funktion einer Matrize.",
+        "content": [
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Eine Matrize wird durch ihre Funktion definiert, nicht durch ein bestimmtes Produkt."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " Alles, was das Material in dieser Situation begrenzt, erfüllt die Funktion einer Matrize."
+          }
+        ],
+        "observedAt": "2026-11-14T15:56:44.563Z"
+      }
+    },
+    {
+      "id": "question:30133",
+      "sourceId": "30133",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "7dfe27cf1b07794268d879d2544c3e58450c1e213583573a11b3b2e8652c0d3a",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Student sagt: „Ein transparenter Kunststoffkeil ist besser als ein Holzkeil, weil er sowohl Licht leitet als auch stärker separiert.“ Welcher Teil dieser Aussage ist falsch?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Student sagt: „Ein transparenter Kunststoffkeil ist besser als ein Holzkeil, weil er sowohl Licht leitet als auch stärker separiert.“ Welcher Teil dieser Aussage ist falsch?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der zweite Teil, weil der Kunststoffkeil übermäßig separiert und dadurch einen zu straffen Kontakt sowie eine Kompression der Interdentalpapille verursacht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der erste Teil: Der transparente Keil überträgt tatsächlich kein Licht in den gingivalen Bereich; seine optische Funktion ist lediglich eine Werbeaussage des Herstellers."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide Teile sind richtig; dieser Keil ist in jeder Situation ein besserer Ersatz für den Holzkeil, weil er Licht leitet und zugleich härter ist."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der zweite Teil: Ein transparenter Kunststoffkeil ist hart und glatt und erzeugt die für einen ausreichenden Kontakt erforderliche geringe Separation weniger wirksam als ein Holzkeil."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "36b0ffa675a2e8467e082001519276a6169d171a2eac3e67138d7a6ce8db0065",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Der zweite Teil, weil der Kunststoffkeil übermäßig separiert und dadurch einen zu straffen Kontakt sowie eine Kompression der Interdentalpapille verursacht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der zweite Teil, weil der Kunststoffkeil übermäßig separiert und dadurch einen zu straffen Kontakt sowie eine Kompression der Interdentalpapille verursacht."
+            }
+          ]
+        },
+        {
+          "id": "a1a19ab96ce1d93a61ec340b0cbc975a1744056c7a2b4daa85287f5f593baea0",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Der erste Teil: Der transparente Keil überträgt tatsächlich kein Licht in den gingivalen Bereich; seine optische Funktion ist lediglich eine Werbeaussage des Herstellers.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der erste Teil: Der transparente Keil überträgt tatsächlich kein Licht in den gingivalen Bereich; seine optische Funktion ist lediglich eine Werbeaussage des Herstellers."
+            }
+          ]
+        },
+        {
+          "id": "9f1271c7f6c936e6bdb9a188896b14059925ca3ebffb5e4b81f045ba254d6288",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide Teile sind richtig; dieser Keil ist in jeder Situation ein besserer Ersatz für den Holzkeil, weil er Licht leitet und zugleich härter ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide Teile sind richtig; dieser Keil ist in jeder Situation ein besserer Ersatz für den Holzkeil, weil er Licht leitet und zugleich härter ist."
+            }
+          ]
+        },
+        {
+          "id": "0a18041227df3a13c1a2b63438058ffc9895cb6cbfe9f0728802c8ca16642b7d",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Der zweite Teil: Ein transparenter Kunststoffkeil ist hart und glatt und erzeugt die für einen ausreichenden Kontakt erforderliche geringe Separation weniger wirksam als ein Holzkeil.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der zweite Teil: Ein transparenter Kunststoffkeil ist hart und glatt und erzeugt die für einen ausreichenden Kontakt erforderliche geringe Separation weniger wirksam als ein Holzkeil."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "0a18041227df3a13c1a2b63438058ffc9895cb6cbfe9f0728802c8ca16642b7d"
+        ],
+        "explanation": "Durch seine Härte und glatte Oberfläche kann dieser Keil leicht verrutschen und bewirkt keine ausreichende Separation. In der nächsten Lektion werden zwei Möglichkeiten erläutert, dies auszugleichen.",
+        "content": [
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Durch seine Härte und glatte Oberfläche kann dieser Keil leicht verrutschen und bewirkt keine ausreichende Separation."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " In der nächsten Lektion werden zwei Möglichkeiten erläutert, dies auszugleichen."
+          }
+        ],
+        "observedAt": "2026-11-14T15:57:11.176Z"
+      }
+    },
+    {
+      "id": "question:30136",
+      "sourceId": "30136",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "c0ff75359dbc3f041ddfb682136caf3c4e30fe6464d7ece93612d9372fc83ad0",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Molar weist mesial einen sehr tiefen gingivalen Kavitätenrand auf. Welche Bandauswahl und Anpassung sind sinnvoll?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Molar weist mesial einen sehr tiefen gingivalen Kavitätenrand auf. Welche Bandauswahl und Anpassung sind sinnvoll?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Band Nr. 2 mit zwei gingivalen Verlängerungen für tiefe Ränder; da nur ein tiefer Bereich vorliegt, wird eine der beiden Verlängerungen mit der Schere entfernt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das Universalband Nr. 1 ohne jede Anpassung, da dieses in allen Situationen, selbst bei sehr tiefen gingivalen Rändern an Molaren, vollständig ausreicht und keine Verlängerungen benötigt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das kleinere Band Nr. 3, weil ein kleineres Band sehr tiefe gingivale Ränder besser erreicht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein beliebiges Band mit einer Stärke von 0,0020 Zoll, weil bei tiefen Rändern nur die Bandstärke entscheidend ist und die Form keine Rolle spielt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "9bf353d66194c51a205e709a5a7caa440eee642ca4a5a3f063f074af22623646",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Band Nr. 2 mit zwei gingivalen Verlängerungen für tiefe Ränder; da nur ein tiefer Bereich vorliegt, wird eine der beiden Verlängerungen mit der Schere entfernt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Band Nr. 2 mit zwei gingivalen Verlängerungen für tiefe Ränder; da nur ein tiefer Bereich vorliegt, wird eine der beiden Verlängerungen mit der Schere entfernt."
+            }
+          ]
+        },
+        {
+          "id": "d111924cbac2c0d6e1eb81201a09b8af46a915c9791c28b1c5a1fd3d13e5cda0",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Das Universalband Nr. 1 ohne jede Anpassung, da dieses in allen Situationen, selbst bei sehr tiefen gingivalen Rändern an Molaren, vollständig ausreicht und keine Verlängerungen benötigt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Universalband Nr. 1 ohne jede Anpassung, da dieses in allen Situationen, selbst bei sehr tiefen gingivalen Rändern an Molaren, vollständig ausreicht und keine Verlängerungen benötigt."
+            }
+          ]
+        },
+        {
+          "id": "46cf7fb6b1e1827ed4651a367ac9d8246962d912bf0d9bcdf2c5c3253a1fe508",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Das kleinere Band Nr. 3, weil ein kleineres Band sehr tiefe gingivale Ränder besser erreicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das kleinere Band Nr. 3, weil ein kleineres Band sehr tiefe gingivale Ränder besser erreicht."
+            }
+          ]
+        },
+        {
+          "id": "ea666cea93b832a379c1cef848718384ae6c2725f3606808b06b7f2ed2c556e1",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ein beliebiges Band mit einer Stärke von 0,0020 Zoll, weil bei tiefen Rändern nur die Bandstärke entscheidend ist und die Form keine Rolle spielt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein beliebiges Band mit einer Stärke von 0,0020 Zoll, weil bei tiefen Rändern nur die Bandstärke entscheidend ist und die Form keine Rolle spielt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "9bf353d66194c51a205e709a5a7caa440eee642ca4a5a3f063f074af22623646"
+        ],
+        "explanation": "Nr. 2 ist für Molaren vorgesehen; Nr. 3 besitzt dieselben Verlängerungen in kleinerer Ausführung für Prämolaren. Das Band stets passend zum Zahn und zur Tiefe des Kavitätenrands auswählen.",
+        "content": [
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Nr. 2 ist für Molaren vorgesehen; Nr. 3 besitzt dieselben Verlängerungen in kleinerer Ausführung für Prämolaren."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " Das Band stets passend zum Zahn und zur Tiefe des Kavitätenrands auswählen."
+          }
+        ],
+        "observedAt": "2026-11-14T15:56:55.812Z"
+      }
+    },
+    {
+      "id": "question:30139",
+      "sourceId": "30139",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "f4d8703fa3ea58bac9ed5def372c2c54c03311a0999c46d6391fd2c09188732f",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Kollege erklärt: „Ich setze den Ring gleich zu Beginn ein und lasse ihn bis zum letzten Moment liegen. Je länger er liegt, desto besser wird der Kontakt.“ Was berücksichtigt er nicht?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Kollege erklärt: „Ich setze den Ring gleich zu Beginn ein und lasse ihn bis zum letzten Moment liegen. Je länger er liegt, desto besser wird der Kontakt.“ Was berücksichtigt er nicht?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Ring lockert sich nach einiger Zeit und verliert seine Separationswirkung; ein langes Belassen führt daher zu einem offenen Kontakt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er übersieht nichts, weil die Ringkraft konstant bleibt und die Zeit keinen Einfluss auf das Ausmaß der Separation hat."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Ring bewirkt eine fortschreitende Separation; bei langem Belassen kommt es zu übermäßiger Separation und dadurch zu einem übermäßig straffen Kontakt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch langes Belassen des Rings erhält die Dead-soft-Matrize unter dem anhaltenden Druck der Ringenden von selbst Rillen und eine raue Oberfläche, selbst wenn sie überhaupt nicht anpoliert wurde."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "9b9186ca45f53fc3f4b567463e6bfb173d208b35ceedcf26dc65cfc3acf60046",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Der Ring lockert sich nach einiger Zeit und verliert seine Separationswirkung; ein langes Belassen führt daher zu einem offenen Kontakt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Ring lockert sich nach einiger Zeit und verliert seine Separationswirkung; ein langes Belassen führt daher zu einem offenen Kontakt."
+            }
+          ]
+        },
+        {
+          "id": "6cf7f4cb9eed645eeba1eb0dbe4dbbe8640e5495e426e6bffc16c67c62493839",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Er übersieht nichts, weil die Ringkraft konstant bleibt und die Zeit keinen Einfluss auf das Ausmaß der Separation hat.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er übersieht nichts, weil die Ringkraft konstant bleibt und die Zeit keinen Einfluss auf das Ausmaß der Separation hat."
+            }
+          ]
+        },
+        {
+          "id": "21d86c5bba1abbc258b7abb980ed6fe82fc711a6d7fcd0448b95e6f40d67addb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Der Ring bewirkt eine fortschreitende Separation; bei langem Belassen kommt es zu übermäßiger Separation und dadurch zu einem übermäßig straffen Kontakt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Ring bewirkt eine fortschreitende Separation; bei langem Belassen kommt es zu übermäßiger Separation und dadurch zu einem übermäßig straffen Kontakt."
+            }
+          ]
+        },
+        {
+          "id": "eff044505ead66193d09e394e9a3b97248ff56ec1c71aa4ed5f6c96027203518",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Durch langes Belassen des Rings erhält die Dead-soft-Matrize unter dem anhaltenden Druck der Ringenden von selbst Rillen und eine raue Oberfläche, selbst wenn sie überhaupt nicht anpoliert wurde.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch langes Belassen des Rings erhält die Dead-soft-Matrize unter dem anhaltenden Druck der Ringenden von selbst Rillen und eine raue Oberfläche, selbst wenn sie überhaupt nicht anpoliert wurde."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "21d86c5bba1abbc258b7abb980ed6fe82fc711a6d7fcd0448b95e6f40d67addb"
+        ],
+        "explanation": "Die Ringwirkung bleibt nicht unverändert, sondern nimmt mit der Zeit zu. Auch ein übermäßig straffer Kontakt ist ein Mangel und kein Erfolg.",
+        "content": [
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Ringwirkung bleibt nicht unverändert, sondern nimmt mit der Zeit zu."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " Auch ein übermäßig straffer Kontakt ist ein Mangel und kein Erfolg."
+          }
+        ],
+        "observedAt": "2026-11-14T15:57:15.178Z"
+      }
+    },
+    {
+      "id": "question:30142",
+      "sourceId": "30142",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 66.6667%;",
+      "contentKey": "c38cdef85c22c90371e6c7325e07e41c472752a24162e041489c0652b711c397",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Nach dem Kondensieren und Ausarbeiten einer Amalgamfüllung soll die Tofflemire-Matrize entfernt werden, ohne die frisch ausgearbeitete Randleiste abzubrechen. Welche Maßnahmenkombination ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nach dem Kondensieren und Ausarbeiten einer Amalgamfüllung soll die Tofflemire-Matrize entfernt werden, ohne die frisch ausgearbeitete Randleiste abzubrechen. Welche Maßnahmenkombination ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Matrize bis zur vollständigen Aushärtung des Amalgams unverändert belassen und erst dann entfernen, weil ausgehärtetes Amalgam nicht mehr brechen kann."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das Band mit einer schnellen, geraden Bewegung nach okklusal ziehen, weil die hohe Geschwindigkeit den Kontakt mit der Randleiste verkürzt, die Bruchgefahr beseitigt und eine Abstützung mit dem Stopfinstrument überflüssig macht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zuerst die Stellschraube, dann den Schieber lösen und den Spanner nach gingival ziehen, damit kein Druck auf die Randleiste ausgeübt wird."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Stopfinstrument zur Abstützung auf der Randleiste halten, das Band überwiegend nach fazial oder lingual aus dem Kontakt führen und ein konturiertes Band so drehen, dass seine Kante die Randleiste nicht abbricht."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "611377bc344441d8bf6b796c7229d481f982d2065b1f176549fcc25b6f129619",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Matrize bis zur vollständigen Aushärtung des Amalgams unverändert belassen und erst dann entfernen, weil ausgehärtetes Amalgam nicht mehr brechen kann.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Matrize bis zur vollständigen Aushärtung des Amalgams unverändert belassen und erst dann entfernen, weil ausgehärtetes Amalgam nicht mehr brechen kann."
+            }
+          ]
+        },
+        {
+          "id": "2626e151213f2d09ece36c9afe19897dabb6da65d5ae8db63aaf5e6a469a81a7",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Das Band mit einer schnellen, geraden Bewegung nach okklusal ziehen, weil die hohe Geschwindigkeit den Kontakt mit der Randleiste verkürzt, die Bruchgefahr beseitigt und eine Abstützung mit dem Stopfinstrument überflüssig macht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Band mit einer schnellen, geraden Bewegung nach okklusal ziehen, weil die hohe Geschwindigkeit den Kontakt mit der Randleiste verkürzt, die Bruchgefahr beseitigt und eine Abstützung mit dem Stopfinstrument überflüssig macht."
+            }
+          ]
+        },
+        {
+          "id": "47534bb1dd880bd096170f07d2bdb19fe2d4a7569e1fc1675ad771a57dfb5692",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Zuerst die Stellschraube, dann den Schieber lösen und den Spanner nach gingival ziehen, damit kein Druck auf die Randleiste ausgeübt wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zuerst die Stellschraube, dann den Schieber lösen und den Spanner nach gingival ziehen, damit kein Druck auf die Randleiste ausgeübt wird."
+            }
+          ]
+        },
+        {
+          "id": "1060844467455e9ec4aafb992fb506f4ce88c966cb3d26fc2c7b05b3cc191085",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ein Stopfinstrument zur Abstützung auf der Randleiste halten, das Band überwiegend nach fazial oder lingual aus dem Kontakt führen und ein konturiertes Band so drehen, dass seine Kante die Randleiste nicht abbricht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Stopfinstrument zur Abstützung auf der Randleiste halten, das Band überwiegend nach fazial oder lingual aus dem Kontakt führen und ein konturiertes Band so drehen, dass seine Kante die Randleiste nicht abbricht."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1060844467455e9ec4aafb992fb506f4ce88c966cb3d26fc2c7b05b3cc191085"
+        ],
+        "explanation": "Alle drei Maßnahmen verfolgen dasselbe Ziel: Die Bandkante soll beim Herausziehen die Randleiste nicht abbrechen.",
+        "content": [
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Alle drei Maßnahmen verfolgen dasselbe Ziel: Die Bandkante soll beim Herausziehen die Randleiste nicht abbrechen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-14T15:57:07.297Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:99a8560f99aa891f48ea51188ba4c0fb2452d058f732b490b04fbc585bf48a8a",
+      "at": "2026-11-14T15:56:30.100Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:55698d8ac1b37ead5177579d1ac3b3e195d34d27fc1d6fbd7205a893116bbbc6",
+      "at": "2026-11-14T15:56:31.724Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:30130",
+      "at": "2026-11-14T15:56:33.320Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:30133",
+      "at": "2026-11-14T15:56:46.175Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:30136",
+      "at": "2026-11-14T15:56:51.756Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:30139",
+      "at": "2026-11-14T15:56:57.419Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:30142",
+      "at": "2026-11-14T15:57:03.120Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:30133",
+      "at": "2026-11-14T15:57:08.905Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:30139",
+      "at": "2026-11-14T15:57:12.746Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

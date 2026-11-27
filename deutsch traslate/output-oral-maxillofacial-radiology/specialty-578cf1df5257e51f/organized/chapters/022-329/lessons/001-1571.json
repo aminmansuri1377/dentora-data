@@ -1,0 +1,1240 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1571/lesson.json",
+  "id": "1571",
+  "title": "Lektion 1: Dental-DVT – Kegelstrahlgeometrie, Projektionsbilder und Gerätekonfiguration",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "329",
+    "title": "Einheit 22: DVT/CBCT – Artefakte und Modalitätswahl",
+    "position": 22
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:79e422b2ea4fcf149417c5ecd2f271e85c2f832731b19a2461b56a3b80ac3bd8",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "ed7d22c045002b13419c57374362166da4add6f06dd742f9453bf0cc31d67efa",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Entwicklung der Dental-DVT und Funktionsprinzip"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Cone Beam Computed Tomography (CBCT)** bzw. die in Deutschland übliche **Digitale Volumentomographie (DVT)** wurde nach der historischen Quelle ursprünglich Anfang der **1980er Jahre für angiographische Untersuchungen** entwickelt und später für weitere Bereiche wie Strahlentherapie und Mammographie verwendet. Dentale/maxillofaziale Geräte gelangten **Ende der 1990er Jahre in Europa**, **Anfang der 2000er in den USA** auf den Markt. Der Quellentext nennt ungefähr **50 Hersteller mit mehr als 200 Modellen** – eine zeitgebundene Marktangabe. Sinkender Preis und kompakte Bauweise machten die **praxisinterne Bildgebung** möglich."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein **pyramiden- beziehungsweise kegelförmig divergierender Röntgenstrahl** trifft nach Durchgang durch den Patienten auf einen gegenüberliegenden **zweidimensionalen Flächendetektor**. **Quelle und Detektor** sitzen mit konstantem Abstand auf einer rotierenden Einheit, die sich um den festgelegten **Drehpunkt im Zentrum der Untersuchungsregion** bewegt. **Der Patient bewegt sich im Gegensatz zur Spiral-MDCT nicht durch die Gantry.** Der Drehpunkt definiert die Mitte des späteren Bildvolumens."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Während einer Rotation von **mindestens 180°**, häufig über einen größeren Winkel, entstehen **mehrere Hundert flache Basis-/Projektionsbilder (Frames)**. Sie ähneln jeweils leicht gegeneinander versetzten kephalometrischen Aufnahmen. Gesamtheit und Winkeldichte dieser Bilder sind die **Rohprojektionsdaten**. **Mehr Projektionen** können Qualität und Rekonstruktion verbessern, erhöhen bei unveränderter Einzelbelichtung jedoch auch **Dosis und Datenumfang**. Niedrigdosisprotokolle reduzieren unter anderem die Zahl der Projektionswinkel. Ein Rotationsdurchlauf genügt im Prinzip, da der Kegelstrahl das **gesamte FOV zugleich durchstrahlt**."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-6.webp",
+              "alt": "DVT-Geräte und ihre Betriebsunterschiede",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/bdaf7134bd08379d298a5952ad267e18f5cdb386d3b19a48b0b56a31811e4fe9.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "DVT-Geräte und ihre Betriebsunterschiede"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.6)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:227b69f8eb608b186e2c65e7cb910a09bd1cf8106a54d259c1af2dd4b5abecf5",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "8ccca6468708e55525e1e8707f441e67bd9dcbd65d20c8487729c794c344ca1e",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# C-Bogen, Aufnahmezeit, Lagerung und Flachpanel"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Geräte sind **dedizierte DVT-Anlagen** oder **hybride Panorama-/Kephalometrie-/DVT-Kombinationen**. Typisch rotieren Röhre und Detektor auf einem **C-Bogen** um das Untersuchungszentrum. Die Quelle nennt als idealen Gesamtwinkel **360°**, bei Teilrotation etwa **180–270°**. Bei aufeinanderfolgenden überlappenden Datensätzen für **Stitching** kann sich die gesamte Rotationsstrecke auf **720° oder mehr** summieren."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Scanzeit ist nicht gleich Belichtungszeit**: Erstere reicht von der ersten bis zur letzten Basisprojektion, in der Quelle durchschnittlich **18 s** (etwa **5–55 s**). Bei **gepulster Röntgenemission** wird die Röhre synchron mit der Detektorauslesung nur abschnittsweise aktiviert. Deshalb kann die tatsächliche **Expositionszeit deutlich kürzer** als die Scanzeit sein; je nach Protokoll wird Dosis eingespart."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Patientenlagerung historisch etwa **80 % stehend, 17 % sitzend, 3 % liegend**. Jede Position besitzt Zugangsprobleme bei **Rollstuhlnutzung oder körperlicher Behinderung**. Am wichtigsten ist die **Fixierung des Kopfes** durch Kinnauflage, Bissgabel und Haltesysteme: Bereits kleine Bewegungen mindern Bildqualität."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Typische historische Quellenparameter: **80–120 kVp** und **1–32 mA**, oftmals am unteren Ende dieser Bereiche; in vielen Geräten eine **Festanode** und kleiner **Brennfleck etwa 0,15–0,7 mm** (zum Vergleich MDCT **0,5–0,8 mm**). Ein **indirekt konvertierender Flat-Panel-Detektor** besteht meist aus **Cäsiumiodid-Szintillator** auf einem **amorphsiliziumbasierten Dünnfilmtransistorarray**, dessen Photodioden die Lichtinformation elektrisch erfassen. Die Bit-Tiefe reicht historisch von **8 bit (256 Graustufen)** bis **16 bit (65 536)**; häufig **14 bit (16 384 Stufen)**. Diese Werte sind Gerätereferenzen, keine aktuellen zwingenden Normen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-10.webp",
+              "alt": "Bedienfeld eines DVT-Geräts",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/8b70745fe96a9b0b7f170cfbd1ccb8b10a5c132fcf347a3e1f15f9acd97a9dbd.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bedienfeld eines DVT-Geräts"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.10)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:27882",
+      "sourceId": "27882",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "aff4838665bd2f3df5519a64df097ff08866c1b2c40e99378a10cb124e05a54f",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was ermöglichte die breite Verwendung von DVT direkt in Zahnarztpraxen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was ermöglichte die breite Verwendung von DVT direkt in Zahnarztpraxen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Geringerer Anschaffungspreis und kleinerer Platzbedarf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Absolute quantitative Knochenmineraldichtemessung, MDCT überlegen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Besserer Weichteilkontrast als MDCT."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Völlig fehlende Strahlenbelastung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "bdad2d1bfaf7ab545302da1f9267b8e8191b16803a2807b869cf818b03a590d6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Geringerer Anschaffungspreis und kleinerer Platzbedarf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Geringerer Anschaffungspreis und kleinerer Platzbedarf."
+            }
+          ]
+        },
+        {
+          "id": "62fc609ecb55b1304eda573b227c45240ed6d8a6f488622fae1a76b8645eabae",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Absolute quantitative Knochenmineraldichtemessung, MDCT überlegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Absolute quantitative Knochenmineraldichtemessung, MDCT überlegen."
+            }
+          ]
+        },
+        {
+          "id": "17d944acce952ef041723bd30ddfdf14de1603bdf05e6a3fac2f1a1aae4319b1",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Besserer Weichteilkontrast als MDCT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Besserer Weichteilkontrast als MDCT."
+            }
+          ]
+        },
+        {
+          "id": "c9d4cd77993c0596447a01832f3ee36fafcd7f1655d3051c2cad97dc59ffe0e6",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Völlig fehlende Strahlenbelastung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Völlig fehlende Strahlenbelastung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "bdad2d1bfaf7ab545302da1f9267b8e8191b16803a2807b869cf818b03a590d6"
+        ],
+        "explanation": "Der Quellenbefund beschreibt eine historische Marktausweitung durch kompaktere, preiswertere Geräte.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Quellenbefund beschreibt eine historische Marktausweitung durch kompaktere, preiswertere Geräte."
+          }
+        ],
+        "observedAt": "2026-11-17T17:21:31.072Z"
+      }
+    },
+    {
+      "id": "question:27886",
+      "sourceId": "27886",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "91153182d4a5c678dcc30a7727e76084e6972b721d9a7c24b2612ae7a4ce0224",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie hängen Basisprojektionszahl, Bildqualität und Patientendosis bei gleicher Einzelbelichtung zusammen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie hängen Basisprojektionszahl, Bildqualität und Patientendosis bei gleicher Einzelbelichtung zusammen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Projektionszahl ist geräteseitig immer unveränderlich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mehr Projektionen verändern nur die Berechnungszeit, nicht die Qualität oder Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mehr Projektionen verringern stets die Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mehr Projektionen liefern mehr Rekonstruktionsinformation, erhöhen aber die Exposition; Low-dose-Modi nutzen weniger Projektionswinkel."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4b8faa13cb5181d42a085fd8e8c9981e8d1058d9996bc85737ec2a52617e8727",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Projektionszahl ist geräteseitig immer unveränderlich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Projektionszahl ist geräteseitig immer unveränderlich."
+            }
+          ]
+        },
+        {
+          "id": "7c9f7ae1a89573e44b51ded9ad0e1a2b5eec3069dcaceaa0e9afae93c1743f18",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Mehr Projektionen verändern nur die Berechnungszeit, nicht die Qualität oder Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mehr Projektionen verändern nur die Berechnungszeit, nicht die Qualität oder Dosis."
+            }
+          ]
+        },
+        {
+          "id": "1217b1434ac0cdef7bcfe52ed4bd75e6f1e55c5c8cfe78e94e5dbc81560bf47d",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Mehr Projektionen verringern stets die Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mehr Projektionen verringern stets die Dosis."
+            }
+          ]
+        },
+        {
+          "id": "3faf697d8baea9ead4e0fe92e3014f09bfa4b5f17f3a461881a656702a459ccb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Mehr Projektionen liefern mehr Rekonstruktionsinformation, erhöhen aber die Exposition; Low-dose-Modi nutzen weniger Projektionswinkel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mehr Projektionen liefern mehr Rekonstruktionsinformation, erhöhen aber die Exposition; Low-dose-Modi nutzen weniger Projektionswinkel."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "3faf697d8baea9ead4e0fe92e3014f09bfa4b5f17f3a461881a656702a459ccb"
+        ],
+        "explanation": "Die Zahl der Basisbilder ist ein entscheidender Kompromiss zwischen Datenmenge, Qualität und Dosis.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Zahl der Basisbilder ist ein entscheidender Kompromiss zwischen Datenmenge, Qualität und Dosis."
+          }
+        ],
+        "observedAt": "2026-11-17T17:21:38.245Z"
+      }
+    },
+    {
+      "id": "question:27889",
+      "sourceId": "27889",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "cb2b4df924a01816d70cc710b4fdd73322b393ff0e63ef7d7ab5397ff4afed02",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Patientenpositionen beschreibt die historische Geräteübersicht und was ist am wichtigsten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Patientenpositionen beschreibt die historische Geräteübersicht und was ist am wichtigsten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "80 % liegend, 17 % sitzend, 3 % stehend; exakte Position wichtiger als Stillhalten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Etwa 80 % stehend, 17 % sitzend, 3 % liegend; Kopfbewegungen müssen vorrangig verhindert werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle DVT-Anlagen untersuchen Patienten im Liegen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Position hat grundsätzlich keine Auswirkungen auf Zugang und Bildqualität."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "bb32e0f70b8aa9bf91ce59d5877b9e80fb79eaa799497e05e189aca8f82a39e1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "80 % liegend, 17 % sitzend, 3 % stehend; exakte Position wichtiger als Stillhalten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "80 % liegend, 17 % sitzend, 3 % stehend; exakte Position wichtiger als Stillhalten."
+            }
+          ]
+        },
+        {
+          "id": "e86d63d36542befd15197fbe382c5fd572ba824ced2cb092474b5fea182a8ebd",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Etwa 80 % stehend, 17 % sitzend, 3 % liegend; Kopfbewegungen müssen vorrangig verhindert werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa 80 % stehend, 17 % sitzend, 3 % liegend; Kopfbewegungen müssen vorrangig verhindert werden."
+            }
+          ]
+        },
+        {
+          "id": "59f81010dc30202ad4af38e2e18fe964fe26864b7ee5923e6a659d5d5955e6a5",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle DVT-Anlagen untersuchen Patienten im Liegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle DVT-Anlagen untersuchen Patienten im Liegen."
+            }
+          ]
+        },
+        {
+          "id": "662fbfb6440d0fc1172047bbb4880e791f6e730800abbf68f98fe1da28252223",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Position hat grundsätzlich keine Auswirkungen auf Zugang und Bildqualität.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Position hat grundsätzlich keine Auswirkungen auf Zugang und Bildqualität."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e86d63d36542befd15197fbe382c5fd572ba824ced2cb092474b5fea182a8ebd"
+        ],
+        "explanation": "Rollstuhlzugang und Fixation sind bei der Geräteauswahl und Anwendung wichtig.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Rollstuhlzugang und Fixation sind bei der Geräteauswahl und Anwendung wichtig."
+          }
+        ],
+        "observedAt": "2026-11-17T17:21:45.271Z"
+      }
+    },
+    {
+      "id": "question:27890",
+      "sourceId": "27890",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "58724c9a546fbbf92d537c618578a657deed5c5d3c79102475b74871539fedf4",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Röhrenparameter nennt die Vorlage für DVT-Geräte?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Röhrenparameter nennt die Vorlage für DVT-Geräte?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Etwa 80–120 kVp und 1–32 mA, häufig nahe der unteren Grenze wie beim Panoramaröntgen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stets 120 kVp und 200–800 mA wie MDCT."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur 40–60 kVp bei praktisch null Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "kVp und mA sind bei keinem DVT-Gerät einstellbar."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "cdbbddaab97d31f9c358ce1820e80fddb7ddf4ce90e2505ba48d318a15b14558",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Etwa 80–120 kVp und 1–32 mA, häufig nahe der unteren Grenze wie beim Panoramaröntgen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa 80–120 kVp und 1–32 mA, häufig nahe der unteren Grenze wie beim Panoramaröntgen."
+            }
+          ]
+        },
+        {
+          "id": "7ec4489143dd7d73d4425a50d69d6a713bf9389f65f609074b05bb8c5bfe1067",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Stets 120 kVp und 200–800 mA wie MDCT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Stets 120 kVp und 200–800 mA wie MDCT."
+            }
+          ]
+        },
+        {
+          "id": "e2ac7ef901c958cd381a8437ccf5ec2b57734b9dbe3b5271ba6b84a034ad2087",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur 40–60 kVp bei praktisch null Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur 40–60 kVp bei praktisch null Dosis."
+            }
+          ]
+        },
+        {
+          "id": "fc6db5f15643d1d989ef81213e4cc33dcfca0f9a80ba20a173b56510939e8708",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "kVp und mA sind bei keinem DVT-Gerät einstellbar.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "kVp und mA sind bei keinem DVT-Gerät einstellbar."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "cdbbddaab97d31f9c358ce1820e80fddb7ddf4ce90e2505ba48d318a15b14558"
+        ],
+        "explanation": "Die Technik ähnelt in der Quellbeschreibung eher Panorama- als Hochleistungs-CT-Röhren.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Technik ähnelt in der Quellbeschreibung eher Panorama- als Hochleistungs-CT-Röhren."
+          }
+        ],
+        "observedAt": "2026-11-17T17:21:52.585Z"
+      }
+    },
+    {
+      "id": "question:27894",
+      "sourceId": "27894",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "af9b118f2aea8068f207a599941638c1306e4da5b46fee9a879015f32985fcec",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Graustufenauflösung haben die Flatpanel-Detektoren der Quellübersicht?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Graustufenauflösung haben die Flatpanel-Detektoren der Quellübersicht?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "16–32 Bit mit gewöhnlich 32 Bit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "1–4 Bit, üblicherweise 2 Bit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "8–16 Bit (256–65 536 Werte), häufig 14 Bit (16 384 Werte)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bit-Tiefe ist nur eine Monitoreigenschaft, nicht ein Detektorkriterium."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "d49891682b3b256965320c7acaee1acbe582377beb4c15d3cad702f59f392427",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "16–32 Bit mit gewöhnlich 32 Bit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "16–32 Bit mit gewöhnlich 32 Bit."
+            }
+          ]
+        },
+        {
+          "id": "6925c5207dbc0e85ac3d7f90bc0b0ba2876ec1a42fdb64020aceda39f6958ebd",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "1–4 Bit, üblicherweise 2 Bit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "1–4 Bit, üblicherweise 2 Bit."
+            }
+          ]
+        },
+        {
+          "id": "a1d911737242c508d411dc29e38efc920d627532982dd3b2d5c405a2d3e5aef4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "8–16 Bit (256–65 536 Werte), häufig 14 Bit (16 384 Werte).",
+          "content": [
+            {
+              "tag": "text",
+              "text": "8–16 Bit (256–65 536 Werte), häufig 14 Bit (16 384 Werte)."
+            }
+          ]
+        },
+        {
+          "id": "5fd14b0bff90cadec46556c80559a15266294acfdd0cfa321d2d33f273fd6df0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bit-Tiefe ist nur eine Monitoreigenschaft, nicht ein Detektorkriterium.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bit-Tiefe ist nur eine Monitoreigenschaft, nicht ein Detektorkriterium."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a1d911737242c508d411dc29e38efc920d627532982dd3b2d5c405a2d3e5aef4"
+        ],
+        "explanation": "Bit-Tiefe bestimmt die Zahl diskret erfasster Grauwertstufen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bit-Tiefe bestimmt die Zahl diskret erfasster Grauwertstufen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:21:59.617Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:79e422b2ea4fcf149417c5ecd2f271e85c2f832731b19a2461b56a3b80ac3bd8",
+      "at": "2026-11-17T17:20:58.665Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:227b69f8eb608b186e2c65e7cb910a09bd1cf8106a54d259c1af2dd4b5abecf5",
+      "at": "2026-11-17T17:21:00.770Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:27882",
+      "at": "2026-11-17T17:21:02.385Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:27886",
+      "at": "2026-11-17T17:21:32.686Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:27889",
+      "at": "2026-11-17T17:21:39.734Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:27890",
+      "at": "2026-11-17T17:21:46.885Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:27894",
+      "at": "2026-11-17T17:21:54.199Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

@@ -1,0 +1,1301 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1520/lesson.json",
+  "id": "1520",
+  "title": "Lektion 4: Räumliche Lokalisation und Tubusverschiebung – SLOB-Regel",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "318",
+    "title": "Einheit 17: Intraorale Periapikalaufnahmen und Projektionsgeometrie",
+    "position": 17
+  },
+  "position": 4,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:aee5fa57914823953d313fb6ceba97a127cf2f9e87050ee1fd89e31b29b6db97",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "52131741233d7624018d9f0192c2efc5262bd376426009b594c3f0a9635175bb",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Aus zwei zweidimensionalen Projektionen den Raum rekonstruieren"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine einzelne Projektionsröntgenaufnahme bildet einen **dreidimensionalen Körper auf einer zweidimensionalen Ebene** ab. Zur Lagebestimmung eines **retinierten Zahns, Fremdkörpers oder Wurzelrests** benötigt man Informationen über die **bukkale/linguale Tiefe**. Die Quelle nennt drei Wege:"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Zwei möglichst rechtwinklig zueinander aufgenommene konventionelle Projektionen**."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Tube-shift-/Tubusverschiebungstechnik** aus zwei Periapikalaufnahmen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Dreidimensionale Schnittbildgebung** bei entsprechender Indikation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die ersten beiden sind relevant, wenn CT/DVT **nicht verfügbar oder nicht erforderlich** ist, weil mehrere konventionelle Bilder bereits vorliegen. Kombiniert man **periapikale** mit **transversaler okklusaler** Aufnahme, zeigt die erste etwa **mesiodistale und kraniokaudale**, die zweite **mesiodistale und bukkolinguale** Lage. So kann ein retinierter **Oberkiefereckzahn** in allen drei Dimensionen näherungsweise eingeordnet und eine Operation geplant werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die **transversale Okklusalaufnahme** ist für diese Aufgabe **im Unterkiefer leichter** durchzuführen; im Oberkiefer können sich **anteriore Schädelstrukturen** über die relevanten Bereiche projizieren. Auch in der Kephalometrie ergänzen sich **laterale und PA-Fernröntgenaufnahme**, um **skelettale Beziehungen in drei Ebenen** zu erfassen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-5-12.webp",
+              "alt": "Zwei Projektionen eines lingualen Objekts mit unterschiedlicher Horizontalangulation",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/16a1ebcf56fbf3186e3adf6d28aa7d0393544894a510d275c1404620be3f7eab.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zwei Projektionen eines lingualen Objekts mit unterschiedlicher Horizontalangulation"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 5.12)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:d2d202e3398a8f811dee2cb72dc86b753b69b0af24e68a0fb65a58618f4acc39",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "bf26f5c4c54eae520f0d1a92bdce6cf591212eac04b89b2e0f73610627e6145e",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Clark-Regel von 1910: Same Lingual, Opposite Buccal"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die **Tubusverschiebungstechnik**, auch **Clark-Regel** beziehungsweise **Buccal Object Rule**, wurde nach der Quelle **1910** beschrieben. Sie vergleicht die **scheinbare relative Bildverschiebung** eines Objekts zu einer **Referenzanatomie** – beispielsweise der **Wurzelspitze des zweiten Prämolaren** –, wenn die **Röntgenquelle ihre Position verändert**. Die Richtung des Zentralstrahls ändert sich bei Verschiebung des Tubus entsprechend **gegenläufig**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Linguale Objektlage:** Wird der Tubus **nach mesial** verschoben und erscheint das Objekt **relativ zur Referenz ebenfalls mesial verschoben**, liegt es **lingual** zur Referenz."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Bukkale Objektlage:** Wird der Tubus **nach mesial** verschoben, das Objektbild aber **relativ zur Referenz distal**, liegt es **bukkal**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**SLOB – Same Lingual, Opposite Buccal:** **Gleiche Bewegungsrichtung wie der Tubus → lingual**; **entgegengesetzte Richtung → bukkal**. **Keine relative Verschiebung** bedeutet, dass Objekt und Referenz **ungefähr in derselben Tiefe** liegen. Das Prinzip gilt bei **horizontaler wie vertikaler Tubusverschiebung**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Umgekehrter Gebrauch:** Wenn zwei alte Periapikalaufnahmen mit **unbekannter Röhrenposition** vorliegen, lässt sich die geänderte horizontale/vertikale Angulation mit bekannten **anatomischen Landmarken** abschätzen. Der **Unterrand des zygomatischen Fortsatzes** liegt bukkal der Oberkiefermolaren; bei zunehmend **distalem Strahlengang** erscheint er **mesial verschoben**, bei zunehmender **vertikaler Angulation** weiter **okklusal** über die Molaren projiziert."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Für die Interpretation muss der Zahnarzt aus einer oder mehreren zweidimensionalen Projektionen **mit sicherem Wissen der Normalanatomie** ein räumliches Bild rekonstruieren. Hohe Aufnahmequalität erleichtert dieses Vorgehen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-5-14.webp",
+              "alt": "Zwei Unterkiefermolaren-Periapikalaufnahmen mit unterschiedlicher Angulation als Grundlage der SLOB-Regel",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/461204f8ff116f1950d49012aab9d2296fb5e05d6e2a181a677696d8299d96ca.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zwei Unterkiefermolaren-Periapikalaufnahmen mit unterschiedlicher Angulation als Grundlage der SLOB-Regel"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 5.14)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:26838",
+      "sourceId": "26838",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "c1312b5309b8bda6feff10a87b897b5142813e4e3cd12b06d4350b9705c7d94a",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum sind räumliche Lokalisationstechniken mit konventionellen Aufnahmen weiterhin nützlich?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum sind räumliche Lokalisationstechniken mit konventionellen Aufnahmen weiterhin nützlich?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schnittbildgebung ist wegen Zahnmetall grundsätzlich unmöglich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Konventionelle Aufnahmen sind grundsätzlich präziser als jede 3-D-Bildgebung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CT/DVT ist nicht immer verfügbar oder nötig, wenn bereits geeignete Periapikalaufnahmen vorliegen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Verfahren setzen den Patienten keinerlei ionisierender Strahlung aus."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "bdf616dd644546faf141c769bdaca530058ed491f845a48c69ae8d042c9031ae",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Schnittbildgebung ist wegen Zahnmetall grundsätzlich unmöglich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schnittbildgebung ist wegen Zahnmetall grundsätzlich unmöglich."
+            }
+          ]
+        },
+        {
+          "id": "654d5843ab020afb8d3924e48932753487b5de83e5796d9d95487b85b31e2295",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Konventionelle Aufnahmen sind grundsätzlich präziser als jede 3-D-Bildgebung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Konventionelle Aufnahmen sind grundsätzlich präziser als jede 3-D-Bildgebung."
+            }
+          ]
+        },
+        {
+          "id": "ba57c237517264c355366c1bdc6337ae237f833a1ba4288cdb5e9a3525a4d57e",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "CT/DVT ist nicht immer verfügbar oder nötig, wenn bereits geeignete Periapikalaufnahmen vorliegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "CT/DVT ist nicht immer verfügbar oder nötig, wenn bereits geeignete Periapikalaufnahmen vorliegen."
+            }
+          ]
+        },
+        {
+          "id": "d671d40120e48d7afb5a7a5515549e5a5d5260948ccd2d75ad417cbbf026a843",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Verfahren setzen den Patienten keinerlei ionisierender Strahlung aus.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Verfahren setzen den Patienten keinerlei ionisierender Strahlung aus."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ba57c237517264c355366c1bdc6337ae237f833a1ba4288cdb5e9a3525a4d57e"
+        ],
+        "explanation": "Für viele Lagefragen können vorhandene Projektionsbilder ausreichen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Für viele Lagefragen können vorhandene Projektionsbilder ausreichen."
+          }
+        ],
+        "observedAt": "2026-11-17T16:52:20.432Z"
+      }
+    },
+    {
+      "id": "question:26840",
+      "sourceId": "26840",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "fc0f990a8bf90ffb376be03e1f79796246d86a92c2898d8cf15d0f84b4237cae",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum eignet sich die Kombination von Periapikal- und transversaler Okklusalaufnahme besonders für den Unterkiefer?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum eignet sich die Kombination von Periapikal- und transversaler Okklusalaufnahme besonders für den Unterkiefer?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Im Unterkiefer sind alle Empfänger prinzipiell parallel zu Zahnachsen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Retinierte Zähne kommen nur im Unterkiefer vor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Unterkieferknochen ist immer so dicht, dass Überlagerungen ausgeschlossen sind."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Transversale Okklusalaufnahmen sind im Unterkiefer einfacher; im Oberkiefer kann sich der vordere Schädelbereich überlagern."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "d5f2ec1f7fc1b3e25a770a4a3302e9ccaeb487a9cdbf87e2975e177239ffd94b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Im Unterkiefer sind alle Empfänger prinzipiell parallel zu Zahnachsen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Im Unterkiefer sind alle Empfänger prinzipiell parallel zu Zahnachsen."
+            }
+          ]
+        },
+        {
+          "id": "d54947aeac23cfed6e57683966e040a8c19990d07385087c6b3c9f692c6f089d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Retinierte Zähne kommen nur im Unterkiefer vor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Retinierte Zähne kommen nur im Unterkiefer vor."
+            }
+          ]
+        },
+        {
+          "id": "4aeb1dea57bc360fad13e2becf0a516024d4cdfb2446d1a215dbb9687edfd331",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Der Unterkieferknochen ist immer so dicht, dass Überlagerungen ausgeschlossen sind.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Unterkieferknochen ist immer so dicht, dass Überlagerungen ausgeschlossen sind."
+            }
+          ]
+        },
+        {
+          "id": "3d07a9cf81198af008547e2d43f1a99af720978114159f4fbc4d69914c61b3d1",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Transversale Okklusalaufnahmen sind im Unterkiefer einfacher; im Oberkiefer kann sich der vordere Schädelbereich überlagern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Transversale Okklusalaufnahmen sind im Unterkiefer einfacher; im Oberkiefer kann sich der vordere Schädelbereich überlagern."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "3d07a9cf81198af008547e2d43f1a99af720978114159f4fbc4d69914c61b3d1"
+        ],
+        "explanation": "Anatomische Überlagerung begrenzt die Oberkiefer-Okklusalprojektion.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Anatomische Überlagerung begrenzt die Oberkiefer-Okklusalprojektion."
+          }
+        ],
+        "observedAt": "2026-11-17T16:51:57.757Z"
+      }
+    },
+    {
+      "id": "question:26843",
+      "sourceId": "26843",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "16517da161dd863ee68019316a7e16af665265ff3c46c7ea389cd46859f55535",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche anderen Bezeichnungen trägt die Tubusverschiebungstechnik und wann wurde sie beschrieben?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche anderen Bezeichnungen trägt die Tubusverschiebungstechnik und wann wurde sie beschrieben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Langtubus- oder Paralleltechnik, entwickelt in den 1950ern."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Cieszynski-Isometrie oder Halbwinkeltechnik, beschrieben 1910."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Buccal Object Rule beziehungsweise Clark-Regel, historisch 1910."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Inverse-Quadrat-Gesetz, erstmals 1910 für Tubusverschiebung formuliert."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e60ff2353dcd523e3f53728d55f42bd1a5cde6a4b8ab6869ede9e290027f7875",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Langtubus- oder Paralleltechnik, entwickelt in den 1950ern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Langtubus- oder Paralleltechnik, entwickelt in den 1950ern."
+            }
+          ]
+        },
+        {
+          "id": "9309942edcc539a5c151a440eb950ff9bd46b4604e38d468c80e7a9113f3603f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Cieszynski-Isometrie oder Halbwinkeltechnik, beschrieben 1910.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Cieszynski-Isometrie oder Halbwinkeltechnik, beschrieben 1910."
+            }
+          ]
+        },
+        {
+          "id": "3797a72c97c10f0353f27c17de575e993aff3306bb836bae3841d741112ebefd",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Buccal Object Rule beziehungsweise Clark-Regel, historisch 1910.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Buccal Object Rule beziehungsweise Clark-Regel, historisch 1910."
+            }
+          ]
+        },
+        {
+          "id": "e638b032936afaa7fca1f25ed9c941460902239c655c46a8df1e0c529b107310",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Inverse-Quadrat-Gesetz, erstmals 1910 für Tubusverschiebung formuliert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Inverse-Quadrat-Gesetz, erstmals 1910 für Tubusverschiebung formuliert."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "3797a72c97c10f0353f27c17de575e993aff3306bb836bae3841d741112ebefd"
+        ],
+        "explanation": "SLOB ist die Merkhilfe für Clark und keine eigene abweichende Naturgesetzlichkeit.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "SLOB ist die Merkhilfe für Clark und keine eigene abweichende Naturgesetzlichkeit."
+          }
+        ],
+        "observedAt": "2026-11-17T16:52:03.957Z"
+      }
+    },
+    {
+      "id": "question:26847",
+      "sourceId": "26847",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "64a818d414e6ce50962165f57c44124e1399aa5857796c053d65933d9796ee2a",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Nach mesialer Tubusverschiebung wandert das Objektbild gegenüber einem Prämolarenapex distal. Wo liegt das Objekt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nach mesialer Tubusverschiebung wandert das Objektbild gegenüber einem Prämolarenapex distal. Wo liegt das Objekt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bukkal, denn das Objekt bewegt sich im Bild entgegen der Tubusverschiebung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lingual, da jede Verschiebung Lingualität bedeutet."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "In derselben Tiefenebene wie der Referenzapex."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aus horizontalen Verschiebungen lässt sich keine Tiefenlage bestimmen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "966f25de407491817683167bd120a70498443b88e9e7615821ac0745df927918",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Bukkal, denn das Objekt bewegt sich im Bild entgegen der Tubusverschiebung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bukkal, denn das Objekt bewegt sich im Bild entgegen der Tubusverschiebung."
+            }
+          ]
+        },
+        {
+          "id": "e1b1845d6a0d01f51c9146726bab03aa4b9e65a2b305fa7bb6ee980eca9b5f03",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Lingual, da jede Verschiebung Lingualität bedeutet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lingual, da jede Verschiebung Lingualität bedeutet."
+            }
+          ]
+        },
+        {
+          "id": "d2de8862d05b54256b0c081d91537ed286b436d1341488e6e8dec6b85d55064a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "In derselben Tiefenebene wie der Referenzapex.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In derselben Tiefenebene wie der Referenzapex."
+            }
+          ]
+        },
+        {
+          "id": "ab1a9845f238522710c0e2910abe20a242758abc5e08bb364878c367e3ef7221",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Aus horizontalen Verschiebungen lässt sich keine Tiefenlage bestimmen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aus horizontalen Verschiebungen lässt sich keine Tiefenlage bestimmen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "966f25de407491817683167bd120a70498443b88e9e7615821ac0745df927918"
+        ],
+        "explanation": "Opposite = Buccal; bei mesialer Bildverschiebung wäre es lingual.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Opposite = Buccal; bei mesialer Bildverschiebung wäre es lingual."
+          }
+        ],
+        "observedAt": "2026-11-17T16:52:10.153Z"
+      }
+    },
+    {
+      "id": "question:26851",
+      "sourceId": "26851",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "4a488358a12c674d4b8f84ecdd6a10278c90710d5bb16ad5e8c74fe950348c60",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was braucht der Zahnarzt zur Interpretation zweidimensionaler Röntgenbilder?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was braucht der Zahnarzt zur Interpretation zweidimensionaler Röntgenbilder?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur automatische Größenmessung, ohne Kenntnisse der Anatomie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur einen Dichtevergleich ohne anatomische Orientierung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein auf Normalanatomie beruhendes gedankliches dreidimensionales Modell der abgebildeten Strukturen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Immer sofort eine 3-D-Untersuchung, da 2-D-Rückschlüsse unzulässig sind."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "27579b1bed3c2c01859278f5db8f18cb221a66e37386d3072b9aadd1e6887323",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur automatische Größenmessung, ohne Kenntnisse der Anatomie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur automatische Größenmessung, ohne Kenntnisse der Anatomie."
+            }
+          ]
+        },
+        {
+          "id": "bd8c71e0fec163e9d2f6e45a64335bdb9e67e07719d88deb5ec37046234fcc21",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur einen Dichtevergleich ohne anatomische Orientierung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur einen Dichtevergleich ohne anatomische Orientierung."
+            }
+          ]
+        },
+        {
+          "id": "a1d5b63efc0e128aa9cac54c72a8d85c1956d4a2b684636ffe236a4910be0475",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ein auf Normalanatomie beruhendes gedankliches dreidimensionales Modell der abgebildeten Strukturen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein auf Normalanatomie beruhendes gedankliches dreidimensionales Modell der abgebildeten Strukturen."
+            }
+          ]
+        },
+        {
+          "id": "54e1ec70d662a0645334b54a8fa2c49ee7ebc5a5301ac312e120d2646d93e3fc",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Immer sofort eine 3-D-Untersuchung, da 2-D-Rückschlüsse unzulässig sind.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Immer sofort eine 3-D-Untersuchung, da 2-D-Rückschlüsse unzulässig sind."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a1d5b63efc0e128aa9cac54c72a8d85c1956d4a2b684636ffe236a4910be0475"
+        ],
+        "explanation": "Kenntnis räumlicher Anatomie ist Voraussetzung für die Bildinterpretation.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Kenntnis räumlicher Anatomie ist Voraussetzung für die Bildinterpretation."
+          }
+        ],
+        "observedAt": "2026-11-17T16:52:16.934Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:aee5fa57914823953d313fb6ceba97a127cf2f9e87050ee1fd89e31b29b6db97",
+      "at": "2026-11-17T16:51:19.703Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:d2d202e3398a8f811dee2cb72dc86b753b69b0af24e68a0fb65a58618f4acc39",
+      "at": "2026-11-17T16:51:21.788Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:26838",
+      "at": "2026-11-17T16:51:23.403Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:26840",
+      "at": "2026-11-17T16:51:52.695Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:26843",
+      "at": "2026-11-17T16:51:59.389Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:26847",
+      "at": "2026-11-17T16:52:05.546Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:26851",
+      "at": "2026-11-17T16:52:11.770Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:26838",
+      "at": "2026-11-17T16:52:18.507Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

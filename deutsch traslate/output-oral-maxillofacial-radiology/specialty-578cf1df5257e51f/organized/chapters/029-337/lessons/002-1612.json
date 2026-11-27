@@ -1,0 +1,1440 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1612/lesson.json",
+  "id": "1612",
+  "title": "Lektion 2: Steuergrößen des Röntgengenerators – kVp, mA und Zeit",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "337",
+    "title": "Einheit 29: Röntgenphysik und die Röntgenröhre",
+    "position": 29
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:885bb21dc8f266876c66dfa9d4e4ac86f9165a975b9006554f5fe56a203255a7",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "5b6315380797b255c1b095c19a48cb27a2ad1a04ddda2a4c30881450aeb1c5f9",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Elektrischer Aufbau und Steuerung der Photonenmenge"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der **Netzstrom** ist wechselspannungsförmig. **Autotransformator** und Spannungsauswahl legen den für die Hochspannung benötigten Eingangswert fest. Der **Filamenttransformator** senkt die Spannung und liefert den kräftigen **Heizstrom** zum Wolframfaden; der **Hochspannungstransformator** erzeugt die große Potentialdifferenz **Kathode–Anode**, durch die Elektronen beschleunigt werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**mA-Regler:** Veränderung des elektrischen **Widerstands/Heizstroms** beeinflusst die Filamenttemperatur und damit die **Zahl thermionisch emittierter Elektronen**. **mA** bestimmt überwiegend die **Menge an Röntgenphotonen** pro Zeit (Quantenfluss). Die **Belichtungszeit** skaliert die insgesamt erzeugte Photonenmenge; deshalb ist das Produkt **mAs** eine zentrale Mengenkenngröße."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**kVp (peak kilovoltage)** stellt den **maximalen elektrischen Potentialunterschied** dar und bestimmt **maximale Photonenenergie, Strahlenqualität/Durchdringung** sowie auch die Effizienz der Röntgenstrahlenerzeugung. Ein historischer Anpassungsrichtwert lautet **2 kVp je Zentimeter zusätzlicher Gewebedicke** bei geeigneten extraoralen Verfahren – **nicht 2 mA je Zentimeter**. Dies ist keine moderne automatische Einstellregel für beliebige Geräte."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Belichtungszeit:** Herkömmliche Wechselstromsysteme zählen Netzhalbwellen; bei **60 Hz** entspricht eine Folge von **30 Impulsen etwa 0,5 Sekunden**. Der Quellentext beschreibt eine **Vorheizung der Kathode ungefähr 0,5 Sekunden**, bevor die volle Hochspannung zugeschaltet wird."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-10.webp",
+              "alt": "Schaltplan des dentalen Röntgengerätes und Komponenten der Röhre",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/93a9eba5841f68b6d2ebc2a80131b8a91aea8272c511c77a0135e2e2c1aebdb3.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Schaltplan des dentalen Röntgengerätes und Komponenten der Röhre"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.10)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:ce0479ef877b4b6af47a6ee19f2ecc39670634b71ef82a4077f4ff4f8168e2d7",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "905691ccbd4844351679600bcca4a138b4b95884d0473006dcb404eca30cbc0d",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Wechselspannung, Gleichrichtung und Wärmebegrenzung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei **selbstgleichrichtenden Röhren** kann der Elektronenfluss nur während derjenigen Netzhalbwelle stattfinden, in der die Anode positiv ist. Deshalb entsteht Röntgenstrahlung nur während eines **Teils jeder Wechselstromperiode**, ohne dass ein eigener vollständiger Gleichrichterkreis benötigt wird."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der **Spitzenwert** einer pulsförmigen Wechselhochspannung liegt in der Zyklusmitte/Spitze: Dort besitzen die Elektronen die größte Energie und die **Strahlungsproduktion** erreicht ein Maximum. **Konstantpotentialgeneratoren** erhalten eine gleichmäßigere Spannung und damit **stabilere Quantität/Energieverteilung besonders bei sehr kurzen digitalen Belichtungszeiten**; gegenüber einer einphasigen Halbwellenschaltung kann bei gleichem nominellem kVp die **mittlere Photonenenergie höher** sein."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Heat Units (HU)** werden in der vereinfachten Quellenformel als **kVp × mA × Expositionszeit in Sekunden** erfasst; konkrete Generatoren erfordern gegebenenfalls Umrechnungsfaktoren. Die historische **thermische Anodenkapazität eines dentalen Geräts** beträgt ungefähr **20.000 HU**. Überlastung begünstigt Fokusschäden und Unschärfe."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine **niedrige kontinuierliche Filament-Vorheizung** kann den Einschaltverzug verringern, ohne die Lebensdauer durch dauerhaftes Volllastglühen drastisch zu verkürzen. Ein dauerndes Arbeitsheizniveau wäre thermisch schädlich. **Tube Rating Charts** dienen zur maximal zulässigen Kombination von Strom, Spannung, Zeit und Wärme; intraorale Niedrigleistungsgeräte werden nach Quelle im Alltag selten dadurch limitiert."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-4.webp",
+              "alt": "Wandmontiertes Röntgengerät im Vergleich zu einem batteriebetriebenen Handgerät",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/5fedce07635e4a8f30b18a9a63cd110d29f62ef9fa62cded9102aea761cf2e0b.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Wandmontiertes Röntgengerät im Vergleich zu einem batteriebetriebenen Handgerät"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.4)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:29004",
+      "sourceId": "29004",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "e5ebcd0235d31ee3bc671fad2a36e78b7c1f61d152fce3ec22f47e5078c4abe2",
+      "position": 3,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Über welchen Parameter beeinflusst der mA-Regler die Anzahl emittierter Elektronen? Er verändert den elektrischen […].",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Über welchen Parameter beeinflusst der mA-Regler die Anzahl emittierter Elektronen? Er verändert den elektrischen […]."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "d"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "d"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "s"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "n"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "W"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "Widerstand",
+        "explanation": "Ein veränderter Filamentheizstrom beeinflusst Temperatur und Elektronenzahl.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein veränderter Filamentheizstrom beeinflusst Temperatur und Elektronenzahl."
+          }
+        ],
+        "observedAt": "2026-11-17T18:14:18.634Z"
+      },
+      "letterLayout": {
+        "unit": "word",
+        "slotCount": 10,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "a"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "t"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "i"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "d"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "r"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "e"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "d"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "s"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "n"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "W"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:29007",
+      "sourceId": "29007",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "d467fdeca56a797ff3084adc8cc7846c176d6494359f0909662c1659ae4755e1",
+      "position": 4,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Ein historischer Faustwert für dickere extraorale Gewebe lautet zwei kV pro zusätzlichem Zentimeter. Welche Gerätegröße wird angepasst? […]",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein historischer Faustwert für dickere extraorale Gewebe lautet zwei kV pro zusätzlichem Zentimeter. Welche Gerätegröße wird angepasst? […]"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "o"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "K"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "v"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "o"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "Kilovolt",
+        "explanation": "Der Richtwert betrifft die Röhrenspannung in kVp, nicht den mA-Wert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Richtwert betrifft die Röhrenspannung in kVp, nicht den mA-Wert."
+          }
+        ],
+        "observedAt": "2026-11-17T18:14:22.199Z"
+      },
+      "letterLayout": {
+        "unit": "word",
+        "slotCount": 8,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "o"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "l"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "K"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "v"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "o"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "t"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "l"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "i"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:29011",
+      "sourceId": "29011",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 44.4444%;",
+      "contentKey": "05ec7045c0286048367de210e3758fdbdecef626ae2729b9549e7ec2505cadd9",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum ist die Strahlungsintensität im Spitzenabschnitt eines Hochspannungszyklus am größten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum ist die Strahlungsintensität im Spitzenabschnitt eines Hochspannungszyklus am größten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die thermionische Emission hört im Zyklusmaximum auf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Anode wird im Zyklusmaximum vorübergehend negativ."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Elektronen erreichen bei der höchsten Potentialdifferenz die größte Energie und die Strahlungserzeugung ist am effizientesten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Röhrenstrom geht bei hoher Spannung immer auf null zurück."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "9b0d258f0718d162da14e2c4621576719f2f34bcf720bfc554d30d6e6a384a93",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die thermionische Emission hört im Zyklusmaximum auf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die thermionische Emission hört im Zyklusmaximum auf."
+            }
+          ]
+        },
+        {
+          "id": "7bc0cd355a0bf4ff0b6cf5ff66abeeee1c0cb6bcc7ccbc667bd2dc1be896d044",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die Anode wird im Zyklusmaximum vorübergehend negativ.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Anode wird im Zyklusmaximum vorübergehend negativ."
+            }
+          ]
+        },
+        {
+          "id": "6d94f164d7c16a81f303833521209d6e7d15707d3e90033af1eb1b9884cf4936",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die Elektronen erreichen bei der höchsten Potentialdifferenz die größte Energie und die Strahlungserzeugung ist am effizientesten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Elektronen erreichen bei der höchsten Potentialdifferenz die größte Energie und die Strahlungserzeugung ist am effizientesten."
+            }
+          ]
+        },
+        {
+          "id": "09dbb96290eb6092aac2fa73ae863de367df5f54b7ff19df5383e8aa3e0cd421",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Der Röhrenstrom geht bei hoher Spannung immer auf null zurück.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Röhrenstrom geht bei hoher Spannung immer auf null zurück."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "6d94f164d7c16a81f303833521209d6e7d15707d3e90033af1eb1b9884cf4936"
+        ],
+        "explanation": "Bei höherer Elektronenenergie steigt die Effizienz der Photonenproduktion.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bei höherer Elektronenenergie steigt die Effizienz der Photonenproduktion."
+          }
+        ],
+        "observedAt": "2026-11-17T18:14:00.820Z"
+      }
+    },
+    {
+      "id": "question:29014",
+      "sourceId": "29014",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 55.5556%;",
+      "contentKey": "af89bd73187bf28156808b3c31daaec1e63be8cc87b0d001b00871098896f039",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Stärke eines Konstantpotentialgenerators ist bei sehr kurzen digitalen Belichtungen besonders wichtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Stärke eines Konstantpotentialgenerators ist bei sehr kurzen digitalen Belichtungen besonders wichtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es entstehen nie Bremsstrahlungsphotonen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Photonenproduktion ist zeitlich stabiler und weniger abhängig von starken Spannungsschwankungen im Zyklus."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er benötigt unabhängig vom Rezeptor grundsätzlich zehnmal mehr mAs."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er arbeitet ausschließlich während jeder zweiten Wechselstromhalbwelle."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "532f717262f30eb3607a61befee2c69221e8f5b611d2cc63248293bc57f83cb2",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es entstehen nie Bremsstrahlungsphotonen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es entstehen nie Bremsstrahlungsphotonen."
+            }
+          ]
+        },
+        {
+          "id": "85a02b6c9acfa97aeb3415eea423ec4806aa11f59253ccb3ebe44374ca680e10",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die Photonenproduktion ist zeitlich stabiler und weniger abhängig von starken Spannungsschwankungen im Zyklus.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Photonenproduktion ist zeitlich stabiler und weniger abhängig von starken Spannungsschwankungen im Zyklus."
+            }
+          ]
+        },
+        {
+          "id": "800f1cb7dbe144cf284bb8da2f56f44e5eb22f857af65b2da0efddc8020a8eff",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Er benötigt unabhängig vom Rezeptor grundsätzlich zehnmal mehr mAs.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er benötigt unabhängig vom Rezeptor grundsätzlich zehnmal mehr mAs."
+            }
+          ]
+        },
+        {
+          "id": "a824968d88626784db8570c6f3b6ceb9f997e6efa5cb8e4789e49ffafcd95965",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Er arbeitet ausschließlich während jeder zweiten Wechselstromhalbwelle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er arbeitet ausschließlich während jeder zweiten Wechselstromhalbwelle."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "85a02b6c9acfa97aeb3415eea423ec4806aa11f59253ccb3ebe44374ca680e10"
+        ],
+        "explanation": "Konstante Spannung verbessert Reproduzierbarkeit bei kurzen Belichtungen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Konstante Spannung verbessert Reproduzierbarkeit bei kurzen Belichtungen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:14:07.606Z"
+      }
+    },
+    {
+      "id": "question:29015",
+      "sourceId": "29015",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 66.6667%;",
+      "contentKey": "12a292bf9430cb27df9f6402704c434b951d72bceadf740bd8aee09b483883f8",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Zahlenbeziehung zu Timer und Wärmebelastung nennt die Quelle?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zahlenbeziehung zu Timer und Wärmebelastung nennt die Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "30 Impulse entsprechen 30 Sekunden und es existieren keine HU."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "HU werden allein aus kVp ohne Strom und Zeit bestimmt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine dentale Anode besitzt nur 2 HU Wärmekapazität."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ungefähr 0,5 s Filament-Vorheizung, 30 Impulse bei 60 Hz entsprechen 0,5 s, HU≈kVp×mA×s, Anodenkapazität historisch etwa 20.000 HU."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "851f735a501e05a83978d144f69b8fd4cf1400fe7270820fbcd3619d9746d7b7",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "30 Impulse entsprechen 30 Sekunden und es existieren keine HU.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "30 Impulse entsprechen 30 Sekunden und es existieren keine HU."
+            }
+          ]
+        },
+        {
+          "id": "d31763ec2384449f0e6a3034b7ac0c5f37735e1d65432ce37430ad97db854bef",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "HU werden allein aus kVp ohne Strom und Zeit bestimmt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "HU werden allein aus kVp ohne Strom und Zeit bestimmt."
+            }
+          ]
+        },
+        {
+          "id": "ecc0ebcb106909a2acd2e9185cbf5489076666e752908398fbef954edb100aa0",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Eine dentale Anode besitzt nur 2 HU Wärmekapazität.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine dentale Anode besitzt nur 2 HU Wärmekapazität."
+            }
+          ]
+        },
+        {
+          "id": "51aef7be73afe709171d22ca4957062e5c060005b62f2d2d95f6e263cf57d7f6",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ungefähr 0,5 s Filament-Vorheizung, 30 Impulse bei 60 Hz entsprechen 0,5 s, HU≈kVp×mA×s, Anodenkapazität historisch etwa 20.000 HU.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ungefähr 0,5 s Filament-Vorheizung, 30 Impulse bei 60 Hz entsprechen 0,5 s, HU≈kVp×mA×s, Anodenkapazität historisch etwa 20.000 HU."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "51aef7be73afe709171d22ca4957062e5c060005b62f2d2d95f6e263cf57d7f6"
+        ],
+        "explanation": "Die Werte beziehen sich auf das historische Gerätedesign und erfordern bei anderen Generatoren Anpassung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Werte beziehen sich auf das historische Gerätedesign und erfordern bei anderen Generatoren Anpassung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:14:15.049Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:885bb21dc8f266876c66dfa9d4e4ac86f9165a975b9006554f5fe56a203255a7",
+      "at": "2026-11-17T18:12:42.719Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:ce0479ef877b4b6af47a6ee19f2ecc39670634b71ef82a4077f4ff4f8168e2d7",
+      "at": "2026-11-17T18:12:44.609Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:29004",
+      "at": "2026-11-17T18:12:46.228Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:29007",
+      "at": "2026-11-17T18:13:20.916Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:29011",
+      "at": "2026-11-17T18:13:27.208Z",
+      "progress": "width: 44.4444%;"
+    },
+    {
+      "stepId": "question:29014",
+      "at": "2026-11-17T18:14:02.456Z",
+      "progress": "width: 55.5556%;"
+    },
+    {
+      "stepId": "question:29015",
+      "at": "2026-11-17T18:14:09.213Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:29004",
+      "at": "2026-11-17T18:14:16.647Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:29007",
+      "at": "2026-11-17T18:14:20.228Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

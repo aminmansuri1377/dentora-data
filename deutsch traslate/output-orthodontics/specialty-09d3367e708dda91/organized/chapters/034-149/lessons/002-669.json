@@ -1,0 +1,1904 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/669/lesson.json",
+  "id": "669",
+  "title": "Lektion 2: DVT/CBCT und künstliche Intelligenz in der Kieferorthopädie",
+  "specialtyKey": "09d3367e708dda91",
+  "chapter": {
+    "id": "149",
+    "title": "Einheit 8.4: Digitale Kieferorthopädie",
+    "position": 34
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:0756b7db3f2b4da8cc08de3180c206ec0e63f7c1f11eaeb042d35cdec4db3975",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "9076363e18dbbbada47a3d80d99437cd7396883e7706a0a69ed94e9e42f0b93f",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "DVT/CBCT und dreidimensionale Diagnostik"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine digitale Volumentomografie (DVT; englisch *Cone-Beam Computed Tomography*, CBCT) kann räumliche Informationen bereitstellen, die eine zweidimensionale Projektion nicht in vergleichbarer Weise zeigt:"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die dreidimensionale Lage eines retinierten Zahns und seine Beziehung zu den Wurzeln benachbarter Zähne."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die bukkale und linguale Knochenlamelle vor bestimmten anatomisch kritischen Zahnbewegungen, beispielsweise ausgeprägter Expansion oder Inzisivenproklination."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Morphologie der medianen Gaumennaht im Zusammenhang mit einer geplanten Erweiterung bei Erwachsenen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Komplexe Gesichtsasymmetrien sowie angeborene oder syndromale Fehlbildungen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Vorlage warnt davor, das Volumen des oberen Atemwegs in einer statischen CBCT-Aufnahme eines wachen Patienten als verlässliches Screeningverfahren für eine obstruktive Schlafapnoe anzusehen. Das Verhalten der Atemwege im Schlaf kann daraus nicht unmittelbar abgeleitet werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine DVT bedeutet in der Regel eine höhere Strahlenexposition als eine gezielte konventionelle zweidimensionale Röntgenaufnahme; ein größeres Untersuchungsvolumen kann die Belastung erhöhen. Deshalb sind das ALARA-Prinzip, die individuelle rechtfertigende Indikation und ein auf die klinische Fragestellung begrenztes Aufnahmevolumen (*Field of View*, FOV) entscheidend."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Vorlage empfiehlt die Frage: „Würde sich meine Behandlung ändern, wenn die Aufnahme Ergebnis A statt Ergebnis B zeigt?“ Führt jedes denkbare Resultat zur selben Entscheidung, ist eine neue Aufnahme in der Regel nicht gerechtfertigt. Ein unbestimmtes „Vielleicht ist das Bild irgendwann nützlich“ ist keine ausreichende Indikation. Gerade bei Kindern muss die Exposition besonders sorgfältig abgewogen werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine konkrete Anordnung zur Bildgebung muss dem jeweils geltenden Strahlenschutzrecht entsprechen."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:bf96850fd8bac038683e13076f5834a16161dc6e989d6f29441f6b9d4e41cbfb",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 12.5%;",
+      "contentKey": "4c641780b3f16c58a39111e47e2fadb52d58d6167f961cdf14ff5767b7b22b1a",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Anwendungen künstlicher Intelligenz"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "KI- und maschinelle Lernverfahren werden in mehreren Bereichen der Kieferorthopädie eingesetzt oder erprobt:"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Automatische Identifikation und Digitalisierung kephalometrischer Landmarken. Diese Verfahren können schnell sein, benötigen jedoch eine fachliche Kontrolle: Eine fehlerhafte Position eines Punktes verändert mehrere nachfolgend berechnete Winkel und Abstände."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Schätzung des skelettalen Entwicklungsstadiums anhand radiologischer Daten."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Prognostische Modelle für Behandlungsergebnisse und Vorschläge zur Therapieplanung."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Fernüberwachung: Patienten erstellen mit dem Smartphone intraorale Bilder; Software kann darauf beruhend den dokumentierten Fortschritt auswerten und Hinweise für den Zeitpunkt der nächsten Kontrolle liefern."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein automatisches Resultat ist in allen genannten Situationen zunächst ein Vorschlag. Es ist anhand der aktuellen individuellen Befunde zu prüfen, bevor es in eine klinische Entscheidung einfließt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Fernüberwachung kann eine persönliche Untersuchung sinnvoll ergänzen, darf aber nicht als genereller Ersatz für die notwendige Untersuchung von Parodontium, Zahnflächen, Attachments oder Okklusion verstanden werden."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:c03874f2b5b91433b1d51afc225c4adfa6b1cd8ae5ac9b69fdf6f19bd2893253",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 25%;",
+      "contentKey": "894246043f662219b71dedef7874ece83ed9cd9e1eccf58c45572db791eb7bde",
+      "position": 3,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Häufiger Fehler: eine digitale Kette mit einer schwachen Eingangsstelle"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Im digitalen Arbeitsablauf kann ein Fehler in einem frühen Schritt in spätere Schritte übernommen werden, ohne dass er sichtbar wird:"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Unvollständiger posteriorer Scan → fehlerhaftes virtuelles Modell → darauf beruhendes falsches Setup → Aligner oder chirurgische Führung, die intraoral nicht richtig passt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Jeder Zwischenstand kann technisch hochwertig und optisch überzeugend erscheinen. Die Vorlage fordert daher zwei ausdrücklich eingeplante Qualitätssicherungen:"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kontrolle der Scanqualität bereits während des Termins. Die Prüfung des virtuellen Modells vor der Datenübertragung ist der früheste und meist kostengünstigste Zeitpunkt, einen Eingabefehler zu korrigieren."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Fachliche Überprüfung aller automatisch erzeugten Ergebnisse vor der endgültigen Freigabe – insbesondere von Landmarken, IPR-Bedarf, Expansion, Position der Inzisivi und Bewegungsplanung."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Technologie ermöglicht Geschwindigkeit und Reproduzierbarkeit. Die Verantwortung für korrekte Diagnostik und Behandlung verbleibt beim Behandler."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "svg",
+              "attributes": {
+                "viewBox": "0 0 880 450",
+                "width": "100%",
+                "role": "img",
+                "aria-label": "Digitaler Workflow: Scan, 3D-Modell, Setup, Fertigung und zwei Qualitätskontrollen"
+              },
+              "children": [
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "x": "0",
+                    "y": "0",
+                    "width": "880",
+                    "height": "450",
+                    "rx": "0",
+                    "fill": "#FFFFFF"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "440",
+                    "y": "34",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "22",
+                    "fill": "#26314b",
+                    "font-weight": "700",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Digitale Prozesskette mit zwei Kontrollpunkten"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "x": "19",
+                    "y": "78",
+                    "width": "184",
+                    "height": "105",
+                    "rx": "10",
+                    "fill": "#EAF0FA"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "111",
+                    "y": "115",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "15",
+                    "fill": "#26314b",
+                    "font-weight": "700",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "1 · Intraoralscan"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "111",
+                    "y": "144",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "13",
+                    "fill": "#26314b",
+                    "font-weight": "400",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eingangsdaten"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "x1": "204",
+                    "y1": "130",
+                    "x2": "235",
+                    "y2": "130",
+                    "stroke": "#6474AA",
+                    "stroke-width": "3",
+                    "stroke-linecap": "round"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "polygon",
+                  "attributes": {
+                    "points": "235,124 235,136 242,130",
+                    "fill": "#6474AA"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "x": "239",
+                    "y": "78",
+                    "width": "184",
+                    "height": "105",
+                    "rx": "10",
+                    "fill": "#EAF0FA"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "331",
+                    "y": "115",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "15",
+                    "fill": "#26314b",
+                    "font-weight": "700",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "2 · Modell"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "331",
+                    "y": "144",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "13",
+                    "fill": "#26314b",
+                    "font-weight": "400",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "3D-Rekonstruktion"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "x1": "424",
+                    "y1": "130",
+                    "x2": "455",
+                    "y2": "130",
+                    "stroke": "#6474AA",
+                    "stroke-width": "3",
+                    "stroke-linecap": "round"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "polygon",
+                  "attributes": {
+                    "points": "455,124 455,136 462,130",
+                    "fill": "#6474AA"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "x": "459",
+                    "y": "78",
+                    "width": "184",
+                    "height": "105",
+                    "rx": "10",
+                    "fill": "#EAF0FA"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "551",
+                    "y": "115",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "15",
+                    "fill": "#26314b",
+                    "font-weight": "700",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "3 · Setup"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "551",
+                    "y": "144",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "13",
+                    "fill": "#26314b",
+                    "font-weight": "400",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Behandlungsplanung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "x1": "644",
+                    "y1": "130",
+                    "x2": "675",
+                    "y2": "130",
+                    "stroke": "#6474AA",
+                    "stroke-width": "3",
+                    "stroke-linecap": "round"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "polygon",
+                  "attributes": {
+                    "points": "675,124 675,136 682,130",
+                    "fill": "#6474AA"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "x": "679",
+                    "y": "78",
+                    "width": "184",
+                    "height": "105",
+                    "rx": "10",
+                    "fill": "#EAF0FA"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "771",
+                    "y": "115",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "15",
+                    "fill": "#26314b",
+                    "font-weight": "700",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "4 · Fertigung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "771",
+                    "y": "144",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "13",
+                    "fill": "#26314b",
+                    "font-weight": "400",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aligner · Guide · Tray"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "x": "35",
+                    "y": "215",
+                    "width": "365",
+                    "height": "91",
+                    "rx": "10",
+                    "fill": "#E6F6EC"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "218",
+                    "y": "249",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "16",
+                    "fill": "#176B46",
+                    "font-weight": "700",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kontrolle 1: Scanqualität"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "218",
+                    "y": "276",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "13",
+                    "fill": "#26314b",
+                    "font-weight": "400",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Vor Weitergabe der Daten prüfen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "x": "480",
+                    "y": "215",
+                    "width": "365",
+                    "height": "91",
+                    "rx": "10",
+                    "fill": "#E6F6EC"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "662",
+                    "y": "249",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "16",
+                    "fill": "#176B46",
+                    "font-weight": "700",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kontrolle 2: Planprüfung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "662",
+                    "y": "276",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "13",
+                    "fill": "#26314b",
+                    "font-weight": "400",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "IPR, Expansion, Inzisivenposition"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "x1": "106",
+                    "y1": "184",
+                    "x2": "106",
+                    "y2": "210",
+                    "stroke": "#2B9563",
+                    "stroke-width": "3",
+                    "stroke-linecap": "round"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "x1": "700",
+                    "y1": "184",
+                    "x2": "700",
+                    "y2": "210",
+                    "stroke": "#2B9563",
+                    "stroke-width": "3",
+                    "stroke-linecap": "round"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "x": "28",
+                    "y": "329",
+                    "width": "824",
+                    "height": "100",
+                    "rx": "10",
+                    "fill": "#FAE8E7"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "440",
+                    "y": "359",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "15",
+                    "fill": "#8A3B3B",
+                    "font-weight": "700",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Fehler können durch alle weiteren Verarbeitungsschritte fortbestehen."
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "440",
+                    "y": "388",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "14",
+                    "fill": "#26314b",
+                    "font-weight": "400",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Auch technisch saubere Ergebnisse können auf falschen Eingangsdaten beruhen."
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "x": "440",
+                    "y": "413",
+                    "font-family": "Arial, Helvetica, sans-serif",
+                    "font-size": "14",
+                    "fill": "#26314b",
+                    "font-weight": "400",
+                    "text-anchor": "middle"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur eine aktive Daten- und Planprüfung deckt diese Risiken auf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zwei Kontrollen an Eingangsdaten und Planung begrenzen die Weitergabe von Fehlern."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:13649",
+      "sourceId": "13649",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "007a3a006ad83a4ddd090b57fddd6d4331f7e083925aaef2cf63fd6e20746a22",
+      "position": 4,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Nach dem ALARA-Prinzip soll die Strahlen[…] so gering wie vernünftigerweise möglich gehalten werden; eine DVT ist nur bei rechtfertigender Indikation angezeigt.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nach dem ALARA-Prinzip soll die Strahlen[…] so gering wie vernünftigerweise möglich gehalten werden; eine DVT ist nur bei rechtfertigender Indikation angezeigt."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "s"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "d"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "o"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "s"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "dosis",
+        "explanation": "Das ALARA-Prinzip verlangt eine möglichst geringe, zur diagnostischen Fragestellung passende Strahlenexposition. Dies ist insbesondere bei Kindern zu beachten.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das ALARA-Prinzip verlangt eine möglichst geringe, zur diagnostischen Fragestellung passende Strahlenexposition. Dies ist insbesondere bei Kindern zu beachten."
+          }
+        ],
+        "observedAt": "2026-11-17T00:54:23.600Z"
+      },
+      "letterLayout": {
+        "unit": "letter",
+        "slotCount": 5,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "s"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "d"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "o"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "i"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "s"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:13653",
+      "sourceId": "13653",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "91a0442355078be4e98e057d3112b1345806c96ce793965dbafdf33dfe380a1c",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aufgabe kann eine digitale Fernüberwachung in der Kieferorthopädie unterstützen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aufgabe kann eine digitale Fernüberwachung in der Kieferorthopädie unterstützen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie ersetzt sämtliche persönlichen Kontrollen einer Alignerbehandlung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie kann anhand eingesandter Patientenbilder den Behandlungsverlauf mitbeurteilen und Hinweise für die Terminabstände geben."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie ermöglicht eine vollständig selbstständige Behandlung ohne Behandler."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie diagnostiziert auf Smartphonebildern jede Karies und Parodontitis zuverlässig ohne klinische Untersuchung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8762cb342e61c5b7413f2d17627aed38f91aa28e45d00f39f33604b72a14ec5b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie ersetzt sämtliche persönlichen Kontrollen einer Alignerbehandlung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie ersetzt sämtliche persönlichen Kontrollen einer Alignerbehandlung."
+            }
+          ]
+        },
+        {
+          "id": "5af6fb271f868550fb18a515de84d3b31ac66a65aceb1607b939dc1e09ce0f79",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie kann anhand eingesandter Patientenbilder den Behandlungsverlauf mitbeurteilen und Hinweise für die Terminabstände geben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie kann anhand eingesandter Patientenbilder den Behandlungsverlauf mitbeurteilen und Hinweise für die Terminabstände geben."
+            }
+          ]
+        },
+        {
+          "id": "ed21fac343cbe6ce3d7563b428c44325b53f4d398b6f49015a635175e31ebea4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie ermöglicht eine vollständig selbstständige Behandlung ohne Behandler.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie ermöglicht eine vollständig selbstständige Behandlung ohne Behandler."
+            }
+          ]
+        },
+        {
+          "id": "342a0dda991d30bc340ce3406cafd46cdcc16528ceb73a56205be0003f1c938a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Sie diagnostiziert auf Smartphonebildern jede Karies und Parodontitis zuverlässig ohne klinische Untersuchung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie diagnostiziert auf Smartphonebildern jede Karies und Parodontitis zuverlässig ohne klinische Untersuchung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "5af6fb271f868550fb18a515de84d3b31ac66a65aceb1607b939dc1e09ce0f79"
+        ],
+        "explanation": "Der Nutzen liegt unter anderem in einer gezielteren Terminplanung; notwendige klinische Untersuchungen bleiben weiterhin erforderlich.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Nutzen liegt unter anderem in einer gezielteren Terminplanung; notwendige klinische Untersuchungen bleiben weiterhin erforderlich."
+          }
+        ],
+        "observedAt": "2026-11-17T00:54:32.922Z"
+      }
+    },
+    {
+      "id": "question:13656",
+      "sourceId": "13656",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "409a361328cadc22251cd803f7769600c79bef733fb5b3c3a2a6f9be2b36151a",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Behandler übernimmt eine automatisch erzeugte kephalometrische Analyse, ohne die Landmarken zu kontrollieren. Welches Risiko entsteht?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Behandler übernimmt eine automatisch erzeugte kephalometrische Analyse, ohne die Landmarken zu kontrollieren. Welches Risiko entsteht?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein einzelner Landmarkenfehler kann mehrere abgeleitete Messwerte verändern und dadurch zu einer unzutreffenden Behandlungseinschätzung führen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Software muss für jedes Bild stets mit neuen Patientendaten neu trainiert werden und arbeitet deshalb langsamer."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine automatische Analyse ist grundsätzlich teurer als jede manuelle."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Allein die technische Sprache des automatischen Berichts kann Patienten verunsichern."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a5a052026711c1a357ced9332fdabb20840006ed209c0142faabe468a43d3171",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ein einzelner Landmarkenfehler kann mehrere abgeleitete Messwerte verändern und dadurch zu einer unzutreffenden Behandlungseinschätzung führen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein einzelner Landmarkenfehler kann mehrere abgeleitete Messwerte verändern und dadurch zu einer unzutreffenden Behandlungseinschätzung führen."
+            }
+          ]
+        },
+        {
+          "id": "474ae97b0abf4765ac7683c9bfef909ce7a52772b1df3e080a4ae91a88e8f4d1",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die Software muss für jedes Bild stets mit neuen Patientendaten neu trainiert werden und arbeitet deshalb langsamer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Software muss für jedes Bild stets mit neuen Patientendaten neu trainiert werden und arbeitet deshalb langsamer."
+            }
+          ]
+        },
+        {
+          "id": "e6075aefd37be2038d2ac92ae5658d2eb34905454572cda230fc7f2e2ba6cbcc",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Eine automatische Analyse ist grundsätzlich teurer als jede manuelle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine automatische Analyse ist grundsätzlich teurer als jede manuelle."
+            }
+          ]
+        },
+        {
+          "id": "ca49d2ebc007e52a4cd5165e6efac8cebf80249482433322c3252268eed3ad96",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Allein die technische Sprache des automatischen Berichts kann Patienten verunsichern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein die technische Sprache des automatischen Berichts kann Patienten verunsichern."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a5a052026711c1a357ced9332fdabb20840006ed209c0142faabe468a43d3171"
+        ],
+        "explanation": "Ein Fehler in der Ausgangsmessung kann sich über mehrere berechnete Werte fortpflanzen, obwohl die Darstellung technisch überzeugend wirkt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein Fehler in der Ausgangsmessung kann sich über mehrere berechnete Werte fortpflanzen, obwohl die Darstellung technisch überzeugend wirkt."
+          }
+        ],
+        "observedAt": "2026-11-17T00:54:38.712Z"
+      }
+    },
+    {
+      "id": "question:13659",
+      "sourceId": "13659",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "e73998cd012d9f354980e720da238dbe703f3d9f56b7ad575972dd14f89b82d7",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Zwei Schutzmaßnahmen im digitalen Workflow sind die Kontrolle der Scanqualität während des Termins und das ungeprüfte Übernehmen automatischer Resultate, sobald die Software eine hohe Konfidenz ausweist.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Zwei Schutzmaßnahmen im digitalen Workflow sind die Kontrolle der Scanqualität während des Termins und das ungeprüfte Übernehmen automatischer Resultate, sobald die Software eine hohe Konfidenz ausweist."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Der zweite Teil ist falsch. Auch bei hoher softwareinterner Konfidenz muss ein automatisch erzeugtes Resultat fachlich überprüft werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der zweite Teil ist falsch. Auch bei hoher softwareinterner Konfidenz muss ein automatisch erzeugtes Resultat fachlich überprüft werden."
+          }
+        ],
+        "observedAt": "2026-11-17T00:54:57.167Z"
+      }
+    },
+    {
+      "id": "question:13661",
+      "sourceId": "13661",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 77.7778%;",
+      "contentKey": "10dc2cadd36f87ea89831b9f22878c45c349a3b30232ab68c4f7a1fe6607ea89",
+      "position": 8,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Automatisierte orthodontische Systeme liefern fachlich zu prüfende […], sie treffen jedoch keine eigenverantwortlichen Therapieentscheidungen.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Automatisierte orthodontische Systeme liefern fachlich zu prüfende […], sie treffen jedoch keine eigenverantwortlichen Therapieentscheidungen."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "h"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "g"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "s"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "V"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "c"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ä"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "o"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "Vorschläge",
+        "explanation": "Der Unterschied zwischen einer Entscheidungshilfe und einer verantwortlichen klinischen Entscheidung ist wesentlich. Die endgültige Verantwortung verbleibt beim Behandler.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Unterschied zwischen einer Entscheidungshilfe und einer verantwortlichen klinischen Entscheidung ist wesentlich. Die endgültige Verantwortung verbleibt beim Behandler."
+          }
+        ],
+        "observedAt": "2026-11-17T00:55:00.958Z"
+      },
+      "letterLayout": {
+        "unit": "letter",
+        "slotCount": 10,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "h"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "g"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "s"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "V"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "e"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "c"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "r"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "ä"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "o"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "l"
+          }
+        ]
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:0756b7db3f2b4da8cc08de3180c206ec0e63f7c1f11eaeb042d35cdec4db3975",
+      "at": "2026-11-17T00:54:11.749Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:bf96850fd8bac038683e13076f5834a16161dc6e989d6f29441f6b9d4e41cbfb",
+      "at": "2026-11-17T00:54:13.305Z",
+      "progress": "width: 12.5%;"
+    },
+    {
+      "stepId": "theory:c03874f2b5b91433b1d51afc225c4adfa6b1cd8ae5ac9b69fdf6f19bd2893253",
+      "at": "2026-11-17T00:54:14.905Z",
+      "progress": "width: 25%;"
+    },
+    {
+      "stepId": "question:13649",
+      "at": "2026-11-17T00:54:16.475Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:13653",
+      "at": "2026-11-17T00:54:25.189Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:13656",
+      "at": "2026-11-17T00:54:34.474Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:13659",
+      "at": "2026-11-17T00:54:40.286Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:13661",
+      "at": "2026-11-17T00:54:45.680Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:13659",
+      "at": "2026-11-17T00:54:55.250Z",
+      "progress": "width: 80%;"
+    },
+    {
+      "stepId": "question:13661",
+      "at": "2026-11-17T00:54:58.783Z",
+      "progress": "width: 90%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

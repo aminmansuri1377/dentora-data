@@ -1,0 +1,77 @@
+{
+  "status": "TEXT_TRANSLATION_COMPLETE_DRAFT_REVIEW_REQUIRED",
+  "batch": {
+    "sourceLessonIds": [
+      1174,
+      1175,
+      1176,
+      1177,
+      1178
+    ],
+    "lessons": 5,
+    "theoryPages": 9,
+    "questions": 33,
+    "sourceImageReferencesCopied": 8
+  },
+  "cumulative": {
+    "lessons": 100,
+    "theoryPages": 180,
+    "questions": 660
+  },
+  "checks": {
+    "validJSON": true,
+    "stepOrderAndIDsPreserved": true,
+    "correctOptionKeysPreserved": true,
+    "questionBankAndOrganizedConsistencyForFinalBatch": true,
+    "noPersianInFinalBatchLessonJsonQuestionBankPreviewOrganized": true,
+    "allReferencedImagesPresentInFinalBatch": true,
+    "zipIntegrity": true
+  },
+  "individualFinalBatch": {
+    "1174": {
+      "theoryPages": 2,
+      "questions": 5,
+      "referencedImages": 2,
+      "optionKeyChecksPassed": true,
+      "germanJsonHtmlNoPersian": true
+    },
+    "1175": {
+      "theoryPages": 2,
+      "questions": 5,
+      "referencedImages": 2,
+      "optionKeyChecksPassed": true,
+      "germanJsonHtmlNoPersian": true
+    },
+    "1176": {
+      "theoryPages": 2,
+      "questions": 5,
+      "referencedImages": 2,
+      "optionKeyChecksPassed": true,
+      "germanJsonHtmlNoPersian": true
+    },
+    "1177": {
+      "theoryPages": 2,
+      "questions": 5,
+      "referencedImages": 2,
+      "optionKeyChecksPassed": true,
+      "germanJsonHtmlNoPersian": true
+    },
+    "1178": {
+      "theoryPages": 1,
+      "questions": 13,
+      "referencedImages": 0,
+      "optionKeyChecksPassed": true,
+      "germanJsonHtmlNoPersian": true
+    }
+  },
+  "unresolved": [
+    "All 100 source lessons represented in translated text, but independent line-by-line fidelity check NOT completed.",
+    "Embedded texts in raster WebP images NOT reconstructed in German.",
+    "Several older diagnostic thresholds and recommendations must be checked against current EFP/DGZMK/AWMF clinical guidance; no independent review completed.",
+    "Text-dependent hashes reset/unknown; app integration must regenerate/revalidate them.",
+    "New HTML previews are simplified static renderings, NOT interactive original application parity.",
+    "No actual DentoraDeutsch import test was performed.",
+    "Some source review lesson introductions mention 39 questions while data contains 13; no new questions fabricated.",
+    "Historical answer-attempt logs retained unchanged; not rewritten as German attempts."
+  ]
+}

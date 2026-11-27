@@ -1,0 +1,2 @@
+# Fachreview – Kapitel 2 bis aktuellem Abschnitt
+Die Übersetzungen bilden historische klinische Fallentscheidungen der Quelle ab und sind nicht als allgemeingültige klinische Behandlungsleitlinie zu betrachten. Bei fraglicher Zahnprognose, Kronen- und Brückenversorgung sowie endodontisch-parodontalen Entscheidungen müssen aktuelle evidenzbasierte Standards und die individuelle Patientenindikation geprüft werden. Eine unabhängige fachzahnärztliche Freigabe steht aus.

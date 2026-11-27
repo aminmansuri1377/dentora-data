@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1438/lesson.json",
+  "id": "1438",
+  "title": "Lektion 2: Lachgas-Sedierung – Grundlagen und Titration",
+  "specialtyKey": "4e6c398770f471fe",
+  "chapter": {
+    "id": "302",
+    "title": "Einheit 16: Angst, Sedierung und medizinische Notfälle",
+    "position": 16
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:64a07f4ae7543cd406e98a74d1549767b496ac769139d899c7fcd2b68d6744a8",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "30819af78894489a00197488cb751f6c0bdc6924e0cf84d32f77e3ef931cce13",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eigenschaften von Distickstoffmonoxid und Manometeranzeige"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine inhalative Sedierung mit Distickstoffmonoxid (N₂O, Lachgas) wird in der Vorlage besonders für Patienten mit leichter bis moderater Angst beschrieben. Bei fachgerechter Anwendung zusammen mit Sauerstoff besitzt das Verfahren eine vergleichsweise große Sicherheitsmarge. N₂O ist farb- und geruchlos und reizt die Atemwege kaum; in unkontrolliert hoher Konzentration kann es jedoch gefährlich sein."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Unterschied der Druckanzeigen ist wichtig: Bei einer komprimierten Sauerstoffflasche sinkt der angezeigte Druck mit zunehmender Entleerung und lässt Rückschlüsse auf den Vorrat zu. N₂O befindet sich im Zylinder teilweise in flüssiger Form; der Druckmesser zeigt zunächst den Dampfdruck der Flüssigkeit. Die Vorlage nennt ungefähr 750 psi als weitgehend konstanten Wert, solange noch Flüssigkeit vorhanden ist. Erst wenn diese weitgehend verbraucht ist, beginnt der Druck merklich zu sinken."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Anzeige von ungefähr 750 psi sagt daher nicht zuverlässig aus, wie viele Minuten oder Liter N₂O noch vorhanden sind. Für eine sichere Versorgung ist ein geeignetes Kontroll- und Reservemanagement erforderlich."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/surg-fig-6-24.webp",
+              "alt": "Nasenmaske für die Gabe von Distickstoffmonoxid",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/2d8f902288b5f600d9b995b4c1f4e1d31973b24eac4428e616b6e303a3f100cc.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nasenmaske für die Gabe von Distickstoffmonoxid"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(Hupp, Ellis & Tucker. Contemporary OMFS, 7th ed. — Fig. 6.24)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:95251c02f90671f52df7b5d8c1c8a32a791d633d2627fbedae87eebda40948f6",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "e64db236db28bf2b62eaaef85c47d2dd7862791d921e85c2fff1f6acbf2ee6ea",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Titration der N₂O-/O₂-Mischung nach der historischen Vorlage"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nach Gewöhnung an die Nasenmaske soll die Dichtigkeit geprüft und mit Sauerstoff vorgesorgt werden. Die Vorlage beschreibt eine stufenweise Titration, jeweils mit ungefähr zwei Minuten Beobachtungszeit:"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Beginn mit 20 % N₂O und 80 % O₂; die Empfindung des Patienten erfragen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei fehlender Reaktion Erhöhung auf 30 % N₂O und erneute Beurteilung nach zwei Minuten."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei unangenehmem Effekt im Bereich 30 % Reduktion auf ungefähr 25 % und erneute Beurteilung. Bleiben negative Empfindungen bestehen, soll das Verfahren nicht fortgeführt werden."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei fehlendem oder positivem Effekt im Bereich 30 % nennt die Quelle eine Steigerung auf 35 % und gegebenenfalls Feinabstimmung, etwa auf 32–33 %."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ziel ist ein entspannter, ansprechbarer Patient bei ausreichender Sauerstoffzufuhr. Die Quelle warnt vor N₂O-Konzentrationen über ungefähr 50 % und fordert über etwa 40 % eine besonders sorgfältige Beurteilung von Orientierung und Verhalten; manche Patienten können unruhig oder desorientiert werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Die genannten Prozentsätze sind Angaben der persischen Lehrvorlage, keine aktuell validierte Sedierungsanleitung.** Einsatz, Gerätesicherheit, Mindest-O₂-Anteil, Monitoring, Personalqualifikation und Notfallbereitschaft müssen den geltenden lokalen Vorgaben entsprechen. Insbesondere darf eine Titration nicht ohne entsprechende Qualifikation erfolgen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/surg-fig-6-22.webp",
+              "alt": "Kontinuierliches Durchflusssystem zur Herstellung der gewünschten Gasmischung",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/10993b632daf934d12b55aeee2e7be4e9fb714eba3a0c4bb5b7ab9d2aaeba310.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kontinuierliches Durchflusssystem zur Herstellung der gewünschten Gasmischung"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(Hupp, Ellis & Tucker. Contemporary OMFS, 7th ed. — Fig. 6.22)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:25029",
+      "sourceId": "25029",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "4689b4e4a43eeb8493c171d47589e4ed5924cae0a0c42a63d70dc71b8faff0b1",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bei welcher Angstintensität wird die Lachgas-Sedierung in der Vorlage vorwiegend empfohlen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei welcher Angstintensität wird die Lachgas-Sedierung in der Vorlage vorwiegend empfohlen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur bei völlig angstfreien Patienten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei moderater bis schwerer Angst als einzig geeignetes Verfahren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich bei schwerer Angst."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei leichter bis moderater Angst."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "da11c96bbd7476788d81998c52d8678627a2af779df777332f62540fc99c3cff",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur bei völlig angstfreien Patienten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur bei völlig angstfreien Patienten."
+            }
+          ]
+        },
+        {
+          "id": "a770cd743ac76d620442ef7bb04b0691738cc1e89c266c1296b370da33825beb",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Bei moderater bis schwerer Angst als einzig geeignetes Verfahren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei moderater bis schwerer Angst als einzig geeignetes Verfahren."
+            }
+          ]
+        },
+        {
+          "id": "a220a2d73b0349b72d72b6a5d9b75617e76654930759399a5ebc8a365a364213",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich bei schwerer Angst.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich bei schwerer Angst."
+            }
+          ]
+        },
+        {
+          "id": "5ca1cdab0d00d3b8161a3b7c94416ac65bc94a0c506ab9715a3536afd7167e53",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bei leichter bis moderater Angst.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei leichter bis moderater Angst."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "5ca1cdab0d00d3b8161a3b7c94416ac65bc94a0c506ab9715a3536afd7167e53"
+        ],
+        "explanation": "Die Vorlage nennt die Inhalationssedierung als häufig geeignete Maßnahme bei leichter oder mäßiger Angst.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Vorlage nennt die Inhalationssedierung als häufig geeignete Maßnahme bei leichter oder mäßiger Angst."
+          }
+        ],
+        "observedAt": "2026-11-18T20:55:10.025Z"
+      }
+    },
+    {
+      "id": "question:25031",
+      "sourceId": "25031",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "3e0238416600ac89fbf91199e50cb737ddf82b9d2a3d9e23c396096f0bd74177",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was zeigt das Manometer eines unter Druck stehenden Sauerstoffzylinders typischerweise an?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was zeigt das Manometer eines unter Druck stehenden Sauerstoffzylinders typischerweise an?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Den Druck des noch vorhandenen Sauerstoffvorrats."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur den Dampfdruck über flüssigem Sauerstoff wie bei N₂O."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das seit Sitzungsbeginn verbrauchte Gasvolumen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Konzentration von Sauerstoff in der ausgegebenen Mischung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ca30349813d88557e64b6ef4322c9726d9af83743b67af714b095f8b62b294ec",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Den Druck des noch vorhandenen Sauerstoffvorrats.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Den Druck des noch vorhandenen Sauerstoffvorrats."
+            }
+          ]
+        },
+        {
+          "id": "d2a05b605a3ac1aa35a67d7dff180f1647a1da88b43c85aec7e5985761e9c91e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur den Dampfdruck über flüssigem Sauerstoff wie bei N₂O.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur den Dampfdruck über flüssigem Sauerstoff wie bei N₂O."
+            }
+          ]
+        },
+        {
+          "id": "6027007aa5adb2eceede278b9cd6a4bf3c3bf9ccb7cbe504c26577a4b63ff9db",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Das seit Sitzungsbeginn verbrauchte Gasvolumen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das seit Sitzungsbeginn verbrauchte Gasvolumen."
+            }
+          ]
+        },
+        {
+          "id": "bff694c058a2e2beb48a4ec2a38d60e80a5a0fb145eca99648bc865ba1364c1f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Konzentration von Sauerstoff in der ausgegebenen Mischung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Konzentration von Sauerstoff in der ausgegebenen Mischung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ca30349813d88557e64b6ef4322c9726d9af83743b67af714b095f8b62b294ec"
+        ],
+        "explanation": "Bei der herkömmlichen komprimierten Sauerstoffflasche sinkt der Druck mit zunehmender Entleerung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bei der herkömmlichen komprimierten Sauerstoffflasche sinkt der Druck mit zunehmender Entleerung."
+          }
+        ],
+        "observedAt": "2026-11-18T20:55:36.898Z"
+      }
+    },
+    {
+      "id": "question:25035",
+      "sourceId": "25035",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "6ec90a7019d303aeb589d02aa8e9249bbf7ea378c4410c571edb57ebc996236c",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was wird nach Anpassung der Nasenmaske und vor schrittweiser N₂O-Zugabe empfohlen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was wird nach Anpassung der Nasenmaske und vor schrittweiser N₂O-Zugabe empfohlen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Einige Minuten Voroxygenierung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sofortiger Beginn mit 50 % N₂O."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sofortiger Beginn mit 40 % N₂O."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Unmittelbare Injektion des Lokalanästhetikums."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4fa1b7dd574625a272f9723f9454c1bf35ede31bc8412f69363eab39fb856598",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Einige Minuten Voroxygenierung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Einige Minuten Voroxygenierung."
+            }
+          ]
+        },
+        {
+          "id": "69d4e053c58c374c627b1e805c6f84c15b8bed78ee306aef0299e4e00ce273c6",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sofortiger Beginn mit 50 % N₂O.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sofortiger Beginn mit 50 % N₂O."
+            }
+          ]
+        },
+        {
+          "id": "9ccc4af59b21e29345272e221b7468703582d695b81c5d4e15668207b48b1949",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sofortiger Beginn mit 40 % N₂O.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sofortiger Beginn mit 40 % N₂O."
+            }
+          ]
+        },
+        {
+          "id": "a3800187e31386be474bb366b7ae116c6b255979ed4f1a611d932d5094ce499f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Unmittelbare Injektion des Lokalanästhetikums.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Unmittelbare Injektion des Lokalanästhetikums."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "4fa1b7dd574625a272f9723f9454c1bf35ede31bc8412f69363eab39fb856598"
+        ],
+        "explanation": "Die Vorlage sieht die Gewöhnung an die Maske und die Voroxygenierung vor.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Vorlage sieht die Gewöhnung an die Maske und die Voroxygenierung vor."
+          }
+        ],
+        "observedAt": "2026-11-18T20:55:21.161Z"
+      }
+    },
+    {
+      "id": "question:25038",
+      "sourceId": "25038",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "8150a9495f9dee91e08483f9419bf297f8f7bf5bb796b964ded7d49084c42690",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Der Patient beschreibt bei 30 % N₂O ein unangenehmes Gefühl. Wie lautet die nächste Maßnahme der Vorlage?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Patient beschreibt bei 30 % N₂O ein unangenehmes Gefühl. Wie lautet die nächste Maßnahme der Vorlage?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Auf 35 % steigern, weil die Dosis offensichtlich zu gering ist."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Auf 25 % reduzieren und nach ungefähr zwei Minuten erneut nach der Empfindung fragen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sofort die vollständige Behandlung ohne weitere Beurteilung beenden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Konzentration weitere fünf Minuten unverändert lassen, bis sich der Patient daran gewöhnt hat."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "318fd30fe79b6e3a54888b7783362cd1100579b6023dffadc7151dfc40b96731",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Auf 35 % steigern, weil die Dosis offensichtlich zu gering ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Auf 35 % steigern, weil die Dosis offensichtlich zu gering ist."
+            }
+          ]
+        },
+        {
+          "id": "c4bff515bf0c7e8d4bbd61e8b3edd4edf92cea7be9cb63c3a727b247b1dbd76c",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Auf 25 % reduzieren und nach ungefähr zwei Minuten erneut nach der Empfindung fragen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Auf 25 % reduzieren und nach ungefähr zwei Minuten erneut nach der Empfindung fragen."
+            }
+          ]
+        },
+        {
+          "id": "e2c03053487d30dd1bcc0b53f65787324ae12da1376993446ef4bfd23d58b2fe",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sofort die vollständige Behandlung ohne weitere Beurteilung beenden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sofort die vollständige Behandlung ohne weitere Beurteilung beenden."
+            }
+          ]
+        },
+        {
+          "id": "bced91a53ea2a590122ffb7030fad17fb169bc6ca994463dd6aad46ff0f26947",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Konzentration weitere fünf Minuten unverändert lassen, bis sich der Patient daran gewöhnt hat.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Konzentration weitere fünf Minuten unverändert lassen, bis sich der Patient daran gewöhnt hat."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c4bff515bf0c7e8d4bbd61e8b3edd4edf92cea7be9cb63c3a727b247b1dbd76c"
+        ],
+        "explanation": "Bei unangenehmer Wirkung sieht die Quelle eine niedrigere Stufe und erneute Beurteilung vor.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bei unangenehmer Wirkung sieht die Quelle eine niedrigere Stufe und erneute Beurteilung vor."
+          }
+        ],
+        "observedAt": "2026-11-18T20:55:26.713Z"
+      }
+    },
+    {
+      "id": "question:25040",
+      "sourceId": "25040",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "054f3d3611c624d6492b3fe20809ef71dd3ee6bb127a9a19ca0d7c21de383c70",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Zusammenfassung der Titration und der Warnbereiche gibt die Vorlage wieder?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zusammenfassung der Titration und der Warnbereiche gibt die Vorlage wieder?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beginn bei 20 %, Erhöhung alle zehn Minuten bis 70 %, keinerlei Überwachung währenddessen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beginn bei 50 %, dann Senkung auf 40 %, bei negativem Effekt erneut auf 45 % steigern."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beginn bei 35 % und konstante Weitergabe ohne Beobachtung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beginn bei 20 % mit Zweiminutenschritten; bei 30 % negative Wirkung auf 25 % reduzieren, positive beziehungsweise fehlende Wirkung auf 35 % erhöhen; über 40 % Verhalten besonders beobachten und über 50 % im Regelfall vermeiden."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e21848b9530634bffe690944a8aa73f2a4597248e38acecb99e913afa1ef2a72",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Beginn bei 20 %, Erhöhung alle zehn Minuten bis 70 %, keinerlei Überwachung währenddessen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beginn bei 20 %, Erhöhung alle zehn Minuten bis 70 %, keinerlei Überwachung währenddessen."
+            }
+          ]
+        },
+        {
+          "id": "3fdd6e72920d617c57104d7bcfa3115962df9fc2f31a6a37480ca9607b2b7c1f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Beginn bei 50 %, dann Senkung auf 40 %, bei negativem Effekt erneut auf 45 % steigern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beginn bei 50 %, dann Senkung auf 40 %, bei negativem Effekt erneut auf 45 % steigern."
+            }
+          ]
+        },
+        {
+          "id": "6816d0287a0045441c1e63c04db1e1d80aac15cff75cad5087daef2fd63199b6",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beginn bei 35 % und konstante Weitergabe ohne Beobachtung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beginn bei 35 % und konstante Weitergabe ohne Beobachtung."
+            }
+          ]
+        },
+        {
+          "id": "bb4235c47050d4e939e90eb4d812ccb589726c1151804ba6300c9aed035f8b80",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beginn bei 20 % mit Zweiminutenschritten; bei 30 % negative Wirkung auf 25 % reduzieren, positive beziehungsweise fehlende Wirkung auf 35 % erhöhen; über 40 % Verhalten besonders beobachten und über 50 % im Regelfall vermeiden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beginn bei 20 % mit Zweiminutenschritten; bei 30 % negative Wirkung auf 25 % reduzieren, positive beziehungsweise fehlende Wirkung auf 35 % erhöhen; über 40 % Verhalten besonders beobachten und über 50 % im Regelfall vermeiden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "bb4235c47050d4e939e90eb4d812ccb589726c1151804ba6300c9aed035f8b80"
+        ],
+        "explanation": "Dies ist die Wiedergabe der historischen Lehrzahlen; sie ersetzt keine aktuelle fachlich genehmigte Sedierungsrichtlinie.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Dies ist die Wiedergabe der historischen Lehrzahlen; sie ersetzt keine aktuelle fachlich genehmigte Sedierungsrichtlinie."
+          }
+        ],
+        "observedAt": "2026-11-18T20:55:33.378Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:64a07f4ae7543cd406e98a74d1549767b496ac769139d899c7fcd2b68d6744a8",
+      "at": "2026-11-18T20:54:42.724Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:95251c02f90671f52df7b5d8c1c8a32a791d633d2627fbedae87eebda40948f6",
+      "at": "2026-11-18T20:54:44.748Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:25029",
+      "at": "2026-11-18T20:54:46.351Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:25031",
+      "at": "2026-11-18T20:55:11.626Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:25035",
+      "at": "2026-11-18T20:55:17.095Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:25038",
+      "at": "2026-11-18T20:55:22.735Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:25040",
+      "at": "2026-11-18T20:55:28.326Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:25031",
+      "at": "2026-11-18T20:55:35.017Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

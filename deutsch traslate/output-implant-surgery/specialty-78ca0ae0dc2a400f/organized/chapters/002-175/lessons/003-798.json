@@ -1,0 +1,1396 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/798/lesson.json",
+  "id": "798",
+  "title": "Lektion 3: Implantatmakrodesign – Körpergeometrie, Gewinde und krestales Modul",
+  "specialtyKey": "78ca0ae0dc2a400f",
+  "chapter": {
+    "id": "175",
+    "title": "Kapitel 2: Periimplantäre Weichgewebe und Implantatkomponenten",
+    "position": 2
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:d83c1a077a2d410b236ed39b38f46cb1c073992fd0b5f0d33a51d2370a86a1cf",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "950579331f3a919185482bd260218d271ea50360420c2c4879078609ac5ecd0b",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Gewindeform und Kraftübertragung auf Knochen"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Konische (tapered) Implantate** besitzen nach den angeführten Untersuchungen gegenüber zylindrischen Modellen Vorteile bei **Primärstabilität** und anatomischer Passung. Dies kann in weichem Knochen sinnvoll sein, aber eine aggressive Presspassung darf in sehr dichtem Knochen nicht kritiklos angewandt werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Gewinde wird durch **Profilform, Steigung (Pitch)** und **Tiefe** charakterisiert. Pitch bezeichnet den axial gemessenen Abstand zwischen entsprechenden Punkten aufeinanderfolgenden Gewindegängen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**V-förmiges Gewinde** leitet vergleichsweise mehr **Scherkräfte** in den Knochen. **Quadratisches Gewinde** überträgt Last vorwiegend als **Druckkraft**, mit weniger Scheranteil. Das **Buttress-Gewinde (Sägezahn-/Trapezprofil)** kombiniert laut Quelle geringe Scherkomponenten mit guter Primärstabilität. Eine **geringere Gewindesteigung** vergrößert die Kontaktfläche und kann die Spannungsverteilung verbessern. Das Gewindeprofil ist damit ein biomechanischer Teil der chirurgischen Implantatwahl."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/if13-cfac2a2b300ee83d.webp",
+              "alt": "Vergleich eines zylindrischen und eines konischen Implantats",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/8c500105a9425851e9a98865df499267a94d878099682df70d18b9acdcecc235.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zylindrisches Schraubenimplantat (rechts) gegenüber konischer Form (links). Quelle: Misch’s Contemporary Implant Dentistry, 4. Aufl., Kap. 2, Abb. 2.13"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "svg",
+              "attributes": {
+                "viewBox": "0 0 880 420",
+                "width": "100%",
+                "role": "img",
+                "aria-label": "Oralchirurgische schematische Darstellung"
+              },
+              "children": [
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "856",
+                    "y": "32",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Gewindeform beeinflusst die Kraftübertragung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "720",
+                    "y": "76",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "V-förmiges Gewinde"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "currentColor",
+                    "stroke-width": "2.4",
+                    "x1": "672",
+                    "y1": "100",
+                    "x2": "672",
+                    "y2": "300"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "path",
+                  "attributes": {
+                    "d": "M672,120 L716,140 L672,160 M672,170 L716,190 L672,210 M672,220 L716,240 L672,260",
+                    "fill": "none",
+                    "stroke": "currentColor",
+                    "stroke-width": "2"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#E4572E",
+                    "stroke-width": "2.4",
+                    "x1": "718",
+                    "y1": "140",
+                    "x2": "770",
+                    "y2": "118"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#E4572E",
+                    "stroke-width": "2.4",
+                    "x1": "718",
+                    "y1": "190",
+                    "x2": "770",
+                    "y2": "168"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#E4572E",
+                    "stroke-width": "2.4",
+                    "x1": "718",
+                    "y1": "240",
+                    "x2": "770",
+                    "y2": "218"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "x": "720",
+                    "y": "332",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Höhere Scherkräfte"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "720",
+                    "y": "356",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stabil, überträgt aber mehr"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "720",
+                    "y": "376",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Scherung auf den Knochen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "440",
+                    "y": "76",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Quadratisches Gewinde"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "currentColor",
+                    "stroke-width": "2.4",
+                    "x1": "392",
+                    "y1": "100",
+                    "x2": "392",
+                    "y2": "300"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "path",
+                  "attributes": {
+                    "d": "M392,126 L436,126 L436,150 L392,150 M392,176 L436,176 L436,200 L392,200 M392,226 L436,226 L436,250 L392,250",
+                    "fill": "none",
+                    "stroke": "currentColor",
+                    "stroke-width": "2"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "2.4",
+                    "x1": "440",
+                    "y1": "138",
+                    "x2": "492",
+                    "y2": "138"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "2.4",
+                    "x1": "440",
+                    "y1": "188",
+                    "x2": "492",
+                    "y2": "188"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "2.4",
+                    "x1": "440",
+                    "y1": "238",
+                    "x2": "492",
+                    "y2": "238"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "440",
+                    "y": "332",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Geringere Scherkräfte"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "440",
+                    "y": "356",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Leitet Last vorwiegend"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "440",
+                    "y": "376",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "als Druckkraft ein"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "160",
+                    "y": "76",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Buttress-Gewinde"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "currentColor",
+                    "stroke-width": "2.4",
+                    "x1": "112",
+                    "y1": "100",
+                    "x2": "112",
+                    "y2": "300"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "path",
+                  "attributes": {
+                    "d": "M112,126 L156,126 L112,152 M112,176 L156,176 L112,202 M112,226 L156,226 L112,252",
+                    "fill": "none",
+                    "stroke": "currentColor",
+                    "stroke-width": "2"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "2.4",
+                    "x1": "158",
+                    "y1": "128",
+                    "x2": "210",
+                    "y2": "128"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "2.4",
+                    "x1": "158",
+                    "y1": "178",
+                    "x2": "210",
+                    "y2": "178"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "2.4",
+                    "x1": "158",
+                    "y1": "228",
+                    "x2": "210",
+                    "y2": "228"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "160",
+                    "y": "332",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Geringe Scherung, guter Halt"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "160",
+                    "y": "356",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sehr hohe Primärstabilität"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "160",
+                    "y": "376",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "bei niedriger Scherkraft"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "440",
+                    "y": "410",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kleinere Gewindesteigung: mehr Oberfläche und bessere Spannungsverteilung"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Drei Gewindeprofile und die Richtung ihrer Kraftübertragung auf Knochen. Quelle: Misch’s Contemporary Implant Dentistry, 4. Aufl., Kap. 3 und Abb. 2.15"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:88cc926b1bdc0fe2bbbc7d8da7bec6169a455130b13022489956508bb30fb1ac",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "1b0ceabb73333fa64aa59fda14608700e40c07506b71de949a0d4870271a186e",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Durchmesser, Länge und Bedeutung des krestalen Moduls"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nach Erreichen der für Primärfixierung erforderlichen Mindestlänge besitzt laut Quellenmodell der **Implantatdurchmesser** eine größere Bedeutung für die **krestale Spannungsverteilung** als eine zusätzliche Längensteigerung: Die maximalen Spannungen liegen oft am Knochenkamm, wo ein größerer Durchmesser die kontakttragende Fläche erhöht. Besonders kurze **und** schmale Implantate besitzen insgesamt wenig belastbare Oberfläche."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das **krestale Modul (Crest Module)** ist der koronale Abschnitt des Implantatkörpers. Ein glatter Kragen kann vermehrt **Scherbeanspruchung** auf den krestalen Knochen übertragen. Ein verjüngtes Modul verkleinert den Durchmesser und erhöht potenziell die Spannung. Feine **Mikrogewinde** in diesem Bereich sollen durch größere Kontaktfläche die Last verteilen und den Erhalt krestalen Knochens unterstützen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Quelle unterscheidet frühen durch **Ausbildung des suprakrestalen Weichgewebeattachments** bedingten Knochenumbau von späteren okklusalen Überlastungsschäden: Frühe Veränderungen können auch **ohne prothetische Belastung** auftreten. Position des Abutmentanschlusses und krestales Modul beeinflussen die Grenzflächengeometrie. Diese Aussagen sind ein historisches Lehrmodell, keine Gewährleistung jeder spezifischen modernen Implantatkonstruktion."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:10381",
+      "sourceId": "10381",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "a8adc08bb78f8b5bfaf72f44c21543dcde598269fae3317e89ce77478edeba93",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Kollege empfiehlt konische Implantate immer, selbst in sehr dichter Kortikalis, weil höheres Drehmoment grundsätzlich bessere Osseointegration bedeutet. Was ist das Problem?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Kollege empfiehlt konische Implantate immer, selbst in sehr dichter Kortikalis, weil höheres Drehmoment grundsätzlich bessere Osseointegration bedeutet. Was ist das Problem?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Konische Implantate sind in dichtem Knochen physisch unmöglich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Konusform beeinflusst nur prothetische Parameter."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Je höher das Insertionsdrehmoment, desto sicherer und schneller heilt das Implantat immer ein."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei dichter Kortikalis ist Primärstabilität nicht zwingend der Engpass; übermäßige Kompression kann krestalen Knochen schädigen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "9c31b88e9687edd48304b133e7a8923d8bd47512e2373ea2fb7b1a3c4d9ee65d",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Konische Implantate sind in dichtem Knochen physisch unmöglich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Konische Implantate sind in dichtem Knochen physisch unmöglich."
+            }
+          ]
+        },
+        {
+          "id": "39751dab4b123f768506af40fa7762680ffb8f53736cf1fb1eed3a88f9dcb32a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die Konusform beeinflusst nur prothetische Parameter.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Konusform beeinflusst nur prothetische Parameter."
+            }
+          ]
+        },
+        {
+          "id": "e0a93f23d081dabd935002a67c924ff426c7e1271c3f497306b26c173332fc61",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Je höher das Insertionsdrehmoment, desto sicherer und schneller heilt das Implantat immer ein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Je höher das Insertionsdrehmoment, desto sicherer und schneller heilt das Implantat immer ein."
+            }
+          ]
+        },
+        {
+          "id": "d2534b110efc2898efdfde800b948e61e897bcb94d0eff19f811c8f22238bd50",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bei dichter Kortikalis ist Primärstabilität nicht zwingend der Engpass; übermäßige Kompression kann krestalen Knochen schädigen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei dichter Kortikalis ist Primärstabilität nicht zwingend der Engpass; übermäßige Kompression kann krestalen Knochen schädigen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d2534b110efc2898efdfde800b948e61e897bcb94d0eff19f811c8f22238bd50"
+        ],
+        "explanation": "Der Stabilitätsvorteil konischer Geometrie kommt in weichem Knochen eher zum Tragen; bei dichter Kortikalis sind Überkompression und Wärme kritisch.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Stabilitätsvorteil konischer Geometrie kommt in weichem Knochen eher zum Tragen; bei dichter Kortikalis sind Überkompression und Wärme kritisch."
+          }
+        ],
+        "observedAt": "2026-11-17T06:05:17.933Z"
+      }
+    },
+    {
+      "id": "question:10383",
+      "sourceId": "10383",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "55908d990ef5fb55c17026a26c9e9e922bcc426bbe15bcdc63ba802a3b68c4c7",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie unterscheiden sich V-förmiges und quadratisches Gewinde in der Kraftübertragung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie unterscheiden sich V-förmiges und quadratisches Gewinde in der Kraftübertragung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "V-Form führt zu mehr Scherkomponente; das quadratische Gewinde leitet eher Druck und weniger Scherung ein."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Quadratisches Gewinde überträgt die meisten Scherkräfte, V-Form die geringsten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gewindeform hat keinen Einfluss auf die Richtung der Belastung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Buttress-Gewinde erzeugen stets die höchsten Scherkräfte."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e72f5c2c4eb355ae5f9f3e7092e0f8719d94b5c5258b7a2e1e1ab2523d42ae43",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "V-Form führt zu mehr Scherkomponente; das quadratische Gewinde leitet eher Druck und weniger Scherung ein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "V-Form führt zu mehr Scherkomponente; das quadratische Gewinde leitet eher Druck und weniger Scherung ein."
+            }
+          ]
+        },
+        {
+          "id": "0d35fab1787129e7ac00bd66ef692c6f26e0acf47edfda9ddd9a09e00a9552e4",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Quadratisches Gewinde überträgt die meisten Scherkräfte, V-Form die geringsten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Quadratisches Gewinde überträgt die meisten Scherkräfte, V-Form die geringsten."
+            }
+          ]
+        },
+        {
+          "id": "f02594044340639d287f451135665cb47bf598badfdd67ce57f19cd105a04e52",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Gewindeform hat keinen Einfluss auf die Richtung der Belastung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gewindeform hat keinen Einfluss auf die Richtung der Belastung."
+            }
+          ]
+        },
+        {
+          "id": "652662ac39110ef2b19f8217ef13988ce1ae4171501b2001b7bc999ad330cc61",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Buttress-Gewinde erzeugen stets die höchsten Scherkräfte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Buttress-Gewinde erzeugen stets die höchsten Scherkräfte."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e72f5c2c4eb355ae5f9f3e7092e0f8719d94b5c5258b7a2e1e1ab2523d42ae43"
+        ],
+        "explanation": "Die schrägen Flanken eines V-Gewindes setzen einen größeren Teil der Achskraft in Scherung um als flachere quadratische Flanken.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die schrägen Flanken eines V-Gewindes setzen einen größeren Teil der Achskraft in Scherung um als flachere quadratische Flanken."
+          }
+        ],
+        "observedAt": "2026-11-17T06:05:23.948Z"
+      }
+    },
+    {
+      "id": "question:10388",
+      "sourceId": "10388",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "cfd47ab60c38b88120a93c260729e0c42b68b0060d72e1a07eb5d30d3d3e4f40",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Implantate mit kleinem Durchmesser und zugleich kurzer Länge besitzen deutlich weniger Oberfläche zur Kraftverteilung an den umgebenden Knochen.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Implantate mit kleinem Durchmesser und zugleich kurzer Länge besitzen deutlich weniger Oberfläche zur Kraftverteilung an den umgebenden Knochen."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig: Bei beiden reduzierten Abmessungen wird die wirksame Kontaktfläche klein; eine sorgfältige Lastplanung ist besonders wichtig.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig: Bei beiden reduzierten Abmessungen wird die wirksame Kontaktfläche klein; eine sorgfältige Lastplanung ist besonders wichtig."
+          }
+        ],
+        "observedAt": "2026-11-17T06:05:29.430Z"
+      }
+    },
+    {
+      "id": "question:10391",
+      "sourceId": "10391",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "b272041f98061fff3a044bd3c2242aac05c8332a1b862d905cf33e48d59e3cc4",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein völlig glatter Kragen am Crest Module überträgt praktisch keine Kraft auf den benachbarten Knochen und schützt diesen daher zuverlässig vor Spannung.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein völlig glatter Kragen am Crest Module überträgt praktisch keine Kraft auf den benachbarten Knochen und schützt diesen daher zuverlässig vor Spannung."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Falsch: Ein glatter Kontakt kann Scherkräfte übertragen; wenig mechanische Verzahnung bedeutet nicht fehlende Last.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Ein glatter Kontakt kann Scherkräfte übertragen; wenig mechanische Verzahnung bedeutet nicht fehlende Last."
+          }
+        ],
+        "observedAt": "2026-11-17T06:05:44.193Z"
+      }
+    },
+    {
+      "id": "question:10394",
+      "sourceId": "10394",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "a93b58d5a2344f6404f51940bd5ec65dc7967d32650d36092f9c1f0f99e4fdd7",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine geringere Gewindesteigung wird vorgeschlagen, um die Kontaktfläche und die Spannungsverteilung am Knochen zu verbessern.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine geringere Gewindesteigung wird vorgeschlagen, um die Kontaktfläche und die Spannungsverteilung am Knochen zu verbessern."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig: Kleinere Gewindesteigung kann die Kontaktfläche vergrößern und damit die Lastverteilung beeinflussen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig: Kleinere Gewindesteigung kann die Kontaktfläche vergrößern und damit die Lastverteilung beeinflussen."
+          }
+        ],
+        "observedAt": "2026-11-17T06:05:40.708Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:d83c1a077a2d410b236ed39b38f46cb1c073992fd0b5f0d33a51d2370a86a1cf",
+      "at": "2026-11-17T06:05:00.790Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:88cc926b1bdc0fe2bbbc7d8da7bec6169a455130b13022489956508bb30fb1ac",
+      "at": "2026-11-17T06:05:02.385Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:10381",
+      "at": "2026-11-17T06:05:03.995Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:10383",
+      "at": "2026-11-17T06:05:19.526Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:10388",
+      "at": "2026-11-17T06:05:25.565Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:10391",
+      "at": "2026-11-17T06:05:31.023Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:10394",
+      "at": "2026-11-17T06:05:36.692Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:10391",
+      "at": "2026-11-17T06:05:42.309Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

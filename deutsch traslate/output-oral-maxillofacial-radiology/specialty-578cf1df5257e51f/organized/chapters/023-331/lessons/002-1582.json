@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1582/lesson.json",
+  "id": "1582",
+  "title": "Lektion 2: MRT-Gewichtungen, Fettsuppression, Gadolinium und Sicherheit",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "331",
+    "title": "Einheit 23: Magnetresonanztomographie, Nuklearmedizin und Ultraschall",
+    "position": 23
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:9d0e6462f65968c50451e0e1f81fda17bc638876bb16d070600b9e29d25761bc",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "d25bd5593b49ec8a3a428c00ba1dce887210177cb002dd869b5e65a6e1dec4fe",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# T1-, T2-, Diffusions- und Protonendichtegewichtung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "MRT-Kontrast hängt von **T1**, **T2**, **Protonenzahl und Beweglichkeit** sowie **Diffusion** ab. Man spricht entsprechend von **T1-/T2-gewichteten**, **protonendichtegewichteten** und **diffusionsgewichteten (DWI)** Bildern. Die Aufnahmeparameter **TR (Repetitionszeit)** und **TE (Echozeit)** steuern den Kontrast: **kurze TR betont T1-Unterschiede**, **sehr kurze TE unterdrückt T2-Unterschiede**. Deshalb ist eine klassische **T1-Gewichtung: kurze TR + kurze TE**; Gewebe mit kurzer T1 wie **Fett erscheinen hell**, Flüssigkeiten meist dunkel. In **T2-gewichteten** Darstellungen ist Wasser oft hell. Bei **Fast Spin Echo (FSE)** kann auch **Fett stark signalreich** erscheinen, anders als in manchen konventionellen SE-T2-Protokollen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Fettsuppression** verbessert Beurteilbarkeit von **Tumoren, Kontrastmittelanreicherung, Orbita/Sehnerv und Parotis**:"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "- **CHESS:** Ausnutzung der **chemischen Verschiebung** zwischen Wasser und Fett durch Abschirmung fettgebundener Protonen; ungefähr **3,5 ppm**, bei **1,5 T rund 224 Hz** Resonanzdifferenz. - **Dixon:** Wasser- und Fettsignale unterscheiden sich in der Phase: Quellbeispiele **in phase bei 4,5 und 9 ms**, **out of phase bei 2,25 und 6,75 ms**. Mehrere Echos ermöglichen rechnerische Fett-/Wassertrennung, benötigen zusätzliche Aufnahmezeit (klassisch ungefähr doppelt). - **STIR:** **180°-Inversionspuls**, dann kurze **Inversionszeit (TI meist unter 200 ms)**, bis die longitudinale Fettmagnetisierung null ist; ein 90°-Puls regt dort kein Fettsignal an. Längere TI kann **Wasser/Liquor nullen**, Grundlage einer **FLAIR**-Technik."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Konkrete Sequenzzeiten hängen von Feldstärke und Gerät ab; die angegebenen Zahlen stammen aus der Lehrquelle."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-10-12.webp",
+              "alt": "Kontrastvariationen in der MRT",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/be20535f915e4f68faa416d3076e17fc48fb418188115a86b2b730c8db1e31e4.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kontrastvariationen in der MRT"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 10.12)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:1a15019ff391094da5f606e7246918633e22f05fbdbe37b7da6557006ecba10b",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "b57d50ae550d76713ae3d466c9a65fe69cacf65da05cc35ac2fac5e50376965b",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Gadolinium, Magnetfeld-Artefakte und patientenbezogene Sicherheit"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein intravenös appliziertes **Gadoliniumchelat** ist **paramagnetisch**, verkürzt vor allem **T1** und bewirkt bei T1-Gewichtung eine **Signalverstärkung**. Es reichert sich in durchlässigen oder stärker vaskularisierten Geweben an – physiologisch z. B. **Nasenschleimhaut, Tonsillen, Sinusschleimhaut**, pathologisch etwa bei **Entzündungen und malignen Tumoren**. MRT-Vorteile: **keine ionisierende Strahlung**, hervorragender **Weichteilkontrast**, **multiplanare Darstellung**, unterschiedliche Gewebskontraste sowie **MRA, MR-Spektroskopie (MRS) und fMRT**. In der Kiefergelenkdiagnostik gilt die **MRT als Referenzmethode für Diskuslage und -form**; Erguss ist besonders bei **T2-Gewichtung** sichtbar."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nachteile sind längere Untersuchungszeit, **Klaustrophobie**, potenziell unsichere **ferromagnetische Fremdkörper** und **aktive Implantate/Elektronik**. Ein starker Magnet kann unsichere Teile verlagern, erwärmen oder Ströme induzieren. **Herzschrittmacher und Aneurysmaclips** dürfen nicht pauschal als immer kontraindiziert gelten: die **konkrete MR-Sicherheitskennzeichnung** entscheidet. Vor der MRT müssen Implantate, Clips, Metallfremdkörper, Arzneipflaster und metallhaltige Kleidung gescreent werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Dentalmetall** kann ohne mechanische Bewegung **Suszeptibilitätsartefakte** erzeugen: Störung des lokalen Magnetfelds → veränderte Larmorfrequenz → **Signalauslöschung, Verzerrung und Hohlräume**. Besonders **Edelstahl-Orthodontiebögen** erzeugen stärkere Artefakte als viele **Co-Cr- oder Ni-Ti-Legierungen**. **Abnehmbare Apparaturen entfernen**; festsitzende Bögen nur bei entsprechender Indikation und Sicherheits-/Behandlungsabwägung ausbauen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Sicherheitsbegriffe: **SAR** (spezifische RF-Absorptionsrate) in **W/kg**; historische Richtwerte für Kopfexposition **3,2 W/kg über 6 min (IEC)** bzw. **3 W/kg über 10 min (FDA)**; etwa **1 W/kg** entspreche grob **1 °C/h** Erhöhung. Rasch geschaltete Gradienten können **periphere Nervenstimulation** mit Kribbeln/Muskelzuckungen verursachen, historisch **2–5 %**. **Gadolinium** kann bei eingeschränkter Nierenfunktion insbesondere mit bestimmten älteren Präparaten **nephrogene systemische Fibrose (NSF)** verursachen. Die Quellaussage **„eGFR ≥30 stets sicher“** ist keine allgemeine heutige Freigabe – Wirkstoffgruppe, eGFR, individuelle Indikation und aktuelle Fachinformation sind entscheidend. Nichtionisierend bedeutet **nicht risikofrei**."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-10-24.webp",
+              "alt": "Gadolinium-verstärkte MRT bei der Krankheitsdiagnostik",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/80ee5b629534253c87010c3fe679a7d32332bf4b109490cf3e972df877ba1157.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Gadolinium-verstärkte MRT bei der Krankheitsdiagnostik"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 10.24)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28134",
+      "sourceId": "28134",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "6d1eec28e5605b74fe2dc9b1b5ee596446655aa9527103c51be45ca8669d0195",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie steuern TR und TE den MRT-Kontrast, und wodurch entsteht eine T1-Gewichtung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie steuern TR und TE den MRT-Kontrast, und wodurch entsteht eine T1-Gewichtung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lange TR und lange TE; Fett ist grundsätzlich dunkel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kurze TR verstärkt T1-Unterschiede, sehr kurze TE minimiert T2-Einflüsse; T1-gewichtet sind kurze TR und kurze TE."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "TR und TE beeinflussen nur die Dauer, nicht den Kontrast."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur TE bestimmt die Bildgewichtung; T1 benötigt lange TE."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "3429e9d7fe86b244cfe3b788e4d2b215945a2b7c479231b5529f96f7be9688e4",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Lange TR und lange TE; Fett ist grundsätzlich dunkel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lange TR und lange TE; Fett ist grundsätzlich dunkel."
+            }
+          ]
+        },
+        {
+          "id": "6ff1a887bb1325caa1274acc06a1d491824af3f41a69f173faa145524639966d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Kurze TR verstärkt T1-Unterschiede, sehr kurze TE minimiert T2-Einflüsse; T1-gewichtet sind kurze TR und kurze TE.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kurze TR verstärkt T1-Unterschiede, sehr kurze TE minimiert T2-Einflüsse; T1-gewichtet sind kurze TR und kurze TE."
+            }
+          ]
+        },
+        {
+          "id": "d8d2184271917d87cc80ff95b08eb630b21af219677e319ed0a2bc9e8eab1deb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "TR und TE beeinflussen nur die Dauer, nicht den Kontrast.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "TR und TE beeinflussen nur die Dauer, nicht den Kontrast."
+            }
+          ]
+        },
+        {
+          "id": "d213bec213c859f2d026a015605fd8f19da9a47eb8fa945760b8cf68572b9752",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur TE bestimmt die Bildgewichtung; T1 benötigt lange TE.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur TE bestimmt die Bildgewichtung; T1 benötigt lange TE."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "6ff1a887bb1325caa1274acc06a1d491824af3f41a69f173faa145524639966d"
+        ],
+        "explanation": "Fett hat kurze T1 und kann in T1-Bildern hell erscheinen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Fett hat kurze T1 und kann in T1-Bildern hell erscheinen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:30:34.628Z"
+      }
+    },
+    {
+      "id": "question:28136",
+      "sourceId": "28136",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "9c8e5993dfc157ddd5edf8d09cdd275ec1a8f50ff4b9499c2949633cb49d961a",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche physikalische Grundlage und Werte gelten für CHESS-Fettsuppression?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche physikalische Grundlage und Werte gelten für CHESS-Fettsuppression?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dixon-Phasendifferenz bei 4,5 und 2,25 ms."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "T1-Inversion mit TI unter 200 ms wie bei STIR."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Chemische Verschiebung zwischen Wasser und Fett durch Elektronenabschirmung: ungefähr 3,5 ppm, bei 1,5 T etwa 224 Hz."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gadolinium bindet ausschließlich an Fett und unterdrückt das Signal."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e605e6a24373716d0ab698022ad96a84f87de95a93d1a20f474ce3094689d8b5",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Dixon-Phasendifferenz bei 4,5 und 2,25 ms.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dixon-Phasendifferenz bei 4,5 und 2,25 ms."
+            }
+          ]
+        },
+        {
+          "id": "04aed6b76fc809493e6469d726bc2edb97e1b7295644e8afcb932e450c222628",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "T1-Inversion mit TI unter 200 ms wie bei STIR.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "T1-Inversion mit TI unter 200 ms wie bei STIR."
+            }
+          ]
+        },
+        {
+          "id": "cdfd8828a5596cf04136241d7a178d70c2697dfa675fc120559969a7c8bbfd34",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Chemische Verschiebung zwischen Wasser und Fett durch Elektronenabschirmung: ungefähr 3,5 ppm, bei 1,5 T etwa 224 Hz.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Chemische Verschiebung zwischen Wasser und Fett durch Elektronenabschirmung: ungefähr 3,5 ppm, bei 1,5 T etwa 224 Hz."
+            }
+          ]
+        },
+        {
+          "id": "e1ad7e6a7c6bc2e0acf2ff1f0dc37294c9a9db7086108d7dedf3ff93e45920a7",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Gadolinium bindet ausschließlich an Fett und unterdrückt das Signal.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gadolinium bindet ausschließlich an Fett und unterdrückt das Signal."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "cdfd8828a5596cf04136241d7a178d70c2697dfa675fc120559969a7c8bbfd34"
+        ],
+        "explanation": "Ein frequenzselektiver RF-Puls kann den kleinen Frequenzunterschied von Wasser und Fett nutzen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein frequenzselektiver RF-Puls kann den kleinen Frequenzunterschied von Wasser und Fett nutzen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:30:42.054Z"
+      }
+    },
+    {
+      "id": "question:28140",
+      "sourceId": "28140",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "4905188ec7e5ee42213abc66d563e5947e31964bb0a4e27fa35aac7412b7ad67",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Wirkung hat Gadolinium und welche Gewebe verstärken sich?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Wirkung hat Gadolinium und welche Gewebe verstärken sich?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es bindet ausschließlich an Hydroxylapatit und zeigt Kortikalisfrakturen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Paramagnetisches Gadolinium verkürzt T1; gut perfundierte und pathologisch hypervaskularisierte bzw. entzündliche Gewebe erscheinen in T1 kontrastverstärkt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es löscht alle Signale wasserreicher Tumoren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es besitzt keinen Effekt auf das Relaxationsverhalten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "30b949fcf87873326cc56c273f74cc7b2ba7cc30a0486baeac37d3b07a5aabf7",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es bindet ausschließlich an Hydroxylapatit und zeigt Kortikalisfrakturen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es bindet ausschließlich an Hydroxylapatit und zeigt Kortikalisfrakturen."
+            }
+          ]
+        },
+        {
+          "id": "7cebb6c079502d538f122c5ff22f9b96e81d3bc2f23a860d4c85f1dfb82aabd7",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Paramagnetisches Gadolinium verkürzt T1; gut perfundierte und pathologisch hypervaskularisierte bzw. entzündliche Gewebe erscheinen in T1 kontrastverstärkt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Paramagnetisches Gadolinium verkürzt T1; gut perfundierte und pathologisch hypervaskularisierte bzw. entzündliche Gewebe erscheinen in T1 kontrastverstärkt."
+            }
+          ]
+        },
+        {
+          "id": "2c8d3f77a3923faaac4359a99883968d72009fdac79089afcd072906a526ea63",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Es löscht alle Signale wasserreicher Tumoren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es löscht alle Signale wasserreicher Tumoren."
+            }
+          ]
+        },
+        {
+          "id": "c509ab5b789f69601cbc3c94864c1ec2717a513c72592822fa564f98bb811ee3",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Es besitzt keinen Effekt auf das Relaxationsverhalten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es besitzt keinen Effekt auf das Relaxationsverhalten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "7cebb6c079502d538f122c5ff22f9b96e81d3bc2f23a860d4c85f1dfb82aabd7"
+        ],
+        "explanation": "Die Anreicherung unterstützt die Unterscheidung von Tumoren, Entzündung und Umgebung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Anreicherung unterstützt die Unterscheidung von Tumoren, Entzündung und Umgebung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:30:49.848Z"
+      }
+    },
+    {
+      "id": "question:28142",
+      "sourceId": "28142",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "465c993698268d98c72f73f42e59cfe76683423fa435334320d8902e3987d3d5",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Einschränkungen der MRT nennt die Vorlage?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Einschränkungen der MRT nennt die Vorlage?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur eine geringe Ortsauflösung, alle Implantate sind frei kompatibel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Längere Untersuchungszeit, Klaustrophobie, potenziell gefährliche ferromagnetische Objekte und implantierte elektronische Geräte."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "In jedem Fall hohe ionisierende Strahlenexposition."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Immer völlig bewegungsunempfindliche Untersuchung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "dd6b476d8beb0d25718d24e2d7dd45e988be7cd33679bf613e6cb59b0df116a5",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur eine geringe Ortsauflösung, alle Implantate sind frei kompatibel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur eine geringe Ortsauflösung, alle Implantate sind frei kompatibel."
+            }
+          ]
+        },
+        {
+          "id": "f79ab67136f0abe57e3df88fdb3b48ff0a03e5f5db31296577dd250e68ae9dd1",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Längere Untersuchungszeit, Klaustrophobie, potenziell gefährliche ferromagnetische Objekte und implantierte elektronische Geräte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Längere Untersuchungszeit, Klaustrophobie, potenziell gefährliche ferromagnetische Objekte und implantierte elektronische Geräte."
+            }
+          ]
+        },
+        {
+          "id": "ba58b7affcbea7636b3a61eb77876e71d4dc08a13e1e8039141c20ba9c8f293a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "In jedem Fall hohe ionisierende Strahlenexposition.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In jedem Fall hohe ionisierende Strahlenexposition."
+            }
+          ]
+        },
+        {
+          "id": "636f447eecf558fb5450f1ebe0389c3d109b5920c5b6e43352f29d99051a2fec",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Immer völlig bewegungsunempfindliche Untersuchung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Immer völlig bewegungsunempfindliche Untersuchung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f79ab67136f0abe57e3df88fdb3b48ff0a03e5f5db31296577dd250e68ae9dd1"
+        ],
+        "explanation": "Die konkrete MR-Sicherheitskennzeichnung muss für jedes implantierte System geprüft werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die konkrete MR-Sicherheitskennzeichnung muss für jedes implantierte System geprüft werden."
+          }
+        ],
+        "observedAt": "2026-11-17T17:30:56.874Z"
+      }
+    },
+    {
+      "id": "question:28146",
+      "sourceId": "28146",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "1323577c2b712e200b930de5a98a4cbd6cfe21229d61ef074a112d71dd50a994",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aussage zu Dentalmaterial und MRT-Screening ist zutreffend?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage zu Dentalmaterial und MRT-Screening ist zutreffend?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jedes Dentalimplantat muss vor MRT operativ entfernt werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Viele dental eingesetzte Materialien können MR-tauglich sein, erzeugen aber teils Artefakte; das Screening muss auch Schrittmacher, Clips, Fremdkörper, Pflaster und metallhaltige Kleidung erfassen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stahl-Orthodontiebögen erzeugen garantiert keinerlei Artefakte."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein MR-Screening betrifft nur ältere Patienten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "d37033edff076e88f495f631738299d07ab7c5171ba9510f0b56689df5d503cb",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Jedes Dentalimplantat muss vor MRT operativ entfernt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jedes Dentalimplantat muss vor MRT operativ entfernt werden."
+            }
+          ]
+        },
+        {
+          "id": "a8145f8a6832c48322bdf7bc655726c02545105bc053aa4150199a9d8b9a9c7a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Viele dental eingesetzte Materialien können MR-tauglich sein, erzeugen aber teils Artefakte; das Screening muss auch Schrittmacher, Clips, Fremdkörper, Pflaster und metallhaltige Kleidung erfassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Viele dental eingesetzte Materialien können MR-tauglich sein, erzeugen aber teils Artefakte; das Screening muss auch Schrittmacher, Clips, Fremdkörper, Pflaster und metallhaltige Kleidung erfassen."
+            }
+          ]
+        },
+        {
+          "id": "077cffe1b6a06afb2d6da53c2472810cf8e532ae7e68f6b876950e18f19a89cc",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Stahl-Orthodontiebögen erzeugen garantiert keinerlei Artefakte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Stahl-Orthodontiebögen erzeugen garantiert keinerlei Artefakte."
+            }
+          ]
+        },
+        {
+          "id": "26627edd3ee1be3fa0dda871f08e6a7af2e6b84c77de207cf2f69aacdcb87dba",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ein MR-Screening betrifft nur ältere Patienten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein MR-Screening betrifft nur ältere Patienten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a8145f8a6832c48322bdf7bc655726c02545105bc053aa4150199a9d8b9a9c7a"
+        ],
+        "explanation": "Magnetische Kompatibilität und Bildartefakte sind gesonderte Fragen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Magnetische Kompatibilität und Bildartefakte sind gesonderte Fragen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:31:04.306Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:9d0e6462f65968c50451e0e1f81fda17bc638876bb16d070600b9e29d25761bc",
+      "at": "2026-11-17T17:29:58.686Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:1a15019ff391094da5f606e7246918633e22f05fbdbe37b7da6557006ecba10b",
+      "at": "2026-11-17T17:30:00.821Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28134",
+      "at": "2026-11-17T17:30:02.436Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28136",
+      "at": "2026-11-17T17:30:36.243Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28140",
+      "at": "2026-11-17T17:30:43.678Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28142",
+      "at": "2026-11-17T17:30:51.467Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28146",
+      "at": "2026-11-17T17:30:58.515Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

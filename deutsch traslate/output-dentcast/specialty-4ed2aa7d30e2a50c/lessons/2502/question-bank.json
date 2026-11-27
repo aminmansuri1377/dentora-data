@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "question:42422",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "42422",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Experimentelle und beobachtende Studien; Zeitrichtung und Datenquelle",
+      "prompt": "Ein Studienprotokoll legt im Voraus fest, ob Patient A Methode 1 oder Methode 2 erhält. Welcher Studiendesignfamilie entspricht dies?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Studienprotokoll legt im Voraus fest, ob Patient A Methode 1 oder Methode 2 erhält. Welcher Studiendesignfamilie entspricht dies?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Experimentell: Die Forschenden bestimmen die Zuordnung der Therapien."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Beobachtend: Die Forschenden registrieren nur die Ergebnisse zweier Methoden."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Experimentell: Weil jeder Patient sich nach der Aufklärung frei einer der Methoden zuordnet."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Beobachtend: Weil der behandelnde Zahnarzt in seiner Routine die Methode entscheidet."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Experimentell: Die Forschenden bestimmen die Zuordnung der Therapien.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Experimentell: Die Forschenden bestimmen die Zuordnung der Therapien."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Beobachtend: Die Forschenden registrieren nur die Ergebnisse zweier Methoden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beobachtend: Die Forschenden registrieren nur die Ergebnisse zweier Methoden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Experimentell: Weil jeder Patient sich nach der Aufklärung frei einer der Methoden zuordnet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Experimentell: Weil jeder Patient sich nach der Aufklärung frei einer der Methoden zuordnet."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Beobachtend: Weil der behandelnde Zahnarzt in seiner Routine die Methode entscheidet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beobachtend: Weil der behandelnde Zahnarzt in seiner Routine die Methode entscheidet."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "8bf6b862e0e1955e81e800b3a3d3c188e5afce8e3769885c2a2452ea4f3dced7"
+        ],
+        "correctOptionTexts": [
+          "Experimentell: Die Forschenden bestimmen die Zuordnung der Therapien."
+        ],
+        "explanation": "Experimentell bedeutet, dass die Behandlungszuordnung vom Untersuchungsplan gesteuert wird.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Experimentell bedeutet, dass die Behandlungszuordnung vom Untersuchungsplan gesteuert wird."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Experimentell: Die Forschenden bestimmen die Zuordnung der Therapien.",
+            "isCorrect": true
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Beobachtend: Die Forschenden registrieren nur die Ergebnisse zweier Methoden.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Experimentell: Weil jeder Patient sich nach der Aufklärung frei einer der Methoden zuordnet.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Beobachtend: Weil der behandelnde Zahnarzt in seiner Routine die Methode entscheidet.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-18T17:34:57.980Z"
+      }
+    },
+    {
+      "id": "question:42426",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "42426",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Experimentelle und beobachtende Studien; Zeitrichtung und Datenquelle",
+      "prompt": "In Beobachtungsstudien können keine Therapie- und Vergleichsgruppen vorkommen; es wird immer nur eine Patientengruppe beschrieben.",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "In Beobachtungsstudien können keine Therapie- und Vergleichsgruppen vorkommen; es wird immer nur eine Patientengruppe beschrieben."
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Richtig"
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "false"
+        ],
+        "correctOptionHashes": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "correctOptionTexts": [
+          "Falsch"
+        ],
+        "explanation": "Falsch: Vergleichsgruppen können sehr wohl existieren, sie wurden jedoch nicht vom Forscher zugeteilt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Vergleichsgruppen können sehr wohl existieren, sie wurden jedoch nicht vom Forscher zugeteilt."
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": false
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-18T17:35:02.993Z"
+      }
+    },
+    {
+      "id": "question:42428",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "42428",
+      "sourceStepId": null,
+      "sourceProgress": "width: 57.1429%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Experimentelle und beobachtende Studien; Zeitrichtung und Datenquelle",
+      "prompt": "In einer Praxis bekommen vor allem schwer zu extrahierende Zähne oder multimorbide Patienten ein Antibiotikum. Diese Gruppe hat mehr Komplikationen. Welche Schlussfolgerung ist zulässig?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "In einer Praxis bekommen vor allem schwer zu extrahierende Zähne oder multimorbide Patienten ein Antibiotikum. Diese Gruppe hat mehr Komplikationen. Welche Schlussfolgerung ist zulässig?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Antibiotika sind unwirksam, weil die Empfänger mehr Komplikationen haben."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Unklar: Die Antibiotikagruppe hatte möglicherweise bereits vor der Behandlung ein höheres Komplikationsrisiko."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Alle Ergebnisse sind zuverlässig, weil beide Gruppen aus derselben Praxis stammen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Antibiotika wirken nur bei Patienten ohne Vorerkrankungen."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Antibiotika sind unwirksam, weil die Empfänger mehr Komplikationen haben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Antibiotika sind unwirksam, weil die Empfänger mehr Komplikationen haben."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Unklar: Die Antibiotikagruppe hatte möglicherweise bereits vor der Behandlung ein höheres Komplikationsrisiko.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Unklar: Die Antibiotikagruppe hatte möglicherweise bereits vor der Behandlung ein höheres Komplikationsrisiko."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Alle Ergebnisse sind zuverlässig, weil beide Gruppen aus derselben Praxis stammen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Ergebnisse sind zuverlässig, weil beide Gruppen aus derselben Praxis stammen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Antibiotika wirken nur bei Patienten ohne Vorerkrankungen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Antibiotika wirken nur bei Patienten ohne Vorerkrankungen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "79e0471f26d38530480d54bc7ac7e77a12219140f35be4e8655d17e3cddd8f2e"
+        ],
+        "correctOptionTexts": [
+          "Unklar: Die Antibiotikagruppe hatte möglicherweise bereits vor der Behandlung ein höheres Komplikationsrisiko."
+        ],
+        "explanation": "Der Anlass zur Antibiotikagabe kann gleichzeitig selbst das Ergebnis beeinflussen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Anlass zur Antibiotikagabe kann gleichzeitig selbst das Ergebnis beeinflussen."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Antibiotika sind unwirksam, weil die Empfänger mehr Komplikationen haben.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Unklar: Die Antibiotikagruppe hatte möglicherweise bereits vor der Behandlung ein höheres Komplikationsrisiko.",
+            "isCorrect": true
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Alle Ergebnisse sind zuverlässig, weil beide Gruppen aus derselben Praxis stammen.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Antibiotika wirken nur bei Patienten ohne Vorerkrankungen.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-18T17:35:09.229Z"
+      }
+    },
+    {
+      "id": "question:42432",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "42432",
+      "sourceStepId": null,
+      "sourceProgress": "width: 71.4286%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "i"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "c"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "e"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "h"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "t"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "n"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "u"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "r"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "s"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "s"
+          },
+          {
+            "key": "10",
+            "position": 11,
+            "text": "e"
+          },
+          {
+            "key": "11",
+            "position": 12,
+            "text": "s"
+          },
+          {
+            "key": "12",
+            "position": 13,
+            "text": "t"
+          },
+          {
+            "key": "13",
+            "position": 14,
+            "text": "Q"
+          },
+          {
+            "key": "14",
+            "position": 15,
+            "text": "i"
+          },
+          {
+            "key": "15",
+            "position": 16,
+            "text": "u"
+          },
+          {
+            "key": "16",
+            "position": 17,
+            "text": "d"
+          },
+          {
+            "key": "17",
+            "position": 18,
+            "text": "t"
+          }
+        ],
+        "slotCount": 18,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": "Querschnittsstudie"
+      },
+      "title": "Lektion 2: Experimentelle und beobachtende Studien; Zeitrichtung und Datenquelle",
+      "prompt": "Erfasst eine Studie den Zustand der Patienten nur zu einem einzigen Zeitpunkt, handelt es sich um eine […] .",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Erfasst eine Studie den Zustand der Patienten nur zu einem einzigen Zeitpunkt, handelt es sich um eine […] ."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Buchstaben: i · c · e · h · t · n · u · r · s · s · e · s · t · Q · i · u · d · t"
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "Querschnittsstudie",
+        "textEvidence": {
+          "submittedText": "Querschnittsstudie",
+          "sourceRevealedWord": "Querschnittsstudie",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Querschnittsstudien erheben Exposition und Ergebnis ohne Verlaufsbeobachtung in einer Momentaufnahme.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Querschnittsstudien erheben Exposition und Ergebnis ohne Verlaufsbeobachtung in einer Momentaufnahme."
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-18T17:35:19.465Z"
+      }
+    },
+    {
+      "id": "question:42436",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "42436",
+      "sourceStepId": null,
+      "sourceProgress": "width: 85.7143%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Experimentelle und beobachtende Studien; Zeitrichtung und Datenquelle",
+      "prompt": "Ein Forscher rekrutiert ab heute Patienten und dokumentiert definierte Daten; ein anderer arbeitet mit älteren Behandlungsakten. Was ist der zentrale praktische Unterschied?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Forscher rekrutiert ab heute Patienten und dokumentiert definierte Daten; ein anderer arbeitet mit älteren Behandlungsakten. Was ist der zentrale praktische Unterschied?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nur die Bearbeitungsgeschwindigkeit; die Datenqualität ist gleich."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die erste ist zwingend experimentell und die zweite zwingend beobachtend."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Retrospektive Altakten können für eine andere Aufgabe erstellt worden sein und für die jetzige Forschung entscheidende Daten vermissen lassen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Analyse alter Akten ist immer Querschnitt, neue Daten sind immer longitudinal."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Nur die Bearbeitungsgeschwindigkeit; die Datenqualität ist gleich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die Bearbeitungsgeschwindigkeit; die Datenqualität ist gleich."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die erste ist zwingend experimentell und die zweite zwingend beobachtend.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die erste ist zwingend experimentell und die zweite zwingend beobachtend."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Retrospektive Altakten können für eine andere Aufgabe erstellt worden sein und für die jetzige Forschung entscheidende Daten vermissen lassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Retrospektive Altakten können für eine andere Aufgabe erstellt worden sein und für die jetzige Forschung entscheidende Daten vermissen lassen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Die Analyse alter Akten ist immer Querschnitt, neue Daten sind immer longitudinal.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Analyse alter Akten ist immer Querschnitt, neue Daten sind immer longitudinal."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "625cd678e2b4d16d091dd43d553af57c22275ca03fc88029b436f6ce07747ec3"
+        ],
+        "correctOptionTexts": [
+          "Retrospektive Altakten können für eine andere Aufgabe erstellt worden sein und für die jetzige Forschung entscheidende Daten vermissen lassen."
+        ],
+        "explanation": "Prospektiv geplante Datenerhebung kann die gesuchten Angaben gezielt erfassen; alte Akten sind nicht automatisch vollständig.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Prospektiv geplante Datenerhebung kann die gesuchten Angaben gezielt erfassen; alte Akten sind nicht automatisch vollständig."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Nur die Bearbeitungsgeschwindigkeit; die Datenqualität ist gleich.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die erste ist zwingend experimentell und die zweite zwingend beobachtend.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Retrospektive Altakten können für eine andere Aufgabe erstellt worden sein und für die jetzige Forschung entscheidende Daten vermissen lassen.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Die Analyse alter Akten ist immer Querschnitt, neue Daten sind immer longitudinal.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-18T17:35:29.199Z"
+      }
+    }
+  ]
+}

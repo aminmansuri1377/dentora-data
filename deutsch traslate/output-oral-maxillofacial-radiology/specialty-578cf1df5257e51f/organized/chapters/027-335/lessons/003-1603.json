@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1603/lesson.json",
+  "id": "1603",
+  "title": "Lektion 3: Wiederholungsanalyse, Belichtungstabellen und diagnostische Referenzwerte",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "335",
+    "title": "Einheit 27: Qualitätssicherung und Infektionsschutz",
+    "position": 27
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:a61cb9d5e1821f6993450ed97701ff700db8795d1cbe820b851430670e3f5a87",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "0220ff1ec7a60556400be323817ec7c49e8ba759dce65f055b244c7946a0b57c",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Qualitätssicherung ist ein organisatorisches System"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein wirksames **Quality-Assurance-Programm (QA)** benötigt eine **benannte verantwortliche Person**, die Prüfungen koordiniert und bei Problemen **Korrekturmaßnahmen veranlasst**. Die Quelle empfiehlt ein **Wiederholungsprotokoll (Repeat/Reject Log)** mit **täglicher Erfassung und wöchentlicher Auswertung**. Dadurch lassen sich Häufungen nach Personal, Projektion, defektem Rezeptor, Belichtungs-/Verarbeitungszustand oder Positionierungsfehler erkennen und Schulungen beziehungsweise technische Korrekturen gezielt planen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine **Belichtungstabelle (Exposure Chart)** soll nach Quellprotokoll **monatlich** auf **Lesbarkeit und Richtigkeit** kontrolliert werden, damit Patientenart, Projektion, Rezeptor und korrekte Belichtungsparameter konsistent miteinander verknüpft bleiben. Eine gut gestaltete Referenzaufnahme bzw. **Kontrollbildserie** erlaubt den Vergleich von Bilddichte und Kontrast im Tagesbetrieb; schleichende Veränderungen von Chemikalien, Geräteausgang oder Detektoren werden sichtbar."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Drei Phantomprüfungen der Bildqualität**: - **Ortsauflösung (Spatial Resolution):** Linienpaar-Testmuster, Einheit **Linienpaare/mm (lp/mm)**. - **Kontrastauflösung:** abgestufte **röntgenstrahlentransparente Vertiefungen** unterschiedlicher Tiefe/Breite in einem Plexiglasblock beurteilen. - **Dynamikumfang:** Bandbreite von Objektdicken bzw. Expositionsstufen, die der Rezeptor diagnostisch differenzierbar darstellt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Ergebnisse sollten regelmäßig mit dem festgelegten Geräte-Basiszustand verglichen werden; bloß „sieht okay aus“ ersetzt keine objektive Messung."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-14-1.webp",
+              "alt": "Beispiel einer Belichtungstabelle mit Geräteangaben",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/e30d3081cd0dcaff68417fe51abca161509823316856dea59dc5e28d61e17a03.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Beispiel einer Belichtungstabelle mit Geräteangaben"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 14.1)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:e5c0931c27351f4d8271d9b4b464d1e9f0cc22868578b5f0e6eeced763077c54",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "662c16d079f07df8ac43e09610daa5bc6ab0d1f76447e729a6406f116ac079e8",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Diagnostic Reference Levels und Achievable Dose"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Diagnostischer Referenzwert (Diagnostic Reference Level, DRL)** ist nach der Quelle ein **Dosiskennwert für die Optimierung**, häufig ungefähr an der **75. Perzentile** repräsentativer Praxis-/Klinikverteilungen orientiert. Er ist **kein individueller Patienten-Dosisgrenzwert**. Ein dauerhaftes Überschreiten fordert zur technischen und klinischen Ursachenanalyse auf."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die **Achievable Dose (erreichbare Dosis)** wird im hier verwendeten US-Beispiel ungefähr an der **50. Perzentile** festgelegt und dient als nächster Optimierungsschritt, nachdem auffällig hohe Dosen korrigiert sind."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Historische Vergleichskennwerte aus der Quelle: - **Intraoral:** Referenz **1,6 mGy**, erreichbar **1,2 mGy**. - **Panorama:** Referenz **100 mGy·cm²**, erreichbar **76 mGy·cm²**. - **Kephalometrie:** Referenz **0,14 mGy**, erreichbar **0,09 mGy**. - Für **CBCT** meldet diese ältere Quelle noch keine festgelegten entsprechenden Kennwerte."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Wichtig:** Der tatsächliche Stand nationaler oder europäischer DRL sowie die korrekte Messgröße (Dosisflächenprodukt, Einfallsdosis usw.) muss **aktuell geprüft** werden. Unterschiedliche Messgrößen sind nicht ohne Umrechnung vergleichbar."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-14-5.webp",
+              "alt": "Täglicher Vergleich der Aufnahmen mit einer Referenzaufnahme",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/23f69a630999d135d3dc6fcf178fbb9f05cfd17c6b290ed485ea7c761c0c04f0.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Täglicher Vergleich der Aufnahmen mit einer Referenzaufnahme"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 14.5)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28821",
+      "sourceId": "28821",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "6e77210ae76a0e22dd3ed300f8fd0dc9502d3cf36521e7d0248bd72f2b60bce8",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche organisatorische Voraussetzung gehört zu einem wirksamen Qualitätssicherungsprogramm?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche organisatorische Voraussetzung gehört zu einem wirksamen Qualitätssicherungsprogramm?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das Programm soll von allen Mitarbeitern ohne Verantwortungszuweisung nebenbei durchgeführt werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine benannte verantwortliche Person für Programmumsetzung und Koordination notwendiger Korrekturmaßnahmen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Korrekturen sind erst nach einem vollständigen Geräteausfall sinnvoll."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Qualitätssicherung kann nur durch die Verkaufsfirma durchgeführt werden."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "668eabed8c0be9f94171abb3129b36540c2fc6cdda34b4d3e7708bfdfc531b90",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Das Programm soll von allen Mitarbeitern ohne Verantwortungszuweisung nebenbei durchgeführt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Programm soll von allen Mitarbeitern ohne Verantwortungszuweisung nebenbei durchgeführt werden."
+            }
+          ]
+        },
+        {
+          "id": "71b4dc9f21b6a67f775ba06a31f5a4e7440ada8b2243d2651564365b4fb3164a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Eine benannte verantwortliche Person für Programmumsetzung und Koordination notwendiger Korrekturmaßnahmen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine benannte verantwortliche Person für Programmumsetzung und Koordination notwendiger Korrekturmaßnahmen."
+            }
+          ]
+        },
+        {
+          "id": "8bf890160fac4764ecba5932342cf32322e32909f5c0d9141edb0d107b3e3afb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Korrekturen sind erst nach einem vollständigen Geräteausfall sinnvoll.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Korrekturen sind erst nach einem vollständigen Geräteausfall sinnvoll."
+            }
+          ]
+        },
+        {
+          "id": "7cb2a40bbc0d6ebaf791ac49b258e21001b2880a81681520b65096705925590e",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Qualitätssicherung kann nur durch die Verkaufsfirma durchgeführt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Qualitätssicherung kann nur durch die Verkaufsfirma durchgeführt werden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "668eabed8c0be9f94171abb3129b36540c2fc6cdda34b4d3e7708bfdfc531b90"
+        ],
+        "explanation": "Verantwortlichkeiten ermöglichen eine konsequente Fehlerbehebung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Verantwortlichkeiten ermöglichen eine konsequente Fehlerbehebung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:59:20.774Z"
+      }
+    },
+    {
+      "id": "question:28824",
+      "sourceId": "28824",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "d248597ac7ea75c24868caf0fd280481c9f34a64b1ce222b3fdaa4c2d2102db5",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie sollten Wiederholungsaufnahmen dokumentiert und ausgewertet werden?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie sollten Wiederholungsaufnahmen dokumentiert und ausgewertet werden?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur einmal jährlich ohne Ursachenanalyse protokollieren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich erfolgreiche Aufnahmen erfassen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Täglich erfassen und wöchentlich auf Muster nach Operator, Projektion, Rezeptor oder Verarbeitung überprüfen und daraus Maßnahmen ableiten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Wiederholungslisten dürfen nicht zu Schulungen oder Korrekturen führen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "08df042e4b28e70ab2005ddeeca219c177da12b6ce5dfd9546d71429eb147801",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur einmal jährlich ohne Ursachenanalyse protokollieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur einmal jährlich ohne Ursachenanalyse protokollieren."
+            }
+          ]
+        },
+        {
+          "id": "d91c156bab4d375c613d32d3bbfba7e73cc372ff52d4c5d06820c00a80934c9e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ausschließlich erfolgreiche Aufnahmen erfassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich erfolgreiche Aufnahmen erfassen."
+            }
+          ]
+        },
+        {
+          "id": "c0711aa5a072d44e9da188e7c6e84b4132010a70de897a7e664294f9a04ce5aa",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Täglich erfassen und wöchentlich auf Muster nach Operator, Projektion, Rezeptor oder Verarbeitung überprüfen und daraus Maßnahmen ableiten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Täglich erfassen und wöchentlich auf Muster nach Operator, Projektion, Rezeptor oder Verarbeitung überprüfen und daraus Maßnahmen ableiten."
+            }
+          ]
+        },
+        {
+          "id": "d4b733d72bd0e6634cd8a4fa3d35edaa56aff1ec050d89de1c784cca249d8797",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Wiederholungslisten dürfen nicht zu Schulungen oder Korrekturen führen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wiederholungslisten dürfen nicht zu Schulungen oder Korrekturen führen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c0711aa5a072d44e9da188e7c6e84b4132010a70de897a7e664294f9a04ce5aa"
+        ],
+        "explanation": "Ein tägliches Log mit wöchentlicher Auswertung zeigt systematische Fehler.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein tägliches Log mit wöchentlicher Auswertung zeigt systematische Fehler."
+          }
+        ],
+        "observedAt": "2026-11-17T17:59:27.847Z"
+      }
+    },
+    {
+      "id": "question:28827",
+      "sourceId": "28827",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "63d606cadda301b132e010d014ad2c203bb9087b7166f9b29ddddea7091d0170",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie oft und wofür wird die Belichtungstabelle nach der Quelle geprüft?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie oft und wofür wird die Belichtungstabelle nach der Quelle geprüft?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Monatlich, um Lesbarkeit und Genauigkeit der Angaben sicherzustellen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur bei Erstinstallation, da die Angaben nie veralten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Täglich ausschließlich zur Kontrolle der Rezeptorseriennummer."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle fünf Jahre nur hinsichtlich der Papierfarbe."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "5a8dcd4504cff2ed568f4b9a1f2f7224e012bf1610871a4fefdefc981217ee83",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Monatlich, um Lesbarkeit und Genauigkeit der Angaben sicherzustellen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Monatlich, um Lesbarkeit und Genauigkeit der Angaben sicherzustellen."
+            }
+          ]
+        },
+        {
+          "id": "3d278f757d3bdc434854d1ad9ea1f2518f0c1d69bf8136a2bab1d6b53e097bde",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur bei Erstinstallation, da die Angaben nie veralten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur bei Erstinstallation, da die Angaben nie veralten."
+            }
+          ]
+        },
+        {
+          "id": "3518d9cde62b3b2cc6d7a6ac845029314faa65d83ef42024429d1aa7469d8aa0",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Täglich ausschließlich zur Kontrolle der Rezeptorseriennummer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Täglich ausschließlich zur Kontrolle der Rezeptorseriennummer."
+            }
+          ]
+        },
+        {
+          "id": "867ca3bd13ee715644d3470e98e52930f0a9b1031afee8ec2a03de8296981ae4",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Alle fünf Jahre nur hinsichtlich der Papierfarbe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle fünf Jahre nur hinsichtlich der Papierfarbe."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "3d278f757d3bdc434854d1ad9ea1f2518f0c1d69bf8136a2bab1d6b53e097bde"
+        ],
+        "explanation": "Korrekte Exposure Charts unterstützen reproduzierbare Aufnahmeparameter.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Korrekte Exposure Charts unterstützen reproduzierbare Aufnahmeparameter."
+          }
+        ],
+        "observedAt": "2026-11-17T17:59:33.835Z"
+      }
+    },
+    {
+      "id": "question:28830",
+      "sourceId": "28830",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "76603753b0a8ea7d2072e7859a0bb1d56ae54de550e69ce76c721e975d053413",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie prüft man Ortsauflösung, Kontrastauflösung und Dynamikbereich eines Systems?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie prüft man Ortsauflösung, Kontrastauflösung und Dynamikbereich eines Systems?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur mit subjektiver Betrachtung eines einzelnen Patientenbildes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mit Linienpaarphantom in lp/mm, abgestuften röntgentransparenten Bohrungen im Plexiglas und einer Serie unterschiedlicher Expositions- bzw. Dickenstufen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur mit der Messung der Röhrenaußentemperatur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur durch Kontrolle des Tastaturlayouts."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "f67ebf580e8fba8ea90a3aec109d674c7fd7357f2487bac452b8ab57df5be7cd",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur mit subjektiver Betrachtung eines einzelnen Patientenbildes.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur mit subjektiver Betrachtung eines einzelnen Patientenbildes."
+            }
+          ]
+        },
+        {
+          "id": "1cc7cfa0d8cd5f02cf40182b065cf2d07a83734cbf85fbdbc96577a19353b816",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Mit Linienpaarphantom in lp/mm, abgestuften röntgentransparenten Bohrungen im Plexiglas und einer Serie unterschiedlicher Expositions- bzw. Dickenstufen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mit Linienpaarphantom in lp/mm, abgestuften röntgentransparenten Bohrungen im Plexiglas und einer Serie unterschiedlicher Expositions- bzw. Dickenstufen."
+            }
+          ]
+        },
+        {
+          "id": "d2692458727b4cc382e66510be6275127ff3e5743d7d947575c683eddc330b88",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur mit der Messung der Röhrenaußentemperatur.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur mit der Messung der Röhrenaußentemperatur."
+            }
+          ]
+        },
+        {
+          "id": "1c1ba60c26d16752faaa0675c261650804b29586ff8be35ef8158c12b01cb9d3",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur durch Kontrolle des Tastaturlayouts.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur durch Kontrolle des Tastaturlayouts."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d2692458727b4cc382e66510be6275127ff3e5743d7d947575c683eddc330b88"
+        ],
+        "explanation": "Die drei Parameter sind unterschiedliche technische Eigenschaften von Detektor und Bilddarstellung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die drei Parameter sind unterschiedliche technische Eigenschaften von Detektor und Bilddarstellung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:59:41.127Z"
+      }
+    },
+    {
+      "id": "question:28832",
+      "sourceId": "28832",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "93d9722645a3d4943dbeb965a69b21ea2590587d79259976826b70e8a6af5ec4",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie interpretiert die Quelle DRL und Achievable Dose?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie interpretiert die Quelle DRL und Achievable Dose?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DRL ist ein verbindlicher jährlicher Individualgrenzwert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Achievable Dose ist grundsätzlich die 99. Perzentile."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DRL und erreichbare Dosis sind ohne Unterschied dieselbe Zahl."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DRL ungefähr 75. Perzentile für erste Optimierung, Achievable Dose ungefähr 50. Perzentile als weitergehendes Ziel."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a8ca6c674460ff60ac6f4b060b8450e84e529f952fa59eafa10261f9ae1e1ab6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "DRL ist ein verbindlicher jährlicher Individualgrenzwert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DRL ist ein verbindlicher jährlicher Individualgrenzwert."
+            }
+          ]
+        },
+        {
+          "id": "1c8b788f349b40705f0e5640e069b5d5c279791071a6fba6b7ec1098f2d27ccb",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Achievable Dose ist grundsätzlich die 99. Perzentile.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Achievable Dose ist grundsätzlich die 99. Perzentile."
+            }
+          ]
+        },
+        {
+          "id": "7e1dde5d3c8d2c3ecf62d0aa0d33f331d3cde472f65596d6736c28685dff115d",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "DRL und erreichbare Dosis sind ohne Unterschied dieselbe Zahl.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DRL und erreichbare Dosis sind ohne Unterschied dieselbe Zahl."
+            }
+          ]
+        },
+        {
+          "id": "4962c6712313f0a2de84d08992c2c70cd44c6db7510534f1a120efff8e7fbcdb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "DRL ungefähr 75. Perzentile für erste Optimierung, Achievable Dose ungefähr 50. Perzentile als weitergehendes Ziel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DRL ungefähr 75. Perzentile für erste Optimierung, Achievable Dose ungefähr 50. Perzentile als weitergehendes Ziel."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1c8b788f349b40705f0e5640e069b5d5c279791071a6fba6b7ec1098f2d27ccb"
+        ],
+        "explanation": "Ein DRL ist ein Optimierungsmaß, kein individueller gesetzlicher Dosisgrenzwert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein DRL ist ein Optimierungsmaß, kein individueller gesetzlicher Dosisgrenzwert."
+          }
+        ],
+        "observedAt": "2026-11-17T17:59:48.168Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:a61cb9d5e1821f6993450ed97701ff700db8795d1cbe820b851430670e3f5a87",
+      "at": "2026-11-17T17:58:45.232Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:e5c0931c27351f4d8271d9b4b464d1e9f0cc22868578b5f0e6eeced763077c54",
+      "at": "2026-11-17T17:58:47.330Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28821",
+      "at": "2026-11-17T17:58:48.937Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28824",
+      "at": "2026-11-17T17:59:22.390Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28827",
+      "at": "2026-11-17T17:59:29.440Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28830",
+      "at": "2026-11-17T17:59:35.298Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28832",
+      "at": "2026-11-17T17:59:42.754Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

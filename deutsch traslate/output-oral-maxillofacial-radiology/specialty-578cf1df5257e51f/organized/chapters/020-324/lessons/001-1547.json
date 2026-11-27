@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1547/lesson.json",
+  "id": "1547",
+  "title": "Lektion 1: Kephalostat – standardisierte und reproduzierbare Schädelaufnahmen",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "324",
+    "title": "Einheit 20: Kephalometrie und kraniofaziale Bildgebung",
+    "position": 20
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:3ca3666d2473302a6f90740c04e5176714a4124c9dfb0673422a1d2bd6e4cfe1",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "1bdced487da517db1422de7b64e0a23ca5cd20f4e49489216b1bff9df2fea578",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Ursprung der Kephalometrie und Funktion des Kephalostats"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kephalometrische Röntgenaufnahmen** zeichnen sich durch **standardisierte Projektionsgeometrie**, **bekannte Vergrößerung** und **reproduzierbare Aufnahmen** der kraniofazialen Region aus. **B. Holly Broadbent und Herbert Hofrath** entwickelten das Verfahren **1931 unabhängig voneinander**, um anthropometrische Prinzipien auf **Wachstumsbeobachtung** und Veränderungen durch **kieferorthopädische Therapie** zu übertragen. Die Zielsetzung war nicht nur ein Einzelbild, sondern **vergleichbare Messungen über die Zeit**, bei geringer Vergrößerung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der **Kephalostat** hält die relative Anordnung von **Schädel, Bildempfänger und Zentralstrahl konstant**. Zwei **Ohroliven/Ohrstützen** im äußeren Gehörgang stabilisieren den Kopf. Beim **lateralen Kephalogramm** begrenzt die **Nasionstütze** kraniokaudale Bewegung. **Radiopake Markierungen oder ein Messmaßstab** am Nasionträger erlauben die Vergrößerungsbestimmung direkt auf dem Röntgenbild. Durch Drehung des Kopfhaltesystems um **90°** sind orthogonale **posteroanteriore Aufnahmen (PA)** möglich."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Moderne Mehrzweckanlagen können Kephalostat, Panorama und **DVT/CBCT** an einer gemeinsamen Röntgenquelle betreiben. Für die Vergleichbarkeit gilt unabhängig von der Anlage, dass die Positionierung für alle Kontrolluntersuchungen standardisiert bleibt."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-7-1.webp",
+              "alt": "Kephalostat: Ohrstöpsel und Nasionstütze stabilisieren den Kopf",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/75dd299db0d7972e25609c2e2940e739798b4c35ecc2669ac537b66a7b6a3fd6.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kephalostat: Ohrstöpsel und Nasionstütze stabilisieren den Kopf"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 7.1)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:18df727c91723bffb1d8010b95ca391dd8678088dafc26cda94eb41a978aba13",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "0f311a412bc5cf7abaa070dbae9f65dd7b0325a9af5e28d52e9385cf221d9e48",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Geometrie, Vergrößerung und digitale Erfassung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die historische Lehrquelle nennt **Fokus-Objekt-Abstand (SOD) mindestens 150 cm**, **Objekt-Empfänger-Abstand (OID) üblicherweise 15–20 cm** und im Zentrum des Kephalostats **etwa 10–15 % Bildvergrößerung**. Die geometrische Vergrößerung berechnet sich als **SID/SOD** (Fokus-Empfänger-Abstand geteilt durch Fokus-Objekt-Abstand). Der Objekt-Empfänger-Abstand muss **bei Verlaufsbildern desselben Patienten konstant** bleiben. Bei aktuellen integrierten Digitalgeräten sind viele Abstände gerätespezifisch festgelegt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Je **näher am Empfänger**, desto **kleiner** die Vergrößerung. Deshalb wird eine **koronale Schädelaufnahme PA statt AP** belichtet: Das interessierende Gesichtsskelett liegt näher am Empfänger. Auf dem **lateralen** Kephalogramm ist die berechnete Standardvergrößerung besonders auf **Mittellinienstrukturen** anwendbar, deren Objekt-Empfänger-Abstand definiert ist; seitlich gelegene Objekte vergrößern sich abweichend."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Drei Aufnahmearten:** (1) konventioneller **Film oder PSP** mit kurzer Einzelbelichtung; (2) digitales **One-shot-System**, großflächiger Szintillator wie **CsI oder Gd₂O₂S**, optische Faserankopplung zum CMOS-Detektor, etwa **1 Sekunde** – geringes Bewegungsrisiko; (3) digitales **Scanning**, synchron bewegtes schmales vertikales **CMOS-Array von 4–7 mm Breite**, typisch **4–20 Sekunden**. Analyseprinzipien sind vergleichbar. Für das **Weichgewebeprofil** wird bei Film, PSP und nicht scannenden Systemen häufig ein **keilförmiger Filter** zur Reduktion der anterioren Strahlenintensität verwendet; beim Scan kann die **Geschwindigkeit im vorderen Bereich erhöht** werden, sodass dort weniger Exposition ankommt. Zahlen sind historische Quellwerte, keine allgemeine Gerätevorgabe."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-7-2.webp",
+              "alt": "Projektionsgeometrie der kephalometrischen Radiographie",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/4cbd19a314bab56618cb183233574498dc069683ad85934f1488254c39cff2e4.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Projektionsgeometrie der kephalometrischen Radiographie"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 7.2)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:27485",
+      "sourceId": "27485",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "a744cc06bdb4f6c412e457ed11ca41771b36d62b1692f7f1f4039d4842411064",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche drei Merkmale definieren eine kephalometrische Aufnahme?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche drei Merkmale definieren eine kephalometrische Aufnahme?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Null Vergrößerung, keinerlei Überlagerung, vollständige dreidimensionale Rekonstruktion."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Standardisierte Projektionsgeometrie, bekannte Vergrößerung und reproduzierbare Aufnahmen des kraniofazialen Skeletts."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Immer niedrigste mögliche Dosis, kürzeste Zeit, ohne Kopfhalterung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Höchste extraorale Auflösung und bessere Approximalkarieserkennung als Bitewing."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "468914e93c2145d9140cd4d3f2b4c1440ae593b2ee942e7abbb55ed2e78b7975",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Null Vergrößerung, keinerlei Überlagerung, vollständige dreidimensionale Rekonstruktion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Null Vergrößerung, keinerlei Überlagerung, vollständige dreidimensionale Rekonstruktion."
+            }
+          ]
+        },
+        {
+          "id": "13abb4579e00b265bad8b791f5a83b5394db2471bf12c94b5a1bd9a9ebbe185a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Standardisierte Projektionsgeometrie, bekannte Vergrößerung und reproduzierbare Aufnahmen des kraniofazialen Skeletts.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Standardisierte Projektionsgeometrie, bekannte Vergrößerung und reproduzierbare Aufnahmen des kraniofazialen Skeletts."
+            }
+          ]
+        },
+        {
+          "id": "f15a7c29adfd12c82895df3e1bb5290d6d983ce6f198cab30d2e9682dee53d05",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Immer niedrigste mögliche Dosis, kürzeste Zeit, ohne Kopfhalterung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Immer niedrigste mögliche Dosis, kürzeste Zeit, ohne Kopfhalterung."
+            }
+          ]
+        },
+        {
+          "id": "dab46405530da3c8b190b87c576df36d69f876d71c91ba851db5c05b0f92fd22",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Höchste extraorale Auflösung und bessere Approximalkarieserkennung als Bitewing.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Höchste extraorale Auflösung und bessere Approximalkarieserkennung als Bitewing."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "13abb4579e00b265bad8b791f5a83b5394db2471bf12c94b5a1bd9a9ebbe185a"
+        ],
+        "explanation": "Reproduzierbarkeit ist zentral, da serieller Wachstums- und Therapieeffektvergleich angestrebt wird.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Reproduzierbarkeit ist zentral, da serieller Wachstums- und Therapieeffektvergleich angestrebt wird."
+          }
+        ],
+        "observedAt": "2026-11-17T17:08:50.148Z"
+      }
+    },
+    {
+      "id": "question:27488",
+      "sourceId": "27488",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "66188bfc99513f9280d7b78b435de48577c25bbad5d2bb83778ec3a7dd38e3ea",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aufgabe übernimmt ein Kephalostat?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aufgabe übernimmt ein Kephalostat?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er hält die räumliche Beziehung von Schädel, Strahl und Empfänger bei wiederholten Aufnahmen konstant."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er eliminiert jede Vergrößerung durch Direktkontakt aller Strukturen zum Detektor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er ändert die Strahlrichtung für jede Landmarke während einer einzigen Belichtung automatisch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er reguliert allein die lokale Strahlenintensität und ersetzt jeden Weichgewebsfilter."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "19e81b7f785ce3984c9a76f209da306cdbccdfafc5ee4af84159eed10678ebd9",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Er hält die räumliche Beziehung von Schädel, Strahl und Empfänger bei wiederholten Aufnahmen konstant.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er hält die räumliche Beziehung von Schädel, Strahl und Empfänger bei wiederholten Aufnahmen konstant."
+            }
+          ]
+        },
+        {
+          "id": "bed9e89cdd3f44ebe4cf480375f4f6dd7257d5ff35ea1e74eb27184e0fd607a6",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Er eliminiert jede Vergrößerung durch Direktkontakt aller Strukturen zum Detektor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er eliminiert jede Vergrößerung durch Direktkontakt aller Strukturen zum Detektor."
+            }
+          ]
+        },
+        {
+          "id": "3c5e333490d492ae3565e9c4f7e52a3bf2e4be710161519c754322804a9bf925",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Er ändert die Strahlrichtung für jede Landmarke während einer einzigen Belichtung automatisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er ändert die Strahlrichtung für jede Landmarke während einer einzigen Belichtung automatisch."
+            }
+          ]
+        },
+        {
+          "id": "c56ee78bbcd2a50abd07b3d3b23b0b6bb75c72be444a0b2b239a1188c90f8c5b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Er reguliert allein die lokale Strahlenintensität und ersetzt jeden Weichgewebsfilter.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er reguliert allein die lokale Strahlenintensität und ersetzt jeden Weichgewebsfilter."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "19e81b7f785ce3984c9a76f209da306cdbccdfafc5ee4af84159eed10678ebd9"
+        ],
+        "explanation": "Die feste reproduzierbare Geometrie ist die Kernfunktion.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die feste reproduzierbare Geometrie ist die Kernfunktion."
+          }
+        ],
+        "observedAt": "2026-11-17T17:08:56.301Z"
+      }
+    },
+    {
+      "id": "question:27493",
+      "sourceId": "27493",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "d90695bbcb80eca05139c100b9b506ffe6171bced5d3a601e704179b9ee3f675",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum wird die frontale kephalometrische Projektion gewöhnlich PA statt AP gewählt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum wird die frontale kephalometrische Projektion gewöhnlich PA statt AP gewählt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Damit der Halswirbelsäulenschatten vollständig entfällt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Allein zum besseren Schutz von Augen und Schilddrüse."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil das interessierende Gesichtsskelett näher zum Empfänger liegt und daher weniger vergrößert wird."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil der Patient dabei stabiler an den Detektor gelehnt ist."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ccbef03838e451f08fa4f397f53566a7e2ba9fca5e69b6ba176d8ea5ba505c05",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Damit der Halswirbelsäulenschatten vollständig entfällt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Damit der Halswirbelsäulenschatten vollständig entfällt."
+            }
+          ]
+        },
+        {
+          "id": "65599bd99cf4ed749c4d726d8d6c375c89347043bc2dcbd1ca88e32562fbbcc8",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Allein zum besseren Schutz von Augen und Schilddrüse.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein zum besseren Schutz von Augen und Schilddrüse."
+            }
+          ]
+        },
+        {
+          "id": "73552f39a808c77cc651c411369475a8181ff3e980de3f2887c7cf49fd0428cb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil das interessierende Gesichtsskelett näher zum Empfänger liegt und daher weniger vergrößert wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil das interessierende Gesichtsskelett näher zum Empfänger liegt und daher weniger vergrößert wird."
+            }
+          ]
+        },
+        {
+          "id": "6728558b53d21c02a6497c245a0d58bf5b8758d3ccdf31b784d72255807cf38d",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil der Patient dabei stabiler an den Detektor gelehnt ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil der Patient dabei stabiler an den Detektor gelehnt ist."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "73552f39a808c77cc651c411369475a8181ff3e980de3f2887c7cf49fd0428cb"
+        ],
+        "explanation": "Der Objekt-Empfänger-Abstand bestimmt die Vergrößerung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Objekt-Empfänger-Abstand bestimmt die Vergrößerung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:09:02.908Z"
+      }
+    },
+    {
+      "id": "question:27496",
+      "sourceId": "27496",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "1e6f1c97a5e904a5023b12d4ce3eb93f1701ec4cc10c2e1328176084f4093047",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie wird das Weichteilprofil in Scanning- bzw. nicht scannenden Systemen sichtbar gehalten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie wird das Weichteilprofil in Scanning- bzw. nicht scannenden Systemen sichtbar gehalten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Scanning verlangsamt vorn und One-shot erhöht anterior die Strahlendosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide verwenden zwingend denselben absorbierenden Keil direkt vor dem Patienten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weder benötigt eine besondere Maßnahme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nicht scannend: keilförmiger Filter zur Reduktion anteriorer Intensität; Scanning: erhöhte Vorschubgeschwindigkeit im Frontbereich."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "43021f0d4caa335fc80da47e480db21143b6fdd8ee4af46b8ab7c4c5a5a2d067",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Scanning verlangsamt vorn und One-shot erhöht anterior die Strahlendosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Scanning verlangsamt vorn und One-shot erhöht anterior die Strahlendosis."
+            }
+          ]
+        },
+        {
+          "id": "ac6450a8b41843070c3d772a54fd07391acb31a43388b8321d12a562a6c485da",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Beide verwenden zwingend denselben absorbierenden Keil direkt vor dem Patienten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide verwenden zwingend denselben absorbierenden Keil direkt vor dem Patienten."
+            }
+          ]
+        },
+        {
+          "id": "479e089b20272b1457bbfda6007a204a5d6d431a6971344a7e6b61bc1c776bb8",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weder benötigt eine besondere Maßnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weder benötigt eine besondere Maßnahme."
+            }
+          ]
+        },
+        {
+          "id": "8de08d80c87452e1677b7324791e9b015692733d2e3f4d0710847da889652036",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nicht scannend: keilförmiger Filter zur Reduktion anteriorer Intensität; Scanning: erhöhte Vorschubgeschwindigkeit im Frontbereich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nicht scannend: keilförmiger Filter zur Reduktion anteriorer Intensität; Scanning: erhöhte Vorschubgeschwindigkeit im Frontbereich."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8de08d80c87452e1677b7324791e9b015692733d2e3f4d0710847da889652036"
+        ],
+        "explanation": "Beide Verfahren vermindern die effektive Exposition der dünneren anterioren Weichgewebsregion.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Beide Verfahren vermindern die effektive Exposition der dünneren anterioren Weichgewebsregion."
+          }
+        ],
+        "observedAt": "2026-11-17T17:09:09.889Z"
+      }
+    },
+    {
+      "id": "question:27499",
+      "sourceId": "27499",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "40bca9940b4407e062a07c8f16db33852321d7d0d82fc0361d055263ee1390fb",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Auf welche Strukturen kann die berechnete Vergrößerung eines lateralen Kephalogramms am ehesten angewandt werden?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Auf welche Strukturen kann die berechnete Vergrößerung eines lateralen Kephalogramms am ehesten angewandt werden?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Auf Mittellinienanatomie in der definierten Sagittalebene."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Auf alle Objekte im Bild gleichermaßen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich auf Detektor-nahe Knochen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Auf überhaupt keine Struktur, da sie immer nur theoretisch sei."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4f9a88cb5bd4d690b0c5163bcde264d7bfc40e3f56d7621e9fe0a27737714644",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Auf Mittellinienanatomie in der definierten Sagittalebene.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Auf Mittellinienanatomie in der definierten Sagittalebene."
+            }
+          ]
+        },
+        {
+          "id": "1829eba72968e65725e5273b3f941b41d676f2ffe652e7d85281b740d685cf68",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Auf alle Objekte im Bild gleichermaßen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Auf alle Objekte im Bild gleichermaßen."
+            }
+          ]
+        },
+        {
+          "id": "17daf3d8f008453278643ec8d010c2132d9a32492d37d0f02bc440d578fcab48",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich auf Detektor-nahe Knochen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich auf Detektor-nahe Knochen."
+            }
+          ]
+        },
+        {
+          "id": "a6533590480b2d51430c5cea55e4aba051157c8b81c719361f8d1c9e10a48665",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Auf überhaupt keine Struktur, da sie immer nur theoretisch sei.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Auf überhaupt keine Struktur, da sie immer nur theoretisch sei."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "4f9a88cb5bd4d690b0c5163bcde264d7bfc40e3f56d7621e9fe0a27737714644"
+        ],
+        "explanation": "Nur bei Mittellinienstrukturen ist die zugrunde gelegte Entfernung zum Detektor annähernd definiert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Nur bei Mittellinienstrukturen ist die zugrunde gelegte Entfernung zum Detektor annähernd definiert."
+          }
+        ],
+        "observedAt": "2026-11-17T17:09:16.239Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:3ca3666d2473302a6f90740c04e5176714a4124c9dfb0673422a1d2bd6e4cfe1",
+      "at": "2026-11-17T17:08:20.579Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:18df727c91723bffb1d8010b95ca391dd8678088dafc26cda94eb41a978aba13",
+      "at": "2026-11-17T17:08:22.621Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:27485",
+      "at": "2026-11-17T17:08:24.213Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:27488",
+      "at": "2026-11-17T17:08:51.780Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:27493",
+      "at": "2026-11-17T17:08:57.897Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:27496",
+      "at": "2026-11-17T17:09:04.528Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:27499",
+      "at": "2026-11-17T17:09:11.476Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

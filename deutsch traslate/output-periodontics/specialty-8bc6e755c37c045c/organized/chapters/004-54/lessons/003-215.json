@@ -1,0 +1,2370 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/215/lesson.json",
+  "id": "215",
+  "title": "Lektion 3: Umfassender Wiederholungstest – Grundlagen",
+  "specialtyKey": "8bc6e755c37c045c",
+  "chapter": {
+    "id": "54",
+    "title": "Alterung und klinische Zusammenhänge",
+    "position": 4
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "question:1311",
+      "sourceId": "1311",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "d814b555429439629da51143ace82e7e3c3ba462c2bdf55ffea3532cc6782ba9",
+      "position": 1,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bei einem Patienten beträgt die Breite der keratinisierten Gingiva 7 Millimeter und die Sulkustiefe 2 Millimeter. Wie breit ist die befestigte Gingiva?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei einem Patienten beträgt die Breite der keratinisierten Gingiva 7 Millimeter und die Sulkustiefe 2 Millimeter. Wie breit ist die befestigte Gingiva?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "9 Millimeter"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "5 Millimeter"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "7 Millimeter"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "2 Millimeter"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "01fe32a54c772aa0bc5e2158a5d2f3c1a827f64b3a71d81a005c1ee076f8afa1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "9 Millimeter",
+          "content": [
+            {
+              "tag": "text",
+              "text": "9 Millimeter"
+            }
+          ]
+        },
+        {
+          "id": "b364a4c8b188611791f7f83cd950e3cbf57a67b77951a83972f911abb57ffddf",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "5 Millimeter",
+          "content": [
+            {
+              "tag": "text",
+              "text": "5 Millimeter"
+            }
+          ]
+        },
+        {
+          "id": "22ad4531d4659f9dd8d51aa40c9e3fdb9eea4273341ca1f28d2deaf5f364c527",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "7 Millimeter",
+          "content": [
+            {
+              "tag": "text",
+              "text": "7 Millimeter"
+            }
+          ]
+        },
+        {
+          "id": "73a0db6d39b4ac5adf7ef886447ef421c047d7e2bbc0253f57c285903b4f9af0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "2 Millimeter",
+          "content": [
+            {
+              "tag": "text",
+              "text": "2 Millimeter"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "b364a4c8b188611791f7f83cd950e3cbf57a67b77951a83972f911abb57ffddf"
+        ],
+        "explanation": "Richtig. Die Breite der befestigten Gingiva entspricht der Breite der keratinisierten Gingiva abzüglich der Sulkustiefe: 7 minus 2 ergibt 5 Millimeter.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Die Breite der befestigten Gingiva entspricht der Breite der keratinisierten Gingiva abzüglich der Sulkustiefe: 7 minus 2 ergibt 5 Millimeter."
+          }
+        ],
+        "observedAt": "2026-11-16T12:59:36.882Z"
+      }
+    },
+    {
+      "id": "question:1316",
+      "sourceId": "1316",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 7.69231%;",
+      "contentKey": "8a4f83409d2389df2f68874f95a59576c05fe28ec76119c66673f11cf7018789",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Sondieren mit übermäßiger Kraft verursacht in gesundem Gewebe eine leichte Blutung. Welche Struktur wurde geschädigt, und warum ist diese Schädigung vorübergehend?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Sondieren mit übermäßiger Kraft verursacht in gesundem Gewebe eine leichte Blutung. Welche Struktur wurde geschädigt, und warum ist diese Schädigung vorübergehend?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das Zement, weil es lebenslang angelagert wird"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Knochenkamm, weil er einem raschen Umbau unterliegt"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die transseptalen Fasern, weil sie zum interdentalen Bindegewebe gehören und sich nach einer Zerstörung neu bilden"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die hemidesmosomale Anheftung des Saumepithels, da dessen Erneuerung 4 bis 6 Tage dauert"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "dc6b0e3e4638ee946474f4e4b0739057ab49eb5bd6e88e27b29a7a36cd581036",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Das Zement, weil es lebenslang angelagert wird",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Zement, weil es lebenslang angelagert wird"
+            }
+          ]
+        },
+        {
+          "id": "e241eebdc8bca388bf6bd0c0115c878a71b27d2116c8ccec6a7af2bd51599363",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Der Knochenkamm, weil er einem raschen Umbau unterliegt",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Knochenkamm, weil er einem raschen Umbau unterliegt"
+            }
+          ]
+        },
+        {
+          "id": "391a06eb6d264e803cd9a6d06960675987f7fe5b7d48ba87f98cb8b336660f12",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die transseptalen Fasern, weil sie zum interdentalen Bindegewebe gehören und sich nach einer Zerstörung neu bilden",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die transseptalen Fasern, weil sie zum interdentalen Bindegewebe gehören und sich nach einer Zerstörung neu bilden"
+            }
+          ]
+        },
+        {
+          "id": "454efa87dd93169a529f5a102f21ec4217206413d7f5853f644c7dd71758ae30",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die hemidesmosomale Anheftung des Saumepithels, da dessen Erneuerung 4 bis 6 Tage dauert",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die hemidesmosomale Anheftung des Saumepithels, da dessen Erneuerung 4 bis 6 Tage dauert"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "454efa87dd93169a529f5a102f21ec4217206413d7f5853f644c7dd71758ae30"
+        ],
+        "explanation": "Richtig analysiert! Die hemidesmosomale Anheftung ist die empfindlichste Verbindung und reißt bei übermäßiger Kraft. Aufgrund der schnellsten Erneuerungsrate im Parodont wird sie jedoch innerhalb weniger Tage vollständig wiederhergestellt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig analysiert! Die hemidesmosomale Anheftung ist die empfindlichste Verbindung und reißt bei übermäßiger Kraft. Aufgrund der schnellsten Erneuerungsrate im Parodont wird sie jedoch innerhalb weniger Tage vollständig wiederhergestellt."
+          }
+        ],
+        "observedAt": "2026-11-16T12:59:40.229Z"
+      }
+    },
+    {
+      "id": "question:1318",
+      "sourceId": "1318",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 15.3846%;",
+      "contentKey": "8535f926500deb7bc5a62a9d43131b31fe7fc513a957c9db9a8161071a48f9be",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Transseptale Fasern regenerieren auch nach einer Zerstörung des interdentalen Knochens und tragen zum Rezidiv nach kieferorthopädischer Behandlung bei.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Transseptale Fasern regenerieren auch nach einer Zerstörung des interdentalen Knochens und tragen zum Rezidiv nach kieferorthopädischer Behandlung bei."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Genau. Diese Fasern bilden sich nach der Knochenzerstörung erneut und bewahren die frühere Zahnposition als funktionelles Gedächtnis. Aus diesem Grund wurde die suprakrestale Fiberotomie entwickelt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Genau. Diese Fasern bilden sich nach der Knochenzerstörung erneut und bewahren die frühere Zahnposition als funktionelles Gedächtnis. Aus diesem Grund wurde die suprakrestale Fiberotomie entwickelt."
+          }
+        ],
+        "observedAt": "2026-11-16T12:59:43.688Z"
+      }
+    },
+    {
+      "id": "question:1320",
+      "sourceId": "1320",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 23.0769%;",
+      "contentKey": "83eafeb747a61098378440069db943fc55925b7994b0d2242fb77e1378f49d8c",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Aus welchen Anteilen besteht das suprakrestale Gewebeattachment, und welche Dimension besitzt es ungefähr?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Aus welchen Anteilen besteht das suprakrestale Gewebeattachment, und welche Dimension besitzt es ungefähr?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gingivaler Sulkus, Saumepithel und bindegewebiges Attachment; etwa 3 Millimeter"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Bindegewebe; etwa 1,07 Millimeter"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur das Saumepithel vom Sulkusboden bis zum bindegewebigen Attachment; etwa 0,97 Millimeter"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Saumepithel und bindegewebiges Attachment; etwa 2,04 Millimeter"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7e873d68a337b58663af32d7116f86a15f2772cae445a4ecdaa415e6866354cb",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Gingivaler Sulkus, Saumepithel und bindegewebiges Attachment; etwa 3 Millimeter",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gingivaler Sulkus, Saumepithel und bindegewebiges Attachment; etwa 3 Millimeter"
+            }
+          ]
+        },
+        {
+          "id": "9a208f3b5141cbe86eec820f98966db21616bb0d3907fcb3128bc340ccbc1cb5",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur Bindegewebe; etwa 1,07 Millimeter",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Bindegewebe; etwa 1,07 Millimeter"
+            }
+          ]
+        },
+        {
+          "id": "38221456bd65195280d74a1ae05afef8e38cb835131539ed2b81e8fa00b41fa4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur das Saumepithel vom Sulkusboden bis zum bindegewebigen Attachment; etwa 0,97 Millimeter",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur das Saumepithel vom Sulkusboden bis zum bindegewebigen Attachment; etwa 0,97 Millimeter"
+            }
+          ]
+        },
+        {
+          "id": "67eb454e49c93a97486c6b3bf748e444c4feacb0006e9074136afda99ade7475",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Saumepithel und bindegewebiges Attachment; etwa 2,04 Millimeter",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Saumepithel und bindegewebiges Attachment; etwa 2,04 Millimeter"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "67eb454e49c93a97486c6b3bf748e444c4feacb0006e9074136afda99ade7475"
+        ],
+        "explanation": "Richtig! Das suprakrestale Attachment besteht nur aus zwei Anteilen: dem Saumepithel mit etwa 0,97 und dem bindegewebigen Attachment mit etwa 1,07 Millimetern, insgesamt etwa 2,04 Millimetern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig! Das suprakrestale Attachment besteht nur aus zwei Anteilen: dem Saumepithel mit etwa 0,97 und dem bindegewebigen Attachment mit etwa 1,07 Millimetern, insgesamt etwa 2,04 Millimetern."
+          }
+        ],
+        "observedAt": "2026-11-16T12:59:47.193Z"
+      }
+    },
+    {
+      "id": "question:1324",
+      "sourceId": "1324",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 30.7692%;",
+      "contentKey": "7738025b60658ae50eb2299018bd37cdf9db3907b9081498a9d19330b772e3cd",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Sharpey-Fasern sind zementseitig seltener und dicker sowie knochenseitig zahlreicher und dünner.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Sharpey-Fasern sind zementseitig seltener und dicker sowie knochenseitig zahlreicher und dünner."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Richtig erkannt! Die Zuordnung war umgekehrt: zementseitig zahlreicher und dünner, knochenseitig seltener und dicker.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig erkannt! Die Zuordnung war umgekehrt: zementseitig zahlreicher und dünner, knochenseitig seltener und dicker."
+          }
+        ],
+        "observedAt": "2026-11-16T12:59:50.547Z"
+      }
+    },
+    {
+      "id": "question:1326",
+      "sourceId": "1326",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 38.4615%;",
+      "contentKey": "fc1c6fb76dbcbc68f620e7429186eeffb58e4ba0f814cec22a1c213195319beb",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Zuordnung ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zuordnung ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Malassez-Epithelreste: Ursprung einer radikulären Zyste – Zementikel: kalzifizierte Masse"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Malassez-Epithelreste: kalzifizierte Masse – Zementikel: Ursprung einer radikulären Zyste"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Malassez-Epithelreste: elastische Faser – Zementikel: Epithelzelle"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Malassez-Epithelreste: Abwehrzelle – Zementikel: Kollagenfaser"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "62482490b7844cb72644f532064a17ea2e9085d2dd200956454827454f3c83d4",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Malassez-Epithelreste: Ursprung einer radikulären Zyste – Zementikel: kalzifizierte Masse",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Malassez-Epithelreste: Ursprung einer radikulären Zyste – Zementikel: kalzifizierte Masse"
+            }
+          ]
+        },
+        {
+          "id": "10dcd76aa1d169e0182f70a1d5895514ff6630e86fc6b5d010fd6b610a114232",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Malassez-Epithelreste: kalzifizierte Masse – Zementikel: Ursprung einer radikulären Zyste",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Malassez-Epithelreste: kalzifizierte Masse – Zementikel: Ursprung einer radikulären Zyste"
+            }
+          ]
+        },
+        {
+          "id": "505fdba3e9de307b5831f69cea112e2a7b55aec31af5d8ede15b23f1113a8532",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Malassez-Epithelreste: elastische Faser – Zementikel: Epithelzelle",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Malassez-Epithelreste: elastische Faser – Zementikel: Epithelzelle"
+            }
+          ]
+        },
+        {
+          "id": "4bd272102ca575f3274235f5c61a2bf20914bb812c0cd501c32994c8fd623d7b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Malassez-Epithelreste: Abwehrzelle – Zementikel: Kollagenfaser",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Malassez-Epithelreste: Abwehrzelle – Zementikel: Kollagenfaser"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "62482490b7844cb72644f532064a17ea2e9085d2dd200956454827454f3c83d4"
+        ],
+        "explanation": "Genau. Malassez-Reste sind epithelial und können den Ursprung radikulärer Zysten bilden; Zementikel sind kalzifizierte Massen. Diese beiden Bestandteile des Desmodonts sind voneinander unabhängig.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Genau. Malassez-Reste sind epithelial und können den Ursprung radikulärer Zysten bilden; Zementikel sind kalzifizierte Massen. Diese beiden Bestandteile des Desmodonts sind voneinander unabhängig."
+          }
+        ],
+        "observedAt": "2026-11-16T12:59:54.036Z"
+      }
+    },
+    {
+      "id": "question:1331",
+      "sourceId": "1331",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 46.1538%;",
+      "contentKey": "be26a65cdefa1cfb072af5380dd4f5ea8eaa6f29b016587c67584dbd6bc1fcf1",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welches Schicksal ist bei einem avulsierten bleibenden Zahn nach langer trockener Lagerung und anschließender Replantation zu erwarten, und warum?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welches Schicksal ist bei einem avulsierten bleibenden Zahn nach langer trockener Lagerung und anschließender Replantation zu erwarten, und warum?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Vollständige Wiederherstellung des Attachments, da Zement gegen Austrocknung resistent ist und sich die PDL-Zellen erneut vermehren"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schützende Hyperzementose, da die Zementanlagerung lebenslang fortbesteht"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Über Jahre keine Veränderung, da Zement gefäßfrei ist"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ersatzresorption und Ankylose, da die PDL-Zellen abgestorben sind und der Knochen die Wurzel unmittelbar ersetzt"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "c7d0bbff0a5e9ce469ac23e3e3d438580928db5ebb28faf9472bf1d482ada411",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Vollständige Wiederherstellung des Attachments, da Zement gegen Austrocknung resistent ist und sich die PDL-Zellen erneut vermehren",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vollständige Wiederherstellung des Attachments, da Zement gegen Austrocknung resistent ist und sich die PDL-Zellen erneut vermehren"
+            }
+          ]
+        },
+        {
+          "id": "63ae369e557080d5e800c53a019fc389165631b394034230618c6cf142c9adc3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Schützende Hyperzementose, da die Zementanlagerung lebenslang fortbesteht",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schützende Hyperzementose, da die Zementanlagerung lebenslang fortbesteht"
+            }
+          ]
+        },
+        {
+          "id": "ac1e8974303538171b389044c819aef068f87e30db139ec3d5a2641ff159e463",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Über Jahre keine Veränderung, da Zement gefäßfrei ist",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Über Jahre keine Veränderung, da Zement gefäßfrei ist"
+            }
+          ]
+        },
+        {
+          "id": "499d5affefd81486034b1cbfd34fe0023c052fe9a694c007f6811f51cc3de140",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ersatzresorption und Ankylose, da die PDL-Zellen abgestorben sind und der Knochen die Wurzel unmittelbar ersetzt",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ersatzresorption und Ankylose, da die PDL-Zellen abgestorben sind und der Knochen die Wurzel unmittelbar ersetzt"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "499d5affefd81486034b1cbfd34fe0023c052fe9a694c007f6811f51cc3de140"
+        ],
+        "explanation": "Vollkommen richtig. Ein vitales Desmodont schützt die Wurzel davor, durch Knochen ersetzt zu werden. Nach dem Absterben seiner Zellen behandelt der Körper die Wurzel wie einen Bestandteil des Knochens.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Vollkommen richtig. Ein vitales Desmodont schützt die Wurzel davor, durch Knochen ersetzt zu werden. Nach dem Absterben seiner Zellen behandelt der Körper die Wurzel wie einen Bestandteil des Knochens."
+          }
+        ],
+        "observedAt": "2026-11-16T12:59:57.541Z"
+      }
+    },
+    {
+      "id": "question:1332",
+      "sourceId": "1332",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 53.8462%;",
+      "contentKey": "cfa591851af7cc6713323ccac20bd148dc20e2afdf9670b43a8f8a3888fcccc8",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aussage über Zement ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage über Zement ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es besteht zu etwa 65 Prozent aus Mineral und besitzt wie Knochen Gefäße sowie ein Lymphgefäßnetz"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es ist stärker mineralisiert als Dentin"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es ist das am geringsten mineralisierte Hartgewebe und vollständig gefäß- sowie nervenfrei"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es unterliegt wie Knochen einem aktiven Umbau und wird als Reaktion auf Kräfte umgebaut"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "0c8f6a16f7a76bcafb1b501eeaf4c1a8ab72db42006460b2be53ad5d31ddcb9d",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es besteht zu etwa 65 Prozent aus Mineral und besitzt wie Knochen Gefäße sowie ein Lymphgefäßnetz",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es besteht zu etwa 65 Prozent aus Mineral und besitzt wie Knochen Gefäße sowie ein Lymphgefäßnetz"
+            }
+          ]
+        },
+        {
+          "id": "bdc089f880a001db87c8e74493cf4eccc3db7a4f4c21bfc260061940e244af8e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Es ist stärker mineralisiert als Dentin",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es ist stärker mineralisiert als Dentin"
+            }
+          ]
+        },
+        {
+          "id": "208eda325519330393656a4e4c2649288de9eba8bcbdb9abee8aeab27254f578",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Es ist das am geringsten mineralisierte Hartgewebe und vollständig gefäß- sowie nervenfrei",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es ist das am geringsten mineralisierte Hartgewebe und vollständig gefäß- sowie nervenfrei"
+            }
+          ]
+        },
+        {
+          "id": "06bcaaf69f7e07d2fb93831057e01fb240dc3be8ccc52e328dc30943dd2e13bd",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Es unterliegt wie Knochen einem aktiven Umbau und wird als Reaktion auf Kräfte umgebaut",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es unterliegt wie Knochen einem aktiven Umbau und wird als Reaktion auf Kräfte umgebaut"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "208eda325519330393656a4e4c2649288de9eba8bcbdb9abee8aeab27254f578"
+        ],
+        "explanation": "Richtig! Mit etwa 50 Prozent Mineralgehalt ist Zement das am geringsten mineralisierte Hartgewebe. Es besitzt weder Gefäße noch Nerven und wird ohne Umbau lediglich angelagert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig! Mit etwa 50 Prozent Mineralgehalt ist Zement das am geringsten mineralisierte Hartgewebe. Es besitzt weder Gefäße noch Nerven und wird ohne Umbau lediglich angelagert."
+          }
+        ],
+        "observedAt": "2026-11-16T13:00:31.248Z"
+      }
+    },
+    {
+      "id": "question:1337",
+      "sourceId": "1337",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "29a2f5f0cb88335533a7b6a5eba0dd3954fe7c31d50c0956300c245a4d73e37b",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aussage über Zement ist\nnicht richtig\n?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage über Zement ist "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "nicht richtig"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es enthält keine Lymphgefäße."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es besitzt Havers-Kanäle wie kortikaler Knochen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Seine apikale Dicke nimmt mit dem Alter auf ein Mehrfaches zu."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es ist gegenüber Resorption widerstandsfähiger als Alveolarknochen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e9452e0d18288de8e8a32245f788027890e80fc0149014a09be529777bf3f837",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es enthält keine Lymphgefäße.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es enthält keine Lymphgefäße."
+            }
+          ]
+        },
+        {
+          "id": "4161181322fa9fe4522309388aa263974dbd2f4d3fb9be7e1bd046b389d9f923",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Es besitzt Havers-Kanäle wie kortikaler Knochen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es besitzt Havers-Kanäle wie kortikaler Knochen."
+            }
+          ]
+        },
+        {
+          "id": "af5e41c780c22df5dc302676a6c002407ff8995bda4452705744d6b3db41705a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Seine apikale Dicke nimmt mit dem Alter auf ein Mehrfaches zu.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Seine apikale Dicke nimmt mit dem Alter auf ein Mehrfaches zu."
+            }
+          ]
+        },
+        {
+          "id": "55e357ca1a951a1e57985756e68912ffa98360f3bbb9bb350e1b4a826010e963",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Es ist gegenüber Resorption widerstandsfähiger als Alveolarknochen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es ist gegenüber Resorption widerstandsfähiger als Alveolarknochen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "4161181322fa9fe4522309388aa263974dbd2f4d3fb9be7e1bd046b389d9f923"
+        ],
+        "explanation": "Genau. Zement besitzt kein Havers-System, da es gefäßfrei ist und keine inneren Gefäßkanäle benötigt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Genau. Zement besitzt kein Havers-System, da es gefäßfrei ist und keine inneren Gefäßkanäle benötigt."
+          }
+        ],
+        "observedAt": "2026-11-16T13:00:06.915Z"
+      }
+    },
+    {
+      "id": "question:1339",
+      "sourceId": "1339",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 64.2857%;",
+      "contentKey": "88d3c7d627d32a280b192a6aa5543ea6cbafc572403b7a9bbda955e5a6228a3e",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bündelknochen wird nach einer Zahnextraktion rasch resorbiert, da sein Bestehen von den Sharpey-Fasern abhängt.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bündelknochen wird nach einer Zahnextraktion rasch resorbiert, da sein Bestehen von den Sharpey-Fasern abhängt."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig erkannt. Mit dem Verlust des Zahnes und der Sharpey-Fasern verliert der Bündelknochen seinen funktionellen Reiz. Dies ist eine wesentliche Ursache der Kieferkammresorption, insbesondere an der bukkalen Knochenlamelle.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig erkannt. Mit dem Verlust des Zahnes und der Sharpey-Fasern verliert der Bündelknochen seinen funktionellen Reiz. Dies ist eine wesentliche Ursache der Kieferkammresorption, insbesondere an der bukkalen Knochenlamelle."
+          }
+        ],
+        "observedAt": "2026-11-16T13:00:12.061Z"
+      }
+    },
+    {
+      "id": "question:1343",
+      "sourceId": "1343",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "7a516d9bd629995839e07679356a3320e150e132cd4b93412a28ae41d634efcf",
+      "position": 11,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bei einem Patienten unter Denosumabtherapie ist eine Zahnextraktion erforderlich. Was ist besonders zu beachten, und wie wirkt das Arzneimittel?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei einem Patienten unter Denosumabtherapie ist eine Zahnextraktion erforderlich. Was ist besonders zu beachten, und wie wirkt das Arzneimittel?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Starke Blutung; das Arzneimittel ist ein Antikoagulans"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Unwirksamkeit der Lokalanästhesie; das Arzneimittel beeinträchtigt die Nervenleitung im Kieferbereich"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Rasch fortschreitende Karies; das Arzneimittel vermindert den Speichelfluss und verursacht Mundtrockenheit"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MRONJ-Risiko; das Arzneimittel ist ein gegen RANKL gerichteter Antikörper und wirkt ähnlich wie OPG"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a3c552954f04243d418a33468a72d9887818044e6a9e998fc80b97dac7952349",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Starke Blutung; das Arzneimittel ist ein Antikoagulans",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Starke Blutung; das Arzneimittel ist ein Antikoagulans"
+            }
+          ]
+        },
+        {
+          "id": "e60bf91904ff3136680e6c5670ec2e0aafbcbcc16da076133d96bb0232ab3d8a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Unwirksamkeit der Lokalanästhesie; das Arzneimittel beeinträchtigt die Nervenleitung im Kieferbereich",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Unwirksamkeit der Lokalanästhesie; das Arzneimittel beeinträchtigt die Nervenleitung im Kieferbereich"
+            }
+          ]
+        },
+        {
+          "id": "2104236c814315c32a72716c81bce2a13b20ed43c3f55f16d681eeed235a32aa",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Rasch fortschreitende Karies; das Arzneimittel vermindert den Speichelfluss und verursacht Mundtrockenheit",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Rasch fortschreitende Karies; das Arzneimittel vermindert den Speichelfluss und verursacht Mundtrockenheit"
+            }
+          ]
+        },
+        {
+          "id": "1f1027ecd42dc20a20e2dc6c3fe568a8546b5b4d5b493cb097d5e2b0ceac86ba",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "MRONJ-Risiko; das Arzneimittel ist ein gegen RANKL gerichteter Antikörper und wirkt ähnlich wie OPG",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MRONJ-Risiko; das Arzneimittel ist ein gegen RANKL gerichteter Antikörper und wirkt ähnlich wie OPG"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1f1027ecd42dc20a20e2dc6c3fe568a8546b5b4d5b493cb097d5e2b0ceac86ba"
+        ],
+        "explanation": "Genau. Denosumab unterdrückt durch RANKL-Hemmung den Knochenumbau und erhöht das Risiko einer Kieferosteonekrose. Die Entscheidung muss in Abstimmung mit dem behandelnden Arzt getroffen werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Genau. Denosumab unterdrückt durch RANKL-Hemmung den Knochenumbau und erhöht das Risiko einer Kieferosteonekrose. Die Entscheidung muss in Abstimmung mit dem behandelnden Arzt getroffen werden."
+          }
+        ],
+        "observedAt": "2026-11-16T13:00:17.567Z"
+      }
+    },
+    {
+      "id": "question:1344",
+      "sourceId": "1344",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 78.5714%;",
+      "contentKey": "f3ab730e9fe6fab428fceb8f6ce346a769c05edd16c41abf1f40ce824c132d5d",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Kombination altersbedingter Veränderungen ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Kombination altersbedingter Veränderungen ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dünneres Zement, breiterer Parodontalspalt und höhere Knochendichte"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dickeres Zement, breiterer Parodontalspalt und höhere Knochendichte"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dickeres Zement, schmalerer Parodontalspalt und geringere Knochendichte"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dünneres Zement, schmalerer Parodontalspalt und höhere Knochendichte"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "89283adbc39d87675a1585e6bfe12bf3a4a5ee3ef39f386d7a11107de1ea97c4",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Dünneres Zement, breiterer Parodontalspalt und höhere Knochendichte",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dünneres Zement, breiterer Parodontalspalt und höhere Knochendichte"
+            }
+          ]
+        },
+        {
+          "id": "f778dd1a1380dba3d20d654bb848cc8e59ae406237c7a79df8d3966ff48b1dca",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Dickeres Zement, breiterer Parodontalspalt und höhere Knochendichte",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dickeres Zement, breiterer Parodontalspalt und höhere Knochendichte"
+            }
+          ]
+        },
+        {
+          "id": "4f8490de04c7701c978f270aef6c22aa90852cef7c529e0a855745f1f8b421bb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Dickeres Zement, schmalerer Parodontalspalt und geringere Knochendichte",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dickeres Zement, schmalerer Parodontalspalt und geringere Knochendichte"
+            }
+          ]
+        },
+        {
+          "id": "a630bfd8868fda1f188854d0cbd3ae8d62f6b58b9f79163b67e2ea3d1ad9742d",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Dünneres Zement, schmalerer Parodontalspalt und höhere Knochendichte",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dünneres Zement, schmalerer Parodontalspalt und höhere Knochendichte"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "4f8490de04c7701c978f270aef6c22aa90852cef7c529e0a855745f1f8b421bb"
+        ],
+        "explanation": "Richtig! Die drei Richtungen lauten: mehr Zement, schmalerer Parodontalspalt und geringere Knochendichte. Die Veränderungen verlaufen nicht alle in dieselbe Richtung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig! Die drei Richtungen lauten: mehr Zement, schmalerer Parodontalspalt und geringere Knochendichte. Die Veränderungen verlaufen nicht alle in dieselbe Richtung."
+          }
+        ],
+        "observedAt": "2026-11-16T13:00:23.002Z"
+      }
+    },
+    {
+      "id": "question:1348",
+      "sourceId": "1348",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "65df5c071078c8f83dff66829ecd47869db2eaa99295b820daf285cf90b8c4e3",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Die entscheidende Grenze zwischen Gingivitis und Parodontitis ist das Vorliegen beziehungsweise Fehlen eines Attachmentverlusts, nicht das Ausmaß von Rötung und Schwellung.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die entscheidende Grenze zwischen Gingivitis und Parodontitis ist das Vorliegen beziehungsweise Fehlen eines Attachmentverlusts, nicht das Ausmaß von Rötung und Schwellung."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig! Farbe und Schwellung zeigen die Entzündungsintensität, bestimmen jedoch nicht die diagnostische Grenze. Das allein entscheidende Kriterium ist die apikale Verlagerung des Attachments.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig! Farbe und Schwellung zeigen die Entzündungsintensität, bestimmen jedoch nicht die diagnostische Grenze. Das allein entscheidende Kriterium ist die apikale Verlagerung des Attachments."
+          }
+        ],
+        "observedAt": "2026-11-16T13:00:34.581Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "question:1311",
+      "at": "2026-11-16T12:59:34.936Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:1316",
+      "at": "2026-11-16T12:59:38.496Z",
+      "progress": "width: 7.69231%;"
+    },
+    {
+      "stepId": "question:1318",
+      "at": "2026-11-16T12:59:41.814Z",
+      "progress": "width: 15.3846%;"
+    },
+    {
+      "stepId": "question:1320",
+      "at": "2026-11-16T12:59:45.292Z",
+      "progress": "width: 23.0769%;"
+    },
+    {
+      "stepId": "question:1324",
+      "at": "2026-11-16T12:59:48.813Z",
+      "progress": "width: 30.7692%;"
+    },
+    {
+      "stepId": "question:1326",
+      "at": "2026-11-16T12:59:52.142Z",
+      "progress": "width: 38.4615%;"
+    },
+    {
+      "stepId": "question:1331",
+      "at": "2026-11-16T12:59:55.636Z",
+      "progress": "width: 46.1538%;"
+    },
+    {
+      "stepId": "question:1332",
+      "at": "2026-11-16T12:59:59.146Z",
+      "progress": "width: 53.8462%;"
+    },
+    {
+      "stepId": "question:1337",
+      "at": "2026-11-16T13:00:03.056Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:1339",
+      "at": "2026-11-16T13:00:08.513Z",
+      "progress": "width: 64.2857%;"
+    },
+    {
+      "stepId": "question:1343",
+      "at": "2026-11-16T13:00:13.680Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:1344",
+      "at": "2026-11-16T13:00:19.186Z",
+      "progress": "width: 78.5714%;"
+    },
+    {
+      "stepId": "question:1348",
+      "at": "2026-11-16T13:00:24.585Z",
+      "progress": "width: 85.7143%;"
+    },
+    {
+      "stepId": "question:1332",
+      "at": "2026-11-16T13:00:29.518Z",
+      "progress": "width: 86.6667%;"
+    },
+    {
+      "stepId": "question:1348",
+      "at": "2026-11-16T13:00:32.863Z",
+      "progress": "width: 93.3333%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

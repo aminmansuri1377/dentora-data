@@ -1,0 +1,986 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1944/lesson.json",
+  "id": "1944",
+  "title": "Lektion 58: Die ASA-PS-Klassifikation",
+  "specialtyKey": "d6dd39db909ba710",
+  "chapter": {
+    "id": "402",
+    "title": "Vitalparameter und ASA-Risikoklassifikation",
+    "position": 12
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:03114b7439656af2bbe6a33701bec1907ff06568a5b774966fe6965acac05b97",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "e4ac47fb743b7e23010a498f7424eed25dbc42cb1af511716faecb61580276dc",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Sechs ASA-Kategorien"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein 48-jähriger Patient hat gut kontrollierten Typ-2-Diabetes, raucht täglich und ist bei Alltagstätigkeiten nicht eingeschränkt. Die körperliche Vorerkrankung beeinflusst seine Einstufung für die Behandlungsplanung."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA I: klinisch gesunder, nichtrauchender Patient ohne relevante Systemerkrankung."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA II: leichte Systemerkrankung ohne wesentliche Funktionseinschränkung. Beispiele: Schwangerschaft, Nikotinkonsum, BMI 30–40, gut kontrollierter Diabetes oder Hypertonie, milde chronische Lungenkrankheit."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA III: schwere systemische Erkrankung mit relevanter Gesundheitsbeeinträchtigung. Beispiele: schlecht kontrollierter Diabetes/Blutdruck, COPD, BMI ≥40, aktive Hepatitis, regelmäßige Dialyse, Herzschrittmacher oder ältere zerebro-/kardiovaskuläre Ereignisse nach historischer ASA-Auflistung."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA IV: schwere Erkrankung mit fortwährender Bedrohung des Lebens, zum Beispiel laufende kardiale Ischämie, Sepsis oder kürzlich aufgetretener MI/Stroke. Die Vorlage nennt innerhalb von drei Monaten nach dem Ereignis."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA V: moribunder Patient, der ohne Operation voraussichtlich nicht überleben wird."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA VI: hirntoter Organspender vor Organentnahme."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "ASA-PS wurde ursprünglich für Anästhesierisiko entwickelt, wird aber auch als Kommunikationshilfe im ambulanten Behandlungskonzept genutzt. Sie ist kein vollständiger individueller perioperativer Risikoscore und darf nicht mechanisch auf ein starres Kalenderintervall reduziert werden."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:dc5de0e052380de69729a470a995d3a6561a73f78e8f32e7cf3af9b325fdc263",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "695c887beeb67d590b6f06258e6208bfb4c7bdfadf5ee02952db2720dced38c0",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Funktionelle Belastbarkeit: MET und Behandlungsampel"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Fragen Sie: Können Sie eine Etage Treppen steigen oder zwei Straßenblöcke gehen, ohne Brustschmerz, starke Atemnot oder ungewöhnliche Erschöpfung? Die Vorlage vergleicht eine solche Alltagsbelastung mit ungefähr vier metabolischen Äquivalenten (4 MET)."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA II: Alltagsaktivität gewöhnlich ohne besondere Einschränkung möglich."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA III: möglicherweise beschwerdefrei in Ruhe, aber Symptome unter Belastung."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ASA IV: schwere Beschwerden können schon in Ruhe bestehen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Unterschreiten von etwa 4 MET kann mit höherem kardialem Risiko verbunden sein; >10 MET zeigt sehr gute Belastbarkeit an."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Ampel des Ausgangstexts: ASA I grün (Standardbehandlung), II–III gelb (angepasste Behandlung), IV–V rot (elektive Eingriffe verschieben und fachärztlich planen)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Einstufung erfordert klinisches Urteil; mehrere Erkrankungen und deren Kontrolle können die ASA-Klasse verändern. Bei Unklarheit ärztliche Rücksprache einholen. Ein aktueller MI ist niemals allein durch ein kalenderbasiertes Abschneiden „sicher“ für elektive Eingriffe."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:36659",
+      "sourceId": "36659",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "dd9df3b8b3175894621026dc186146b480247afa0643289d05aaba0a2021dd50",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Person fällt nach der ASA-Beispielklassifikation am ehesten unter ASA II?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Person fällt nach der ASA-Beispielklassifikation am ehesten unter ASA II?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Eine 55-Jährige zwei Monate nach einem Schlaganfall.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine 55-Jährige zwei Monate nach einem Schlaganfall."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Ein gesunder, nicht rauchender 40-jähriger Mann, der regelmäßig Sport treibt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein gesunder, nicht rauchender 40-jähriger Mann, der regelmäßig Sport treibt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Ein 62-Jähriger mit COPD und Atemnot beim Treppensteigen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein 62-Jähriger mit COPD und Atemnot beim Treppensteigen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Eine ansonsten gesunde, nicht rauchende 28-jährige Frau im fünften Schwangerschaftsmonat.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine ansonsten gesunde, nicht rauchende 28-jährige Frau im fünften Schwangerschaftsmonat."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "1efeb9efdd6c436f2e8acae4a688fe0e9d39fa683c1a802a9197aaeafd519140"
+        ],
+        "correctOptionTexts": [
+          "Eine ansonsten gesunde, nicht rauchende 28-jährige Frau im fünften Schwangerschaftsmonat."
+        ],
+        "explanation": "Eine unkomplizierte Schwangerschaft wird in der ASA-PS-Klassifikation unter ASA II genannt.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Eine unkomplizierte Schwangerschaft wird in der ASA-PS-Klassifikation unter ASA II genannt."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Eine 55-Jährige zwei Monate nach einem Schlaganfall.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Ein gesunder, nicht rauchender 40-jähriger Mann, der regelmäßig Sport treibt.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Ein 62-Jähriger mit COPD und Atemnot beim Treppensteigen.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Eine ansonsten gesunde, nicht rauchende 28-jährige Frau im fünften Schwangerschaftsmonat.",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-19T14:28:14.499Z",
+        "sourceCorrectOptionHashes": [
+          "ac5eeaf1efa13ab4e5edd0c0e541b2c7671e13d87394308ef06938cac1b70cb9"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "1b48a4fbe4e8faf588213ed4485619f4397ea6b1c2cf23a425e182d701a3a922"
+        ]
+      }
+    },
+    {
+      "id": "question:36662",
+      "sourceId": "36662",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "81efb7485e8cd6fe0c8a5270e4e9f0a70b89d64382d800083bf97838c1be5305",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welcher Patient passt im Quellbeispiel zu ASA III?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Patient passt im Quellbeispiel zu ASA III?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Ein Patient mit gut eingestelltem Bluthochdruck, der nur eine Tablette einnimmt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Patient mit gut eingestelltem Bluthochdruck, der nur eine Tablette einnimmt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Ein Patient mit schwerer Niereninsuffizienz, der noch nicht regelmäßig dialysiert wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Patient mit schwerer Niereninsuffizienz, der noch nicht regelmäßig dialysiert wird."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Ein Patient mit Niereninsuffizienz, der regelmäßig wöchentlich hämodialysiert wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Patient mit Niereninsuffizienz, der regelmäßig wöchentlich hämodialysiert wird."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Ein Patient, bei dem vor einem Monat wegen einer Koronarobstruktion ein Stent eingesetzt wurde.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Patient, bei dem vor einem Monat wegen einer Koronarobstruktion ein Stent eingesetzt wurde."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "1f72421054c89f36a962dc51dbf77936bad9766ff6d157ee4ce32105f3a795f8"
+        ],
+        "correctOptionTexts": [
+          "Ein Patient mit Niereninsuffizienz, der regelmäßig wöchentlich hämodialysiert wird."
+        ],
+        "explanation": "Schwere chronische Erkrankung kann trotz stabiler dialytischer Behandlung ASA III bedeuten.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Schwere chronische Erkrankung kann trotz stabiler dialytischer Behandlung ASA III bedeuten."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Ein Patient mit gut eingestelltem Bluthochdruck, der nur eine Tablette einnimmt.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Ein Patient mit schwerer Niereninsuffizienz, der noch nicht regelmäßig dialysiert wird.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Ein Patient mit Niereninsuffizienz, der regelmäßig wöchentlich hämodialysiert wird.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Ein Patient, bei dem vor einem Monat wegen einer Koronarobstruktion ein Stent eingesetzt wurde.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:28:18.027Z",
+        "sourceCorrectOptionHashes": [
+          "01f55eb3e1bafa783f8c9dbd0b9e7b811dd888d18f60a19c7cacf0e9cddf1d63"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "756e5e949f0022e0d63b2c9c1c994f606a3912bdafa64eea8b3fcd171b575245"
+        ]
+      }
+    },
+    {
+      "id": "question:36665",
+      "sourceId": "36665",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 44.4444%;",
+      "contentKey": "bdd097126587eb6a7e3b1b928e4729f1e3e7193fde1d694a50c467448a0a7da4",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Patient erlitt vor sechs Wochen einen Myokardinfarkt. Welche Klasse nennt das historische ASA-Beispiel?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Patient erlitt vor sechs Wochen einen Myokardinfarkt. Welche Klasse nennt das historische ASA-Beispiel?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "ASA IV, weil der Herzinfarkt weniger als drei Monate zurückliegt (historische Quellzuordnung).",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ASA IV, weil der Herzinfarkt weniger als drei Monate zurückliegt (historische Quellzuordnung)."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "ASA III, weil der Infarkt stattgefunden hat, derzeit aber kein Brustschmerz vorliegt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ASA III, weil der Infarkt stattgefunden hat, derzeit aber kein Brustschmerz vorliegt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "ASA II, weil der Infarkt vorbei ist und die Medikamente regelmäßig genommen werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ASA II, weil der Infarkt vorbei ist und die Medikamente regelmäßig genommen werden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "ASA V, weil jeder Patient nach einem Infarkt unmittelbar zu sterben droht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ASA V, weil jeder Patient nach einem Infarkt unmittelbar zu sterben droht."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "65be616f7626effaabb751e97727c0e10a0aa99ae55fc94d9034d0d444d2bcc3"
+        ],
+        "correctOptionTexts": [
+          "ASA IV, weil der Herzinfarkt weniger als drei Monate zurückliegt (historische Quellzuordnung)."
+        ],
+        "explanation": "Ein frischer Myokardinfarkt weist auf hohes Risiko hin; elektive Intervention ist ärztlich zu planen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Ein frischer Myokardinfarkt weist auf hohes Risiko hin; elektive Intervention ist ärztlich zu planen."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "ASA IV, weil der Herzinfarkt weniger als drei Monate zurückliegt (historische Quellzuordnung).",
+            "isCorrect": true
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "ASA III, weil der Infarkt stattgefunden hat, derzeit aber kein Brustschmerz vorliegt.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "ASA II, weil der Infarkt vorbei ist und die Medikamente regelmäßig genommen werden.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "ASA V, weil jeder Patient nach einem Infarkt unmittelbar zu sterben droht.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:28:21.564Z",
+        "sourceCorrectOptionHashes": [
+          "49eb3b056def6480465949d0000ad1577a46489b4bacb2c2dad7c6e9f7c16b22"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "b02d12b97adcdae10f3de394c3567677ebf705eac1890d6788a432a25f0db22d"
+        ]
+      }
+    },
+    {
+      "id": "question:36668",
+      "sourceId": "36668",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "3f3698998ca33d7ee032ce1160736d17c3b8dc0db2c0ac38f263ad0132161566",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie ordnet die Vorlage eine Etage Treppensteigen und fehlende Belastbarkeit ein?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie ordnet die Vorlage eine Etage Treppensteigen und fehlende Belastbarkeit ein?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Etwa 1 MET; die Unfähigkeit weist nur auf Bewegungsmangel ohne Risiko hin.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa 1 MET; die Unfähigkeit weist nur auf Bewegungsmangel ohne Risiko hin."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Etwa 4 MET; die Unfähigkeit kann das Risiko schwerwiegender kardialer Komplikationen erhöhen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa 4 MET; die Unfähigkeit kann das Risiko schwerwiegender kardialer Komplikationen erhöhen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Etwa 10 MET; nur Leistungssportler schaffen dies, weshalb Unfähigkeit normal ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa 10 MET; nur Leistungssportler schaffen dies, weshalb Unfähigkeit normal ist."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Etwa 4 MET; die Unfähigkeit hat aber keinerlei Bezug zum zahnärztlichen Behandlungsrisiko.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa 4 MET; die Unfähigkeit hat aber keinerlei Bezug zum zahnärztlichen Behandlungsrisiko."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "35c8c9fe77c4778b173ea9f35a00a87ee0108230b8b9d145d7c5ba184e0ee77b"
+        ],
+        "correctOptionTexts": [
+          "Etwa 4 MET; die Unfähigkeit kann das Risiko schwerwiegender kardialer Komplikationen erhöhen."
+        ],
+        "explanation": "Die alltagsnahe Funktionsfrage hilft bei der Risikoabschätzung.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die alltagsnahe Funktionsfrage hilft bei der Risikoabschätzung."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Etwa 1 MET; die Unfähigkeit weist nur auf Bewegungsmangel ohne Risiko hin.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Etwa 4 MET; die Unfähigkeit kann das Risiko schwerwiegender kardialer Komplikationen erhöhen.",
+            "isCorrect": true
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Etwa 10 MET; nur Leistungssportler schaffen dies, weshalb Unfähigkeit normal ist.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Etwa 4 MET; die Unfähigkeit hat aber keinerlei Bezug zum zahnärztlichen Behandlungsrisiko.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:28:06.143Z",
+        "sourceCorrectOptionHashes": [
+          "8abbf41350b75f3c8b7529f20263bbbdab2df308dc7f7c25fa49bd870868392f"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "3dbb08c3dec79d6d629cb23fd25f145d9184b3b9cc4ec55745d6b34ffee82720"
+        ]
+      }
+    },
+    {
+      "id": "question:36672",
+      "sourceId": "36672",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 60%;",
+      "contentKey": "a664a73245e9f3ddddd9491a4ff2d052cbe9d4a038ffd254c9c8702dff5f178b",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bei mehreren gleichzeitig bestehenden Erkrankungen muss die ASA-Klasse anhand des klinischen Gesamtbefunds und nicht ausschließlich durch eine feste Formel bestimmt werden.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei mehreren gleichzeitig bestehenden Erkrankungen muss die ASA-Klasse anhand des klinischen Gesamtbefunds und nicht ausschließlich durch eine feste Formel bestimmt werden."
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "true"
+        ],
+        "correctOptionHashes": [
+          "3e67097258355f4deec6b7162f5ed40477763d7ed34a040ffe26bda1b97ad8b0"
+        ],
+        "correctOptionTexts": [
+          "Richtig"
+        ],
+        "explanation": "Richtig. Die Klassifikation ist ein klinisches Urteil und ersetzt keinen differenzierten Risikoscore.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Richtig. Die Klassifikation ist ein klinisches Urteil und ersetzt keinen differenzierten Risikoscore."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": true
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:28:24.908Z",
+        "sourceCorrectOptionHashes": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "2b826b8b72243405b48fdd0d74a9422a9a2db9c432988cb5c77e4c644507cbdb"
+        ]
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:03114b7439656af2bbe6a33701bec1907ff06568a5b774966fe6965acac05b97",
+      "at": "2026-11-19T14:27:40.111Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:dc5de0e052380de69729a470a995d3a6561a73f78e8f32e7cf3af9b325fdc263",
+      "at": "2026-11-19T14:27:41.709Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:36659",
+      "at": "2026-11-19T14:27:43.322Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:36662",
+      "at": "2026-11-19T14:27:52.072Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:36665",
+      "at": "2026-11-19T14:27:57.382Z",
+      "progress": "width: 44.4444%;"
+    },
+    {
+      "stepId": "question:36668",
+      "at": "2026-11-19T14:28:02.384Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:36672",
+      "at": "2026-11-19T14:28:07.743Z",
+      "progress": "width: 60%;"
+    },
+    {
+      "stepId": "question:36659",
+      "at": "2026-11-19T14:28:12.578Z",
+      "progress": "width: 63.6364%;"
+    },
+    {
+      "stepId": "question:36662",
+      "at": "2026-11-19T14:28:16.126Z",
+      "progress": "width: 72.7273%;"
+    },
+    {
+      "stepId": "question:36665",
+      "at": "2026-11-19T14:28:19.631Z",
+      "progress": "width: 81.8182%;"
+    },
+    {
+      "stepId": "question:36672",
+      "at": "2026-11-19T14:28:23.184Z",
+      "progress": "width: 90.9091%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

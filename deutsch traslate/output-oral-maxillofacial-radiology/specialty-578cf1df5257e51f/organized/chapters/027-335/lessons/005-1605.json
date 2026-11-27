@@ -1,0 +1,2692 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1605/lesson.json",
+  "id": "1605",
+  "title": "Lektion 5: Wiederholung – Hygiene und technisches Qualitätsmanagement",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "335",
+    "title": "Einheit 27: Qualitätssicherung und Infektionsschutz",
+    "position": 27
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:cffc76ede06e778b485517fff4e4abfdd871001b8f768dbbdbe45d58eb3a2ece",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "39c44fe8f4cbd5d16c8f82c06d123045c22e29c287cc6fb8444767fe74760965",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Hygiene und technische Qualität greifen ineinander"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Infektionsprävention:** Standardhygiene bei allen Patienten, Händehygiene, Handschuhe/PPE, desinfizierbare oder barrierengeschützte Kontaktflächen, sterilisierbare **semikritische Rezeptorhalter**, barrieregeschützte **digitale Sensoren** und **PSP-Folien**. Ein etwaiges **40%iges Barriereversagen** der Quellenstudie unterstreicht, dass Reinigung/Desinfektion je nach Produkt nicht entfallen. In der Dunkelkammer die Infektionskette mit **zwei getrennten Ablagen/Tüchern** unterbrechen; kontaminierte Filmverpackungen bleiben von sauberen Filmen getrennt. **Panoramakassetten erst nach Handschuhwechsel/-ablegen** berühren; bei Daylight-Loadern die Stulpen vor Verunreinigung schützen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Historische Desinfektionsstufen:** quartäre Ammoniumverbindungen (niedrig); Phenole **0,5–3 %**, Iodophore **0,1–0,2 %** (niedrig–mittel); **70 %** Alkohol und **1000 ppm** Hypochlorit (mittel). Mittelgradige Desinfektionsmittel werden in der Quelle als **tuberkulozid** bezeichnet, niedriggradige nicht. **Hochgradige chemische Sterilisationsmittel nicht als normale Flächendesinfektion** einsetzen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**QA-Organisation:** Verantwortliche Person, Wiederholungen **täglich erfassen und wöchentlich analysieren**, Belichtungstabelle **monatlich** prüfen. Bildqualität mittels Phantom: **lp/mm**, Kontraststufen und Dynamik. **DRL** ungefähr **75. Perzentile**, **Achievable Dose** **50. Perzentile**. Historische Werte: intraoral **1,6/1,2 mGy**, Panorama **100/76 mGy·cm²**, Kephalometrie **0,14/0,09 mGy**. Bei CBCT waren in der Quellzeit keine DRL angegeben; aktuelle Kennwerte separat prüfen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Qualitätskontrolle:** Geräte- und Detektor-Abnahme vor Erstbetrieb; jährliche Wartung. Quellwerte **0,5 cm Röhrenkopfd drift**, **±10 % kVp/Timer/mA**, **5 % Reproduzierbarkeitsvariation**, **7 cm max. Rundfeld**, Entwickler bei **20–28 °C**. Bei schwacher Filmkontrastierung durch **erschöpfte oder kalte Chemikalien/zu kurze Entwicklungszeit** Entwickler und Fixierer rechtzeitig ersetzen. Monitor monatlich mit SMPTE/TG18-QC; DVT täglich Luftkalibrierung, monatlich Phantomvergleich, jährlich Wartung. Kratzer auf PSP können helle falsche Defekte simulieren und führen zum Ausscheiden des Rezeptors."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Normenbeispiele der Quelle:** AAPM-Bericht **175** (Abnahme und dentale Geräte-QA), ANSI/ADA **1094** (digitales intraorales System), NCRP-Bericht **172** (DRL/Achievable Dose). Die aktuelle Gültigkeit und genaue Normzuordnung müssen unabhängig überprüft werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-14-4.webp",
+              "alt": "SMPTE-Testmuster zur Prüfung eines medizinischen Monitors",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/d834c459e941fe9cc05c295228420567d73ebd6f01e230f9ce8ffa7b3819105b.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "SMPTE-Testmuster zur Prüfung eines medizinischen Monitors"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 14.4)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28852",
+      "sourceId": "28852",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 7.14286%;",
+      "contentKey": "c75fe7d1e685632c75f3811c303417cb634dfd57fd8d254904a84962644b33c9",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche saubere Dunkelkammerabfolge ist im Quellentext vorgesehen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche saubere Dunkelkammerabfolge ist im Quellentext vorgesehen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kontaminierte Filmbehälter auf Tuch 1, ohne Berührung entnommene saubere Filme auf Tuch 2; anschließend saubere Filme entwickeln."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Filmverpackungen und Filme auf derselben verschmutzten Ablage aufreißen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Handschuhe bei den sauberen Filmen unverändert kontaminiert belassen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Entwickler mit dem verschmutzten Umverpackungsmaterial mischen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a0093e0023c18bc626ea28cab7a5c3a2e6e3932ec6c398251e9a43591cca57fb",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Kontaminierte Filmbehälter auf Tuch 1, ohne Berührung entnommene saubere Filme auf Tuch 2; anschließend saubere Filme entwickeln.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kontaminierte Filmbehälter auf Tuch 1, ohne Berührung entnommene saubere Filme auf Tuch 2; anschließend saubere Filme entwickeln."
+            }
+          ]
+        },
+        {
+          "id": "b5582e06397fe892d8a451609773f81ced2f7b73cd7c5426958de67a754ba337",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Filmverpackungen und Filme auf derselben verschmutzten Ablage aufreißen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Filmverpackungen und Filme auf derselben verschmutzten Ablage aufreißen."
+            }
+          ]
+        },
+        {
+          "id": "f9cc75b57e8235c72f945fd267245a1f10a249568f9600aae3436c3f47bea1db",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Handschuhe bei den sauberen Filmen unverändert kontaminiert belassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Handschuhe bei den sauberen Filmen unverändert kontaminiert belassen."
+            }
+          ]
+        },
+        {
+          "id": "7b9d87844968b114bdc2efeb600442e827bcfde5bb7618f27975590953d86353",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Entwickler mit dem verschmutzten Umverpackungsmaterial mischen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Entwickler mit dem verschmutzten Umverpackungsmaterial mischen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f9cc75b57e8235c72f945fd267245a1f10a249568f9600aae3436c3f47bea1db"
+        ],
+        "explanation": "Die Arbeitsflächen bleiben getrennt, um Kreuzkontaminationen zu vermeiden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Arbeitsflächen bleiben getrennt, um Kreuzkontaminationen zu vermeiden."
+          }
+        ],
+        "observedAt": "2026-11-17T18:02:51.283Z"
+      }
+    },
+    {
+      "id": "question:28854",
+      "sourceId": "28854",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "57851af76ef1ffa5d95398f4c6820fff01ead277a14fd58f3d48b0dc57ec1fe1",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Zusammenstellung der Desinfektionsmittelklassen entspricht der historischen Quelle?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zusammenstellung der Desinfektionsmittelklassen entspricht der historischen Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hochgradige chemische Sterilisationsmittel sind für jede Kontaktfläche Standard."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Niedrig: quartäre Ammoniumverbindungen; niedrig–mittel: Phenole 0,5–3 % und Iodophore 0,1–0,2 %; mittel: 70 % Alkohol, 1000 ppm Hypochlorit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur reines Wasser gilt als mittelgradig tuberkulozid."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Quartäre Ammoniumverbindungen gelten immer als höchste Sterilisationsstufe."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "fc1c3ff14d31602cd0ce6d678a3ef67ee70628c8807b1b34401e42f26f30769f",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Hochgradige chemische Sterilisationsmittel sind für jede Kontaktfläche Standard.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hochgradige chemische Sterilisationsmittel sind für jede Kontaktfläche Standard."
+            }
+          ]
+        },
+        {
+          "id": "899305e91cd0b9f73952eca31dc764b94b4561f445165a6a8ffb9f8199e6ed0a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Niedrig: quartäre Ammoniumverbindungen; niedrig–mittel: Phenole 0,5–3 % und Iodophore 0,1–0,2 %; mittel: 70 % Alkohol, 1000 ppm Hypochlorit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Niedrig: quartäre Ammoniumverbindungen; niedrig–mittel: Phenole 0,5–3 % und Iodophore 0,1–0,2 %; mittel: 70 % Alkohol, 1000 ppm Hypochlorit."
+            }
+          ]
+        },
+        {
+          "id": "c999badc3d7a29eba48161d4fd985851db9c323077bd93fc171473980a807719",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur reines Wasser gilt als mittelgradig tuberkulozid.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur reines Wasser gilt als mittelgradig tuberkulozid."
+            }
+          ]
+        },
+        {
+          "id": "90386555a6c00b506ae22c6b8ec6a49c9ffde95045d6056988f4df6c7dc959bb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Quartäre Ammoniumverbindungen gelten immer als höchste Sterilisationsstufe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Quartäre Ammoniumverbindungen gelten immer als höchste Sterilisationsstufe."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "899305e91cd0b9f73952eca31dc764b94b4561f445165a6a8ffb9f8199e6ed0a"
+        ],
+        "explanation": "Mittelgradige Desinfektion gilt in der Quellenklassifikation als tuberkulozid.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Mittelgradige Desinfektion gilt in der Quellenklassifikation als tuberkulozid."
+          }
+        ],
+        "observedAt": "2026-11-17T18:02:54.841Z"
+      }
+    },
+    {
+      "id": "question:28858",
+      "sourceId": "28858",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 21.4286%;",
+      "contentKey": "8cf93a51345bc3d2f31aa9ba9832800ab645f61b0bbb2aebec88233d9df80014",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Defekte bei digitalen Rezeptoren verdienen besondere Aufmerksamkeit?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Defekte bei digitalen Rezeptoren verdienen besondere Aufmerksamkeit?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Fabrikneue Rezeptoren können grundsätzlich nie fehlerhaft sein."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kratzer auf PSP erzeugen stets diagnostisch irrelevante dunkle Bereiche."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bildabweichungen an einem Teil fabrikneuer Festkörpersensoren und helle, eventuell pathologiemimische Streifen durch PSP-Kratzer."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Fehlerprüfung muss erst nach zehn Jahren erfolgen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "cb98a2c5db11f106b9b6210607408c37361f320fa47af9b509115e5028218beb",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Fabrikneue Rezeptoren können grundsätzlich nie fehlerhaft sein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Fabrikneue Rezeptoren können grundsätzlich nie fehlerhaft sein."
+            }
+          ]
+        },
+        {
+          "id": "2e4f5754d54b6a2bc8ac0e6bb96023919078b7f277c584ce341cbe2efab4c1e3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Kratzer auf PSP erzeugen stets diagnostisch irrelevante dunkle Bereiche.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kratzer auf PSP erzeugen stets diagnostisch irrelevante dunkle Bereiche."
+            }
+          ]
+        },
+        {
+          "id": "13fda861bd75db2f9fc9998eaddbf70f1cbade90533e3b826e702ee68c6620a4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Bildabweichungen an einem Teil fabrikneuer Festkörpersensoren und helle, eventuell pathologiemimische Streifen durch PSP-Kratzer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bildabweichungen an einem Teil fabrikneuer Festkörpersensoren und helle, eventuell pathologiemimische Streifen durch PSP-Kratzer."
+            }
+          ]
+        },
+        {
+          "id": "cea4c36cea1ea6f37c119a0f389559f5913dd06d6a933ed205127935f5a20b73",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Fehlerprüfung muss erst nach zehn Jahren erfolgen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Fehlerprüfung muss erst nach zehn Jahren erfolgen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "2e4f5754d54b6a2bc8ac0e6bb96023919078b7f277c584ce341cbe2efab4c1e3"
+        ],
+        "explanation": "Defekte Empfänger sollen vor dem Einsatz erkannt, beschädigte PSP-Platten ersetzt werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Defekte Empfänger sollen vor dem Einsatz erkannt, beschädigte PSP-Platten ersetzt werden."
+          }
+        ],
+        "observedAt": "2026-11-17T18:02:58.355Z"
+      }
+    },
+    {
+      "id": "question:28861",
+      "sourceId": "28861",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "9d9ddb9e3e597df77420054324e976f721bdf412f457914b3a10b88d5af853d5",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche historischen DRL/Achievable-Dose-Paare werden genannt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche historischen DRL/Achievable-Dose-Paare werden genannt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Intraoral 1,6/1,2 mGy, Panorama 100/76 mGy·cm², Kephalometrie 0,14/0,09 mGy; für CBCT noch keine Quellwerte."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Intraoral 100/76 mGy, Panorama 1,6/1,2 mGy."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Methoden haben denselben pauschalen Dosiswert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CBCT besitzt nach dieser historischen Tabelle einen verbindlichen Wert von exakt 50 mGy."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "0a7a7772eb07de34ead727cdad1e7d8414e6b7eacb29a58d1f3d68f9ddbb28ff",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Intraoral 1,6/1,2 mGy, Panorama 100/76 mGy·cm², Kephalometrie 0,14/0,09 mGy; für CBCT noch keine Quellwerte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Intraoral 1,6/1,2 mGy, Panorama 100/76 mGy·cm², Kephalometrie 0,14/0,09 mGy; für CBCT noch keine Quellwerte."
+            }
+          ]
+        },
+        {
+          "id": "0381e73300f88cfb46893c1b108b6f10cf72f26cadc15bcffa8fe77c5bf23cdf",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Intraoral 100/76 mGy, Panorama 1,6/1,2 mGy.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Intraoral 100/76 mGy, Panorama 1,6/1,2 mGy."
+            }
+          ]
+        },
+        {
+          "id": "0d0b02f039c83096f9cee23c06668243e39e70239cf9019becfbe5b70c5bef68",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle Methoden haben denselben pauschalen Dosiswert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Methoden haben denselben pauschalen Dosiswert."
+            }
+          ]
+        },
+        {
+          "id": "6c64cbb65969403910992e7a79596261710ee6723fdfccc46fba2481b7d66c69",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "CBCT besitzt nach dieser historischen Tabelle einen verbindlichen Wert von exakt 50 mGy.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "CBCT besitzt nach dieser historischen Tabelle einen verbindlichen Wert von exakt 50 mGy."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "0d0b02f039c83096f9cee23c06668243e39e70239cf9019becfbe5b70c5bef68"
+        ],
+        "explanation": "Unterschiedliche Projektionen nutzen unterschiedliche dosimetrische Messgrößen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Unterschiedliche Projektionen nutzen unterschiedliche dosimetrische Messgrößen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:01.903Z"
+      }
+    },
+    {
+      "id": "question:28862",
+      "sourceId": "28862",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 35.7143%;",
+      "contentKey": "3c3966c5b2177bc8352fc29b751d30d3fe7799a4003b0baf4da2a041e4c1c766",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Aufnahmen zeigen gegenüber der Referenzfilmserie geringere Dichte und weniger Kontrast. Woran kann das liegen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Aufnahmen zeigen gegenüber der Referenzfilmserie geringere Dichte und weniger Kontrast. Woran kann das liegen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Filmverarbeitung kann nie die Dichte beeinflussen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es ist ausschließlich die Objektbewegung des Patienten verantwortlich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die korrekte Lösung ist immer eine starke Überbelichtung sämtlicher Patienten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Erschöpfter/kühler Entwickler oder zu kurze Entwicklungszeit; bei entsprechender Verschlechterung Entwickler und Fixierer erneuern."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ba66dcbad48841260c3a84434048dcbc3da1c3299e0f64f58661850a7aaa18e1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Filmverarbeitung kann nie die Dichte beeinflussen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Filmverarbeitung kann nie die Dichte beeinflussen."
+            }
+          ]
+        },
+        {
+          "id": "12802083b7214d983fc67d9cfc81d8cf224fdca4840b6bbeb95cf856b08a3662",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Es ist ausschließlich die Objektbewegung des Patienten verantwortlich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es ist ausschließlich die Objektbewegung des Patienten verantwortlich."
+            }
+          ]
+        },
+        {
+          "id": "345f9ad0a73cc36be5599c1404adfbf0e60570877989b68d5eb1e27d5edfc1cc",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die korrekte Lösung ist immer eine starke Überbelichtung sämtlicher Patienten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die korrekte Lösung ist immer eine starke Überbelichtung sämtlicher Patienten."
+            }
+          ]
+        },
+        {
+          "id": "923cc3b4a2b55149be0d1905ebfc364fb381b0e48fa717418d6bb6e90d0d381e",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Erschöpfter/kühler Entwickler oder zu kurze Entwicklungszeit; bei entsprechender Verschlechterung Entwickler und Fixierer erneuern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Erschöpfter/kühler Entwickler oder zu kurze Entwicklungszeit; bei entsprechender Verschlechterung Entwickler und Fixierer erneuern."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ba66dcbad48841260c3a84434048dcbc3da1c3299e0f64f58661850a7aaa18e1"
+        ],
+        "explanation": "Chemische Verarbeitungsbedingungen sollen kontrolliert und Lösungen bei Bedarf gewechselt werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Chemische Verarbeitungsbedingungen sollen kontrolliert und Lösungen bei Bedarf gewechselt werden."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:05.292Z"
+      }
+    },
+    {
+      "id": "question:28867",
+      "sourceId": "28867",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "4d96931c42e70696480ac658a996554b2d18f6a1c6cf0bbb8a7986ac35349e33",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Arbeiten erfolgen bei Inbetriebnahme und welche jährlich?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Arbeiten erfolgen bei Inbetriebnahme und welche jährlich?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei Installation ist keine Prüfung erforderlich; alles erst nach Defekt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jährlich ist nur das Gehäuse zu reinigen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Vor Erstgebrauch Abnahmetests von Röntgenquelle, Digitalrezeptor und CBCT; jährlich Kalibrierung, präventive Wartung und geeignete Bildqualitätskontrollen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Abnahmetests erfolgen ausschließlich nach Ablauf des ersten Nutzungsjahrs."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "f7aaf04f5b9659e0cd1f9e950a5079b2f041994e1e2ee765ee6fab026f06969f",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Bei Installation ist keine Prüfung erforderlich; alles erst nach Defekt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei Installation ist keine Prüfung erforderlich; alles erst nach Defekt."
+            }
+          ]
+        },
+        {
+          "id": "dd8b204ea09c56a8b323e466676130e59150923bc4c09f8aa5de7ed2caa1cc37",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Jährlich ist nur das Gehäuse zu reinigen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jährlich ist nur das Gehäuse zu reinigen."
+            }
+          ]
+        },
+        {
+          "id": "a115252bd2d1f82198de43bc5c2c7625179c137e06145de6224780c1720cd9bf",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Vor Erstgebrauch Abnahmetests von Röntgenquelle, Digitalrezeptor und CBCT; jährlich Kalibrierung, präventive Wartung und geeignete Bildqualitätskontrollen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vor Erstgebrauch Abnahmetests von Röntgenquelle, Digitalrezeptor und CBCT; jährlich Kalibrierung, präventive Wartung und geeignete Bildqualitätskontrollen."
+            }
+          ]
+        },
+        {
+          "id": "0cfc3f9fb60e51652109743cb4ea6daa5bb5694ccd1f8a1a5617d308e706da52",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Abnahmetests erfolgen ausschließlich nach Ablauf des ersten Nutzungsjahrs.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Abnahmetests erfolgen ausschließlich nach Ablauf des ersten Nutzungsjahrs."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "0cfc3f9fb60e51652109743cb4ea6daa5bb5694ccd1f8a1a5617d308e706da52"
+        ],
+        "explanation": "Die Geräteprüfung ist eine fortlaufende Sicherheits- und Qualitätsverpflichtung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Geräteprüfung ist eine fortlaufende Sicherheits- und Qualitätsverpflichtung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:08.840Z"
+      }
+    },
+    {
+      "id": "question:28868",
+      "sourceId": "28868",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "4da23cfe0e07dc49e1204a1c4111719c0d43dd63a3696f2680101a8506cbde74",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was bedeutet ein nicht sichtbares graues Detail im schwarzen Teil des Monitor-Testbildes?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was bedeutet ein nicht sichtbares graues Detail im schwarzen Teil des Monitor-Testbildes?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Schwarzwerte sind automatisch perfekt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die niedrigkontrastige Graustufe ist nicht ausreichend erkennbar; Leuchtdichte und Darstellung müssen überprüft werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Sensoren müssen entsorgt werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Röntgenröhre hat zu hohe Spannung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a7effbf9134af7f3ee9880a266022e1c8fae21e754d5b3deeca13c4dfa13f860",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Schwarzwerte sind automatisch perfekt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Schwarzwerte sind automatisch perfekt."
+            }
+          ]
+        },
+        {
+          "id": "900e3242f8c21b23218097983add396f11029e2e03882ae417ce85c84015b8cf",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die niedrigkontrastige Graustufe ist nicht ausreichend erkennbar; Leuchtdichte und Darstellung müssen überprüft werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die niedrigkontrastige Graustufe ist nicht ausreichend erkennbar; Leuchtdichte und Darstellung müssen überprüft werden."
+            }
+          ]
+        },
+        {
+          "id": "f8549bd723680872ddd085e25f18009e2729ef41cc6019a3b5ec468da574c5c1",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle Sensoren müssen entsorgt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Sensoren müssen entsorgt werden."
+            }
+          ]
+        },
+        {
+          "id": "1da02e681b670a9c6bd7050f7c64e244874851cc8759b0842820236275246738",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Röntgenröhre hat zu hohe Spannung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Röntgenröhre hat zu hohe Spannung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "900e3242f8c21b23218097983add396f11029e2e03882ae417ce85c84015b8cf"
+        ],
+        "explanation": "Ein diagnostischer Monitor muss auch subtile Kontrastunterschiede darstellen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein diagnostischer Monitor muss auch subtile Kontrastunterschiede darstellen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:12.360Z"
+      }
+    },
+    {
+      "id": "question:28871",
+      "sourceId": "28871",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "c754522bdba5332f7c7b5b9fb6303604aa6b3028bc1843406de0987f085399f4",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie beschreibt die historische Quelle den Entwicklungsstand der CBCT-QA-Protokolle?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie beschreibt die historische Quelle den Entwicklungsstand der CBCT-QA-Protokolle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MDCT und CBCT besitzen ausnahmslos dieselben historischen Prüfregeln."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Herstellerangaben dürfen grundsätzlich ignoriert werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CBCT benötigt keine Qualitätssicherung, da die Dosis niedriger ist."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weniger ausgereift als MDCT-QA; Hinweise aus ICRP 129, IAC und SEDENTEXCT, aber Herstellerangaben zur konkreten Anlage beachten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "920fd3c3ddbc3dc0bf015cac1e7b12c45620df83aca163ff50c4a25768f67b3f",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "MDCT und CBCT besitzen ausnahmslos dieselben historischen Prüfregeln.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MDCT und CBCT besitzen ausnahmslos dieselben historischen Prüfregeln."
+            }
+          ]
+        },
+        {
+          "id": "3fd9f57eff64c39eba23a3de2793f174e7e62b998a585aa7ff9ed746d69402e4",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Herstellerangaben dürfen grundsätzlich ignoriert werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Herstellerangaben dürfen grundsätzlich ignoriert werden."
+            }
+          ]
+        },
+        {
+          "id": "3bf02f7ffa228a93e5a7690dc341de9634903e6af037bb42da9599ed08148705",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "CBCT benötigt keine Qualitätssicherung, da die Dosis niedriger ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "CBCT benötigt keine Qualitätssicherung, da die Dosis niedriger ist."
+            }
+          ]
+        },
+        {
+          "id": "51b9fa0103348d9aebee9414b4b3bb7c2a0581a8d627a1463a85854b9b46a3d5",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weniger ausgereift als MDCT-QA; Hinweise aus ICRP 129, IAC und SEDENTEXCT, aber Herstellerangaben zur konkreten Anlage beachten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weniger ausgereift als MDCT-QA; Hinweise aus ICRP 129, IAC und SEDENTEXCT, aber Herstellerangaben zur konkreten Anlage beachten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "3fd9f57eff64c39eba23a3de2793f174e7e62b998a585aa7ff9ed746d69402e4"
+        ],
+        "explanation": "Vorgaben müssen den jeweiligen Geräten und geltenden nationalen Standards entsprechen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Vorgaben müssen den jeweiligen Geräten und geltenden nationalen Standards entsprechen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:15.896Z"
+      }
+    },
+    {
+      "id": "question:28875",
+      "sourceId": "28875",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 64.2857%;",
+      "contentKey": "a2306efbfc39c898657572ecb432e67a9b041ddc4d49b682565eecbef5036f6f",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Die häufigste Ursache schlecht entwickelter Filmröntgenbilder im genannten historischen Beispiel ist mangelhafte Dunkelkammerverarbeitung, insbesondere erschöpfte Lösungen.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die häufigste Ursache schlecht entwickelter Filmröntgenbilder im genannten historischen Beispiel ist mangelhafte Dunkelkammerverarbeitung, insbesondere erschöpfte Lösungen."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Die Quelle betont den Einfluss erschöpfter Verarbeitungslösungen auf die Bildqualität.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Quelle betont den Einfluss erschöpfter Verarbeitungslösungen auf die Bildqualität."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:21.229Z"
+      }
+    },
+    {
+      "id": "question:28878",
+      "sourceId": "28878",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "f1a6b00e2fe883fddf7830b40071beb19570ee1c3ecdbcabe577e9787e3d3e43",
+      "position": 11,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "An welchen Stellen wird das Unterbrechen der Kontaminationskette deutlich?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "An welchen Stellen wird das Unterbrechen der Kontaminationskette deutlich?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur bei einmaligem Händewaschen vor der ersten Schicht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kassetten grundsätzlich mit benutzten Handschuhen anfassen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zwei-Tücher-System in der Dunkelkammer, Handschuhe vor Panorama-Kassettenentnahme ablegen und Loader-Stulpen vor Kontamination schützen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kontaminierte Hüllen zusammen mit Filmen entwickeln."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a590a35ab431ab25947fde9e083c9ee17e0964ca3e37ec8de1f1deca2f3eb589",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur bei einmaligem Händewaschen vor der ersten Schicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur bei einmaligem Händewaschen vor der ersten Schicht."
+            }
+          ]
+        },
+        {
+          "id": "2cfe262f9f4ddb69fc95105d2e05ca233167aa3db77c0b332c8ee3c18f5a2d62",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Kassetten grundsätzlich mit benutzten Handschuhen anfassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kassetten grundsätzlich mit benutzten Handschuhen anfassen."
+            }
+          ]
+        },
+        {
+          "id": "1f45a80b76e2dc4aa5e1761d252c9cf3443e8e636343c4cd6f578a966741aecf",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Zwei-Tücher-System in der Dunkelkammer, Handschuhe vor Panorama-Kassettenentnahme ablegen und Loader-Stulpen vor Kontamination schützen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zwei-Tücher-System in der Dunkelkammer, Handschuhe vor Panorama-Kassettenentnahme ablegen und Loader-Stulpen vor Kontamination schützen."
+            }
+          ]
+        },
+        {
+          "id": "10442b198606d44ad5d49c1a308e32637b36a9f886f921e882eafb85c80c4e4b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Kontaminierte Hüllen zusammen mit Filmen entwickeln.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kontaminierte Hüllen zusammen mit Filmen entwickeln."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a590a35ab431ab25947fde9e083c9ee17e0964ca3e37ec8de1f1deca2f3eb589"
+        ],
+        "explanation": "Infektionsschutz muss alle Schritte der Bildverarbeitung umfassen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Infektionsschutz muss alle Schritte der Bildverarbeitung umfassen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:28.097Z"
+      }
+    },
+    {
+      "id": "question:28880",
+      "sourceId": "28880",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 78.5714%;",
+      "contentKey": "e88e55c5c7bc19ee27d034800e483a46b2337c44dc22ab8915991e0905890262",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum sind hochgradige chemische Sterilisationsmittel nicht für normale klinische Kontaktflächen vorgesehen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum sind hochgradige chemische Sterilisationsmittel nicht für normale klinische Kontaktflächen vorgesehen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie wirken grundsätzlich nicht gegen Krankheitserreger."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie sind für sämtliche Kontaktflächen ausnahmslos die erste Wahl."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Niedrig- und mittelgradige Mittel wirken nach Quelle nie gegen HBV/HIV."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie dienen der chemischen Hochdesinfektion/Sterilisation von dafür geeigneten Produkten, nicht der alltäglichen Oberflächendesinfektion."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ebe5f254d543e5e1dd65d2dbabc2179c119ffc0f770379ed83a14aa46bb7bf11",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie wirken grundsätzlich nicht gegen Krankheitserreger.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie wirken grundsätzlich nicht gegen Krankheitserreger."
+            }
+          ]
+        },
+        {
+          "id": "52626337d111be727a37930dacae31a62bebab6f19488b1bfef44957a2a51ce9",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie sind für sämtliche Kontaktflächen ausnahmslos die erste Wahl.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie sind für sämtliche Kontaktflächen ausnahmslos die erste Wahl."
+            }
+          ]
+        },
+        {
+          "id": "7717dea93d26694a80432028e940a49649ed7c50818f19a8e6e33d3062959c26",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Niedrig- und mittelgradige Mittel wirken nach Quelle nie gegen HBV/HIV.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Niedrig- und mittelgradige Mittel wirken nach Quelle nie gegen HBV/HIV."
+            }
+          ]
+        },
+        {
+          "id": "ee43e72b482b2c2f1cc62d44373213d1c11f5194d3e615d37a12ee670590d576",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Sie dienen der chemischen Hochdesinfektion/Sterilisation von dafür geeigneten Produkten, nicht der alltäglichen Oberflächendesinfektion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie dienen der chemischen Hochdesinfektion/Sterilisation von dafür geeigneten Produkten, nicht der alltäglichen Oberflächendesinfektion."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "52626337d111be727a37930dacae31a62bebab6f19488b1bfef44957a2a51ce9"
+        ],
+        "explanation": "Die Auswahl des Mittels richtet sich nach dem Anwendungsgebiet und Material.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Auswahl des Mittels richtet sich nach dem Anwendungsgebiet und Material."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:35.242Z"
+      }
+    },
+    {
+      "id": "question:28884",
+      "sourceId": "28884",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "0994c4ba31eea6ebcc33e6def28863dbd09f9b307b9ad574fbc751498322a1e0",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Referenzzuordnung ist im Quellentext vorgesehen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Referenzzuordnung ist im Quellentext vorgesehen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei Referenzen betreffen ausschließlich Handhygiene."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "AAPM Report 175: dentale Geräteabnahme/QA; ANSI/ADA 1094: digitales intraorales System; NCRP Report 172: diagnostische Referenz-/erreichbare Dosen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "AAPM 175 ist ausschließlich ein Normtext über Zahnersatz."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "NCRP 172 beschreibt nur die Belichtung von Filmen ohne Dosiskennwerte."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7f1e776a85f4b4d77e8d5e7697da16216c1d4c9b337cfc6a6458b2effb236be8",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Alle drei Referenzen betreffen ausschließlich Handhygiene.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei Referenzen betreffen ausschließlich Handhygiene."
+            }
+          ]
+        },
+        {
+          "id": "c48ed83437e689a3f1b0b118e849f944d6bc92c61c8b9c99ff62b2da1c9b3547",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "AAPM Report 175: dentale Geräteabnahme/QA; ANSI/ADA 1094: digitales intraorales System; NCRP Report 172: diagnostische Referenz-/erreichbare Dosen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AAPM Report 175: dentale Geräteabnahme/QA; ANSI/ADA 1094: digitales intraorales System; NCRP Report 172: diagnostische Referenz-/erreichbare Dosen."
+            }
+          ]
+        },
+        {
+          "id": "6d57fc0c5952a9f9fe2eb8d6e41a42794b336fa74d22b132434d16c156cc922a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "AAPM 175 ist ausschließlich ein Normtext über Zahnersatz.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AAPM 175 ist ausschließlich ein Normtext über Zahnersatz."
+            }
+          ]
+        },
+        {
+          "id": "60546edd3b021b22ad6b35812229b64766ea97f5634a51726d233787474cef7a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "NCRP 172 beschreibt nur die Belichtung von Filmen ohne Dosiskennwerte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "NCRP 172 beschreibt nur die Belichtung von Filmen ohne Dosiskennwerte."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "60546edd3b021b22ad6b35812229b64766ea97f5634a51726d233787474cef7a"
+        ],
+        "explanation": "Die historischen Referenzen müssen im jeweiligen Normstand überprüft werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die historischen Referenzen müssen im jeweiligen Normstand überprüft werden."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:42.432Z"
+      }
+    },
+    {
+      "id": "question:28887",
+      "sourceId": "28887",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 92.8571%;",
+      "contentKey": "f04217a1b2f1f980d70b7ea646b1ae063ee97ff20a149597326f6b69786aeadc",
+      "position": 14,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Zahlenkonstellation enthält das historische QA-Kapitel?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zahlenkonstellation enthält das historische QA-Kapitel?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "10 cm Röhrenkopfd drift, 50 % Geräteabweichung und 1 cm Rundfeld."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Keinerlei Rezeptorfehler und 100 % garantierte Barrieren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "0,5 cm Röhrenkopfd drift, 10 % kVp/Timer/mA, 5 % Variationskoeffizient, 7 cm Rundfeld, 20–28 °C Verarbeitung, 24 % auffällige neue Sensoren, 40 % Barriereversagen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Gerätekennwerte müssen unabhängig von der Ausführung exakt null sein."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "719cd6ee867dc7af1a807d10301a11c13d610808677c40467817888c3a720d99",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "10 cm Röhrenkopfd drift, 50 % Geräteabweichung und 1 cm Rundfeld.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "10 cm Röhrenkopfd drift, 50 % Geräteabweichung und 1 cm Rundfeld."
+            }
+          ]
+        },
+        {
+          "id": "8e623026c3a856ea0873dc5d81eb65c79c1b64255a51b6d2487dd7283e64d18e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Keinerlei Rezeptorfehler und 100 % garantierte Barrieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keinerlei Rezeptorfehler und 100 % garantierte Barrieren."
+            }
+          ]
+        },
+        {
+          "id": "017216ba39a2a87e38dd9ca0e76d3d495e65d1f2f9de2b1b8a647eab1d47cf0a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "0,5 cm Röhrenkopfd drift, 10 % kVp/Timer/mA, 5 % Variationskoeffizient, 7 cm Rundfeld, 20–28 °C Verarbeitung, 24 % auffällige neue Sensoren, 40 % Barriereversagen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "0,5 cm Röhrenkopfd drift, 10 % kVp/Timer/mA, 5 % Variationskoeffizient, 7 cm Rundfeld, 20–28 °C Verarbeitung, 24 % auffällige neue Sensoren, 40 % Barriereversagen."
+            }
+          ]
+        },
+        {
+          "id": "1b76765d099862044ae8f53ab0dc79f4a504b3d23ff04646beb79a05e642e4e1",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Alle Gerätekennwerte müssen unabhängig von der Ausführung exakt null sein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Gerätekennwerte müssen unabhängig von der Ausführung exakt null sein."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8e623026c3a856ea0873dc5d81eb65c79c1b64255a51b6d2487dd7283e64d18e"
+        ],
+        "explanation": "Dies sind historisch übernommene Lehrzahlen, nicht automatisch aktuelle deutsche Prüfgrenzwerte.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Dies sind historisch übernommene Lehrzahlen, nicht automatisch aktuelle deutsche Prüfgrenzwerte."
+          }
+        ],
+        "observedAt": "2026-11-17T18:03:49.684Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:cffc76ede06e778b485517fff4e4abfdd871001b8f768dbbdbe45d58eb3a2ece",
+      "at": "2026-11-17T18:02:47.726Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:28852",
+      "at": "2026-11-17T18:02:49.364Z",
+      "progress": "width: 7.14286%;"
+    },
+    {
+      "stepId": "question:28854",
+      "at": "2026-11-17T18:02:52.909Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28858",
+      "at": "2026-11-17T18:02:56.434Z",
+      "progress": "width: 21.4286%;"
+    },
+    {
+      "stepId": "question:28861",
+      "at": "2026-11-17T18:02:59.970Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28862",
+      "at": "2026-11-17T18:03:03.519Z",
+      "progress": "width: 35.7143%;"
+    },
+    {
+      "stepId": "question:28867",
+      "at": "2026-11-17T18:03:06.896Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28868",
+      "at": "2026-11-17T18:03:10.435Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:28871",
+      "at": "2026-11-17T18:03:13.993Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28875",
+      "at": "2026-11-17T18:03:17.507Z",
+      "progress": "width: 64.2857%;"
+    },
+    {
+      "stepId": "question:28878",
+      "at": "2026-11-17T18:03:22.844Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28880",
+      "at": "2026-11-17T18:03:29.718Z",
+      "progress": "width: 78.5714%;"
+    },
+    {
+      "stepId": "question:28884",
+      "at": "2026-11-17T18:03:36.859Z",
+      "progress": "width: 85.7143%;"
+    },
+    {
+      "stepId": "question:28887",
+      "at": "2026-11-17T18:03:44.057Z",
+      "progress": "width: 92.8571%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

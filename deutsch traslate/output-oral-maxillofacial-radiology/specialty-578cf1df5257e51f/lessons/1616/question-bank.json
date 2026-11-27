@@ -1,0 +1,1174 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "question:29089",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "29089",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "single-choice",
+      "title": "Lektion 1: Fünf Stellgrößen für die Röntgenstrahlenqualität und -menge",
+      "prompt": "Bei 10 mA und 1 s Belichtungszeit: Welche andere Kombination liefert dieselbe mAs-Zahl?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei 10 mA und 1 s Belichtungszeit: Welche andere Kombination liefert dieselbe mAs-Zahl?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "20 mA für 0,5 s; beide Einstellungen ergeben 10 mAs."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "10 mA für 0,5 s ergeben dieselbe Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "20 mA für 1 s sind gleichwertig."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "5 mA für 1 s ergeben stets dieselbe Photonenzahl."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "20 mA für 0,5 s; beide Einstellungen ergeben 10 mAs.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "20 mA für 0,5 s; beide Einstellungen ergeben 10 mAs."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "10 mA für 0,5 s ergeben dieselbe Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "10 mA für 0,5 s ergeben dieselbe Dosis."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "20 mA für 1 s sind gleichwertig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "20 mA für 1 s sind gleichwertig."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "5 mA für 1 s ergeben stets dieselbe Photonenzahl.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "5 mA für 1 s ergeben stets dieselbe Photonenzahl."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "4b2ea0c2230f0c23e023cb768d974da663197e49c8c888ef665800716a2bdb15"
+        ],
+        "correctOptionTexts": [
+          "20 mA für 0,5 s; beide Einstellungen ergeben 10 mAs."
+        ],
+        "explanation": "Die Photonenmenge hängt näherungsweise vom mA-Zeit-Produkt ab.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Photonenmenge hängt näherungsweise vom mA-Zeit-Produkt ab."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "20 mA für 0,5 s; beide Einstellungen ergeben 10 mAs.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "20 mA für 0,5 s; beide Einstellungen ergeben 10 mAs."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "10 mA für 0,5 s ergeben dieselbe Dosis.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "10 mA für 0,5 s ergeben dieselbe Dosis."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "20 mA für 1 s sind gleichwertig.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "20 mA für 1 s sind gleichwertig."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "5 mA für 1 s ergeben stets dieselbe Photonenzahl.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "5 mA für 1 s ergeben stets dieselbe Photonenzahl."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:20:38.536Z"
+      }
+    },
+    {
+      "id": "question:29091",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "29091",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "single-choice",
+      "title": "Lektion 1: Fünf Stellgrößen für die Röntgenstrahlenqualität und -menge",
+      "prompt": "Ein höheres kVp erhöht die Potentialdifferenz zwischen Kathode und Anode und damit die kinetische Energie der Elektronen.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein höheres kVp erhöht die Potentialdifferenz zwischen Kathode und Anode und damit die kinetische Energie der Elektronen."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "true"
+        ],
+        "correctOptionHashes": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "correctOptionTexts": [
+          "Richtig"
+        ],
+        "explanation": "Richtig: Dies beeinflusst die maximale Photonenenergie und die Röntgenproduktion.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig: Dies beeinflusst die maximale Photonenenergie und die Röntgenproduktion."
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Richtig"
+              }
+            ]
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Falsch"
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:21:30.841Z"
+      }
+    },
+    {
+      "id": "question:29095",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "29095",
+      "sourceStepId": null,
+      "sourceProgress": "width: 50%;",
+      "questionType": "single-choice",
+      "title": "Lektion 1: Fünf Stellgrößen für die Röntgenstrahlenqualität und -menge",
+      "prompt": "Wie verändert ein Aluminiumfilter das Röntgenspektrum?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie verändert ein Aluminiumfilter das Röntgenspektrum?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Intensität und die mittlere Photonenenergie steigen beide zwingend."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Intensität sinkt, die mittlere Energie der verbleibenden Photonen steigt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur hochenergetische Photonen werden entfernt, der Strahl wird weicher."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Filter verändert weder Menge noch Energieverteilung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Die Intensität und die mittlere Photonenenergie steigen beide zwingend.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Intensität und die mittlere Photonenenergie steigen beide zwingend."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die Intensität sinkt, die mittlere Energie der verbleibenden Photonen steigt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Intensität sinkt, die mittlere Energie der verbleibenden Photonen steigt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Nur hochenergetische Photonen werden entfernt, der Strahl wird weicher.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur hochenergetische Photonen werden entfernt, der Strahl wird weicher."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Der Filter verändert weder Menge noch Energieverteilung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Filter verändert weder Menge noch Energieverteilung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "754a4f1f012b57dc310faad5be9412f82e890ffb8859523a501ffc3f2d6f58b6"
+        ],
+        "correctOptionTexts": [
+          "Die Intensität sinkt, die mittlere Energie der verbleibenden Photonen steigt."
+        ],
+        "explanation": "Die bevorzugte Entfernung schwacher Photonen wird als Strahlenhärtung bezeichnet.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die bevorzugte Entfernung schwacher Photonen wird als Strahlenhärtung bezeichnet."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Die Intensität und die mittlere Photonenenergie steigen beide zwingend.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Intensität und die mittlere Photonenenergie steigen beide zwingend."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die Intensität sinkt, die mittlere Energie der verbleibenden Photonen steigt.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Intensität sinkt, die mittlere Energie der verbleibenden Photonen steigt."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Nur hochenergetische Photonen werden entfernt, der Strahl wird weicher.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Nur hochenergetische Photonen werden entfernt, der Strahl wird weicher."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Der Filter verändert weder Menge noch Energieverteilung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Der Filter verändert weder Menge noch Energieverteilung."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:20:50.452Z"
+      }
+    },
+    {
+      "id": "question:29097",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "29097",
+      "sourceStepId": null,
+      "sourceProgress": "width: 62.5%;",
+      "questionType": "single-choice",
+      "title": "Lektion 1: Fünf Stellgrößen für die Röntgenstrahlenqualität und -menge",
+      "prompt": "Beim Durchgang durch den Patienten bleiben etwa 91 % der dentalen Röntgenphotonen ohne Wechselwirkung erhalten und erreichen den Detektor.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Beim Durchgang durch den Patienten bleiben etwa 91 % der dentalen Röntgenphotonen ohne Wechselwirkung erhalten und erreichen den Detektor."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "false"
+        ],
+        "correctOptionHashes": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "correctOptionTexts": [
+          "Falsch"
+        ],
+        "explanation": "Falsch: Nach der historischen Quellenverteilung bleiben etwa 9 % ohne Wechselwirkung; die meisten anderen werden absorbiert oder gestreut.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Nach der historischen Quellenverteilung bleiben etwa 9 % ohne Wechselwirkung; die meisten anderen werden absorbiert oder gestreut."
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Richtig"
+              }
+            ]
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Falsch"
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:21:34.360Z"
+      }
+    },
+    {
+      "id": "question:29100",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "29100",
+      "sourceStepId": null,
+      "sourceProgress": "width: 66.6667%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "s"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "r"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "b"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "e"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "a"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "u"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "e"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "t"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "t"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "i"
+          }
+        ],
+        "slotCount": 10,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      },
+      "title": "Lektion 1: Fünf Stellgrößen für die Röntgenstrahlenqualität und -menge",
+      "prompt": "Warum nimmt die Intensität bei größerem Abstand ab? Weil sich das divergierende Strahlenbündel räumlich […].",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum nimmt die Intensität bei größerem Abstand ab? Weil sich das divergierende Strahlenbündel räumlich […]."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "s"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "b"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "u"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "ausbreitet",
+        "textEvidence": {
+          "submittedText": "ausbreitet",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Mit größerer Entfernung verteilt sich die Strahlung auf eine größere Fläche; inverse Quadratgesetz.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Mit größerer Entfernung verteilt sich die Strahlung auf eine größere Fläche; inverse Quadratgesetz."
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-17T18:21:27.308Z"
+      }
+    }
+  ]
+}

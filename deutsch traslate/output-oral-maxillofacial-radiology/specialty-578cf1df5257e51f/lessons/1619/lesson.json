@@ -1,0 +1,1403 @@
+{
+  "schemaVersion": 3,
+  "id": "1619",
+  "sourceUrl": "https://app.dentigoapp.com/fa/lesson/1619",
+  "title": "Lektion 4: Dosimetrische Einheiten – Kerma, Gray, Sievert und Becquerel",
+  "specialtyKey": "578cf1df5257e51f",
+  "specialtyName": "Orale und maxillofaziale Radiologie",
+  "chapterId": "338",
+  "chapterTitle": "Einheit 30: Belichtungssteuerung und Wechselwirkung mit Materie",
+  "chapterPosition": 30,
+  "lessonPosition": 4,
+  "runId": "2026-11-17T14-53-57-014Z",
+  "startedAt": "2026-11-17T18:24:28.627Z",
+  "updatedAt": "2026-11-17T18:26:27.463Z",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "theory:daabd4c102ad751fd2589efa5b14bbd7162658283a33f088822443b90c10dc63",
+      "position": 1,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 0%;",
+      "questionType": "unknown",
+      "title": "Lektion 4: Dosimetrische Einheiten – Kerma, Gray, Sievert und Becquerel",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Kerma und absorbierte Dosis werden beide in Gray angegeben"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kerma** ist das Akronym für **Kinetic Energy Released per unit MAss**: die in einem Material durch indirekt ionisierende Strahlung auf geladene Sekundärteilchen **übertragene anfängliche kinetische Energie pro Masseneinheit**. Seine SI-Einheit ist **Gray (Gy = J/kg)**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Absorbed Dose / absorbierte Dosis** beschreibt dagegen die **tatsächlich deponierte Energie pro Masseneinheit**. Auch sie wird in **Gray** angegeben. Kerma und absorbierte Dosis können unter Bedingungen des Sekundärteilchengleichgewichts nahe beieinander liegen, sind aber **nicht begrifflich identisch**: Übertragung von Energie auf bewegliche Sekundärteilchen versus lokale tatsächliche Energieabsorption."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Äquivalentdosis H_T (Sievert, Sv):** absorbierte Dosis eines Gewebes gewichtet mit dem **Strahlungswichtungsfaktor w_R**, weil gleiche Gy-Werte biologisch unterschiedlich wirken können. Hoch-LET-Teilchen wie **Alphastrahlung** sind für viele biologische Wirkungen deutlich wirksamer als Photonen bei derselben absorbierten Dosis. **Effektive Dosis E (Sv)** berücksichtigt zusätzlich **Gewebewichtungsfaktoren w_T**, um die relative stochastische Strahlenempfindlichkeit verschiedener Organe in einer Vergleichsgröße zu modellieren."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Quelle nennt beispielhafte **ICRP-Gewebewichtungsfaktoren**: **0,12** für rotes Knochenmark, Brust, Kolon, Lunge, Magen und zusammengefasste Restgewebe; **0,04** für **Schilddrüse** und bestimmte weitere Organe. **Mundschleimhaut** wird in den Quellenregeln unter den **Restgeweben** berücksichtigt und besitzt nicht automatisch einen völlig isolierten eigenen 0,12-Faktor. Gewichtungen und Referenzmethoden können sich zwischen ICRP-Empfehlungsständen unterscheiden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-2-3.webp",
+              "alt": "Energiedeposition im Gewebe – Grundlage der absorbierten Dosis",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/aa38f37c6bf8691e4bfa91896d3641bb337f2d60ba2ec8e75bd6c19728f020f8.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Energiedeposition im Gewebe – Grundlage der absorbierten Dosis"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 2.3)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:055c07fa3bd415dd59d70b645800b2e2214f447fc91c941d27adb8d0477a5aca",
+      "position": 2,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 14.2857%;",
+      "questionType": "unknown",
+      "title": "Lektion 4: Dosimetrische Einheiten – Kerma, Gray, Sievert und Becquerel",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Aktivität und Zählung radioaktiver Zerfälle"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Becquerel (Bq)** ist die SI-Einheit der radioaktiven **Aktivität**: **1 Bq = 1 Zerfall/Sekunde**. Die ältere Einheit **Curie (Ci)** entspricht **3,7×10¹⁰ Bq**, und **1 Millicurie (mCi) = 37 Megabecquerel (MBq)**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Aktivität beschreibt nicht direkt die durch einen Menschen absorbierte Energie oder die daraus berechnete **effektive Dosis**. Deshalb muss man **Aktivität, Kerma, absorbierte Dosis, Äquivalentdosis und effektive Dosis** begrifflich trennen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kernaussage der Prüfung:** **Gray:** Kerma und absorbierte Dosis. **Sievert:** Äquivalentdosis und effektive Dosis. **Becquerel:** radioaktive Zerfälle pro Sekunde. Diese Einheiten sind nicht ohne biophysikalische Informationen gegeneinander umzurechnen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Für klinische Risikokommunikation sind die Verwechslung von **µSv und mSv** sowie von Dosis und Aktivität besonders problematisch: **1 mSv = 1000 µSv**; das Überspringen von Einheiten kann die kommunizierte Größenordnung dramatisch verfälschen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-3-4.webp",
+              "alt": "Effektive Dosis dentaler im Vergleich zu medizinischer Bildgebung",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/4244b1fc35d3a6e6be6383a32665b9bc56aeb6abfd7b4f7b224d7f9a880d1875.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Effektive Dosis dentaler im Vergleich zu medizinischer Bildgebung"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 3.4)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:29133",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "29133",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "r"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "a"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "y"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "G"
+          }
+        ],
+        "slotCount": 4,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      },
+      "title": "Lektion 4: Dosimetrische Einheiten – Kerma, Gray, Sievert und Becquerel",
+      "prompt": "Kerma bedeutet „kinetische Energie, die pro Masseneinheit im Material freigesetzt wird“. Wie heißt die SI-Einheit? […]",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Kerma bedeutet „kinetische Energie, die pro Masseneinheit im Material freigesetzt wird“. Wie heißt die SI-Einheit? […]"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "y"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "G"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "Gray",
+        "textEvidence": {
+          "submittedText": "Gray",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Kerma ist die kinetische Energieübertragung auf geladene Sekundärteilchen pro Masse und wird wie die absorbierte Dosis in Gy angegeben.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Kerma ist die kinetische Energieübertragung auf geladene Sekundärteilchen pro Masse und wird wie die absorbierte Dosis in Gy angegeben."
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-17T18:26:21.958Z"
+      }
+    },
+    {
+      "id": "question:29137",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "29137",
+      "sourceStepId": null,
+      "sourceProgress": "width: 37.5%;",
+      "questionType": "single-choice",
+      "title": "Lektion 4: Dosimetrische Einheiten – Kerma, Gray, Sievert und Becquerel",
+      "prompt": "Worin unterscheiden sich Kerma und absorbierte Dosis bei gleicher Einheit Gray?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Worin unterscheiden sich Kerma und absorbierte Dosis bei gleicher Einheit Gray?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kerma erfasst auf Sekundärteilchen übertragene kinetische Energie; absorbierte Dosis die im Gewebe deponierte Gesamtenergie pro Masse."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kerma ist ausschließlich der Anteil biologischer DNA-Schäden und wird in Sievert angegeben."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Absorbierte Dosis ist eine Zahl der Photonen pro Sekunde."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide sind ohne physikalische Unterschiede identisch."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Kerma erfasst auf Sekundärteilchen übertragene kinetische Energie; absorbierte Dosis die im Gewebe deponierte Gesamtenergie pro Masse.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kerma erfasst auf Sekundärteilchen übertragene kinetische Energie; absorbierte Dosis die im Gewebe deponierte Gesamtenergie pro Masse."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Kerma ist ausschließlich der Anteil biologischer DNA-Schäden und wird in Sievert angegeben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kerma ist ausschließlich der Anteil biologischer DNA-Schäden und wird in Sievert angegeben."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Absorbierte Dosis ist eine Zahl der Photonen pro Sekunde.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Absorbierte Dosis ist eine Zahl der Photonen pro Sekunde."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Beide sind ohne physikalische Unterschiede identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide sind ohne physikalische Unterschiede identisch."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "4d9fa16a40d1935e7e3267fae082483c332a0d7700a598e7eeea638db908272b"
+        ],
+        "correctOptionTexts": [
+          "Kerma erfasst auf Sekundärteilchen übertragene kinetische Energie; absorbierte Dosis die im Gewebe deponierte Gesamtenergie pro Masse."
+        ],
+        "explanation": "Übertragung und lokale Deposition können sich insbesondere ohne Teilchengleichgewicht unterscheiden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Übertragung und lokale Deposition können sich insbesondere ohne Teilchengleichgewicht unterscheiden."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Kerma erfasst auf Sekundärteilchen übertragene kinetische Energie; absorbierte Dosis die im Gewebe deponierte Gesamtenergie pro Masse.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Kerma erfasst auf Sekundärteilchen übertragene kinetische Energie; absorbierte Dosis die im Gewebe deponierte Gesamtenergie pro Masse."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Kerma ist ausschließlich der Anteil biologischer DNA-Schäden und wird in Sievert angegeben.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Kerma ist ausschließlich der Anteil biologischer DNA-Schäden und wird in Sievert angegeben."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Absorbierte Dosis ist eine Zahl der Photonen pro Sekunde.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Absorbierte Dosis ist eine Zahl der Photonen pro Sekunde."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Beide sind ohne physikalische Unterschiede identisch.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Beide sind ohne physikalische Unterschiede identisch."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:25:35.038Z"
+      }
+    },
+    {
+      "id": "question:29140",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "29140",
+      "sourceStepId": null,
+      "sourceProgress": "width: 50%;",
+      "questionType": "single-choice",
+      "title": "Lektion 4: Dosimetrische Einheiten – Kerma, Gray, Sievert und Becquerel",
+      "prompt": "Warum reicht absorbierte Dosis allein nicht zur Bewertung biologischer Wirkungen verschiedener Strahlenarten?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum reicht absorbierte Dosis allein nicht zur Bewertung biologischer Wirkungen verschiedener Strahlenarten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gleiche Gy-Werte können bei Hoch-LET-Partikeln wie Alpha biologisch schwerer wirken als bei Röntgenphotonen; Strahlungswichtungsfaktoren berücksichtigen dies."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Strahlenarten besitzen exakt identische biologische Wirkung je Gy."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Aktivität in Bq allein erklärt alle Gewebewichtungsfaktoren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Photonstrahlung kann prinzipiell keinen biologischen Effekt auslösen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Gleiche Gy-Werte können bei Hoch-LET-Partikeln wie Alpha biologisch schwerer wirken als bei Röntgenphotonen; Strahlungswichtungsfaktoren berücksichtigen dies.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gleiche Gy-Werte können bei Hoch-LET-Partikeln wie Alpha biologisch schwerer wirken als bei Röntgenphotonen; Strahlungswichtungsfaktoren berücksichtigen dies."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Alle Strahlenarten besitzen exakt identische biologische Wirkung je Gy.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Strahlenarten besitzen exakt identische biologische Wirkung je Gy."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Die Aktivität in Bq allein erklärt alle Gewebewichtungsfaktoren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Aktivität in Bq allein erklärt alle Gewebewichtungsfaktoren."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Photonstrahlung kann prinzipiell keinen biologischen Effekt auslösen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Photonstrahlung kann prinzipiell keinen biologischen Effekt auslösen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "df5b993a33603771a62f7911fdc790a50a3925307ce597c0ecee66a16fa6a25a"
+        ],
+        "correctOptionTexts": [
+          "Gleiche Gy-Werte können bei Hoch-LET-Partikeln wie Alpha biologisch schwerer wirken als bei Röntgenphotonen; Strahlungswichtungsfaktoren berücksichtigen dies."
+        ],
+        "explanation": "Die Äquivalentdosis berücksichtigt die Strahlenart.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Äquivalentdosis berücksichtigt die Strahlenart."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Gleiche Gy-Werte können bei Hoch-LET-Partikeln wie Alpha biologisch schwerer wirken als bei Röntgenphotonen; Strahlungswichtungsfaktoren berücksichtigen dies.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Gleiche Gy-Werte können bei Hoch-LET-Partikeln wie Alpha biologisch schwerer wirken als bei Röntgenphotonen; Strahlungswichtungsfaktoren berücksichtigen dies."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Alle Strahlenarten besitzen exakt identische biologische Wirkung je Gy.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Alle Strahlenarten besitzen exakt identische biologische Wirkung je Gy."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Die Aktivität in Bq allein erklärt alle Gewebewichtungsfaktoren.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Aktivität in Bq allein erklärt alle Gewebewichtungsfaktoren."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Photonstrahlung kann prinzipiell keinen biologischen Effekt auslösen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Photonstrahlung kann prinzipiell keinen biologischen Effekt auslösen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:26:25.520Z"
+      }
+    },
+    {
+      "id": "question:29142",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "29142",
+      "sourceStepId": null,
+      "sourceProgress": "width: 55.5556%;",
+      "questionType": "single-choice",
+      "title": "Lektion 4: Dosimetrische Einheiten – Kerma, Gray, Sievert und Becquerel",
+      "prompt": "Die Mundschleimhaut besitzt in der genannten ICRP-Tabelle stets einen eigenen isolierten Gewebewichtungsfaktor außerhalb der Restgewebegruppe.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Mundschleimhaut besitzt in der genannten ICRP-Tabelle stets einen eigenen isolierten Gewebewichtungsfaktor außerhalb der Restgewebegruppe."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "false"
+        ],
+        "correctOptionHashes": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "correctOptionTexts": [
+          "Falsch"
+        ],
+        "explanation": "Falsch: Der Quellentext berücksichtigt sie unter den Restgeweben.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Der Quellentext berücksichtigt sie unter den Restgeweben."
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Richtig"
+              }
+            ]
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Falsch"
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:25:47.212Z"
+      }
+    },
+    {
+      "id": "question:29145",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "29145",
+      "sourceStepId": null,
+      "sourceProgress": "width: 66.6667%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "a"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "l"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "l"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Z"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "f"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "r"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "e"
+          }
+        ],
+        "slotCount": 7,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      },
+      "title": "Lektion 4: Dosimetrische Einheiten – Kerma, Gray, Sievert und Becquerel",
+      "prompt": "Ein Becquerel entspricht einem radioaktiven […] pro Sekunde.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Becquerel entspricht einem radioaktiven […] pro Sekunde."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Z"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "f"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "Zerfall",
+        "textEvidence": {
+          "submittedText": "Zerfall",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Aktivität ist die Zahl der Kernzerfälle pro Sekunde; 1 mCi entspricht 37 MBq.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Aktivität ist die Zahl der Kernzerfälle pro Sekunde; 1 mCi entspricht 37 MBq."
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-17T18:26:18.370Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:daabd4c102ad751fd2589efa5b14bbd7162658283a33f088822443b90c10dc63",
+      "at": "2026-11-17T18:24:30.354Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:055c07fa3bd415dd59d70b645800b2e2214f447fc91c941d27adb8d0477a5aca",
+      "at": "2026-11-17T18:24:32.225Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:29133",
+      "at": "2026-11-17T18:24:33.841Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:29137",
+      "at": "2026-11-17T18:25:04.835Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:29140",
+      "at": "2026-11-17T18:25:36.642Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:29142",
+      "at": "2026-11-17T18:25:43.388Z",
+      "progress": "width: 55.5556%;"
+    },
+    {
+      "stepId": "question:29145",
+      "at": "2026-11-17T18:25:48.827Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:29133",
+      "at": "2026-11-17T18:26:19.959Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:29140",
+      "at": "2026-11-17T18:26:23.577Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "warnings": [],
+  "theoryPageCount": 2,
+  "questionCount": 5,
+  "completion": {
+    "heading": "Herzlichen Glückwunsch!",
+    "at": "2026-11-17T18:26:27.462Z"
+  },
+  "validation": {
+    "issues": [],
+    "countsVerified": false,
+    "sourceFinished": true
+  }
+}

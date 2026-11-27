@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1983/lesson.json",
+  "id": "1983",
+  "title": "Lektion 71: Herzrhythmusstörungen erkennen",
+  "specialtyKey": "d6dd39db909ba710",
+  "chapter": {
+    "id": "410",
+    "title": "Herzrhythmusstörungen: Schrittmacher, ICD und Vorhofflimmern",
+    "position": 15
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:b45d5ebc0dfb3fa2d12c5c74896f334f5e641309d4df7dc7327d44c7cb1c5810",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "a880686ebb22a2e1c8decc4830e5cbe9ac5da47c1ba80af047784aa90808d35b",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Normaler Rhythmus und häufige Störungen"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein 62-Jähriger hat beim Scaling-Termin einen unregelmäßigen Ruhepuls von 112/min und berichtet gelegentlich Herzstolpern, ohne je untersucht worden zu sein. Vor einer Wahlbehandlung ist die Ursache zu klären."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Arrhythmien sind Störungen von Frequenz, Regelmäßigkeit oder Reizleitung. Die Quelle nennt bei über 65-Jährigen eine Häufigkeit von etwa 35 %, die sich auf unterschiedliche Rhythmusbefunde bezieht."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sinusrhythmus: der Impuls entsteht im Sinusknoten, wird durch den AV-Knoten und das His-Purkinje-System geleitet; gewöhnlich 60–100/min."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sinustachykardie (>100/min) kann durch Schmerz, Fieber, Stress oder Adrenalin ausgelöst werden."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sinusbradykardie (<60/min) ist bei Ausdauersportlern physiologisch möglich oder medikamentös durch Beta-Blocker/CCB bedingt."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nikotin, Koffein, Alkohol und Schlafmangel können Extrasystolen fördern."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Neuer unregelmäßiger Puls, Palpitationen mit Schwindel, Synkope, Dyspnoe oder Brustschmerz sind relevante Warnzeichen. Bei akuten Beschwerden umgehend ärztlich-notfallmäßig abklären."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:9022be2d296e713cd29d5e84f0e51d9bff61f1b564f92441c83d136203f9518c",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "19a1bff8831a10da04a286c74eea772b4c71aa04ee46a78035218392a3021618",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Supraventrikuläre und ventrikuläre Arrhythmien"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Vorhofflimmern (AF): häufigste anhaltende Rhythmusstörung, meist absolut unregelmäßiger Kammer-/Pulsrhythmus."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Vorhofflattern: atriale Aktivität im Quellschema ungefähr 250–350/min, die Überleitung auf die Kammern hängt vom AV-Knoten ab."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Wolff-Parkinson-White-Syndrom (WPW): akzessorische Leitungsbahn mit Anfällen schneller Tachykardie."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "AV-Block I: Leitungsverzögerung ohne Ausfall; Block III: vollständige atrioventrikuläre Dissoziation. Höhergradiger Block, insbesondere Mobitz II und kompletter Block, kann einen Herzschrittmacher erfordern."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Ventrikuläre Extrasystolen (PVC): bei Gesunden oft gutartig, bei strukturell geschädigtem Herzen prognostisch relevant."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Ventrikuläre Tachykardie (VT): rasche Folge ventrikulärer Komplexe; historisch mindestens drei PVC in Folge bei >100/min."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kammerflimmern (VF): chaotische elektrische Aktivität ohne wirksame Auswurfleistung; sofort CPR und AED erforderlich."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Symptome allein beschreiben nicht das Risiko: AF kann stumm und dennoch emboliegefährdend sein; familiär gehäufte Synkopen können auf Long-QT-Syndrom hindeuten."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:37225",
+      "sourceId": "37225",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "7e31c573f6786a9105ee4bc4366a39af994c474ac346eb96d3c97869dec91df9",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine Patientin unter Metoprolol hat 54/min regelmäßigen Puls ohne Schwindel oder Synkope. Was passt?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Patientin unter Metoprolol hat 54/min regelmäßigen Puls ohne Schwindel oder Synkope. Was passt?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Immer AV-Block III. Grades, unverzüglich extrahieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Immer AV-Block III. Grades, unverzüglich extrahieren."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Immer akuter Schlaganfall.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Immer akuter Schlaganfall."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Mögliche beta-blockerbedingte Bradykardie; dokumentieren und klinisch nachfragen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mögliche beta-blockerbedingte Bradykardie; dokumentieren und klinisch nachfragen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Sicher Kammerflimmern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sicher Kammerflimmern."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "7c12cddf177545f2d6ee77445afebb7385dc61133ac6b5337d6763d480d0bc10"
+        ],
+        "correctOptionTexts": [
+          "Mögliche beta-blockerbedingte Bradykardie; dokumentieren und klinisch nachfragen."
+        ],
+        "explanation": "Langsamer regelmäßiger Puls kann medikamentös sein; Symptome und Gesamtbefund entscheiden.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Langsamer regelmäßiger Puls kann medikamentös sein; Symptome und Gesamtbefund entscheiden."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Immer AV-Block III. Grades, unverzüglich extrahieren.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Immer akuter Schlaganfall.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Mögliche beta-blockerbedingte Bradykardie; dokumentieren und klinisch nachfragen.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Sicher Kammerflimmern.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:41:34.351Z",
+        "sourceCorrectOptionHashes": [
+          "a117d4a69ad3514f27fed077ed436d9253033ad0e372860bddea3ec5b2b47808"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "d6f9d1b8174884b2b7e5845145485b3411b5acb9f8da20078ad800f6e9c6ef95"
+        ]
+      }
+    },
+    {
+      "id": "question:37228",
+      "sourceId": "37228",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "fd6ccc1c3cd99ee6141460ee7c7ce1748f14c207fb9f3e99ff065afbdb197a54",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Nach Schlafmangel und drei Tassen Kaffee spürt ein Mann bei Puls 80 gelegentliche zusätzliche Schläge. Was ist plausibel?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nach Schlafmangel und drei Tassen Kaffee spürt ein Mann bei Puls 80 gelegentliche zusätzliche Schläge. Was ist plausibel?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Jeder Extraschlag beweist eine akute Aortendissektion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jeder Extraschlag beweist eine akute Aortendissektion."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die Pulswelle muss stets gleichmäßig ohne Extrasystolen bleiben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Pulswelle muss stets gleichmäßig ohne Extrasystolen bleiben."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Koffein schützt gegen Extrasystolen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Koffein schützt gegen Extrasystolen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Vorzeitige Schläge (Extrasystolen) können durch Koffein, Schlafmangel und Stress ausgelöst werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vorzeitige Schläge (Extrasystolen) können durch Koffein, Schlafmangel und Stress ausgelöst werden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "200acb9f72b3c06172b075211a44568eedcbceb1d32f8f369395f2842276f79c"
+        ],
+        "correctOptionTexts": [
+          "Vorzeitige Schläge (Extrasystolen) können durch Koffein, Schlafmangel und Stress ausgelöst werden."
+        ],
+        "explanation": "Einzelne Extrasystolen sind häufig; bei Strukturherzerkrankung oder Symptomen abklären.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Einzelne Extrasystolen sind häufig; bei Strukturherzerkrankung oder Symptomen abklären."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Jeder Extraschlag beweist eine akute Aortendissektion.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die Pulswelle muss stets gleichmäßig ohne Extrasystolen bleiben.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Koffein schützt gegen Extrasystolen.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Vorzeitige Schläge (Extrasystolen) können durch Koffein, Schlafmangel und Stress ausgelöst werden.",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-19T14:41:14.638Z",
+        "sourceCorrectOptionHashes": [
+          "9869e255c94e47c45e7f0f87897e2df28681962c8a979c65d8b201bcf9dcd1e4"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "911caa4a6b024f6f5a80ad2633de865de36c43e217e3a7726a7d760ad0dc841b"
+        ]
+      }
+    },
+    {
+      "id": "question:37229",
+      "sourceId": "37229",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "7fc2da4e52c94fb0de451f800fecde47047d20d0527c2b94f45698e136e123b0",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Definition einer ventrikulären Tachykardie enthält die traditionelle Lehrvorlage?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Definition einer ventrikulären Tachykardie enthält die traditionelle Lehrvorlage?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Mindestens drei aufeinanderfolgende ventrikuläre Komplexe mit Frequenz um 100/min oder mehr.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mindestens drei aufeinanderfolgende ventrikuläre Komplexe mit Frequenz um 100/min oder mehr."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Jede einzelne atriale Extrasystole.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jede einzelne atriale Extrasystole."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Nur Sinustachykardie nach Koffein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Sinustachykardie nach Koffein."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Ein Vorhofflimmern mit Frequenz unter 60/min.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Vorhofflimmern mit Frequenz unter 60/min."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "b982a81d3e2fde1f9f520ed1a62d61fbf356bae784b336dd4ac00cdcb5b30c48"
+        ],
+        "correctOptionTexts": [
+          "Mindestens drei aufeinanderfolgende ventrikuläre Komplexe mit Frequenz um 100/min oder mehr."
+        ],
+        "explanation": "Die Definition beschreibt einen raschen ventrikulären Rhythmus.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Definition beschreibt einen raschen ventrikulären Rhythmus."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Mindestens drei aufeinanderfolgende ventrikuläre Komplexe mit Frequenz um 100/min oder mehr.",
+            "isCorrect": true
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Jede einzelne atriale Extrasystole.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Nur Sinustachykardie nach Koffein.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Ein Vorhofflimmern mit Frequenz unter 60/min.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:41:19.939Z",
+        "sourceCorrectOptionHashes": [
+          "4b7923c8b33e5e43df77a08741a72bf5a9dfcd857bb7f70d6d5190b83bdc4131"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "bb326c940e0b067839df8792d216bb944a251bbaafa9ecfc4465e299df0ab795"
+        ]
+      }
+    },
+    {
+      "id": "question:37232",
+      "sourceId": "37232",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "48087c0409ef589e6c9d4c8d4304c3e6eec4c38d9fa7d528225fe072ac3cb399",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche AV-Blockformen erfordern in der klassischen Lehrübersicht häufig einen permanenten Schrittmacher?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche AV-Blockformen erfordern in der klassischen Lehrübersicht häufig einen permanenten Schrittmacher?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "AV-Block I und physiologische Sinusarrhythmie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AV-Block I und physiologische Sinusarrhythmie."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Sämtliche Sinusbradykardien.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sämtliche Sinusbradykardien."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Nur Wenckebach im Schlaf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Wenckebach im Schlaf."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Mobitz II und kompletter AV-Block III. Grades.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mobitz II und kompletter AV-Block III. Grades."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "0d063ae50b2682b7fc3fd46252af63686c2c280519cb3c227135f60fb23181ce"
+        ],
+        "correctOptionTexts": [
+          "Mobitz II und kompletter AV-Block III. Grades."
+        ],
+        "explanation": "Höhergradige AV-Blöcke können zu gefährlicher Bradykardie führen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Höhergradige AV-Blöcke können zu gefährlicher Bradykardie führen."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "AV-Block I und physiologische Sinusarrhythmie.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Sämtliche Sinusbradykardien.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Nur Wenckebach im Schlaf.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Mobitz II und kompletter AV-Block III. Grades.",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-19T14:41:25.143Z",
+        "sourceCorrectOptionHashes": [
+          "a363a6cab109340c57363b4d50a52b23b81da5ecc3db98d6c47b3306ce11a9a9"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "c09fa542dc300467d142ba7657b61cdee2a1d1d5308a13e2e6d13a61e69b84a5"
+        ]
+      }
+    },
+    {
+      "id": "question:37237",
+      "sourceId": "37237",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "9eb69fa3d092d842fc5be14166eefe68b5b1a6dc7e44aea7d4253de3e1086b28",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine 19-Jährige hatte zwei unklare Synkopen mit einmaligen Zuckungen; ein junger Verwandter starb plötzlich. Was muss ausgeschlossen werden?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine 19-Jährige hatte zwei unklare Synkopen mit einmaligen Zuckungen; ein junger Verwandter starb plötzlich. Was muss ausgeschlossen werden?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Nur harmlose vasovagale Ohnmacht ohne weitere Abklärung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur harmlose vasovagale Ohnmacht ohne weitere Abklärung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Zwingend ausschließlich Hypoglykämie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zwingend ausschließlich Hypoglykämie."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Mögliches Long-QT-Syndrom beziehungsweise erbliches Arrhythmiesyndrom; dringend medizinisch abklären.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mögliches Long-QT-Syndrom beziehungsweise erbliches Arrhythmiesyndrom; dringend medizinisch abklären."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Nur eine latente Zahnpulpaentzündung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur eine latente Zahnpulpaentzündung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "d245c952b39c1d29dd69a5ace8e2d39a88944a508055e26788490d26818daaf3"
+        ],
+        "correctOptionTexts": [
+          "Mögliches Long-QT-Syndrom beziehungsweise erbliches Arrhythmiesyndrom; dringend medizinisch abklären."
+        ],
+        "explanation": "Synkope und Familienanamnese eines plötzlichen Todes sind Warnzeichen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Synkope und Familienanamnese eines plötzlichen Todes sind Warnzeichen."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Nur harmlose vasovagale Ohnmacht ohne weitere Abklärung.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Zwingend ausschließlich Hypoglykämie.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Mögliches Long-QT-Syndrom beziehungsweise erbliches Arrhythmiesyndrom; dringend medizinisch abklären.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Nur eine latente Zahnpulpaentzündung.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:41:37.890Z",
+        "sourceCorrectOptionHashes": [
+          "4d7b85f3cb60e3a9cae3d5c4a4df0f04bddb3f8539531926031c19e7963e441d"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "abde153e7eaeecf9655a1d847ea7b4afe4444d18d21ccd43049274e642dee01c"
+        ]
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:b45d5ebc0dfb3fa2d12c5c74896f334f5e641309d4df7dc7327d44c7cb1c5810",
+      "at": "2026-11-19T14:40:58.177Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:9022be2d296e713cd29d5e84f0e51d9bff61f1b564f92441c83d136203f9518c",
+      "at": "2026-11-19T14:40:59.776Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:37225",
+      "at": "2026-11-19T14:41:01.360Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:37228",
+      "at": "2026-11-19T14:41:10.509Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:37229",
+      "at": "2026-11-19T14:41:16.262Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:37232",
+      "at": "2026-11-19T14:41:21.570Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:37237",
+      "at": "2026-11-19T14:41:26.604Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:37225",
+      "at": "2026-11-19T14:41:32.413Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:37237",
+      "at": "2026-11-19T14:41:35.971Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

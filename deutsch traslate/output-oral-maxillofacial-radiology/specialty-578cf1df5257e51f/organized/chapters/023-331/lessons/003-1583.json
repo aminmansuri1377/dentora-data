@@ -1,0 +1,1250 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1583/lesson.json",
+  "id": "1583",
+  "title": "Lektion 3: Nuklearmedizin – Szintigraphie, SPECT, PET und Radiopharmaka",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "331",
+    "title": "Einheit 23: Magnetresonanztomographie, Nuklearmedizin und Ultraschall",
+    "position": 23
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:9ec97532264092aacbc1b824b724efa7cd815c6489456ee4a23439e4a491e78d",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "ea8c3f8cc1bcb7144cc2c3853baea0d79a19ac71ee75949616cf866aad87f187",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Der Patient ist die Quelle der emittierten Strahlung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "In der **nuklearmedizinischen Bildgebung** ist das **im Gewebe verteilte Radiopharmakon** die Emissionsquelle. Das Bild zeigt den **biologischen Verteilungszustand** eines Tracers zu einem Zeitpunkt; interpretiert werden **Intensität und Lokalisation**. Jedes Radiopharmakon besteht aus **gewebespezifischem Trägermolekül** und **radioaktivem Marker**. Optimiert werden **hohe Zielgewebeaufnahme, geringe unspezifische Aktivität** sowie eine Halbwertszeit, die einerseits Verteilung ermöglicht, andererseits Restdosis begrenzt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Beispiele: **⁹⁹ᵐTc-Methylendiphosphonat (MDP)** oder **Hydroxymethylendiphosphonat (HMDP)** für **Knochenumsatz**, **⁹⁹ᵐTc-Pertechnetat** für **Speicheldrüsenfunktion**, **¹⁸F-Fluordesoxyglukose (FDG)** für **stoffwechselaktive Zellen**, unter anderem maligne Tumoren. Beim Gamma-Emitter misst die **Gammakamera** Photonen aus Körpergewebe; da Emission in **alle Richtungen** erfolgt, benötigt die planare Kamera **Kollimatoren**, um die Projektion räumlich zuzuordnen. Sie kombiniert **Szintillationskristall und Photomultiplier** – daher „Szintigraphie“. Das Zielgewebe wird möglichst **detektornah** platziert; bei knöcherner TMJ-Bildgebung können getrennte laterale sowie AP-/PA-Ansichten nötig sein."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Planare Szintigraphie** summiert die Photonenaktivität unterschiedlicher Tiefen und leidet unter **Überlagerung**. **SPECT** und **PET** liefern tomographische **funktionelle Verteilung**; Fusion mit **CT** verknüpft diese mit **anatomischer Morphologie**."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-11-3.webp",
+              "alt": "Skelettszintigraphie zur Osteomyelitisbeurteilung",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/cd85c7b086f8fecef745a5819e34dfeccd2063944e2d60753e1d9f024a1711ee.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Skelettszintigraphie zur Osteomyelitisbeurteilung"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 11.3)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:2d31db0960539f9e81f24b0c6add674a62a530ca626dd4e3474956afc6cb57b1",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "87622262790579da29aaf0d74a3344d80c46bf37e577518f730eda47249b4912",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Knochenumbau, SPECT-Projektionen und positronenbasierte Tomographie"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**⁹⁹ᵐTc** besitzt etwa **6 h physikalische Halbwertszeit** und emittiert vor allem **140-keV-Gammaquanten**. Knochen-Tracer MDP/HMDP sind Pyrophosphat-Analoga, adsorbieren an **Hydroxylapatit** abhängig von **lokaler Durchblutung und Osteoblastenaktivität**. Nach Quellangaben werden **über 70 %** der applizierten Aktivität innerhalb von **6 h renal eliminiert**, etwa **30 %** binden an Knochen; maximaler Knochenanreicherungsanteil in der **ersten Stunde**. Historische Dosisbeispiele: **555–1110 MBq (15–30 mCi)** intravenös und effektive Dosis **3–6 mSv**; die Routineaufnahme erfolgt ungefähr **3–4 h nach Injektion**. Es wird eine Erkennung von Änderungen bei lediglich **5–10 % Knochenmineralverlust** behauptet, sensitiver als konventionelle Projektionsradiographie."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Dreiphasen-Knochenszintigraphie**, z. B. bei **Osteomyelitis**: (1) **Perfusionsphase 30–60 s** als Blutfluss; (2) **Blutpoolphase innerhalb 10 min** als Weichteil-/Gefäßanreicherung; (3) **Spätphase 2–6 h** als **osteoblastische Aktivität**. Erhöhte Aufnahme kann **physiologisch oder unspezifisch** sein: Spongiosa, Wirbelsäule, **Wachstumsfugen und Gesichtsknochen bei Kindern**, außerdem **Parodontitis** und **heilende Extraktionsalveolen**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**SPECT:** Gammakamera rotiert um **180–360°**, nimmt **120 oder mehr Projektionen** mit jeweils **20–30 s** auf, Gesamtzeit nach Quelle **30–45 min**. Bewegung verschlechtert die Daten erheblich. SPECT/CT kann bei **Osteomyelitis, Kiefernekrose und Kondylenveränderungen/-hyperplasie** helfen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**PET:** Beim Positronenzerfall annihiliert das Positron mit einem Elektron, wodurch **zwei Photonen zu je 511 keV** ungefähr in entgegengesetzte Richtungen entstehen. **Koinzidenzdetektion** in Detektorringen lokalisiert das Ereignis ohne mechanischen Parallelkollimator. Die Quelle nennt ungefähr **100-fache Empfindlichkeit gegenüber der Gammakamera** und gute Quantifizierung; diese Kennwerte sind protokollabhängig. **¹⁸F** besitzt eine Halbwertszeit von **109,8 min**. **FDG** wird durch Glukosetransporter aufgenommen und durch **Hexokinase** zu **FDG-6-phosphat** phosphoryliert, das nicht normal weiter metabolisiert wird (**Metabolic Trapping**). Maligne metabolisch aktive Zellen können hohe Aufnahme zeigen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Speicheldrüsenszintigraphie:** Bei **Sjögren-Syndrom** verminderte Traceraufnahme und geringe Antwort auf saure Stimulation; bei **Warthin-Tumor und Onkozytom** häufig starke fokale Aufnahme mit fehlender entsprechender Entleerung nach Stimulation. Alle Dosierungen/Diagnosemuster stammen aus der Lehrquelle und bedürfen klinischer Differenzialdiagnostik."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-11-1.webp",
+              "alt": "SPECT kombiniert mit Computertomographie",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/1b26893dbde93815a4264a523a3cde1a7794e81c4af0585420bf5dc8f59805eb.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "SPECT kombiniert mit Computertomographie"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 11.1)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28316",
+      "sourceId": "28316",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "3a8572b4e23fa5d7a3414c0a1e830a07a091543ccc0bfd47d2e0e82f625bc1ad",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wo befindet sich die Strahlenquelle bei der Nuklearmedizin und was bildet die Aufnahme ab?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wo befindet sich die Strahlenquelle bei der Nuklearmedizin und was bildet die Aufnahme ab?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Im Gewebe des Patienten; das Bild zeigt die biologische Verteilung des verabreichten Radiopharmakons."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "In einer externen Röntgenröhre; es zeigt Röntgenabschwächung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "In einem Magneten; es zeigt Protonendichte und T1/T2."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Im Ultraschallschwinger auf der Haut; es zeigt akustische Impedanz."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "bdfdb26ff9f68863bb53938eb057b7331e226b377866813367f230af3c78103b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Im Gewebe des Patienten; das Bild zeigt die biologische Verteilung des verabreichten Radiopharmakons.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Im Gewebe des Patienten; das Bild zeigt die biologische Verteilung des verabreichten Radiopharmakons."
+            }
+          ]
+        },
+        {
+          "id": "dbbdb9a0d0191939d25ec247b8ba6168e341bbc31bc991f2c983ac26a13dffa9",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "In einer externen Röntgenröhre; es zeigt Röntgenabschwächung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In einer externen Röntgenröhre; es zeigt Röntgenabschwächung."
+            }
+          ]
+        },
+        {
+          "id": "3cf6edcc7782f01d6259f557b34547fb1de51c98a1527ebdc8b165fec44ac9dc",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "In einem Magneten; es zeigt Protonendichte und T1/T2.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In einem Magneten; es zeigt Protonendichte und T1/T2."
+            }
+          ]
+        },
+        {
+          "id": "cb7251730f04d6e719eab620e4d548add7317996e5ed06c2b0e43d5ed5a2e0b0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Im Ultraschallschwinger auf der Haut; es zeigt akustische Impedanz.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Im Ultraschallschwinger auf der Haut; es zeigt akustische Impedanz."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "bdfdb26ff9f68863bb53938eb057b7331e226b377866813367f230af3c78103b"
+        ],
+        "explanation": "Wesentliche Interpretationsmerkmale sind Ort und Intensität der Aktivität.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Wesentliche Interpretationsmerkmale sind Ort und Intensität der Aktivität."
+          }
+        ],
+        "observedAt": "2026-11-17T17:31:45.769Z"
+      }
+    },
+    {
+      "id": "question:28321",
+      "sourceId": "28321",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "7c2f81c492d42515d0164d41e8bdfc41a57619eeca3313d607077ab34f65e6c1",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welchen Nachteil der planaren Szintigraphie beheben SPECT und PET?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welchen Nachteil der planaren Szintigraphie beheben SPECT und PET?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Den physikalischen Zerfall durch immer längere Halbwertszeit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die vollständige Unsichtbarkeit aller tiefen Strukturen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Den fehlenden funktionellen Charakter der planaren Daten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Überlagerung der Aktivität aus unterschiedlichen Gewebstiefen durch tomographische Lokalisation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "30f1760f8b666f568499b792b803cf49965347f7147ca44817f5422e1784969e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Den physikalischen Zerfall durch immer längere Halbwertszeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Den physikalischen Zerfall durch immer längere Halbwertszeit."
+            }
+          ]
+        },
+        {
+          "id": "de3186d68dee03b376043a4868894c769d524ddfb52f8053e9b3d05d6f507a59",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die vollständige Unsichtbarkeit aller tiefen Strukturen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die vollständige Unsichtbarkeit aller tiefen Strukturen."
+            }
+          ]
+        },
+        {
+          "id": "605c5349234b6b778e369b278bd4dd02df4bf641eb8bc1bedb38f7022fcbd379",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Den fehlenden funktionellen Charakter der planaren Daten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Den fehlenden funktionellen Charakter der planaren Daten."
+            }
+          ]
+        },
+        {
+          "id": "c9605ee121afec630ef6a16fa78daa67db266fcbfe954dc559db8b6ea5055c74",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Überlagerung der Aktivität aus unterschiedlichen Gewebstiefen durch tomographische Lokalisation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Überlagerung der Aktivität aus unterschiedlichen Gewebstiefen durch tomographische Lokalisation."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c9605ee121afec630ef6a16fa78daa67db266fcbfe954dc559db8b6ea5055c74"
+        ],
+        "explanation": "SPECT/PET führen funktionelle Schnittbildgebung durch.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "SPECT/PET führen funktionelle Schnittbildgebung durch."
+          }
+        ],
+        "observedAt": "2026-11-17T17:31:52.712Z"
+      }
+    },
+    {
+      "id": "question:28323",
+      "sourceId": "28323",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "d5cbbe1abd9ee66590450355d2a9d932491fcdbc9b1e2aa74098f4183ad21eea",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche historischen Angaben zur Knochenszintigraphie nennt die Quelle?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche historischen Angaben zur Knochenszintigraphie nennt die Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Erkennung erst bei 50–60 % Mineralverlust, 90 % Bindung und 0,05 mSv."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Etwa 5–10 % Mineralverlust erkennbar, 30 % Knochenbindung, 555–1110 MBq (15–30 mCi), 3–6 mSv, Aufnahme 3–4 h nach Gabe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Physikalische Dosis null wegen interner Quelle."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zu diesen Größen existieren keine Referenzwerte."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a2023c998b230f995d549fcd550eafeca84cc47e82d03acf5ba53b813cec61b9",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Erkennung erst bei 50–60 % Mineralverlust, 90 % Bindung und 0,05 mSv.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Erkennung erst bei 50–60 % Mineralverlust, 90 % Bindung und 0,05 mSv."
+            }
+          ]
+        },
+        {
+          "id": "cf12033727bc51aa1f1566d64d3e29d80741f155a1cabe0379fd00685ac97cb7",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Etwa 5–10 % Mineralverlust erkennbar, 30 % Knochenbindung, 555–1110 MBq (15–30 mCi), 3–6 mSv, Aufnahme 3–4 h nach Gabe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa 5–10 % Mineralverlust erkennbar, 30 % Knochenbindung, 555–1110 MBq (15–30 mCi), 3–6 mSv, Aufnahme 3–4 h nach Gabe."
+            }
+          ]
+        },
+        {
+          "id": "81dc257a483a0b68d50da8a42fe6dfe938aee67b63ef32a73fedf3b850b45f34",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Physikalische Dosis null wegen interner Quelle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Physikalische Dosis null wegen interner Quelle."
+            }
+          ]
+        },
+        {
+          "id": "4120468f87ae4c51b02e1d53868f5dc784ed5f97d91dcd761015d92a77403dfe",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Zu diesen Größen existieren keine Referenzwerte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zu diesen Größen existieren keine Referenzwerte."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "cf12033727bc51aa1f1566d64d3e29d80741f155a1cabe0379fd00685ac97cb7"
+        ],
+        "explanation": "Aktuelle radiopharmazeutische Dosierungen und Indikationen sind gesondert zu prüfen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Aktuelle radiopharmazeutische Dosierungen und Indikationen sind gesondert zu prüfen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:31:59.957Z"
+      }
+    },
+    {
+      "id": "question:28326",
+      "sourceId": "28326",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "cf4f056c3b75014730aefa949f07a47da9b23af96090d8fc2500c10dacfed928",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wo kann erhöhte Knochen-Traceraufnahme ohne spezifischen neuen Tumor auftreten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wo kann erhöhte Knochen-Traceraufnahme ohne spezifischen neuen Tumor auftreten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "In Spongiosa/Wirbelsäule, bei kindlichen Wachstumsfugen, Parodontitis und heilender Extraktionsalveole."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur in kortikalen Knochenabschnitten; bei Kindern ausschließlich verminderte Aufnahme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nirgends; jede Mehranreicherung ist malign."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur bei avaskulären Regionen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8a3d6e208cd0b560db1536d8ec5fe679f16414d714558080e8672fcfb23536b8",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "In Spongiosa/Wirbelsäule, bei kindlichen Wachstumsfugen, Parodontitis und heilender Extraktionsalveole.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In Spongiosa/Wirbelsäule, bei kindlichen Wachstumsfugen, Parodontitis und heilender Extraktionsalveole."
+            }
+          ]
+        },
+        {
+          "id": "ac1a979071897fe44cf2785f658fa46f4732cc595709e8e114ee55f88305d8f1",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur in kortikalen Knochenabschnitten; bei Kindern ausschließlich verminderte Aufnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur in kortikalen Knochenabschnitten; bei Kindern ausschließlich verminderte Aufnahme."
+            }
+          ]
+        },
+        {
+          "id": "48be053ff428784edb531e6c2f4f30f4d13ccb4e28f2f47d067c6ebb7effbb50",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nirgends; jede Mehranreicherung ist malign.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nirgends; jede Mehranreicherung ist malign."
+            }
+          ]
+        },
+        {
+          "id": "eb6c8d34c51c97032f524972176c4fdd9adc5cd4a32fb4857fa08f50aea88192",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur bei avaskulären Regionen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur bei avaskulären Regionen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8a3d6e208cd0b560db1536d8ec5fe679f16414d714558080e8672fcfb23536b8"
+        ],
+        "explanation": "Umsatz, Wachstum und reparative Aktivität können die Traceranreicherung steigern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Umsatz, Wachstum und reparative Aktivität können die Traceranreicherung steigern."
+          }
+        ],
+        "observedAt": "2026-11-17T17:32:07.057Z"
+      }
+    },
+    {
+      "id": "question:28330",
+      "sourceId": "28330",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "9b5aa5be22df84e3cc0cab234b37660fa245805c29be23f4ca033de4f52b910f",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie unterscheiden sich Sjögren-Syndrom und Warthin-Tumor bei der Speicheldrüsenszintigraphie?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie unterscheiden sich Sjögren-Syndrom und Warthin-Tumor bei der Speicheldrüsenszintigraphie?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide haben stets identische Traceraufnahme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sjögren zeigt stärkere Aufnahme mit vollständiger Entleerung, Warthin kaum Aufnahme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sjögren oft geringe Aufnahme und geringe Entleerungsantwort, Warthin/Onkozytom häufig hohe fokale Aufnahme mit fehlender Abnahme nach Stimulation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide können ausschließlich durch einmalige Ultraschallmessung unterschieden werden."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4dc43872e73016cd1ef7d62051a18d965dcbee3f9db4162c06913d6341a2fa61",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Beide haben stets identische Traceraufnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide haben stets identische Traceraufnahme."
+            }
+          ]
+        },
+        {
+          "id": "eec3165ddb690fc7013c4fa3442b203791ca7cf4b1369f4bfd0625c1cdac3e0a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sjögren zeigt stärkere Aufnahme mit vollständiger Entleerung, Warthin kaum Aufnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sjögren zeigt stärkere Aufnahme mit vollständiger Entleerung, Warthin kaum Aufnahme."
+            }
+          ]
+        },
+        {
+          "id": "82c62cc20325ad1d4d8b8dfd4e864dbf8ce077faae0b8aec65a60879e06a25ad",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sjögren oft geringe Aufnahme und geringe Entleerungsantwort, Warthin/Onkozytom häufig hohe fokale Aufnahme mit fehlender Abnahme nach Stimulation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sjögren oft geringe Aufnahme und geringe Entleerungsantwort, Warthin/Onkozytom häufig hohe fokale Aufnahme mit fehlender Abnahme nach Stimulation."
+            }
+          ]
+        },
+        {
+          "id": "4faa75854c24d879806645b32c3858285bec4e3c5244636326509825bc44a8b0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beide können ausschließlich durch einmalige Ultraschallmessung unterschieden werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide können ausschließlich durch einmalige Ultraschallmessung unterschieden werden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "82c62cc20325ad1d4d8b8dfd4e864dbf8ce077faae0b8aec65a60879e06a25ad"
+        ],
+        "explanation": "Funktioneller Minderaufnahme und fokaler starker Aktivität liegen unterschiedliche Prozesse zugrunde.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Funktioneller Minderaufnahme und fokaler starker Aktivität liegen unterschiedliche Prozesse zugrunde."
+          }
+        ],
+        "observedAt": "2026-11-17T17:32:14.253Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:9ec97532264092aacbc1b824b724efa7cd815c6489456ee4a23439e4a491e78d",
+      "at": "2026-11-17T17:31:11.931Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:2d31db0960539f9e81f24b0c6add674a62a530ca626dd4e3474956afc6cb57b1",
+      "at": "2026-11-17T17:31:13.896Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28316",
+      "at": "2026-11-17T17:31:15.361Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28321",
+      "at": "2026-11-17T17:31:47.387Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28323",
+      "at": "2026-11-17T17:31:54.316Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28326",
+      "at": "2026-11-17T17:32:01.582Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28330",
+      "at": "2026-11-17T17:32:08.672Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

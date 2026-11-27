@@ -1,0 +1,9 @@
+# Ergänzende Abschlusskontrolle – Orthodontics (Deutsch)
+
+Alle 161 ursprünglichen Lektionen, 34 Kapitel, 381 Theorieseiten, 1.079 Fragen und 94 Buchstabenaufgaben liegen in deutscher Fassung vor. Original-IDs, Lösungsschlüssel sowie die source-shaped JSON-/HTML-Darstellungen wurden programmatisch auf strukturelle Konsistenz geprüft.
+
+**Bildlokalisierung:** Acht Rasterabbildungen mit englischen erklärenden Beschriftungen wurden an derselben Referenzdatei durch deutsch beschriftete Versionen ersetzt. Illustrationen ohne freistehende erklärende Wörter (Fotografien, radiologische Bilder, Software-Screenshots, A/B-Kennzeichnungen und Zahlen) wurden nicht verändert. Bei Software-Screenshots sind englische Oberflächenbeschriftungen als Teil der abgebildeten Originalsoftware zu erkennen; diese wurden nicht als frei editierbarer Lehrtext ausgegeben. Die originale Grafik jeder Abbildung bleibt in der persischen Quell-Archivdatei verfügbar.
+
+**Vollständigkeit des Quelldatenverzeichnisses:** Zusätzlich zu den bildungsrelevanten 869 Quelldateien gibt es 34 Originaldateien des Crawlers: 15 historische JSON-Snapshots mit teilweise abweichenden Zwischenständen, 15 diagnostische JSON-Dateien, und vier globale Audit-, Coverage- oder KI-Metrik-Dateien. Sie sind keine weiteren Lektionen, wurden absichtlich nicht in den deutschen Lernimport gemischt und liegen unverändert in einem separaten Originaldaten-ZIP. Die Verlaufsdaten sollten nicht unter Ersetzung ihrer historischen Angaben durch neue deutsche Texte in aktuelle Lektionen umgewandelt werden.
+
+**Medizinische Freigabe:** Die Übersetzungen sind DRAFT. Eine unabhängige fachärztliche und rechtliche Freigabe der klinischen Empfehlungen, insbesondere Bildgebung, skelettale Verankerung und andere irreversible Eingriffe, wurde nicht durchgeführt.

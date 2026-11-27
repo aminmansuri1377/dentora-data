@@ -1,0 +1,1276 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1588/lesson.json",
+  "id": "1588",
+  "title": "Lektion 3: Künstliche Intelligenz, dreidimensionaler Druck und Volumenregistrierung",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "332",
+    "title": "Einheit 24: Implantatbildgebung und forensische Radiologie",
+    "position": 24
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:2699fea8ecd3548613d85ec875c83130b7da075117545e6ffeb72dab2d1ebbb2",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "a7547c06475cd7e19b645067445c7576ecca56ffdf8883407f07cec82a291b08",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# KI in der dentalen Bildauswertung – Begriffe und Messwerte"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Klinische diagnostische Intelligenz** verbindet **Mustererkennung** mit deren **Interpretation im angemessenen Patienten- und Befundkontext**. KI kann Auffälligkeiten markieren, ersetzt jedoch klinische Beurteilung und Verantwortung nicht. Der Begriff **Artificial Intelligence (AI)** wurde laut Quelle **1955 von John McCarthy** geprägt. Die moderne Idee einer **Augmented Intelligence** betont Unterstützung statt vollständigen Ersatz der Fachperson."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Machine Learning (ML)** ist eine Teilmenge der KI: Der Algorithmus lernt anhand von Daten, anstatt jede Regel vorab explizit zu erhalten."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "- **Überwachtes Lernen (supervised):** Training mit **gelabelten Beispielen** und bekannter Sollausgabe. - **Unüberwachtes Lernen (unsupervised):** Erkennung von **Clustern, Mustern** oder niedrigerdimensionalen Strukturen ohne vorgegebene Labels. - **Teilüberwachtes Lernen (semi-supervised):** Kombination **gelabelter und ungelabelter Daten**. - **Verstärkendes Lernen (reinforcement learning):** Entscheidungsstrategien durch **Interaktion und Rückmeldung/Belohnung** verbessern. - **Deep Learning:** Teilgebiet des ML mit **mehrschichtigen künstlichen neuronalen Netzen**; häufig hoher Bedarf an ausreichend großen, sorgfältig gelabelten Datensätzen. **Convolutional Neural Networks (CNN)** eignen sich für räumliche Bildmuster."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Knoten eines Netzes verknüpfen Eingaben über **Gewichte, Bias und Aktivierungsfunktionen**. Anwendungen sind **Klassifikation, Detektion, Segmentierung** und Auswertung von **Karies, marginalem Knochenverlust in Relation zur CEJ und Verbreiterung des Parodontalspalts**. Die Quelle unterscheidet fünf Phasen: **Problem definieren – Training – Validierung – Test – Leistungsbewertung**. Der Trainingsdatensatz soll vielfältig und groß sein. Die **Validierung erfolgt an anderen gelabelten Fällen als das Training**, um zu optimieren; der abschließende **Test an nochmals unabhängigen Beispielen** prüft Generalisierbarkeit."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kennzahlen:** Accuracy = **(TP+TN)/(TP+TN+FP+FN)**; Precision = **TP/(TP+FP)**, Recall/Sensitivität = **TP/(TP+FN)**, Spezifität = **TN/(TN+FP)**; **F1 = 2 × Precision × Recall / (Precision + Recall)**. F1 ist das **harmonische Mittel**, das eine schlechte Precision oder einen schlechten Recall nicht durch einen einzigen guten Teilwert überdeckt."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-32-1.webp",
+              "alt": "KI-gestützte Auswertung einer dentalen Röntgenaufnahme",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/0f2649fdb3f0c549c157d7088d10a5dfa51491ce5fc0e7a25208fb06951648c0.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "KI-gestützte Auswertung einer dentalen Röntgenaufnahme"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 32.1)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:50374804ecd77ac3eeb152d33c14ec43248d8e55b22ad49d8314469a4f1463c4",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "bfaa98d3b56a5b4f5dfbc4d93b6d9bf8309678f3479217579b7dc0247dd697d9",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# 3-D-Druck und dreidimensionale Registrierung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Aus klinischen Bildgebungsdaten lassen sich **dreidimensionale Modelle** ableiten: Der segmentierte **DICOM-Datensatz** wird beispielsweise in ein **STL-Netz aus Dreiecksflächen** überführt. Die additive Fertigung baut das Modell **schichtweise** auf. Die Vorlage nennt **Stereolithographie (SLA)**, **Material-Jetting**, preisgünstigere, aber oft weniger feine **Fused Deposition Modelling (FDM)** sowie metallbasierte Druckverfahren. Medizinische Anwendungen sind **Operations- und Bohrschablonen, Fixationshilfen, patientenspezifische Modelle, Proberepositionen sowie maxillofaziale Prothesen** nach Tumoroperation oder Trauma. Solche Modelle erlauben, räumliche Hindernisse vor einem Eingriff besser zu erkennen und die OP-Zeit potenziell zu verkürzen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Bildregistrierung (Registration)** überlagert zwei zeitlich oder technisch unterschiedliche Bildvolumina, um **Veränderungen und die Auswirkungen orthognather/rekonstruktiver Eingriffe** zu beurteilen:"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Landmarkenbasierte Registrierung:** korrespondierende **anatomische Punkte** identifizieren; ein **geometrischer Schwerpunkt** als Mittel der Positionen kann berechnet werden. Mehrere geeignete Punkte gestatten eine **rigide Transformation**."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Segmentierungs- bzw. oberflächenbasierte Registrierung:** Anatomie wird als **Knochen- oder Hautoberfläche segmentiert**, dann werden die rekonstruierten Oberflächen aneinander angepasst."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Techniken nutzen anatomische Eigenmerkmale des Patienten als Referenz. Bei der **4-D-Bildbeurteilung** kommt zur dreidimensionalen Anatomie **Zeit** hinzu. Softwaregestützte Planung ist ein Hilfsmittel für die Behandlung, kein autonomer Ersatz verantwortlicher Befundung."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-32-2.webp",
+              "alt": "Virtuelle Implantatplanung am Computer",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/f94f62e252015e531fa14e7b02ca64bb5d983228574f512da915a85d2a6d95e3.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Virtuelle Implantatplanung am Computer"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 32.2)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28524",
+      "sourceId": "28524",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "bb7bf0b0da3318afe37c1154a72b7d557af0485eecd2876f14a6f84b9b4dbd77",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie zeigt sich diagnostische Intelligenz in der dentomaxillofazialen Radiologie?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie zeigt sich diagnostische Intelligenz in der dentomaxillofazialen Radiologie?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Allein durch das Zählen auffälliger Bildmerkmale."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch die Erkennung von Bildmustern UND deren Einordnung in den konkreten klinischen Kontext."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich durch geometrische Läsionsmessung ohne Interpretation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur durch das Auswendiglernen von Differenzialdiagnosen ohne Patientenanamnese."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "bb170eabd01b8b26ba3a05cfac70c87a099f1d1c6fbea444b2a527e64b091ec4",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Allein durch das Zählen auffälliger Bildmerkmale.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein durch das Zählen auffälliger Bildmerkmale."
+            }
+          ]
+        },
+        {
+          "id": "ff1825aa1670272ddf78e2a27601598f479c38a0e67f79e9ffd8e45ab658d36f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Durch die Erkennung von Bildmustern UND deren Einordnung in den konkreten klinischen Kontext.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch die Erkennung von Bildmustern UND deren Einordnung in den konkreten klinischen Kontext."
+            }
+          ]
+        },
+        {
+          "id": "19f147eff53c1662ed9c560753753d5e58e4faa65816c1d63af0263007bf0942",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich durch geometrische Läsionsmessung ohne Interpretation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich durch geometrische Läsionsmessung ohne Interpretation."
+            }
+          ]
+        },
+        {
+          "id": "a9e5304255253a3e192fc23b95c91491193e122c1baf56db36cc945eb90d0259",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur durch das Auswendiglernen von Differenzialdiagnosen ohne Patientenanamnese.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur durch das Auswendiglernen von Differenzialdiagnosen ohne Patientenanamnese."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ff1825aa1670272ddf78e2a27601598f479c38a0e67f79e9ffd8e45ab658d36f"
+        ],
+        "explanation": "Zur Mustererkennung gehört die klinische Einordnung; hier bleibt menschliche Bewertung wesentlich.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Zur Mustererkennung gehört die klinische Einordnung; hier bleibt menschliche Bewertung wesentlich."
+          }
+        ],
+        "observedAt": "2026-11-17T17:38:40.564Z"
+      }
+    },
+    {
+      "id": "question:28527",
+      "sourceId": "28527",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "474196f0809a6e957a414b8d60f656033638eeb4300ce6c376285ab43d3f8090",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie unterscheiden sich teilüberwachtes Lernen, Reinforcement Learning und Deep Learning?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie unterscheiden sich teilüberwachtes Lernen, Reinforcement Learning und Deep Learning?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Teilüberwachtes Lernen verlangt direkte tägliche ärztliche Kontrolle; Deep Learning verarbeitet ausschließlich Text."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Teilüberwachtes Lernen verwendet nie gelabelte Daten, Reinforcement Learning nie Rückmeldung, Deep Learning nur eine Schicht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es handelt sich um synonyme Markennamen eines einheitlichen Verfahrens."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Semi-supervised kombiniert gelabelte/ungelabelte Daten; Reinforcement Learning nutzt Interaktion und Feedback; Deep Learning nutzt mehrschichtige neuronale Netze."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "650ccafe8249398f5ea0e60683e4127b6364f1aa82dd139f59955f4f13a9091b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Teilüberwachtes Lernen verlangt direkte tägliche ärztliche Kontrolle; Deep Learning verarbeitet ausschließlich Text.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Teilüberwachtes Lernen verlangt direkte tägliche ärztliche Kontrolle; Deep Learning verarbeitet ausschließlich Text."
+            }
+          ]
+        },
+        {
+          "id": "32acc8710abdd9fc74aefbf615ef154267a28c174280a0376e79f9c5c07c2bc4",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Teilüberwachtes Lernen verwendet nie gelabelte Daten, Reinforcement Learning nie Rückmeldung, Deep Learning nur eine Schicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Teilüberwachtes Lernen verwendet nie gelabelte Daten, Reinforcement Learning nie Rückmeldung, Deep Learning nur eine Schicht."
+            }
+          ]
+        },
+        {
+          "id": "9396c4297c2b5b112f4c76c99b3abf61f5e1e83b2e1a73cc6c6d696ad85196de",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Es handelt sich um synonyme Markennamen eines einheitlichen Verfahrens.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es handelt sich um synonyme Markennamen eines einheitlichen Verfahrens."
+            }
+          ]
+        },
+        {
+          "id": "f8694ff3a5ff3b8ceedf92db1fda38e22856696437c48c118a7af2960209ebb1",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Semi-supervised kombiniert gelabelte/ungelabelte Daten; Reinforcement Learning nutzt Interaktion und Feedback; Deep Learning nutzt mehrschichtige neuronale Netze.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Semi-supervised kombiniert gelabelte/ungelabelte Daten; Reinforcement Learning nutzt Interaktion und Feedback; Deep Learning nutzt mehrschichtige neuronale Netze."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f8694ff3a5ff3b8ceedf92db1fda38e22856696437c48c118a7af2960209ebb1"
+        ],
+        "explanation": "Deep-Learning-Verfahren benötigen häufig große, gut gelabelte Bilddatensätze.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Deep-Learning-Verfahren benötigen häufig große, gut gelabelte Bilddatensätze."
+          }
+        ],
+        "observedAt": "2026-11-17T17:38:48.028Z"
+      }
+    },
+    {
+      "id": "question:28530",
+      "sourceId": "28530",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "023646e50b33150d82543d66aca0770a9dffc20da261ecbcb050ad2b89366210",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wozu dienen Trainings-, Validierungs- und Testdaten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wozu dienen Trainings-, Validierungs- und Testdaten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Derselbe Datensatz wird dreimal verwendet; so entsteht die stabilste Prognose."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Testdatensatz muss vor Beginn des Trainings genau die späteren Lernfälle enthalten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Training lernt Muster; unabhängige gelabelte Validierung optimiert das Modell; ein separater Test bewertet die Leistung nach der Entwicklung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Trainingsdaten genügen grundsätzlich; Validierung und Test haben keinen Informationswert."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "d7ee8478e91a86192fc706b99f264bef36d4f69f576b4c1bb2a25a536614f13e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Derselbe Datensatz wird dreimal verwendet; so entsteht die stabilste Prognose.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Derselbe Datensatz wird dreimal verwendet; so entsteht die stabilste Prognose."
+            }
+          ]
+        },
+        {
+          "id": "8858f170277a450613b5927fc80f381d59dfcf9638f80f7ec42842db8e4a637a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Der Testdatensatz muss vor Beginn des Trainings genau die späteren Lernfälle enthalten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Testdatensatz muss vor Beginn des Trainings genau die späteren Lernfälle enthalten."
+            }
+          ]
+        },
+        {
+          "id": "d573f0dc250243e48f0a5a7eee532bbfaef551e11434f034f3891b89970a9cfe",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Training lernt Muster; unabhängige gelabelte Validierung optimiert das Modell; ein separater Test bewertet die Leistung nach der Entwicklung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Training lernt Muster; unabhängige gelabelte Validierung optimiert das Modell; ein separater Test bewertet die Leistung nach der Entwicklung."
+            }
+          ]
+        },
+        {
+          "id": "919040607b60365a1dc4d759dcd924c2bb6ccd7dfd3dfed193dbe69fedc0f4fc",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Trainingsdaten genügen grundsätzlich; Validierung und Test haben keinen Informationswert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Trainingsdaten genügen grundsätzlich; Validierung und Test haben keinen Informationswert."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d573f0dc250243e48f0a5a7eee532bbfaef551e11434f034f3891b89970a9cfe"
+        ],
+        "explanation": "Getrennte Datensätze sind entscheidend, um die Vorhersage nicht nur an bekannten Lernfällen zu bewerten.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Getrennte Datensätze sind entscheidend, um die Vorhersage nicht nur an bekannten Lernfällen zu bewerten."
+          }
+        ],
+        "observedAt": "2026-11-17T17:38:55.841Z"
+      }
+    },
+    {
+      "id": "question:28533",
+      "sourceId": "28533",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "385b6b3caeda608806eae9b9d555b6e7db8a2f4697c7b1fde16f2b3bd81acd96",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie wird der F1-Score berechnet und was berücksichtigt er?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie wird der F1-Score berechnet und was berücksichtigt er?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als arithmetisches Mittel aus Accuracy und Spezifität ohne Berücksichtigung falsch positiver Ergebnisse."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "F1 ist das harmonische Mittel aus Precision und Recall: 2 × P × R / (P + R)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als Produkt aus Sensitivität und Spezifität, stets größer als 1."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als Verhältnis der Anzahl der Test- zu Trainingsfälle."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "04a3168298f1ff02ef86d781c1585a57f6d4e22a2a2de96b2e1c6c2becf29a47",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Als arithmetisches Mittel aus Accuracy und Spezifität ohne Berücksichtigung falsch positiver Ergebnisse.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als arithmetisches Mittel aus Accuracy und Spezifität ohne Berücksichtigung falsch positiver Ergebnisse."
+            }
+          ]
+        },
+        {
+          "id": "110aff9fe6637193655dd37f65ca7a64d2882bccd6bc50a5a705a94b94c2fd31",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "F1 ist das harmonische Mittel aus Precision und Recall: 2 × P × R / (P + R).",
+          "content": [
+            {
+              "tag": "text",
+              "text": "F1 ist das harmonische Mittel aus Precision und Recall: 2 × P × R / (P + R)."
+            }
+          ]
+        },
+        {
+          "id": "6488aafcbdc29de973bee85be6fe9468a4ff94b0db649695ba54dd4ab53b9955",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Als Produkt aus Sensitivität und Spezifität, stets größer als 1.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als Produkt aus Sensitivität und Spezifität, stets größer als 1."
+            }
+          ]
+        },
+        {
+          "id": "a9d91cf204521285fb19bcec841794153e1e105a33722de5c4de3a4b0bac3b39",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Als Verhältnis der Anzahl der Test- zu Trainingsfälle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als Verhältnis der Anzahl der Test- zu Trainingsfälle."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "110aff9fe6637193655dd37f65ca7a64d2882bccd6bc50a5a705a94b94c2fd31"
+        ],
+        "explanation": "Die harmonische Verknüpfung reagiert stark, wenn entweder Precision oder Recall niedrig ausfällt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die harmonische Verknüpfung reagiert stark, wenn entweder Precision oder Recall niedrig ausfällt."
+          }
+        ],
+        "observedAt": "2026-11-17T17:39:03.076Z"
+      }
+    },
+    {
+      "id": "question:28536",
+      "sourceId": "28536",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "cd4dea108025947d7050835c34f63094b9c3e920a140ba1fd3248e8fff946380",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche klinischen Anwendungen nennt die Quelle für den dreidimensionalen Druck?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche klinischen Anwendungen nennt die Quelle für den dreidimensionalen Druck?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich individuelle Titanimplantate, nie chirurgische Schablonen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Unterrichtsmodelle, ohne klinischen Nutzen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich einen Ausdruck dreidimensionaler radiologischer Filme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bohr- und Fixationsschablonen, chirurgische Modellproben und computergestützte maxillofaziale Prothesen nach Defekt oder Trauma."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "46a019493e9b74f61ae358866c4f28f6555cc564cf69171b70c8ddcc63ed05ae",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ausschließlich individuelle Titanimplantate, nie chirurgische Schablonen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich individuelle Titanimplantate, nie chirurgische Schablonen."
+            }
+          ]
+        },
+        {
+          "id": "215c4e6fa546a5d614d95f2e84495ac5efd4001fd7dfc72ad475b9bdcec09eea",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur Unterrichtsmodelle, ohne klinischen Nutzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Unterrichtsmodelle, ohne klinischen Nutzen."
+            }
+          ]
+        },
+        {
+          "id": "080dfa95faac0feb299e15b6e6845776bfcd59c9daec79193e9abfbea830f2e8",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich einen Ausdruck dreidimensionaler radiologischer Filme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich einen Ausdruck dreidimensionaler radiologischer Filme."
+            }
+          ]
+        },
+        {
+          "id": "7c7163ed2e142c894f1d1f6f673be54f677cffc5f3a57dcc1a9a45efbdf5ec37",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bohr- und Fixationsschablonen, chirurgische Modellproben und computergestützte maxillofaziale Prothesen nach Defekt oder Trauma.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bohr- und Fixationsschablonen, chirurgische Modellproben und computergestützte maxillofaziale Prothesen nach Defekt oder Trauma."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "7c7163ed2e142c894f1d1f6f673be54f677cffc5f3a57dcc1a9a45efbdf5ec37"
+        ],
+        "explanation": "Vorab gefertigte Modelle können anatomische Risiken und Probleme während eines Eingriffs veranschaulichen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Vorab gefertigte Modelle können anatomische Risiken und Probleme während eines Eingriffs veranschaulichen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:39:10.098Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:2699fea8ecd3548613d85ec875c83130b7da075117545e6ffeb72dab2d1ebbb2",
+      "at": "2026-11-17T17:38:04.681Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:50374804ecd77ac3eeb152d33c14ec43248d8e55b22ad49d8314469a4f1463c4",
+      "at": "2026-11-17T17:38:06.654Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28524",
+      "at": "2026-11-17T17:38:08.282Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28527",
+      "at": "2026-11-17T17:38:42.185Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28530",
+      "at": "2026-11-17T17:38:49.617Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28533",
+      "at": "2026-11-17T17:38:57.477Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28536",
+      "at": "2026-11-17T17:39:04.685Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

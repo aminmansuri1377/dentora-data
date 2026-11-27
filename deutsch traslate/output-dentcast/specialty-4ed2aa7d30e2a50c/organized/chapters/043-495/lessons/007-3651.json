@@ -1,0 +1,979 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/3651/lesson.json",
+  "id": "3651",
+  "title": "Lektion 7: Zweistufiges KI-Mock-up – erst Zähne entfernen, dann neu gestalten",
+  "specialtyKey": "4ed2aa7d30e2a50c",
+  "chapter": {
+    "id": "495",
+    "title": "Über den Scan hinaus – digitale Kieferrelation, wissenschaftliche Evidenz und AI-Mock-up",
+    "position": 43
+  },
+  "position": 7,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:25c473d1db77a56f643eb1b3a8b5d9a52dd5b2a2ce3406fb029eeb9d65d8899e",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "71acde0f8510e364c5cfd26fedd730d9be8935b978bb0734e38da9eb4595689d",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Zwei getrennte Bildbearbeitungen statt einer überfrachteten Anweisung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Beim digitalen Mock-up von "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "vier Frontzähnen zwischen den oberen Eckzähnen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " funktionierte ein kombinierter Prompt für "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "gleichzeitiges Entfernen zweier mittlerer Inzisivi und Hinzufügen von vier Frontzähnen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " nicht zuverlässig. Die ursprünglichen mittleren Schneidezähne blieben annähernd in alter Breite stehen; der Zwischenraum wurde "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "nicht korrekt auf vier Zahnpositionen aufgeteilt"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Lösung der Quelle ist ein "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "zweistufiger Bildbearbeitungsablauf"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ":"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur die beiden mittleren Inzisivi entfernen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " lassen und daraus ein plausibles Ausgangsbild mit einer freien Zahnlücke erzeugen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Genau dieses geprüfte Zwischenbild"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " erneut vorlegen und nun "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "nur das Hinzufügen der vier geplanten Frontzähne"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zwischen den Eckzähnen anweisen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Diese Trennung vermeidet die Vermischung zweier geometrisch unterschiedlicher Operationen in einem Bearbeitungsschritt."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:efaa008667ec3570fbe5d7e32129f9fb79bc93d827ea12e8cd6aa62a88615143",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "323802e74b6ece9a01fd6f24d19e61c117f6211c3580b4eda8f54ec074a5491f",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Korrekte Ausgangsversion wiederverwenden und FP3 definieren"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Auch nach dem zweiten Prompt waren die "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Inzisalkanten der erzeugten Zähne"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " zunächst ungleichmäßig. Anstatt die falsche Vier-Zahn-Version immer weiter zu verändern, kehrte der Bearbeiter zum "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "letzten nachweislich korrekten Zwischenbild"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " zurück – jenem, in dem lediglich die beiden mittleren Inzisivi entfernt worden waren."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Dann wurde die prothetische Form als "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "FP3"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " definiert: Die Konstruktion ersetzt "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zahnkronen und einen Teil der Gingiva"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Zugleich wurde ausdrücklich eine "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "gleichmäßige Höhe der Inzisalkanten"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " verlangt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei jedem Schritt blieben "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eckzähne, untere Zähne, restliche Gingiva, Lippen und Retraktor"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " unverändert. Dadurch konnte der Patient "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "sein eigenes Mundfoto"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " mit einer gezielten geplanten Veränderung vergleichen. Die Quelle vermittelt damit zwei Gestaltungsregeln: Änderungen in kleine verifizierbare Schritte zerlegen und bei unpassenden Zwischenergebnissen "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "auf das letzte saubere Referenzbild zurückgehen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:57378",
+      "sourceId": "57378",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "df29aa87bb0803259da9ccb5f12a216376f68205db231e603c9fb97369eb3dc8",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Der erste kombinierte Prompt teilte den Raum zwischen den Eckzähnen bereits korrekt auf vier neue Frontzähne auf.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der erste kombinierte Prompt teilte den Raum zwischen den Eckzähnen bereits korrekt auf vier neue Frontzähne auf."
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Richtig"
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Falsch. Die bisherigen mittleren Schneidezähne blieben im Bild zu breit.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch. Die bisherigen mittleren Schneidezähne blieben im Bild zu breit."
+          }
+        ],
+        "observedAt": "2026-11-18T15:59:18.576Z"
+      }
+    },
+    {
+      "id": "question:57382",
+      "sourceId": "57382",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "c2c753e51b7d8ccacdc241c6ac0bbe695b91f125a6c784829ec7227f9b0c9db0",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welches Bild ist nach erfolgreichem Entfernen der mittleren Schneidezähne für die zweite Phase zu verwenden?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welches Bild ist nach erfolgreichem Entfernen der mittleren Schneidezähne für die zweite Phase zu verwenden?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Erneut das unmodifizierte Ausgangsfoto, damit Entfernen und Einsetzen zusammen erfolgen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die fehlgeschlagene Vier-Zahn-Version als Basis."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Das bereinigte Bild ohne mittlere Inzisivi, damit nur der Schritt des Hinzufügens bearbeitet wird."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eine neue Aufnahme mit veränderten Eckzähnen."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e998fe8b4ac323929106af1d495c0ec5d63b8d88edba19994b478fad0ba9bcdd",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Erneut das unmodifizierte Ausgangsfoto, damit Entfernen und Einsetzen zusammen erfolgen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Erneut das unmodifizierte Ausgangsfoto, damit Entfernen und Einsetzen zusammen erfolgen."
+            }
+          ]
+        },
+        {
+          "id": "125e18e51fb1ac94f14699ba1d49afa4c33a47a5f2eeed563a5d8b70462d8a23",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die fehlgeschlagene Vier-Zahn-Version als Basis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die fehlgeschlagene Vier-Zahn-Version als Basis."
+            }
+          ]
+        },
+        {
+          "id": "5b1bcd9561e5dd1a94a8a817cf20830181130b9098868e1346bf22dfaf5c571d",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Das bereinigte Bild ohne mittlere Inzisivi, damit nur der Schritt des Hinzufügens bearbeitet wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das bereinigte Bild ohne mittlere Inzisivi, damit nur der Schritt des Hinzufügens bearbeitet wird."
+            }
+          ]
+        },
+        {
+          "id": "38c8f8a3fc5f103211fe3d80791fdd1d005d1fb9fb113bc217d268991a38472d",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Eine neue Aufnahme mit veränderten Eckzähnen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine neue Aufnahme mit veränderten Eckzähnen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "5b1bcd9561e5dd1a94a8a817cf20830181130b9098868e1346bf22dfaf5c571d"
+        ],
+        "explanation": "Das Zwischenbild mit der korrekten Zahnlücke ist die stabile Ausgangsbasis.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das Zwischenbild mit der korrekten Zahnlücke ist die stabile Ausgangsbasis."
+          }
+        ],
+        "observedAt": "2026-11-18T15:59:22.116Z"
+      }
+    },
+    {
+      "id": "question:57383",
+      "sourceId": "57383",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "56d88e1ad07f4c559bc955eb0095228528b1f6999e70694e390b9004e669a2b6",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welches Bild wurde nach fehlerhaften Inzisalkanten als neuer Ausgangspunkt gewählt?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welches Bild wurde nach fehlerhaften Inzisalkanten als neuer Ausgangspunkt gewählt?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die fehlerhafte Vier-Zahn-Version."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eine fremde allgemeine Lächelfotografie."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Das letzte korrekte Zwischenbild ohne mittlere Inzisivi."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eine Version, bei der zunächst alle Zähne verändert wurden."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "d21dffe5ada62d3073d7cc90fb21c75fcf7eafaad42ecb41bcc2281e2e977185",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die fehlerhafte Vier-Zahn-Version.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die fehlerhafte Vier-Zahn-Version."
+            }
+          ]
+        },
+        {
+          "id": "a646233c83b125f90ee756037544c78113ed692000c8b05b7f7190c9c87d71ba",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Eine fremde allgemeine Lächelfotografie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine fremde allgemeine Lächelfotografie."
+            }
+          ]
+        },
+        {
+          "id": "857a39c09aee7c5dc9cd13f988fbe5c4943dbc939768b2efc94e0a7c2de082f9",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Das letzte korrekte Zwischenbild ohne mittlere Inzisivi.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das letzte korrekte Zwischenbild ohne mittlere Inzisivi."
+            }
+          ]
+        },
+        {
+          "id": "c59b58ac9f518d1601153c02d241808380a9cbec46508a92924be7676dd03689",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Eine Version, bei der zunächst alle Zähne verändert wurden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine Version, bei der zunächst alle Zähne verändert wurden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "857a39c09aee7c5dc9cd13f988fbe5c4943dbc939768b2efc94e0a7c2de082f9"
+        ],
+        "explanation": "Die Quelle kehrte zum nachweislich richtigen ersten Bearbeitungsschritt zurück.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Quelle kehrte zum nachweislich richtigen ersten Bearbeitungsschritt zurück."
+          }
+        ],
+        "observedAt": "2026-11-18T15:59:25.624Z"
+      }
+    },
+    {
+      "id": "question:57387",
+      "sourceId": "57387",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "24c2730ae207918b79188d275099556adddf7b8f7f41f11c21ce88ded7c0684b",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Die hier gewählte prothetische Kategorie FP3 ersetzt neben den Kronen auch einen Teil des verlorenen Gingivagewebes.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die hier gewählte prothetische Kategorie FP3 ersetzt neben den Kronen auch einen Teil des verlorenen Gingivagewebes."
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Richtig"
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig. Die Definition FP3 half bei der Korrektur des digitalen Mock-ups.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Die Definition FP3 half bei der Korrektur des digitalen Mock-ups."
+          }
+        ],
+        "observedAt": "2026-11-18T15:59:29.029Z"
+      }
+    },
+    {
+      "id": "question:57389",
+      "sourceId": "57389",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "9217cc52abe18fb9eb5db676919f149eb481fb83ab7cdd7259077b782e4d706f",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum sollten alle übrigen Bereiche des Patientenfotos unverändert bleiben?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum sollten alle übrigen Bereiche des Patientenfotos unverändert bleiben?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Weil die gesamte Fotografie für eine optisch attraktivere Wirkung ersetzt werden soll."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Weil fremde untere Zähne die Identität des Patienten besser bewahren."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Weil das Gingiva künstlich neu eingefärbt werden muss."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Damit die geplante Veränderung am tatsächlichen Mundfoto des Patienten nachvollziehbar verglichen werden kann."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7a7f96e83f96225abf8128b252a6b96887f049382d3ef72f2cef798d8608dff1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil die gesamte Fotografie für eine optisch attraktivere Wirkung ersetzt werden soll.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil die gesamte Fotografie für eine optisch attraktivere Wirkung ersetzt werden soll."
+            }
+          ]
+        },
+        {
+          "id": "72a4b703064386b6359bb3e1917b960fe667271568ae420cdd45a4c7224ec7c3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil fremde untere Zähne die Identität des Patienten besser bewahren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil fremde untere Zähne die Identität des Patienten besser bewahren."
+            }
+          ]
+        },
+        {
+          "id": "2676ef2549abc494471b7a0f01d154242bb0c81574c71d9ec73e847c2762e16c",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil das Gingiva künstlich neu eingefärbt werden muss.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil das Gingiva künstlich neu eingefärbt werden muss."
+            }
+          ]
+        },
+        {
+          "id": "d597af663b58b09c85a1f3d22500f975e6e81721853c373026cc5829f4d9ab24",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Damit die geplante Veränderung am tatsächlichen Mundfoto des Patienten nachvollziehbar verglichen werden kann.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Damit die geplante Veränderung am tatsächlichen Mundfoto des Patienten nachvollziehbar verglichen werden kann."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d597af663b58b09c85a1f3d22500f975e6e81721853c373026cc5829f4d9ab24"
+        ],
+        "explanation": "Der Nutzen der Visualisierung beruht auf einer gezielten Bearbeitung eines realen Patientenbilds.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Nutzen der Visualisierung beruht auf einer gezielten Bearbeitung eines realen Patientenbilds."
+          }
+        ],
+        "observedAt": "2026-11-18T15:59:37.263Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:25c473d1db77a56f643eb1b3a8b5d9a52dd5b2a2ce3406fb029eeb9d65d8899e",
+      "at": "2026-11-18T15:59:13.554Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:efaa008667ec3570fbe5d7e32129f9fb79bc93d827ea12e8cd6aa62a88615143",
+      "at": "2026-11-18T15:59:15.152Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:57378",
+      "at": "2026-11-18T15:59:16.714Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:57382",
+      "at": "2026-11-18T15:59:20.204Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:57383",
+      "at": "2026-11-18T15:59:23.716Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:57387",
+      "at": "2026-11-18T15:59:27.177Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:57389",
+      "at": "2026-11-18T15:59:30.633Z",
+      "progress": "width: 85.7143%;"
+    },
+    {
+      "stepId": "question:57389",
+      "at": "2026-11-18T15:59:35.352Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

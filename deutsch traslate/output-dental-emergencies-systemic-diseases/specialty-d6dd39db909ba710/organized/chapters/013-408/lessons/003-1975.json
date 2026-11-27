@@ -1,0 +1,987 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1975/lesson.json",
+  "id": "1975",
+  "title": "Lektion 63: Antihypertensiva und orale Nebenwirkungen",
+  "specialtyKey": "d6dd39db909ba710",
+  "chapter": {
+    "id": "408",
+    "title": "Arterielle Hypertonie und zahnärztliche Behandlung",
+    "position": 13
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:9b8b8f037b7bfaf909fe941a464802fa261f7349ef931bb79b356cdb63ef0a06",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "74377bcac60a1195b7b72bf9972eb4bd3505a26c31231e3e0b0c96389e864bbf",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Arzneimittelgruppen"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein 62-Jähriger zeigt festes vergrößertes Gingivagewebe bei langjähriger Nifedipineinnahme. Eine Gingivahyperplasie ist eine bekannte Nebenwirkung bestimmter Kalziumkanalblocker."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Thiaziddiuretika, z. B. Hydrochlorothiazid."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ACE-Hemmer, z. B. Captopril oder Enalapril."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Angiotensin-II-Rezeptorblocker (ARB), z. B. Losartan, Valsartan."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Langwirksame Kalziumkanalblocker (CCB), z. B. Amlodipin oder Nifedipin."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Weitere Gruppen: nichtselektive Beta-Blocker (Propranolol), beta1-selektive Beta-Blocker (Metoprolol, Atenolol), Alpha-Blocker (Prazosin), zentrale Sympatholytika (Clonidin, Methyldopa), direkte Vasodilatatoren (Hydralazin)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei ausgeprägter Hypertonie werden häufig mehrere Wirkstoffe kombiniert. Die Medikamentenliste kann eine bisher nicht erwähnte Diagnose offenbaren."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die historische Quelle ordnet die ersten vier Gruppen als klassische Anfangstherapien ein; aktuelle Auswahl ist von Komorbidität, Alter und Leitlinie abhängig."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:0dacd52aa2ce59da32c20e27a9bf4c3d29a2a550bbc6714741a7e9b354e89828",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "8dc1d73cfc8506b5d22ac590131b49f6bf9ab7178db5aef33ba678b390be5968",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Mundveränderungen und klinische Wechselwirkungen"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kalziumkanalblocker: Gingivavergrößerung, besonders bei Nifedipin, und gelegentliche Mundtrockenheit."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Diuretika: reduzierte Speichelproduktion/Xerostomie, indirekt erhöhtes Karies- und Candidoserisiko; Thiazide können lichenoide Reaktionen auslösen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ACE-Hemmer: seltenes potenziell gefährliches Angioödem von Lippen/Zunge, Geschmacksstörung, Brennen und trockener Husten; selten Neutropenie. ARB können ebenfalls Angioödeme auslösen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Beta-Blocker: Geschmacksstörung und lichenoide Reaktionen; Methyldopa ebenfalls. Hydralazin kann lupusähnliche Symptome verursachen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Interaktionen"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Clarithromycin/Erythromycin hemmen CYP3A4 und können bei CCB-Medikation eine gefährliche Hypotonie und akute Nierenschädigung begünstigen. Azithromycin hat diese spezielle Interaktion seltener, besitzt aber eigene kardiale Risiken."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "NSAR können Blutdruck erhöhen, Antihypertensiva abschwächen und das Nierenrisiko steigern; die Quelle betont Langzeiteinnahme über zwei Wochen. Auch kürzere Anwendung ist bei Risikopatienten nicht pauschal harmlos."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei älteren und multimorbiden Patienten Sedativa nur nach individueller Risikobeurteilung und möglichst mit niedriger Anfangsdosis einsetzen."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:37255",
+      "sourceId": "37255",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "5878b03b7b500908df1e7ae94bfe93764153e5ed3ad055551d91cc8e0a8c1b1d",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "In der Anamnese wird „keine Erkrankung“ angekreuzt, die Liste nennt aber Amlodipin und Hydrochlorothiazid. Welche Schlussfolgerung liegt nahe?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "In der Anamnese wird „keine Erkrankung“ angekreuzt, die Liste nennt aber Amlodipin und Hydrochlorothiazid. Welche Schlussfolgerung liegt nahe?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Beide Mittel sind ausschließlich Antibiotika.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide Mittel sind ausschließlich Antibiotika."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Es besteht möglicherweise Hypertonie; den Patienten fragen und korrekt messen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es besteht möglicherweise Hypertonie; den Patienten fragen und korrekt messen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Die Medikamente beweisen Diabetes mellitus Typ 1.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Medikamente beweisen Diabetes mellitus Typ 1."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Keine weiteren Informationen sind nötig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keine weiteren Informationen sind nötig."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "e083659d489b152b69dd435dcdcfdfcf4fbe0771ff66fc0ae872f4e9db2228b2"
+        ],
+        "correctOptionTexts": [
+          "Es besteht möglicherweise Hypertonie; den Patienten fragen und korrekt messen."
+        ],
+        "explanation": "Die Medikamentenliste ist ein wichtiges diagnostisches Signal.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Medikamentenliste ist ein wichtiges diagnostisches Signal."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Beide Mittel sind ausschließlich Antibiotika.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Es besteht möglicherweise Hypertonie; den Patienten fragen und korrekt messen.",
+            "isCorrect": true
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Die Medikamente beweisen Diabetes mellitus Typ 1.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Keine weiteren Informationen sind nötig.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:32:50.270Z",
+        "sourceCorrectOptionHashes": [
+          "4a0e00c40daca8df2f35889994d9295796eb6ec311ab7e837a2f3b4967864e1e"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "d231a7120370cf530560b4ff834a1499286ba9ed5235b13e36429e9e11540559"
+        ]
+      }
+    },
+    {
+      "id": "question:37257",
+      "sourceId": "37257",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "8e9200b33ea8340f53167a82627f80041e6b65cd8142aab1d160cd1c53f59490",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine ausgeprägte Gingivahyperplasie ist eine typische Nebenwirkung von ACE-Hemmern.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine ausgeprägte Gingivahyperplasie ist eine typische Nebenwirkung von ACE-Hemmern."
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "false"
+        ],
+        "correctOptionHashes": [
+          "75eea2128f5260c0e0d8dfbd01c9437eec6c00356bc72ebcea091dd3c46a5933"
+        ],
+        "correctOptionTexts": [
+          "Falsch"
+        ],
+        "explanation": "Falsch. Typisch ist sie vor allem für bestimmte Kalziumkanalblocker wie Nifedipin.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Falsch. Typisch ist sie vor allem für bestimmte Kalziumkanalblocker wie Nifedipin."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": false
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-19T14:32:55.117Z",
+        "sourceCorrectOptionHashes": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "34b9a95eb2038f7c9a6d5a8507afdaad9014929864a6bd0f6b6776f18d8a983c"
+        ]
+      }
+    },
+    {
+      "id": "question:37261",
+      "sourceId": "37261",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "0032cc9b3196ff7552b136704664142a83382fdb7285d1a43dd78c9e44c67ae5",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine 56-Jährige klagt über Brennen im Mund und Dysgeusie bei unauffälliger Schleimhaut; vor drei Monaten wurde das Blutdruckmittel geändert. Was passt?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine 56-Jährige klagt über Brennen im Mund und Dysgeusie bei unauffälliger Schleimhaut; vor drei Monaten wurde das Blutdruckmittel geändert. Was passt?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Hydrochlorothiazid als sicher einzige Ursache.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hydrochlorothiazid als sicher einzige Ursache."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Ein inhalatives Kortikosteroid.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein inhalatives Kortikosteroid."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "ASS als antihypertensives Mittel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ASS als antihypertensives Mittel."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Enalapril als ACE-Hemmer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Enalapril als ACE-Hemmer."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "6462dfe284169641f7014767eaa977e0ed7bf5487da724c459321a0b047aa557"
+        ],
+        "correctOptionTexts": [
+          "Enalapril als ACE-Hemmer."
+        ],
+        "explanation": "ACE-Hemmer können Geschmacksstörungen und Mundbrennen verursachen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "ACE-Hemmer können Geschmacksstörungen und Mundbrennen verursachen."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Hydrochlorothiazid als sicher einzige Ursache.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Ein inhalatives Kortikosteroid.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "ASS als antihypertensives Mittel.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Enalapril als ACE-Hemmer.",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-19T14:33:14.221Z",
+        "sourceCorrectOptionHashes": [
+          "99f1400a6cee253823dd4426accfb039f609b41272ee938c3b55c83513186968"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "2bd7db122a76ce18c96a3606028b733f723b2cac03dc49af473799b8830b8ba9"
+        ]
+      }
+    },
+    {
+      "id": "question:37262",
+      "sourceId": "37262",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "49f35ac8b517b47c4ac5f0aad2c8dbd01f7dfce41601df8529e2bc65d9f37301",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bei neu aufgetretener Xerostomie und Karies unter Hypertoniemedikamenten: welche Gruppe kann relevant sein?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei neu aufgetretener Xerostomie und Karies unter Hypertoniemedikamenten: welche Gruppe kann relevant sein?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Nur Statine.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Statine."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Nur Protonenpumpenhemmer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Protonenpumpenhemmer."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Diuretika wie Hydrochlorothiazid.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Diuretika wie Hydrochlorothiazid."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Nur Antihistaminika als eigentliche Antihypertensiva.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Antihistaminika als eigentliche Antihypertensiva."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "8a02bf59a4377b9d57d33790abb7a93a15100bff00734c9198974322d92f3ac1"
+        ],
+        "correctOptionTexts": [
+          "Diuretika wie Hydrochlorothiazid."
+        ],
+        "explanation": "Diuretika können den Speichelfluss vermindern.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Diuretika können den Speichelfluss vermindern."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Nur Statine.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Nur Protonenpumpenhemmer.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Diuretika wie Hydrochlorothiazid.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Nur Antihistaminika als eigentliche Antihypertensiva.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:33:05.504Z",
+        "sourceCorrectOptionHashes": [
+          "7251d14c15284bb9bf3be10a35aa65f740adff898d1070d378f69ee86c8960f7"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "78283c3f4efb1b7774ff0388bda1fd0099d4f3dba716573cd02341964cac853d"
+        ]
+      }
+    },
+    {
+      "id": "question:37267",
+      "sourceId": "37267",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "72d592b989997862268ea0cdf65f3c52a3abbe43df6ee07a17272a7ad6676518",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine Kollegin sagt: „Bei Hypertonie ist sogar eine eintägige NSAR-Einnahme immer verboten.“ Was entspricht der historischen Quelle?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Kollegin sagt: „Bei Hypertonie ist sogar eine eintägige NSAR-Einnahme immer verboten.“ Was entspricht der historischen Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "NSAR sind grundsätzlich blutdrucksenkend und längerfristig bevorzugt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "NSAR sind grundsätzlich blutdrucksenkend und längerfristig bevorzugt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die Einnahmedauer spielt keinerlei Rolle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Einnahmedauer spielt keinerlei Rolle."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Die Quelle hält kurze Einnahme für eher unproblematisch, während längere Einnahme die Blutdruckkontrolle beeinträchtigen kann.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Quelle hält kurze Einnahme für eher unproblematisch, während längere Einnahme die Blutdruckkontrolle beeinträchtigen kann."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Jede Kombination mit Antihypertensiva verursacht zwingend sofort eine Herzattacke.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jede Kombination mit Antihypertensiva verursacht zwingend sofort eine Herzattacke."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "d96fd54b73a3bfe86c07f77494b3a5b2f128018c11f1ded88ff47c53580ad20f"
+        ],
+        "correctOptionTexts": [
+          "Die Quelle hält kurze Einnahme für eher unproblematisch, während längere Einnahme die Blutdruckkontrolle beeinträchtigen kann."
+        ],
+        "explanation": "Die absolute Quellenregel „kurz problemlos“ ist nicht allgemein sicher; bei Nierenkrankheit, Diuretika/ACE-Hemmern oder hohem vaskulären Risiko auch kurze Einnahme prüfen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die absolute Quellenregel „kurz problemlos“ ist nicht allgemein sicher; bei Nierenkrankheit, Diuretika/ACE-Hemmern oder hohem vaskulären Risiko auch kurze Einnahme prüfen."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "NSAR sind grundsätzlich blutdrucksenkend und längerfristig bevorzugt.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die Einnahmedauer spielt keinerlei Rolle.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Die Quelle hält kurze Einnahme für eher unproblematisch, während längere Einnahme die Blutdruckkontrolle beeinträchtigen kann.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Jede Kombination mit Antihypertensiva verursacht zwingend sofort eine Herzattacke.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T14:33:10.717Z",
+        "sourceCorrectOptionHashes": [
+          "49e1900974845e0d503747a79a1143d1335fd45eb63a582f1c8f5f6ba7f85b15"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "780a284195cc388304ea4475ad8b0450e98582c5400d7db61005d86f709a00c9"
+        ]
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:9b8b8f037b7bfaf909fe941a464802fa261f7349ef931bb79b356cdb63ef0a06",
+      "at": "2026-11-19T14:32:40.432Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:0dacd52aa2ce59da32c20e27a9bf4c3d29a2a550bbc6714741a7e9b354e89828",
+      "at": "2026-11-19T14:32:42.052Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:37255",
+      "at": "2026-11-19T14:32:43.671Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:37257",
+      "at": "2026-11-19T14:32:51.844Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:37261",
+      "at": "2026-11-19T14:32:56.731Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:37262",
+      "at": "2026-11-19T14:33:01.898Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:37267",
+      "at": "2026-11-19T14:33:07.098Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:37261",
+      "at": "2026-11-19T14:33:12.330Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

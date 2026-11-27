@@ -1,0 +1,2166 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1596/lesson.json",
+  "id": "1596",
+  "title": "Lektion 1: Wie hoch ist die Strahlendosis wirklich?",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "334",
+    "title": "Einheit 26: Strahlenschutz und Dosimetrie",
+    "position": 26
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:5a1784e779f358148422fd99b180c9dad7e8be376234bd4f9da0e37b11664d1a",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "e30d6608e162b761b3b6c9015a117de28a53a721c2d65aed7701be7888adf456",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Effektive Dosis – Größenordnungen in der dentalen Bildgebung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Ausgangstext berichtet historisch über mehr als **eine Milliarde dentale Röntgenuntersuchungen pro Jahr** weltweit, ungefähr **26 % aller medizinischen Röntgenverfahren**. Trotz dieser Häufigkeit entfallen weniger als **2 % der durch medizinische Bildgebung verursachten Gesamtdosis** auf dentale Röntgenuntersuchungen. Die **effektive Dosis** ist eine gewichtete Kenngröße zur vergleichenden Abschätzung stochastischer Strahlenrisiken, **keine individuell gemessene Organdosis**. Alter, Geschlecht und individuelle Empfindlichkeit sind nicht vollständig abgebildet."
+            }
+          ]
+        },
+        {
+          "tag": "table",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "thead",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Verfahren"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Effektive Dosis (historischer Tabellenwert)"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Natürliche US-Hintergrundstrahlung"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "tbody",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "4 posterioren Bissflügelaufnahmen, Rechteckkollimation, PSP/F-Film"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**5 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**0,6 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Zahnstatus, Rechteckkollimation, PSP/F-Film"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**40 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**5 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Zahnstatus, Rechteckkollimation, CCD"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**20 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**2,5 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Zahnstatus, Rundkollimation, D-Film"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**400 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**48 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Zahnstatus, Rundkollimation, PSP/F-Film"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**200 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**24 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Zahnstatus, Rundkollimation, CCD"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**100 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**12 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Panoramaschichtaufnahme"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**20 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**2,5 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Kephalometrie"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**5 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**0,6 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Thoraxröntgen"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**100 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**12 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "DVT/CBCT mit kleinem FOV (unter 6 cm)"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**50 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**6 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "DVT/CBCT maxillofazial"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**100 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**12 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "DVT/CBCT kraniofazial"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**120 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**15 Tage**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Mehrzeilen-CT maxillofazial"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**650 µSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**2 Monate**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "CT Schädel"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**2 mSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**8 Monate**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "CT Thorax"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**7 mSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**2 Jahre**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "CT Abdomen/Becken mit und ohne Kontrast"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**20 mSv**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**7 Jahre**"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Alle Werte sind **quellen- und protokollabhängige Beispiele**, keine aktuellen universellen Dosisvorgaben. Die Ausgangsrechnung nutzt **3,1 mSv natürliche Hintergrundstrahlung jährlich**. Wichtigste Gegenüberstellungen: Ein Rundkollimator mit D-Film kann beim vollständigen Zahnstatus **zehnfach** höhere effektive Dosen als Rechteckkollimation und F-Film/PSP verursachen; maxillofaziales MDCT liefert im Beispiel **6,5-mal** die Dosis des maxillofazialen CBCT; Abdomen-/Becken-CT **4000-mal** die Dosis von vier Bissflügelaufnahmen. Der Quellentext beschreibt eine Abnahme der geschätzten jährlichen US-Dosis aus medizinischer Diagnostik von **3,1 mSv (2006) auf 2,2 mSv** durch technische Verbesserungen und optimierte Indikationsstellung."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-3-4.webp",
+              "alt": "Typische effektive Dosen in der dentalen und medizinischen Bildgebung",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/4244b1fc35d3a6e6be6383a32665b9bc56aeb6abfd7b4f7b224d7f9a880d1875.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Typische effektive Dosen in der dentalen und medizinischen Bildgebung"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 3.4)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:95461dfde453c0bcb24cd48797b9af73e08506a5c5354b3d0c0fa8d6cc7c4241",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "61e5e75a895109ca7a2a191483d68a913ceafff73c362b63d6aff1dd4722a836",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Relatives Dosisniveau und patientengerechte Aufklärung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Untersuchung muss **gerechtfertigt**, zur diagnostisch akzeptablen Bildqualität **optimiert** und im Rahmen des erforderlichen Nutzens auf eine möglichst geringe Strahlenexposition ausgelegt sein. Diagnostische Dosen liegen üblicherweise weit unter der Schwelle klinischer Gewebereaktionen; verbleibende stochastische Risiken sind im Verhältnis zum Nutzen zu beurteilen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die historische Klassifikation des **American College of Radiology** unterscheidet fünf relative Dosisstufen und verwendet getrennte Bereiche für Erwachsene und Kinder:"
+            }
+          ]
+        },
+        {
+          "tag": "table",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "thead",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Stufe"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Erwachsene"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Kinder"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "tbody",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "1"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "unter 100 µSv"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "unter 30 µSv"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "2"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "100 µSv bis 1 mSv"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "30–300 µSv"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "3"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "1–10 mSv"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "300 µSv bis 3 mSv"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "4"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "10–30 mSv"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "3–10 mSv"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "5"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "30–100 mSv"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "10–30 mSv"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die ungefähr **dreifach niedrigeren Kinderbereiche** reflektieren ein erhöhtes altersabhängiges Strahlenrisiko. Diese Klassifikation ist eine Quellangabe und kein aktueller internationaler Dosisgrenzwert."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Fünf Gesprächsschritte bei Strahlenangst:** (1) Patienten vollständig zuhören, ohne zu unterbrechen oder die Befürchtung abzuwerten. (2) Die **konkrete klinische Indikation** des individuellen Patienten erklären: approximale Karies, Knochenverlust, apikale Infektion etc.; wenn möglich vorhandene Voraufnahmen einholen. (3) Klarstellen, dass Aufnahmen **nicht nach starrem Routineplan**, sondern aufgrund von Befund und Symptomen erfolgen. (4) Schutzmaßnahmen benennen: schnelle Rezeptoren, Rechteckkollimation, Auswahlkriterien. (5) Die Dosis anhand von **Tagen natürlicher Hintergrundstrahlung** oder vertrauten Vergleichen erläutern. Der Text nennt als Beispiel für einen fünfstündigen Linienflug in 12 km Höhe **20–50 µSv**. Ein vertrauensbildendes Gespräch ersetzt nicht die rechtfertigende Indikation."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-3-3.webp",
+              "alt": "Modellierung des Krebsrisikos bei niedriger Strahlendosis",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/ce16ed3bc77a8d6e0d5e8f1fd02c7e788aa77db779db6117e450ca314d5f86d1.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Modellierung des Krebsrisikos bei niedriger Strahlendosis"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 3.3)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28693",
+      "sourceId": "28693",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "50b4a84fc7c1b3536d606c11eaea07ef3ed3e814ae8f674b044cff9c87d114c8",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie hat sich die geschätzte medizinisch-diagnostische effektive Jahresdosis in den USA verändert?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie hat sich die geschätzte medizinisch-diagnostische effektive Jahresdosis in den USA verändert?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie wurde wegen strahlenfreier Diagnostik auf null reduziert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie stieg von 2,2 auf 3,1 mSv wegen mehr DVT-Untersuchungen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie blieb seit 2006 unverändert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Von 3,1 mSv (2006) auf 2,2 mSv gesunken, unter anderem dank technischer Fortschritte und besserer Indikationsstellung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "5d62c726de420458b79c00c35c5d58563e0bd213d959d489c5ca215b9f1bf89b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie wurde wegen strahlenfreier Diagnostik auf null reduziert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie wurde wegen strahlenfreier Diagnostik auf null reduziert."
+            }
+          ]
+        },
+        {
+          "id": "be02993357f52ddb75d81b8a7a65d5d83e0293e0e8cd1636574c3586b1969c15",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie stieg von 2,2 auf 3,1 mSv wegen mehr DVT-Untersuchungen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie stieg von 2,2 auf 3,1 mSv wegen mehr DVT-Untersuchungen."
+            }
+          ]
+        },
+        {
+          "id": "6b2a104446a94e326546b6ca552b7bb3da6af18320e7bfbfec6ab1ddf7bf6019",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie blieb seit 2006 unverändert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie blieb seit 2006 unverändert."
+            }
+          ]
+        },
+        {
+          "id": "58a99aa98cdcf3b46f7f16bff997ed3ec61a23be98cba143c5f66e9f01264c18",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Von 3,1 mSv (2006) auf 2,2 mSv gesunken, unter anderem dank technischer Fortschritte und besserer Indikationsstellung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Von 3,1 mSv (2006) auf 2,2 mSv gesunken, unter anderem dank technischer Fortschritte und besserer Indikationsstellung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "58a99aa98cdcf3b46f7f16bff997ed3ec61a23be98cba143c5f66e9f01264c18"
+        ],
+        "explanation": "Die Quelle betont, dass einfache Maßnahmen die Patientendosis deutlich reduzieren können.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Quelle betont, dass einfache Maßnahmen die Patientendosis deutlich reduzieren können."
+          }
+        ],
+        "observedAt": "2026-11-17T17:50:00.029Z"
+      }
+    },
+    {
+      "id": "question:28694",
+      "sourceId": "28694",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "9bf1aeaacf9fe090032a3eaa4da20f33dee3d71fbfe265df8e6d039a214f5c33",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was zeigt der Dosisvergleich beim vollständigen Zahnstatus mit verschiedenen Rezeptoren und Kollimatoren?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was zeigt der Dosisvergleich beim vollständigen Zahnstatus mit verschiedenen Rezeptoren und Kollimatoren?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "40 µSv mit Rechteckkollimation und PSP/F-Film gegenüber 400 µSv mit Rundkollimation und D-Film – der Unterschied beträgt den Faktor 10."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mit beiden Verfahren ungefähr 40 µSv, da Kollimation keinen Einfluss hat."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "400 µSv mit Rechteck- und 40 µSv mit Rundkollimation, da größere Flächen die Dosis verdünnen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide Verfahren liegen grundsätzlich oberhalb 10 mSv."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "75473dc0a0483ed0e180cdab2ddd6f618f9b0727ae56328a1be2034b26940c7e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "40 µSv mit Rechteckkollimation und PSP/F-Film gegenüber 400 µSv mit Rundkollimation und D-Film – der Unterschied beträgt den Faktor 10.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "40 µSv mit Rechteckkollimation und PSP/F-Film gegenüber 400 µSv mit Rundkollimation und D-Film – der Unterschied beträgt den Faktor 10."
+            }
+          ]
+        },
+        {
+          "id": "a9d4b5cd72dab78513170505a527bc943da8303e29f3e42fe389df99f097f0c4",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Mit beiden Verfahren ungefähr 40 µSv, da Kollimation keinen Einfluss hat.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mit beiden Verfahren ungefähr 40 µSv, da Kollimation keinen Einfluss hat."
+            }
+          ]
+        },
+        {
+          "id": "011f7f6483d9557efd24cde6e8dcd6ee290f210abdce67b7d24d5a4766500482",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "400 µSv mit Rechteck- und 40 µSv mit Rundkollimation, da größere Flächen die Dosis verdünnen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "400 µSv mit Rechteck- und 40 µSv mit Rundkollimation, da größere Flächen die Dosis verdünnen."
+            }
+          ]
+        },
+        {
+          "id": "cde9e864861141332bbe3713f15bce0ba19c5ac716bf0985cbb760490eed9bef",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beide Verfahren liegen grundsätzlich oberhalb 10 mSv.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide Verfahren liegen grundsätzlich oberhalb 10 mSv."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "75473dc0a0483ed0e180cdab2ddd6f618f9b0727ae56328a1be2034b26940c7e"
+        ],
+        "explanation": "Rezeptor und Feldbegrenzung beeinflussen die Exposition erheblich.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Rezeptor und Feldbegrenzung beeinflussen die Exposition erheblich."
+          }
+        ],
+        "observedAt": "2026-11-17T17:50:07.052Z"
+      }
+    },
+    {
+      "id": "question:28699",
+      "sourceId": "28699",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "2ee7ed61184badb6d151a52482a39362854cb4e90aad74dfd57de1fd0237b541",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Beispielwerte nennt die Quelle für MDCT von Kopf, Thorax und Abdomen/Becken?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Beispielwerte nennt die Quelle für MDCT von Kopf, Thorax und Abdomen/Becken?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kopf 2 mSv (8 Monate Hintergrund), Thorax 7 mSv (2 Jahre) und Abdomen/Becken 20 mSv (7 Jahre)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jeweils 2, 7 und 20 µSv – wie dentale Aufnahmen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei Aufnahmen ergeben 650 µSv."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kopf 20 mSv, Thorax 7 mSv und Abdomen/Becken 2 mSv."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "c1ee40c16aea7c8405466383decae944fe95aa8de2809a5761675880c5cbd890",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Kopf 2 mSv (8 Monate Hintergrund), Thorax 7 mSv (2 Jahre) und Abdomen/Becken 20 mSv (7 Jahre).",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kopf 2 mSv (8 Monate Hintergrund), Thorax 7 mSv (2 Jahre) und Abdomen/Becken 20 mSv (7 Jahre)."
+            }
+          ]
+        },
+        {
+          "id": "42df7b4aeea8622dd9957362f7f3e5ac348b58fa900821b46f1fd456548b8d30",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Jeweils 2, 7 und 20 µSv – wie dentale Aufnahmen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jeweils 2, 7 und 20 µSv – wie dentale Aufnahmen."
+            }
+          ]
+        },
+        {
+          "id": "885e645f44f76e4ced93fb250b16ce88c8a541af4d18aa3f9d6eb58bd4f34888",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle drei Aufnahmen ergeben 650 µSv.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei Aufnahmen ergeben 650 µSv."
+            }
+          ]
+        },
+        {
+          "id": "c74edc28fe7efaae5f4427d5d5c99453a64c278607a500033cfd1ea4ee17f1b2",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Kopf 20 mSv, Thorax 7 mSv und Abdomen/Becken 2 mSv.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kopf 20 mSv, Thorax 7 mSv und Abdomen/Becken 2 mSv."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c1ee40c16aea7c8405466383decae944fe95aa8de2809a5761675880c5cbd890"
+        ],
+        "explanation": "Die Abdomen-/Becken-CT-Dosis beträgt im Beispiel das 4000-Fache von vier Bissflügelbildern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Abdomen-/Becken-CT-Dosis beträgt im Beispiel das 4000-Fache von vier Bissflügelbildern."
+          }
+        ],
+        "observedAt": "2026-11-17T17:50:14.249Z"
+      }
+    },
+    {
+      "id": "question:28700",
+      "sourceId": "28700",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "d781441e6cf2c87d5185195677af101210720e0d712be50ad5b82af995b24e27",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was unterscheidet die relativen ACR-Dosisstufen für Erwachsene und Kinder?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was unterscheidet die relativen ACR-Dosisstufen für Erwachsene und Kinder?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es gibt nur eine geräteabhängige Einteilung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Stufen gelten altersunabhängig identisch für alle Personen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die kindlichen Werte liegen dreimal höher, da wachsende Gewebe widerstandsfähiger sind."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Getrennte Spalten; die Dosisbereiche für Kinder liegen je Stufe ungefähr um den Faktor drei niedriger, entsprechend höherer Strahlenempfindlichkeit."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "876d939ff405f9e30fc1a211457d77b89968b768d878369213fff68fa280fe83",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es gibt nur eine geräteabhängige Einteilung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es gibt nur eine geräteabhängige Einteilung."
+            }
+          ]
+        },
+        {
+          "id": "ae89ae986021fca8d1f05fad54d38c567d0a0de4b7dac93409942d2e3b0162ff",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die Stufen gelten altersunabhängig identisch für alle Personen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Stufen gelten altersunabhängig identisch für alle Personen."
+            }
+          ]
+        },
+        {
+          "id": "1d54a00814e704769438e3af937f0905ea78a45db13d16238a254b1fd08d5add",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die kindlichen Werte liegen dreimal höher, da wachsende Gewebe widerstandsfähiger sind.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die kindlichen Werte liegen dreimal höher, da wachsende Gewebe widerstandsfähiger sind."
+            }
+          ]
+        },
+        {
+          "id": "cad699e19c85795e1554ee2cd9274ff2133de2c342ac085510f5e623479f9016",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Getrennte Spalten; die Dosisbereiche für Kinder liegen je Stufe ungefähr um den Faktor drei niedriger, entsprechend höherer Strahlenempfindlichkeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Getrennte Spalten; die Dosisbereiche für Kinder liegen je Stufe ungefähr um den Faktor drei niedriger, entsprechend höherer Strahlenempfindlichkeit."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "cad699e19c85795e1554ee2cd9274ff2133de2c342ac085510f5e623479f9016"
+        ],
+        "explanation": "Für Kinder wird in dieser Quellklassifikation ein höheres strahlenassoziiertes Krebsrisiko berücksichtigt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Für Kinder wird in dieser Quellklassifikation ein höheres strahlenassoziiertes Krebsrisiko berücksichtigt."
+          }
+        ],
+        "observedAt": "2026-11-17T17:50:21.008Z"
+      }
+    },
+    {
+      "id": "question:28703",
+      "sourceId": "28703",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "3ada331390a7f63e96db9749dcb492e9f8daafdc9527fa234fd96c87136f4559",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie beginnt man laut Lehrtext ein Gespräch mit einem hinsichtlich Röntgenstrahlung besorgten Patienten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie beginnt man laut Lehrtext ein Gespräch mit einem hinsichtlich Röntgenstrahlung besorgten Patienten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zuhören, nicht unterbrechen, Sorgen anerkennen und Verständnis zeigen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sofort Mikrosievertwerte herunterlesen, ohne auf die Befürchtungen einzugehen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Sorge als unbegründet abtun und absolute Ungefährlichkeit behaupten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jede indizierte Röntgenaufnahme sofort absagen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "544244ada620f57ca8f349cd5167a7ba7a07fd2002b7b10f9efc3347772f08ba",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Zuhören, nicht unterbrechen, Sorgen anerkennen und Verständnis zeigen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zuhören, nicht unterbrechen, Sorgen anerkennen und Verständnis zeigen."
+            }
+          ]
+        },
+        {
+          "id": "d5444afebc46daa1686e8adbccf577a6ff6c775a16fa05e8eaf1c5c5fd7aefcf",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sofort Mikrosievertwerte herunterlesen, ohne auf die Befürchtungen einzugehen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sofort Mikrosievertwerte herunterlesen, ohne auf die Befürchtungen einzugehen."
+            }
+          ]
+        },
+        {
+          "id": "39497efb6be074bede9850e057e59a1679895c215c19aec8b5ab831e4d019133",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die Sorge als unbegründet abtun und absolute Ungefährlichkeit behaupten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Sorge als unbegründet abtun und absolute Ungefährlichkeit behaupten."
+            }
+          ]
+        },
+        {
+          "id": "fa187ded6d594ab44077d4e02e1fcf04c4302259877c6eb37ca50ac6cc5894fb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Jede indizierte Röntgenaufnahme sofort absagen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jede indizierte Röntgenaufnahme sofort absagen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "544244ada620f57ca8f349cd5167a7ba7a07fd2002b7b10f9efc3347772f08ba"
+        ],
+        "explanation": "Die Sorgen sollen auch dann respektiert werden, wenn sie aus klinischer Sicht unzutreffend erscheinen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Sorgen sollen auch dann respektiert werden, wenn sie aus klinischer Sicht unzutreffend erscheinen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:50:27.720Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:5a1784e779f358148422fd99b180c9dad7e8be376234bd4f9da0e37b11664d1a",
+      "at": "2026-11-17T17:49:25.612Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:95461dfde453c0bcb24cd48797b9af73e08506a5c5354b3d0c0fa8d6cc7c4241",
+      "at": "2026-11-17T17:49:27.706Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28693",
+      "at": "2026-11-17T17:49:29.299Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28694",
+      "at": "2026-11-17T17:50:01.654Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28699",
+      "at": "2026-11-17T17:50:08.669Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28700",
+      "at": "2026-11-17T17:50:15.845Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28703",
+      "at": "2026-11-17T17:50:22.640Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

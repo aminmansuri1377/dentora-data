@@ -1,0 +1,1416 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1614/lesson.json",
+  "id": "1614",
+  "title": "Lektion 4: Atommodelle, Ionisation und Strahlencharakter",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "337",
+    "title": "Einheit 29: Röntgenphysik und die Röntgenröhre",
+    "position": 29
+  },
+  "position": 4,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:9d3d17645ca78085d06e0a5872bc8358b56d5fbca92c7942f5d44a7e8e16b614",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "21f86b0b76d269dd13581fbe389b7dddb6858a4afd7e2a87b5067c0fab40b318",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Atomkerne und quantisierte Elektronenenergie"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das **Bohrsche Atommodell** veranschaulicht ein Zentrum aus **Protonen und Neutronen** mit **diskreten Elektronenbahnen**. Die moderne **Quantenmechanik** beschreibt Elektronen genauer durch **dreidimensionale Orbitale/Wahrscheinlichkeitsverteilungen** mit Haupt- und Unterniveaus. Für einen ersten Begriff von **Bindungsenergie, Elektronenübergängen, Röntgen- und charakteristischen Spektren** sind beide Modelle didaktisch verwendbar; das Bohrmodell ist keine vollständige physikalische Beschreibung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Ordnungszahl (Z)** ist die Zahl der Protonen, **Massenzahl (A)** die Summe von Protonen und Neutronen. Das **Neutronen/Protonen-Verhältnis** beeinflusst die Stabilität des Atomkerns; instabile Kerne können durch **radioaktiven Zerfall** Energie bzw. Teilchen abgeben. **Ionisation** benötigt ausreichend zugeführte Energie, um die **elektromagnetische Bindungskraft** zwischen Elektron und Kern zu überwinden und ein Elektron zu entfernen. **Anregung** hebt das Elektron nur auf eine höhere gebundene Energiestufe, ohne es ganz zu lösen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Gammastrahlung** stammt aus **Kernzustandsübergängen radioaktiver Nuklide**; **Röntgenstrahlung** entsteht außerhalb des Kerns bei elektronischen Vorgängen wie Bremsstrahlung oder Elektronenhüllenübergängen. Die Quelle charakterisiert Gammastrahlung als in vielen Beispielen energiereicher als diagnostische Röntgenphotonen, wobei sich die **Energiebereiche physikalisch überlappen** können. Die **Herkunft**, nicht eine absolute Photonenenergiegrenze, ist die grundlegende Definition."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-23.webp",
+              "alt": "Compton-Streuung: Wechselwirkung eines Photons mit einem äußeren Elektron",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/96cf1fb4f3121d32e59adcf7547a5bf63c022b57b255cbd363123d8f6ed7675b.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Compton-Streuung: Wechselwirkung eines Photons mit einem äußeren Elektron"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.23)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:2303d850dea3f1431bda569df4b0c1d1565db1b38c5baa40deca149445909958",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "8b84df4936497493b56f1d7b3d06a2a6164f8b75c5762f5732eae74d7d892d2e",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Elektromagnetische Wellen und ionisierende Teilchen"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Elektromagnetische Strahlung besitzt sowohl **Welleneigenschaften** (Wellenlänge λ und Frequenz ν) als auch **Photoneneigenschaften**. Im Vakuum breiten sich alle elektromagnetischen Wellen mit der Lichtgeschwindigkeit **c** aus; **E=hν=hc/λ**, die Photonenergie steigt bei **kürzerer Wellenlänge**. Bei geeigneten Einheiten gilt **E(keV)≈1,24/λ(nm)**. Der Quellentext nennt für die dentaldiagnostische Röhrenspektren grob **10–120 keV**. **Magnetresonanztomographie nutzt nichtionisierende Radiowellen** und Magnetfelder statt Röntgenphotonen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Linear Energy Transfer (LET)** beschreibt lokal abgegebene Energie pro Weglänge in Materie. Nach didaktischem Quellenmodell begünstigen eine **größere physikalische Teilchengröße**, **höhere elektrische Ladung** und **geringere Geschwindigkeit** eine höhere lokale Energieübertragung. Der konkrete LET hängt komplex von Teilchenart und Energie ab. Hohe LET kann biologisch anders wirken als niedrig-LET-Photonen mit weit verteilten Ionisationen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Unterschied zwischen **ionisierender** und **nichtionisierender** elektromagnetischer Strahlung liegt in der ausreichenden Energie zur Entfernung gebundener Elektronen; diagnostische Röntgenstrahlung ist ionisierend."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-21.webp",
+              "alt": "Vier mögliche Wechselwirkungen dentaler Röntgenphotonen und ihre Anteile",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/2d999dd0ac45f3ed7e07968166c726dee786bc2f53581540a149b7a99d9392b1.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Vier mögliche Wechselwirkungen dentaler Röntgenphotonen und ihre Anteile"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.21)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:29033",
+      "sourceId": "29033",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "4ee676168543afad7ef94c93aa7563bec7f041552f89333f95d7026e5d905489",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie unterscheiden sich Bohrmodell und quantenmechanische Atomvorstellung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie unterscheiden sich Bohrmodell und quantenmechanische Atomvorstellung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bohr beschreibt ausschließlich Protonen ohne Elektronen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bohr zeigt diskrete Elektronenbahnen, Quantenmechanik räumliche Orbitale mit Energieniveaus; beide können grundlegende Röntgenphänomene didaktisch erläutern."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Quantenmechanik betrachtet Elektronenbahnen als identisch zu Planetenbahnen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide Modelle bestreiten die Existenz diskreter Energieniveaus."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "2405af2c90444dddc92f48ddfa67a6f4df89317c9cfa34e456b7f077aafc5b55",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Bohr beschreibt ausschließlich Protonen ohne Elektronen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bohr beschreibt ausschließlich Protonen ohne Elektronen."
+            }
+          ]
+        },
+        {
+          "id": "5b0cb622ffac45289ec850c04ca27c9041785e630e1d46c85b61bcc1bb15be01",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Bohr zeigt diskrete Elektronenbahnen, Quantenmechanik räumliche Orbitale mit Energieniveaus; beide können grundlegende Röntgenphänomene didaktisch erläutern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bohr zeigt diskrete Elektronenbahnen, Quantenmechanik räumliche Orbitale mit Energieniveaus; beide können grundlegende Röntgenphänomene didaktisch erläutern."
+            }
+          ]
+        },
+        {
+          "id": "db3fdd63c7e838e8b736f8e616a292201a8031ab703b39f6473c6cec9e221d9a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Quantenmechanik betrachtet Elektronenbahnen als identisch zu Planetenbahnen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Quantenmechanik betrachtet Elektronenbahnen als identisch zu Planetenbahnen."
+            }
+          ]
+        },
+        {
+          "id": "119890dd9d576316d8aa6e77ddf167dfcc97db514c59a98d825558f3d795a827",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beide Modelle bestreiten die Existenz diskreter Energieniveaus.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide Modelle bestreiten die Existenz diskreter Energieniveaus."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "5b0cb622ffac45289ec850c04ca27c9041785e630e1d46c85b61bcc1bb15be01"
+        ],
+        "explanation": "Das Orbitalmodell ist physikalisch genauer, das Bohrmodell didaktisch anschaulich.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das Orbitalmodell ist physikalisch genauer, das Bohrmodell didaktisch anschaulich."
+          }
+        ],
+        "observedAt": "2026-11-17T18:16:10.678Z"
+      }
+    },
+    {
+      "id": "question:29037",
+      "sourceId": "29037",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "ad5820f95d5f1868a9f9d6de21a5c6c513dd1a20d1fddfd3970284d97b167c2c",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Das Verhältnis von Neutronen zu Protonen beeinflusst die Stabilität des Atomkerns und ist grundlegend für radioaktiven Zerfall.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das Verhältnis von Neutronen zu Protonen beeinflusst die Stabilität des Atomkerns und ist grundlegend für radioaktiven Zerfall."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig: Ein unausgeglichenes Verhältnis kann Kerninstabilität begünstigen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig: Ein unausgeglichenes Verhältnis kann Kerninstabilität begünstigen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:16:16.193Z"
+      }
+    },
+    {
+      "id": "question:29040",
+      "sourceId": "29040",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "a18ed84b446db69a0363ae83c5a674a6eec3c45d446ddc3dbc4d4bb4d17d9d44",
+      "position": 5,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Um ein Elektron vollständig aus einem Atom zu lösen, muss die zugeführte Energie seine […] Bindung überwinden.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Um ein Elektron vollständig aus einem Atom zu lösen, muss die zugeführte Energie seine […] Bindung überwinden."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "m"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "h"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "o"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "g"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "s"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "k"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "n"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "c"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "elektromagnetische",
+        "explanation": "Ionisation erfordert die Überwindung der elektromagnetischen Anziehung des gebundenen Elektrons.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ionisation erfordert die Überwindung der elektromagnetischen Anziehung des gebundenen Elektrons."
+          }
+        ],
+        "observedAt": "2026-11-17T18:17:10.967Z"
+      },
+      "letterLayout": {
+        "unit": "word",
+        "slotCount": 18,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "m"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "e"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "l"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "a"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "h"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "i"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "o"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "e"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "e"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "t"
+          },
+          {
+            "key": "10",
+            "position": 11,
+            "text": "g"
+          },
+          {
+            "key": "11",
+            "position": 12,
+            "text": "s"
+          },
+          {
+            "key": "12",
+            "position": 13,
+            "text": "e"
+          },
+          {
+            "key": "13",
+            "position": 14,
+            "text": "r"
+          },
+          {
+            "key": "14",
+            "position": 15,
+            "text": "k"
+          },
+          {
+            "key": "15",
+            "position": 16,
+            "text": "n"
+          },
+          {
+            "key": "16",
+            "position": 17,
+            "text": "t"
+          },
+          {
+            "key": "17",
+            "position": 18,
+            "text": "c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:29042",
+      "sourceId": "29042",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "ac59fa8ffdb77c840c3ac2dde491c420bbf24f83f709ce24ac2e14a5ef7bb3d3",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welcher grundlegende Unterschied besteht zwischen Gamma- und Röntgenstrahlung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher grundlegende Unterschied besteht zwischen Gamma- und Röntgenstrahlung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gammastrahlung entstammt dem Atomkern, Röntgenstrahlung Vorgängen außerhalb des Kerns; die Energiebereiche können sich überlappen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide stammen ausschließlich aus Elektronen der äußersten Schale."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Röntgenstrahlung stammt immer aus Kernen radioaktiver Isotope."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gammaphotonen müssen ausnahmslos energiereicher sein als jedes Röntgenphoton."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "95629dda4720c94158c96fc244a7f92c3a5fcde1b18a7bd8ae75738ea4d58431",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Gammastrahlung entstammt dem Atomkern, Röntgenstrahlung Vorgängen außerhalb des Kerns; die Energiebereiche können sich überlappen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gammastrahlung entstammt dem Atomkern, Röntgenstrahlung Vorgängen außerhalb des Kerns; die Energiebereiche können sich überlappen."
+            }
+          ]
+        },
+        {
+          "id": "cbed4b617e696774fc1beaf1af6917a505634ddfe54c4416d7754c5e28d4109f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Beide stammen ausschließlich aus Elektronen der äußersten Schale.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide stammen ausschließlich aus Elektronen der äußersten Schale."
+            }
+          ]
+        },
+        {
+          "id": "5f2bac750bb9f065ba3f1f57ce07811a7c3c96c746a5e29936df7de12256d1be",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Röntgenstrahlung stammt immer aus Kernen radioaktiver Isotope.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Röntgenstrahlung stammt immer aus Kernen radioaktiver Isotope."
+            }
+          ]
+        },
+        {
+          "id": "10cd085d86706bf9d440f53fef6f5913140a8ed4f8786063be5d93968ec85e0b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Gammaphotonen müssen ausnahmslos energiereicher sein als jedes Röntgenphoton.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gammaphotonen müssen ausnahmslos energiereicher sein als jedes Röntgenphoton."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "95629dda4720c94158c96fc244a7f92c3a5fcde1b18a7bd8ae75738ea4d58431"
+        ],
+        "explanation": "Die physikalische Unterscheidung beruht auf dem Entstehungsort.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die physikalische Unterscheidung beruht auf dem Entstehungsort."
+          }
+        ],
+        "observedAt": "2026-11-17T18:17:00.400Z"
+      }
+    },
+    {
+      "id": "question:29046",
+      "sourceId": "29046",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "58504b6e7e5b4c98a54571ecf95f5f4cc7a961c10b5cd9e0ff1a37320ed2a90d",
+      "position": 7,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Bei gleicher Teilchenart steigt die lineare Energieübertragung bei höherer Ladung und geringerer Geschwindigkeit. Wie nennt man das Energieübertragungsmaß? […]",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei gleicher Teilchenart steigt die lineare Energieübertragung bei höherer Ladung und geringerer Geschwindigkeit. Wie nennt man das Energieübertragungsmaß? […]"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "E"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "L"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "T"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "LET",
+        "explanation": "Linear Energy Transfer ist die Energieabgabe pro Weglänge.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Linear Energy Transfer ist die Energieabgabe pro Weglänge."
+          }
+        ],
+        "observedAt": "2026-11-17T18:17:14.628Z"
+      },
+      "letterLayout": {
+        "unit": "word",
+        "slotCount": 3,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "E"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "L"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "T"
+          }
+        ]
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:9d3d17645ca78085d06e0a5872bc8358b56d5fbca92c7942f5d44a7e8e16b614",
+      "at": "2026-11-17T18:15:31.312Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:2303d850dea3f1431bda569df4b0c1d1565db1b38c5baa40deca149445909958",
+      "at": "2026-11-17T18:15:33.422Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:29033",
+      "at": "2026-11-17T18:15:35.061Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:29037",
+      "at": "2026-11-17T18:16:12.136Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:29040",
+      "at": "2026-11-17T18:16:17.791Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:29042",
+      "at": "2026-11-17T18:16:54.500Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:29046",
+      "at": "2026-11-17T18:17:02.016Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:29040",
+      "at": "2026-11-17T18:17:09.014Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:29046",
+      "at": "2026-11-17T18:17:12.586Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

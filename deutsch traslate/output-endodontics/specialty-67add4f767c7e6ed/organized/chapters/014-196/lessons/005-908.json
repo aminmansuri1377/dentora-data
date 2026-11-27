@@ -1,0 +1,1294 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/908/lesson.json",
+  "id": "908",
+  "title": "Lektion 70: Wiederholung – Wurzelkanalspülung",
+  "specialtyKey": "67add4f767c7e6ed",
+  "chapter": {
+    "id": "196",
+    "title": "Kapitel 14: Spülung des Wurzelkanalsystems",
+    "position": 14
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "question:13058",
+      "sourceId": "13058",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "0a10ab7ca30822e3028901668b41350c58335c7726df5d484a7add5e6c1d2847",
+      "position": 1,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche antimikrobielle Wirkung hat ein Chelator wie EDTA allein?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche antimikrobielle Wirkung hat ein Chelator wie EDTA allein?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "40e6aee10313571187773f5fb12cb5713475b973e615881ffb1345bf3f71b9bc",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Etwa dieselbe wie NaOCl.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa dieselbe wie NaOCl."
+            }
+          ]
+        },
+        {
+          "id": "37c0c6c5d525fade7da5a3d9a84922d7f14febfc596ff4c3e4d680c8d1fd2bd5",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "In der Lehrquelle nur geringe; sein Hauptwert liegt in der Chelatwirkung auf anorganische Anteile.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In der Lehrquelle nur geringe; sein Hauptwert liegt in der Chelatwirkung auf anorganische Anteile."
+            }
+          ]
+        },
+        {
+          "id": "a60fa91f21303ab693eff30df4417506f53d2f7301359bc2f49021f589f36660",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die höchste antimikrobielle Potenz unter allen Endodontiklösungen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die höchste antimikrobielle Potenz unter allen Endodontiklösungen."
+            }
+          ]
+        },
+        {
+          "id": "52e76b7166d2c35994325c21f985083e662c4dba688b4898ab6153657f116a37",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur gegen ausgereifte Biofilme, nicht gegen planktonische Bakterien.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur gegen ausgereifte Biofilme, nicht gegen planktonische Bakterien."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "37c0c6c5d525fade7da5a3d9a84922d7f14febfc596ff4c3e4d680c8d1fd2bd5"
+        ],
+        "explanation": "EDTA ersetzt keine organisch wirksame antimikrobielle Spüllösung.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "EDTA ersetzt keine organisch wirksame antimikrobielle Spüllösung."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:28:30.212Z"
+      }
+    },
+    {
+      "id": "question:13060",
+      "sourceId": "13060",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 7.69231%;",
+      "contentKey": "63afc2777b1373e70a57330eed40d69ed4c377838266bc1e8937e1db6d79eab9",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was unterscheidet planktonische Bakterien von einem Biofilm?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was unterscheidet planktonische Bakterien von einem Biofilm?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "c7c63bcd0964dfbbf7e0702a8fbd30c56edf91cae10bb561d2234081693574f7",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Beide verhalten sich vollständig identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide verhalten sich vollständig identisch."
+            }
+          ]
+        },
+        {
+          "id": "d75377c39fbc9bdb5ec20981f787bbeaebe4ebe5ae2762e71dfc02c739247073",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Biofilme werden grundsätzlich schneller abgetötet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Biofilme werden grundsätzlich schneller abgetötet."
+            }
+          ]
+        },
+        {
+          "id": "195031c0178598db939df9f9c4cf8ebf1aaec5d7c032b02c1c046a3d742b0fc2",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Freie Bakterien können bei ausreichender Exposition vollständig inaktiviert werden; ausgereifte Biofilme sind wesentlich widerstandsfähiger.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Freie Bakterien können bei ausreichender Exposition vollständig inaktiviert werden; ausgereifte Biofilme sind wesentlich widerstandsfähiger."
+            }
+          ]
+        },
+        {
+          "id": "7a1da2e77597819d64b3de3f2619e2a0c72a4236b5bf4c66cdddc988a0e936fe",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Planktonische Keime sind klinisch immer resistenter.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Planktonische Keime sind klinisch immer resistenter."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "195031c0178598db939df9f9c4cf8ebf1aaec5d7c032b02c1c046a3d742b0fc2"
+        ],
+        "explanation": "Die Biofilmstruktur schützt Keime in schwer erreichbaren Bereichen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Biofilmstruktur schützt Keime in schwer erreichbaren Bereichen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:28:35.818Z"
+      }
+    },
+    {
+      "id": "question:13063",
+      "sourceId": "13063",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 15.3846%;",
+      "contentKey": "c71e46ed1b28246bf59f45ded0ad4f9f065b1888e1e8b8798141f150f8e83145",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Reaktionskette kann die Kanalwand erodieren?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Reaktionskette kann die Kanalwand erodieren?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "91d6e02bfe603e2e36f53c10e6f18655cd0e68f558ea98cd2afbb6379d035f5d",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Chelator entfernt Hydroxylapatit und exponiert dadurch Kollagen, das nachfolgend von NaOCl angegriffen werden kann.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Chelator entfernt Hydroxylapatit und exponiert dadurch Kollagen, das nachfolgend von NaOCl angegriffen werden kann."
+            }
+          ]
+        },
+        {
+          "id": "9fc2d65f13743fc4e21ccf2a08ff4d9d6d4097251686557abb338b5048adb4c3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "NaOCl entfernt Hydroxylapatit und verstärkt die Wurzelwand.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "NaOCl entfernt Hydroxylapatit und verstärkt die Wurzelwand."
+            }
+          ]
+        },
+        {
+          "id": "09caba1eb5f2fda413685440f5cc74cb5d2cc15f2d1739af04ed3e54f5038805",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide Lösungen setzen zwingend Gas frei und verursachen sofort Wurzelfraktur.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide Lösungen setzen zwingend Gas frei und verursachen sofort Wurzelfraktur."
+            }
+          ]
+        },
+        {
+          "id": "1421b0e68515b483e8ddee66eea2b20523a56062acd2c74ac79f2b48d2affcb2",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "EDTA löst Kollagen und macht die Wand härter.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "EDTA löst Kollagen und macht die Wand härter."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "91d6e02bfe603e2e36f53c10e6f18655cd0e68f558ea98cd2afbb6379d035f5d"
+        ],
+        "explanation": "Der nachfolgende Angriff auf freigelegtes Kollagen ist das relevante Risiko.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Der nachfolgende Angriff auf freigelegtes Kollagen ist das relevante Risiko."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:38.606Z"
+      }
+    },
+    {
+      "id": "question:13067",
+      "sourceId": "13067",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 21.4286%;",
+      "contentKey": "04f238fbafb5655b203a725c87c646e840a277587723a377df19694a6944c06b",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Gleichzeitiges Mischen von EDTA und Natriumhypochlorit kann durch Verringerung des aktiven Chlors die gewebeauflösende Wirkung beeinträchtigen.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Gleichzeitiges Mischen von EDTA und Natriumhypochlorit kann durch Verringerung des aktiven Chlors die gewebeauflösende Wirkung beeinträchtigen."
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig: Die Lösungen werden gemäß geeignetem Protokoll zeitlich getrennt angewandt.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Richtig: Die Lösungen werden gemäß geeignetem Protokoll zeitlich getrennt angewandt."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:28:46.724Z"
+      }
+    },
+    {
+      "id": "question:13069",
+      "sourceId": "13069",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "db011c216d4430c96e3d42ec5259e633c3f688707c5f6112d5051416d325c2d3",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welcher Faktor ist KEINE der beschriebenen lokalen Grenzen der Desinfektionswirkung?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Faktor ist KEINE der beschriebenen lokalen Grenzen der Desinfektionswirkung?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "907739ee2d38163125d5f7b4b54316b5725990b2f5eeaee6439ad9ca95156c34",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Geringes Spülvolumen und unzureichende Erneuerung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Geringes Spülvolumen und unzureichende Erneuerung."
+            }
+          ]
+        },
+        {
+          "id": "a468af9b3cc80ddba548057209670c4c082f44c1a43e316d5fc9b4287eceb01d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die Farbe der Spüllösung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Farbe der Spüllösung."
+            }
+          ]
+        },
+        {
+          "id": "699cb9647b11d06ebf60d65c2dbbdaf8fd0642a46c714826dc28dd1b413705b3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Zu kurze Kontaktzeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zu kurze Kontaktzeit."
+            }
+          ]
+        },
+        {
+          "id": "fcdd6a357f61c69ecb33118c42f0d04124fceb795694d87ab30262905e3e4e0c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Unzureichende Penetration in Dentinkanälchen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Unzureichende Penetration in Dentinkanälchen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a468af9b3cc80ddba548057209670c4c082f44c1a43e316d5fc9b4287eceb01d"
+        ],
+        "explanation": "Die übrigen Punkte sind in der Quelle als klinisch relevant aufgeführt.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die übrigen Punkte sind in der Quelle als klinisch relevant aufgeführt."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:41.921Z"
+      }
+    },
+    {
+      "id": "question:13074",
+      "sourceId": "13074",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 33.3333%;",
+      "contentKey": "eec2c0528129314743ce31987a0e34a1b860d9302c7d92c9d4f6f9acd381dbc2",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was berichten die zitierten Untersuchungen über Schmerzen nach apikaler Unterdruckspülung?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was berichten die zitierten Untersuchungen über Schmerzen nach apikaler Unterdruckspülung?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "66b33b779a6c1d500e8adacb14239d1343b0cb7e606572b97ebbfc0253def39d",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie macht jede Analgetikagabe überflüssig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie macht jede Analgetikagabe überflüssig."
+            }
+          ]
+        },
+        {
+          "id": "caa25c83fe11b2daf838957f2c2eb485b3fb79d27f582f393b9a46148f899d7d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie halbiert immer die Behandlungszeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie halbiert immer die Behandlungszeit."
+            }
+          ]
+        },
+        {
+          "id": "f40f6fb18a68c64c33881bf0b52e7a7e7b0155e7bd7066abdd22e0b0946c4841",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Im Vergleich zum positiven Spritzendruck wurden weniger postoperative Schmerzen beobachtet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Im Vergleich zum positiven Spritzendruck wurden weniger postoperative Schmerzen beobachtet."
+            }
+          ]
+        },
+        {
+          "id": "2fd8174f72734269e026484537548c35a0f27fac6b1ede73d7dd9841a9c2ff42",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Sie verursacht stets deutlich mehr Schmerzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie verursacht stets deutlich mehr Schmerzen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f40f6fb18a68c64c33881bf0b52e7a7e7b0155e7bd7066abdd22e0b0946c4841"
+        ],
+        "explanation": "Die geringere Extrusionsgefahr kann einen Unterschied erklären.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die geringere Extrusionsgefahr kann einen Unterschied erklären."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:45.412Z"
+      }
+    },
+    {
+      "id": "question:13077",
+      "sourceId": "13077",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "fdb26a1ca7930d6404c2b32c37a1c1c84162950aa9142576197c33d8446b89a7",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum entfernt Feilenbearbeitung Inhalte von Isthmen und Seitenkanälen nicht vollständig?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum entfernt Feilenbearbeitung Inhalte von Isthmen und Seitenkanälen nicht vollständig?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "799f8e3869549df07aae7936b685ace7a53c429982a81b5fbdb1f72b15e3f038",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil solche Räume nie infiziert sind.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil solche Räume nie infiziert sind."
+            }
+          ]
+        },
+        {
+          "id": "14a8c967d00708a406692da35d03eaa4d219de35cfeaa8cb4bf0aead2544b668",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Instrumente bearbeiten überwiegend den Hauptkanal und erreichen diese Strukturen nicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Instrumente bearbeiten überwiegend den Hauptkanal und erreichen diese Strukturen nicht."
+            }
+          ]
+        },
+        {
+          "id": "a29c2c57a62b0993cd655a6ea0b840290543b82f05cc58a6329ef8db71e22f01",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil Rotationsfeilen überall hin gelangen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Rotationsfeilen überall hin gelangen."
+            }
+          ]
+        },
+        {
+          "id": "0b3a43e2af83b3dc2fbf4c88a3ac9d1f4019b527cb7b0e4797b04cd457256bdd",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil sie sich im Erwachsenenalter immer schließen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil sie sich im Erwachsenenalter immer schließen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "14a8c967d00708a406692da35d03eaa4d219de35cfeaa8cb4bf0aead2544b668"
+        ],
+        "explanation": "Die Spülwirkung ist deswegen ein wesentlicher Bestandteil der Reinigung.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Spülwirkung ist deswegen ein wesentlicher Bestandteil der Reinigung."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:48.944Z"
+      }
+    },
+    {
+      "id": "question:13080",
+      "sourceId": "13080",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 41.1765%;",
+      "contentKey": "7a8d4220ec1ec03b3d0ba5037c328261863807b5e43c9d33dd1aa6c5a0cef42d",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Weshalb ist der NaOCl-Unfall primär durch sicheres Arbeiten zu verhindern?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Weshalb ist der NaOCl-Unfall primär durch sicheres Arbeiten zu verhindern?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "82a8db2453128f8a114498256b98f2654ba5b3cccc5d506ebf92fb896134dd05",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es gibt keine sofortige spezifische Neutralisation in den betroffenen Geweben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es gibt keine sofortige spezifische Neutralisation in den betroffenen Geweben."
+            }
+          ]
+        },
+        {
+          "id": "b517b90935df638b1c06f389690010c59e20b741c17c3314a83b9b7dc5f2415b",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ausschließlich hohe Behandlungskosten sind entscheidend.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich hohe Behandlungskosten sind entscheidend."
+            }
+          ]
+        },
+        {
+          "id": "3f3a815c1f91baadb4016537d1f7ec1008a2b360f566af697bddca308f41df17",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Der Unfall ist immer folgenlos.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Unfall ist immer folgenlos."
+            }
+          ]
+        },
+        {
+          "id": "a73e899caf0c73bc251a8951d2ff5f9127d790105ac979cbfb2152bbc10aa5eb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Er kommt nur bei offenem Apex vor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er kommt nur bei offenem Apex vor."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "82a8db2453128f8a114498256b98f2654ba5b3cccc5d506ebf92fb896134dd05"
+        ],
+        "explanation": "Eine unbeabsichtigte Flüssigkeitsextrusion kann erhebliche Weichteilschäden verursachen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Eine unbeabsichtigte Flüssigkeitsextrusion kann erhebliche Weichteilschäden verursachen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:08.581Z"
+      }
+    },
+    {
+      "id": "question:13082",
+      "sourceId": "13082",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 47.0588%;",
+      "contentKey": "8f90abcd2bf5e0207a5b0928ad80a76371d0a30add4d221c8bece6d53a9a4f58",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche drei Regeln vermindern die Extrusionsgefahr?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche drei Regeln vermindern die Extrusionsgefahr?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7539cee3ad9fdbd5ed09586a1da1faf59fbdbb886c16bc79a5c4bd2a333822d6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Kanüle fest verkeilen, schnell spülen, sofort bis ans Foramen gehen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Kanüle fest verkeilen, schnell spülen, sofort bis ans Foramen gehen."
+            }
+          ]
+        },
+        {
+          "id": "38f1b525156ed71423231cf48770be303ff9f94863f651d4173c05edbf2d7557",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Mit kalter Lösung und maximalem Druck arbeiten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mit kalter Lösung und maximalem Druck arbeiten."
+            }
+          ]
+        },
+        {
+          "id": "f46a15dd718297e526cd9618d6c0e60d24dfe133b1c145da6dbaa247e51c2bb6",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Kanüle frei beweglich, Eindringtiefe kontrolliert und geringer Druck bei gewährleistetem Rückfluss.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kanüle frei beweglich, Eindringtiefe kontrolliert und geringer Druck bei gewährleistetem Rückfluss."
+            }
+          ]
+        },
+        {
+          "id": "df6a72ae8a3a171e44a80b676f98e2f82b7dba812f87757dadcdd765ab679c04",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Täglich mehrfach ohne Kofferdam spülen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Täglich mehrfach ohne Kofferdam spülen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f46a15dd718297e526cd9618d6c0e60d24dfe133b1c145da6dbaa247e51c2bb6"
+        ],
+        "explanation": "Freier koronaler Flüssigkeitsrückfluss ist essenziell.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Freier koronaler Flüssigkeitsrückfluss ist essenziell."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:13.951Z"
+      }
+    },
+    {
+      "id": "question:13085",
+      "sourceId": "13085",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 52.9412%;",
+      "contentKey": "27b10c1aa96b61f6a13fa518cad3b5319e71bc8ced3d5c1b1bc6f9259646cf53",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was reduziert bei einem stark vergrößerten Foramen durch Wurzelresorption das Risiko am meisten?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was reduziert bei einem stark vergrößerten Foramen durch Wurzelresorption das Risiko am meisten?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "fa669746763da42e85fc58c6ff33d8824b5dae9ba0a6461711109643de44fb8a",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Gewöhnliche Spritze mit hohem Druck.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gewöhnliche Spritze mit hohem Druck."
+            }
+          ]
+        },
+        {
+          "id": "bef5982102b021b28237ae4a0951e56088d36dfcc1608289c4ea21ee8e5c5445",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Eine Unterdruckspülung, die keinen zusätzlichen positiven apikalen Druck aufbaut.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine Unterdruckspülung, die keinen zusätzlichen positiven apikalen Druck aufbaut."
+            }
+          ]
+        },
+        {
+          "id": "f82656d004a75c7a0691e4f3dc30269b14e5e3816d323b72492a3411882ea23f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Offene Kanüle im Foramen fixieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Offene Kanüle im Foramen fixieren."
+            }
+          ]
+        },
+        {
+          "id": "6f8011715a7d55657f02113734c46eb2b68820fbeac805d225d53c73c3a170e7",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Jegliche chemische Reinigung ersatzlos streichen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jegliche chemische Reinigung ersatzlos streichen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "bef5982102b021b28237ae4a0951e56088d36dfcc1608289c4ea21ee8e5c5445"
+        ],
+        "explanation": "Bei offenem Austrittsweg kann Überdruck direkt periapikales Gewebe treffen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Bei offenem Austrittsweg kann Überdruck direkt periapikales Gewebe treffen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:19.392Z"
+      }
+    },
+    {
+      "id": "question:13088",
+      "sourceId": "13088",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 58.8235%;",
+      "contentKey": "e2258d9b746b51df60d8d142d3440dae49d32a878a5f8f48809f06fe79967745",
+      "position": 11,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aussage zur optimalen Konzentration von NaOCl trifft die wissenschaftliche Unsicherheit des Quellentextes?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage zur optimalen Konzentration von NaOCl trifft die wissenschaftliche Unsicherheit des Quellentextes?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "2c605663e31b8373417000732ee23310a30aa28a5e4514df87b0e742cdfab8b1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Vor eindeutigen allgemeingültigen Schlüssen sind weitere klinische In-vivo-Daten notwendig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vor eindeutigen allgemeingültigen Schlüssen sind weitere klinische In-vivo-Daten notwendig."
+            }
+          ]
+        },
+        {
+          "id": "d9c688db60c41471be40a1c91ac3a36043979bcaba97ba334287b40be8fe99eb",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die optimale Konzentration ist für sämtliche Patienten zweifelsfrei identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die optimale Konzentration ist für sämtliche Patienten zweifelsfrei identisch."
+            }
+          ]
+        },
+        {
+          "id": "1fbac4a5286dc0c814d8620ef26d81a00d0e8f9d06065e9db98d2d01b85823f8",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die Konzentration ist für jede antimikrobielle Wirkung belanglos.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Konzentration ist für jede antimikrobielle Wirkung belanglos."
+            }
+          ]
+        },
+        {
+          "id": "271e8c311025ab821ca6a6a868661281b39070575d263d195bf06c6b56be8380",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur die niedrigstmögliche Konzentration wirkt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die niedrigstmögliche Konzentration wirkt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "2c605663e31b8373417000732ee23310a30aa28a5e4514df87b0e742cdfab8b1"
+        ],
+        "explanation": "Konzentration, Expositionsdauer und Sicherheit müssen gemeinsam bewertet werden.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Konzentration, Expositionsdauer und Sicherheit müssen gemeinsam bewertet werden."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:24.932Z"
+      }
+    },
+    {
+      "id": "question:13092",
+      "sourceId": "13092",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 64.7059%;",
+      "contentKey": "c6c63947024baf28f6e186dc08b187300175e3ca15b598098ff01cec14eed8b2",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was fasst die gesamte Lehre über endodontische Spüllösungen zusammen?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was fasst die gesamte Lehre über endodontische Spüllösungen zusammen?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "613dcf4a1c2970af5562102f701d628d5b0a41574bed9cc5a264db1321584f74",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nicht nur Stoff und Potenz, sondern ausreichender Zugang, Menge, Dauer und gefahrlose Applikation bestimmen Wirkung und Sicherheit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nicht nur Stoff und Potenz, sondern ausreichender Zugang, Menge, Dauer und gefahrlose Applikation bestimmen Wirkung und Sicherheit."
+            }
+          ]
+        },
+        {
+          "id": "6476a73d2d4491af9c008a07756e92cf3adf9d2af6d4158918db60b3e71cabda",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Allein der stärkste Stoff bestimmt den Erfolg.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein der stärkste Stoff bestimmt den Erfolg."
+            }
+          ]
+        },
+        {
+          "id": "3b64400993e8d328a109e83deed2b9abf49d041c60604811c9742aaa0e307f03",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Kanalform beeinflusst keine Spülwirkung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kanalform beeinflusst keine Spülwirkung."
+            }
+          ]
+        },
+        {
+          "id": "4a706d3066b10edcd9992b4b98e436617f2951e78094d44c89e3bf2ce7b55f40",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Der Applikationsdruck ist irrelevant.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Applikationsdruck ist irrelevant."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "613dcf4a1c2970af5562102f701d628d5b0a41574bed9cc5a264db1321584f74"
+        ],
+        "explanation": "Eine wirksame Spülung darf die apikalen Weichgewebe nicht gefährden.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Eine wirksame Spülung darf die apikalen Weichgewebe nicht gefährden."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:30.061Z"
+      }
+    },
+    {
+      "id": "question:13094",
+      "sourceId": "13094",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 70.5882%;",
+      "contentKey": "7efa9b57b58c006d68f65020144959004a4c18996d7b4410759b834154e4a4ec",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Kombination zweier Gewohnheiten ist besonders ungünstig?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Kombination zweier Gewohnheiten ist besonders ungünstig?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "01db4e5daedc90c4088e37ecc7b15b035e2f8be77c1b6d54c47c8eea7fffbfd7",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Tiefenstopp und begrenzter NaOCl-Kontakt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Tiefenstopp und begrenzter NaOCl-Kontakt."
+            }
+          ]
+        },
+        {
+          "id": "15f267bc05ebdfd890b006db46593f2d14732257f2ceedc04846b460d5b9d698",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Seitlich offene Kanüle und regelmäßige Erneuerung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Seitlich offene Kanüle und regelmäßige Erneuerung."
+            }
+          ]
+        },
+        {
+          "id": "aadf178020ec20313fc923c20d0ea4d4468852e3ac749e1dc06fff7f121bc5e2",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Verkeilte Kanüle und langes NaOCl-Bad nach dem Chelator.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Verkeilte Kanüle und langes NaOCl-Bad nach dem Chelator."
+            }
+          ]
+        },
+        {
+          "id": "232efc45f41a1288069a681e3119b5dd8cac7ef81501bb014599cc68db4da5dc",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Kofferdam und elektronische Längenmessung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kofferdam und elektronische Längenmessung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "aadf178020ec20313fc923c20d0ea4d4468852e3ac749e1dc06fff7f121bc5e2"
+        ],
+        "explanation": "Die erste Gewohnheit fördert einen akuten Unfall, die zweite einen längerfristigen Dentinschaden.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die erste Gewohnheit fördert einen akuten Unfall, die zweite einen längerfristigen Dentinschaden."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T10:29:35.284Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "question:13058",
+      "at": "2026-11-16T10:28:26.201Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:13060",
+      "at": "2026-11-16T10:28:31.823Z",
+      "progress": "width: 7.69231%;"
+    },
+    {
+      "stepId": "question:13063",
+      "at": "2026-11-16T10:28:37.434Z",
+      "progress": "width: 15.3846%;"
+    },
+    {
+      "stepId": "question:13067",
+      "at": "2026-11-16T10:28:43.298Z",
+      "progress": "width: 21.4286%;"
+    },
+    {
+      "stepId": "question:13069",
+      "at": "2026-11-16T10:28:48.312Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:13074",
+      "at": "2026-11-16T10:28:53.851Z",
+      "progress": "width: 33.3333%;"
+    },
+    {
+      "stepId": "question:13077",
+      "at": "2026-11-16T10:28:59.236Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:13080",
+      "at": "2026-11-16T10:29:04.803Z",
+      "progress": "width: 41.1765%;"
+    },
+    {
+      "stepId": "question:13082",
+      "at": "2026-11-16T10:29:10.180Z",
+      "progress": "width: 47.0588%;"
+    },
+    {
+      "stepId": "question:13085",
+      "at": "2026-11-16T10:29:15.580Z",
+      "progress": "width: 52.9412%;"
+    },
+    {
+      "stepId": "question:13088",
+      "at": "2026-11-16T10:29:20.950Z",
+      "progress": "width: 58.8235%;"
+    },
+    {
+      "stepId": "question:13092",
+      "at": "2026-11-16T10:29:26.532Z",
+      "progress": "width: 64.7059%;"
+    },
+    {
+      "stepId": "question:13094",
+      "at": "2026-11-16T10:29:31.665Z",
+      "progress": "width: 70.5882%;"
+    },
+    {
+      "stepId": "question:13063",
+      "at": "2026-11-16T10:29:36.882Z",
+      "progress": "width: 76.4706%;"
+    },
+    {
+      "stepId": "question:13069",
+      "at": "2026-11-16T10:29:40.166Z",
+      "progress": "width: 82.3529%;"
+    },
+    {
+      "stepId": "question:13074",
+      "at": "2026-11-16T10:29:43.521Z",
+      "progress": "width: 88.2353%;"
+    },
+    {
+      "stepId": "question:13077",
+      "at": "2026-11-16T10:29:47.019Z",
+      "progress": "width: 94.1176%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

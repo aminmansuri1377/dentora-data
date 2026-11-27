@@ -1,0 +1,2783 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1565/lesson.json",
+  "id": "1565",
+  "title": "Lektion 5: Gesamtwiederholung – CT-Grundlagen, Rekonstruktion, HU und MDCT",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "327",
+    "title": "Einheit 21: Computertomographie und Mehrzeilen-CT",
+    "position": 21
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:d6e3b08b22a6b823fb39b43ab4ffee5a03b0f3dc1d9562960e1de031a5432c40",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "17951b4ae6222e72af9c90864183f487e9931bc4e09be6d6de2c4184db43a424",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Zusammenfassende Gegenüberstellung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Entwicklung:** 1972 **Hounsfield** (Gerät), mathematische Pionierarbeit **Cormack**, Nobelpreis **1979 gemeinsam**. *Tomos* = Schnitt, *graphe* = Darstellung; früher **CAT** für axiale CT. Schnittbildgebung entfernt die Projektionsüberlagerung und das typische Verwischen der Schichttomographie. **Dixel** liegt im Detektor, **Voxel** im Patientenvolumen, **Pixel** in der Anzeige."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Akquisition und Rekonstruktion:** Rotation, Kollimation, Schwächung aus vielen Winkeln, Dixelmessung, Rekonstruktion zum Volumen. **Radon → Sinogramm → Filter/Fourier → Rückprojektion → Normalisierung**. **FBP** ist schnell, **FDK** für Kegelstrahlgeometrie, **iterativ** kann Rauschen und Artefakte reduzieren. **MDCT: Fächerstrahl/Mehrzeilen**, **DVT: Kegelstrahl/Flächendetektor**. **Isotrope Voxel** erlauben geometrisch zuverlässige MPR und Messungen. Matrixbeispiele **512, 1024, 2048**; DICOM transportiert Bild- und Patientendaten."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**HU:** **HU=1000·(μ−μ Wasser)/μ Wasser**, Wasser **0**, Luft **−1000**, dimensionslos. Schmelz **+1500–3000**, Kortikalis **+1000–3000**, Spongiosa **+150–600**. Hohe HU werden üblicherweise heller angezeigt. Steigende kVp kann Werte insbesondere in Hartgeweben absenken. **DVT-Grauwerte sind nicht als kalibrierte HU für Knochenmineraldichte geeignet.**"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**MDCT:** Spiraltechnik durch **Schleifring + Tischvorschub**. Mehrzeilendetektoren **64–640**, hohe Röhrenleistung, Szintillator/Photodiode, Photonenzählung als alternative Direktkonversion. Historische Einstellungen **120 kVp, 200–800 mA**. FOV via Scout, AEC, pädiatrische Anpassung. **320 × 0,5 = 160 mm** Strahlenbreite; Knochen **0,5 mm**, Weichteile **1 mm**. **Pitch = Vorschub / Kollimation**; unter 1 mehr Überlappung, über 1 schneller bei weniger z-Abtastung. **Knochenkern schärfer/rauschiger**, **Weichteilkern glatter**; zusätzliche Rekonstruktionen erzeugen keine Zusatzdosis. **Jod (Z=53)** verstärkt Kontrast; historische Reaktionshäufigkeiten bedürfen aktueller Überprüfung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die folgenden Kontrollfragen verbinden Verfahren, Zahlen, Geometrie und kausale Zusammenhänge. Werte und Kontrastmittelrisiken aus der Lehrquelle sind nicht als geräteübergreifende Sicherheitsnorm zu verstehen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-25.webp",
+              "alt": "Dreidimensionales Volumenoberflächen-Rendering nach manueller Segmentierung",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/73ebf4f14431e0b7f173ddb1ec3c2aa30ab2e17de6006a1e895692d2dfebe9d3.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Dreidimensionales Volumenoberflächen-Rendering nach manueller Segmentierung"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.25)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:27842",
+      "sourceId": "27842",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 7.14286%;",
+      "contentKey": "cb4375bf4b7f7ac76f0ab8ef68fe5257018a49358293362584cb6692b398f890",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Zuordnung von Namen und historischer Leistung ist korrekt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zuordnung von Namen und historischer Leistung ist korrekt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hounsfield und Cormack erfanden gleichzeitig unabhängig zwei Geräte; die Mathematik kam allein von Feldkamp."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Cormack kündigte 1972 die CT als Gerät an, Hounsfield lieferte ausschließlich die Mathematik."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Radon und Fourier erfanden CT 1972 und erhielten 1979 den Nobelpreis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hounsfield präsentierte 1972 die CT; Cormack entwickelte früher Rekonstruktionsmathematik; beide teilten 1979 den Nobelpreis."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "76fda757d3d9c63b76596b42a0895f74377a76f346cc17454ff61fd0b6310fc5",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Hounsfield und Cormack erfanden gleichzeitig unabhängig zwei Geräte; die Mathematik kam allein von Feldkamp.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hounsfield und Cormack erfanden gleichzeitig unabhängig zwei Geräte; die Mathematik kam allein von Feldkamp."
+            }
+          ]
+        },
+        {
+          "id": "672a9d64ce010b8e08e13aa756e9d621bfc28628284873b2030cfe85aee0a3f1",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Cormack kündigte 1972 die CT als Gerät an, Hounsfield lieferte ausschließlich die Mathematik.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Cormack kündigte 1972 die CT als Gerät an, Hounsfield lieferte ausschließlich die Mathematik."
+            }
+          ]
+        },
+        {
+          "id": "051d906030677244fec123b16158c267df7214dce3975a04ae4937ac34502750",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Radon und Fourier erfanden CT 1972 und erhielten 1979 den Nobelpreis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Radon und Fourier erfanden CT 1972 und erhielten 1979 den Nobelpreis."
+            }
+          ]
+        },
+        {
+          "id": "2dcd891019c539c33aed1dad6fcc1cef5fabc8cced9a153ed5615704425742e3",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Hounsfield präsentierte 1972 die CT; Cormack entwickelte früher Rekonstruktionsmathematik; beide teilten 1979 den Nobelpreis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hounsfield präsentierte 1972 die CT; Cormack entwickelte früher Rekonstruktionsmathematik; beide teilten 1979 den Nobelpreis."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "2dcd891019c539c33aed1dad6fcc1cef5fabc8cced9a153ed5615704425742e3"
+        ],
+        "explanation": "Der Ingenieur baute die CT-Anlage, der Mathematiker hatte die Grundlage vorbereitet.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Ingenieur baute die CT-Anlage, der Mathematiker hatte die Grundlage vorbereitet."
+          }
+        ],
+        "observedAt": "2026-11-17T17:19:22.829Z"
+      }
+    },
+    {
+      "id": "question:27846",
+      "sourceId": "27846",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "43f9cb68230d1a6b89c7044cfd9c8d65208875ac24d338daeaec069f5a8ad6c4",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie unterscheiden sich MDCT und DVT hinsichtlich des Umfangs der ursprünglichen Rekonstruktion?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie unterscheiden sich MDCT und DVT hinsichtlich des Umfangs der ursprünglichen Rekonstruktion?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MDCT benötigt keine Software, nur DVT."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MDCT erfasst zwingend ein ganzes Volumen zugleich; DVT tastet nur zeilenweise Schnitte ab."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide sind hinsichtlich der Akquisitionsgeometrie identisch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MDCT rekonstruiert angrenzende Schnitte/Regionen aus Fächerstrahldaten, DVT ein Volumen aus Kegelstrahlprojektionen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "34147d1ecf48fdff2e71ba7865c75d2d9918ebfe9930336bfd9fddc7e5633a3a",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "MDCT benötigt keine Software, nur DVT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MDCT benötigt keine Software, nur DVT."
+            }
+          ]
+        },
+        {
+          "id": "e49139469995488b73a11238132795883f7ca1255203b3413a21fd3098f2c8ec",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "MDCT erfasst zwingend ein ganzes Volumen zugleich; DVT tastet nur zeilenweise Schnitte ab.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MDCT erfasst zwingend ein ganzes Volumen zugleich; DVT tastet nur zeilenweise Schnitte ab."
+            }
+          ]
+        },
+        {
+          "id": "24ec9eb71796adc86d471968d9a4b5491e7795187af4be7b642437ebf50f458a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide sind hinsichtlich der Akquisitionsgeometrie identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide sind hinsichtlich der Akquisitionsgeometrie identisch."
+            }
+          ]
+        },
+        {
+          "id": "66bc603c209bfabe4ffc2fb300a8fe934880d07f1d8d42f400e31fe571462e41",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "MDCT rekonstruiert angrenzende Schnitte/Regionen aus Fächerstrahldaten, DVT ein Volumen aus Kegelstrahlprojektionen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MDCT rekonstruiert angrenzende Schnitte/Regionen aus Fächerstrahldaten, DVT ein Volumen aus Kegelstrahlprojektionen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "66bc603c209bfabe4ffc2fb300a8fe934880d07f1d8d42f400e31fe571462e41"
+        ],
+        "explanation": "Die unterschiedliche Geometrie von Fächer- und Kegelstrahl ist wesentlich.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die unterschiedliche Geometrie von Fächer- und Kegelstrahl ist wesentlich."
+          }
+        ],
+        "observedAt": "2026-11-17T17:19:28.812Z"
+      }
+    },
+    {
+      "id": "question:27850",
+      "sourceId": "27850",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 21.4286%;",
+      "contentKey": "94ce7896fd734975a77715813f94b436c8284048554dc7ae062111a18d941f61",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Algorithmus-Eigenschaften gehören zusammen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Algorithmus-Eigenschaften gehören zusammen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "FBP nur Kegelstrahl, FDK nur Fächerstrahl; iterative Algorithmen haben keine Rauschwirkung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "FBP schnell, FDK für konische Geometrie, iterative Verfahren minimieren Abweichungen und können Rauschen/Artefakte bei optimierter Dosis vermindern."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei sind Bezeichnungen eines identischen Algorithmus."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "FBP und FDK sind vollständig ersetzt, iterative Rekonstruktion ist stets am schnellsten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "dba43875cc05d1ccc04c3936e05f2ddfcaf29b3e2d2a997dded0b4e5417bdd73",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "FBP nur Kegelstrahl, FDK nur Fächerstrahl; iterative Algorithmen haben keine Rauschwirkung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "FBP nur Kegelstrahl, FDK nur Fächerstrahl; iterative Algorithmen haben keine Rauschwirkung."
+            }
+          ]
+        },
+        {
+          "id": "8098d875f46e91af0d88e89a6fe88829d46a5d4e8f3a97b6822b98efe870458c",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "FBP schnell, FDK für konische Geometrie, iterative Verfahren minimieren Abweichungen und können Rauschen/Artefakte bei optimierter Dosis vermindern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "FBP schnell, FDK für konische Geometrie, iterative Verfahren minimieren Abweichungen und können Rauschen/Artefakte bei optimierter Dosis vermindern."
+            }
+          ]
+        },
+        {
+          "id": "1e5e27106084b29829d2d2855d71efdf0bb1eb72a129f757d2d4bba0298fe374",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle drei sind Bezeichnungen eines identischen Algorithmus.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei sind Bezeichnungen eines identischen Algorithmus."
+            }
+          ]
+        },
+        {
+          "id": "49350c529a3bd706cc409dc974a5c2067c99e759c88d331fa61ee67445028255",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "FBP und FDK sind vollständig ersetzt, iterative Rekonstruktion ist stets am schnellsten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "FBP und FDK sind vollständig ersetzt, iterative Rekonstruktion ist stets am schnellsten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8098d875f46e91af0d88e89a6fe88829d46a5d4e8f3a97b6822b98efe870458c"
+        ],
+        "explanation": "Iterativ erkauft zusätzliche Qualität häufig mit längerer Berechnung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Iterativ erkauft zusätzliche Qualität häufig mit längerer Berechnung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:19:35.468Z"
+      }
+    },
+    {
+      "id": "question:27851",
+      "sourceId": "27851",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "5c7b15807c4ac04b4b3e247a08a0cfb374b3e07ffee04489320ffee9ebaf976a",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum kann die Distanz zwischen Kieferkamm und Mandibularkanal in einer schrägen CT-MPR zuverlässig gemessen werden?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum kann die Distanz zwischen Kieferkamm und Mandibularkanal in einer schrägen CT-MPR zuverlässig gemessen werden?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Gewebe in jeder Richtung dieselbe Schwächung hat."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil die Voxel nur in der Akquisitionsebene sinnvolle Maße haben."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Isotrope, würfelförmige Voxel erlauben MPR ohne die konventionelle projektionsbedingte Verzerrung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil sich die Voxelgröße während der Untersuchung dem Kanal anpasst."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "b02e6b59475e82b229938919d129fd46e3175e7a9ca0d49e7236083653862bca",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil Gewebe in jeder Richtung dieselbe Schwächung hat.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Gewebe in jeder Richtung dieselbe Schwächung hat."
+            }
+          ]
+        },
+        {
+          "id": "e144d31649dd8278232ee6db674137665c0e31e99cda2409bac3e14887665f3f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil die Voxel nur in der Akquisitionsebene sinnvolle Maße haben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil die Voxel nur in der Akquisitionsebene sinnvolle Maße haben."
+            }
+          ]
+        },
+        {
+          "id": "777a99b8433695531ba5a74e2f6e7374929b43f76a98e1c804d2d28ad9d7ca31",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Isotrope, würfelförmige Voxel erlauben MPR ohne die konventionelle projektionsbedingte Verzerrung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Isotrope, würfelförmige Voxel erlauben MPR ohne die konventionelle projektionsbedingte Verzerrung."
+            }
+          ]
+        },
+        {
+          "id": "fa779e9fa8fe34c79794150ce16d0128796370d9afd7f4eb0d1b2b51feb572a6",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil sich die Voxelgröße während der Untersuchung dem Kanal anpasst.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil sich die Voxelgröße während der Untersuchung dem Kanal anpasst."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "777a99b8433695531ba5a74e2f6e7374929b43f76a98e1c804d2d28ad9d7ca31"
+        ],
+        "explanation": "Die geometrische Grundlage ist die gleiche Voxelabmessung in allen drei Raumrichtungen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die geometrische Grundlage ist die gleiche Voxelabmessung in allen drei Raumrichtungen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:19:41.911Z"
+      }
+    },
+    {
+      "id": "question:27854",
+      "sourceId": "27854",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 35.7143%;",
+      "contentKey": "88cee36fb1bc2ed0f68cf9d71032bd0ef52c72f0f37b08355ec65a999f122af1",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum hat Wasser den Wert 0 HU?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum hat Wasser den Wert 0 HU?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "HU ist nur das Verhältnis μ Gewebe / μ Wasser ohne Differenz; μ Wasser ist null."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "HU=1000·(μ Gewebe−μ Wasser)/μ Wasser; für Wasser wird der Zähler null."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "HU ist lediglich die logarithmierte Ein-/Ausgangsintensität."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "HU ist das Verhältnis physikalischer Dichten und kein Schwächungsmaß."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8b8104541953b1da26a9fd9ea8ba2ffc14951f891cd3f41b96c77f9b9c07fc66",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "HU ist nur das Verhältnis μ Gewebe / μ Wasser ohne Differenz; μ Wasser ist null.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "HU ist nur das Verhältnis μ Gewebe / μ Wasser ohne Differenz; μ Wasser ist null."
+            }
+          ]
+        },
+        {
+          "id": "615ed27ac6529f3a6de69930e4c7cea841098b5741af8a379ceaff8ce300d7d0",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "HU=1000·(μ Gewebe−μ Wasser)/μ Wasser; für Wasser wird der Zähler null.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "HU=1000·(μ Gewebe−μ Wasser)/μ Wasser; für Wasser wird der Zähler null."
+            }
+          ]
+        },
+        {
+          "id": "5f37bd7eaa3aaabd069ac0a20072077b02aff0c10a0430adbf55fb83858f1515",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "HU ist lediglich die logarithmierte Ein-/Ausgangsintensität.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "HU ist lediglich die logarithmierte Ein-/Ausgangsintensität."
+            }
+          ]
+        },
+        {
+          "id": "f696a419949621cc6ffe4a802d3e9b2b6eeed2fdb3c04a1fe69273c72d786bd1",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "HU ist das Verhältnis physikalischer Dichten und kein Schwächungsmaß.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "HU ist das Verhältnis physikalischer Dichten und kein Schwächungsmaß."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "615ed27ac6529f3a6de69930e4c7cea841098b5741af8a379ceaff8ce300d7d0"
+        ],
+        "explanation": "Die Normierung hebt die Schwächung von Wasser als Referenz ab.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Normierung hebt die Schwächung von Wasser als Referenz ab."
+          }
+        ],
+        "observedAt": "2026-11-17T17:20:44.335Z"
+      }
+    },
+    {
+      "id": "question:27857",
+      "sourceId": "27857",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 40%;",
+      "contentKey": "c51523076ac62a81613bf138460682883f2255f5c379ee40247e41b297f9a68f",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Bereiche nennt die historische HU-Tabelle für Zahn- und Knochengewebe?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Bereiche nennt die historische HU-Tabelle für Zahn- und Knochengewebe?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schmelz +1500–3000, Kortikalis +1000–3000, Spongiosa +150–600 HU."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schmelz +150–600, Kortikalis +1500–3000, Spongiosa +1000–3000."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei nur +1000–2000."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schmelz +40, Kortikalis +25, Spongiosa +15."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "01839de9d22bf07945179e2e17c02152d73ba2cb0f88a862e48abf9a8f2853e6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Schmelz +1500–3000, Kortikalis +1000–3000, Spongiosa +150–600 HU.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schmelz +1500–3000, Kortikalis +1000–3000, Spongiosa +150–600 HU."
+            }
+          ]
+        },
+        {
+          "id": "3fb6456d141113ec174b0aaef4cf7289d2734664357189a564b96cf215dab10d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Schmelz +150–600, Kortikalis +1500–3000, Spongiosa +1000–3000.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schmelz +150–600, Kortikalis +1500–3000, Spongiosa +1000–3000."
+            }
+          ]
+        },
+        {
+          "id": "041a6ad333f601663c58b39555664b6ed3c95ba523e121395995974c0c822a7f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle drei nur +1000–2000.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei nur +1000–2000."
+            }
+          ]
+        },
+        {
+          "id": "5c5f31ae0e8e1c0c4601890a2ca058b8bde847b028e2c00becdb40f130eab15b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Schmelz +40, Kortikalis +25, Spongiosa +15.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schmelz +40, Kortikalis +25, Spongiosa +15."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "01839de9d22bf07945179e2e17c02152d73ba2cb0f88a862e48abf9a8f2853e6"
+        ],
+        "explanation": "Die Bereiche steigen im Allgemeinen mit Mineralisation und Schwächung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Bereiche steigen im Allgemeinen mit Mineralisation und Schwächung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:19:54.701Z"
+      }
+    },
+    {
+      "id": "question:27862",
+      "sourceId": "27862",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 46.6667%;",
+      "contentKey": "6f979179c4e0bef66532fc32d521b54395338170bf12b888c31168218f9bd4d8",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine DVT-Software gibt „850 HU – gute Knochenqualität“ im Implantatgebiet aus. Wie ist dies einzuordnen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine DVT-Software gibt „850 HU – gute Knochenqualität“ im Implantatgebiet aus. Wie ist dies einzuordnen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DVT-Grauwerte sind nicht verlässlich kalibrierte HU und erlauben allein keine zuverlässige quantitative Knochenmineraldichteschätzung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die DVT-Werte sind nach jeder automatischen Phantomkalibration vollständig identisch mit MDCT-HU."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Knochenkern macht die Zahlen absolut valide."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mehrere Messpunkte mitteln alle Streustrahlungs- und Rekonstruktionsfehler vollständig weg."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "fa2f14f25deda832231d2783177084884c6e8d4ad18b97ddd182465820b4dc99",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "DVT-Grauwerte sind nicht verlässlich kalibrierte HU und erlauben allein keine zuverlässige quantitative Knochenmineraldichteschätzung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DVT-Grauwerte sind nicht verlässlich kalibrierte HU und erlauben allein keine zuverlässige quantitative Knochenmineraldichteschätzung."
+            }
+          ]
+        },
+        {
+          "id": "69f5b0ee0b46ae0f0a349c58aee1efd47806ab082cc81b699064f9795da6806f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die DVT-Werte sind nach jeder automatischen Phantomkalibration vollständig identisch mit MDCT-HU.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die DVT-Werte sind nach jeder automatischen Phantomkalibration vollständig identisch mit MDCT-HU."
+            }
+          ]
+        },
+        {
+          "id": "b1af48f1bcda77a81ce7e6d29dac81044b5f8a753add1e21ad078d6d3fa8c0a7",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ein Knochenkern macht die Zahlen absolut valide.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Knochenkern macht die Zahlen absolut valide."
+            }
+          ]
+        },
+        {
+          "id": "5b7862073ea36505259b966d7bdc093751076e9783a607f9b85ac0772146da2f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Mehrere Messpunkte mitteln alle Streustrahlungs- und Rekonstruktionsfehler vollständig weg.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mehrere Messpunkte mitteln alle Streustrahlungs- und Rekonstruktionsfehler vollständig weg."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "fa2f14f25deda832231d2783177084884c6e8d4ad18b97ddd182465820b4dc99"
+        ],
+        "explanation": "Ein Softwaremessfeld ist noch kein Beleg für die Messvalidität.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein Softwaremessfeld ist noch kein Beleg für die Messvalidität."
+          }
+        ],
+        "observedAt": "2026-11-17T17:20:01.359Z"
+      }
+    },
+    {
+      "id": "question:27865",
+      "sourceId": "27865",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 53.3333%;",
+      "contentKey": "03101351427451a9ef2f6f302c2f8cc3352496b338a7186f456243e1903c8b96",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Vorteile hat Mehrzeilen-CT insbesondere bei pädiatrischem Trauma?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Vorteile hat Mehrzeilen-CT insbesondere bei pädiatrischem Trauma?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine direkte Bilddarstellung ohne jede Rekonstruktion."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Garantiert halbe Dosis und kein Bedarf an Kontrastmittel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kurze Scanzeiten mit weniger Bewegungsartefakten sowie submillimetergenaue Auflösung bis etwa 0,125–0,25 mm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Verzicht auf Tischvorschub und Schleifring."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "5e8c676a7d17f1036660e227d149380bf3267af123e479f8b243ebc617335546",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Eine direkte Bilddarstellung ohne jede Rekonstruktion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine direkte Bilddarstellung ohne jede Rekonstruktion."
+            }
+          ]
+        },
+        {
+          "id": "bdc4484cec5a3da205876da3f2faa3ac36d7fc4e88b46dae4effbfa43dd40cd7",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Garantiert halbe Dosis und kein Bedarf an Kontrastmittel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Garantiert halbe Dosis und kein Bedarf an Kontrastmittel."
+            }
+          ]
+        },
+        {
+          "id": "5d2bf08861f6b46db8c6493b74d55fb54e041d3077a602a0a6510e7523b624e9",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Kurze Scanzeiten mit weniger Bewegungsartefakten sowie submillimetergenaue Auflösung bis etwa 0,125–0,25 mm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kurze Scanzeiten mit weniger Bewegungsartefakten sowie submillimetergenaue Auflösung bis etwa 0,125–0,25 mm."
+            }
+          ]
+        },
+        {
+          "id": "ecffd1a82990aface8a46a4b0846fc64c28949f54b1249bd9006a8568670860b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Verzicht auf Tischvorschub und Schleifring.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Verzicht auf Tischvorschub und Schleifring."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "5d2bf08861f6b46db8c6493b74d55fb54e041d3077a602a0a6510e7523b624e9"
+        ],
+        "explanation": "Mehrzeilendetektoren erhöhen die Geschwindigkeit und Detailauflösung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Mehrzeilendetektoren erhöhen die Geschwindigkeit und Detailauflösung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:20:07.979Z"
+      }
+    },
+    {
+      "id": "question:27867",
+      "sourceId": "27867",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 60%;",
+      "contentKey": "70452d9bd31c8f50af9befead179027d43db18f8036122fdf99250e254f21f53",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Woraus besteht der klassische MDCT-Detektor und welche Absorption beschreibt die Quelle?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Woraus besteht der klassische MDCT-Detektor und welche Absorption beschreibt die Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur eine Photodiode ohne Szintillator, etwa 30 %."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Szintillator hoher Ordnungszahl wie Gadoliniumoxysulfid, Festkörperphotodiode, Träger; etwa 90 % Photonenabsorption im Szintillator."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Speicherphosphorfolie mit Laserlesen, ungefähr 50 %."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Röntgenfilm und Verstärkerfolie, weniger als 5 %."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "06650d657f6454c52fd5e75402e47eb69ea54ece89bbb4841541f240529a7ef6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur eine Photodiode ohne Szintillator, etwa 30 %.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur eine Photodiode ohne Szintillator, etwa 30 %."
+            }
+          ]
+        },
+        {
+          "id": "95156f562e5c890fa2f67e97d1f957b88b217ee1b21347a5cb6fe35bb3a68b66",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Szintillator hoher Ordnungszahl wie Gadoliniumoxysulfid, Festkörperphotodiode, Träger; etwa 90 % Photonenabsorption im Szintillator.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Szintillator hoher Ordnungszahl wie Gadoliniumoxysulfid, Festkörperphotodiode, Träger; etwa 90 % Photonenabsorption im Szintillator."
+            }
+          ]
+        },
+        {
+          "id": "cd4be16d13dcbe229499657e8d5a84b6165fed9f948166d61f3b866bb9a02463",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Speicherphosphorfolie mit Laserlesen, ungefähr 50 %.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Speicherphosphorfolie mit Laserlesen, ungefähr 50 %."
+            }
+          ]
+        },
+        {
+          "id": "1627a73642c1e80fa1e3c7bd7d0fdb16f7f49774421e02c671d77aabeb85474f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Röntgenfilm und Verstärkerfolie, weniger als 5 %.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Röntgenfilm und Verstärkerfolie, weniger als 5 %."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "95156f562e5c890fa2f67e97d1f957b88b217ee1b21347a5cb6fe35bb3a68b66"
+        ],
+        "explanation": "Der Szintillator erzeugt Licht, die Photodiode elektrische Signale.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Szintillator erzeugt Licht, die Photodiode elektrische Signale."
+          }
+        ],
+        "observedAt": "2026-11-17T17:20:14.632Z"
+      }
+    },
+    {
+      "id": "question:27870",
+      "sourceId": "27870",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 66.6667%;",
+      "contentKey": "e7210a95240687efda65b7a9f08c6e9582b2d2d92e3c9036571ffdc1b403b043",
+      "position": 11,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein CT-Detektor hat 320 Reihen mit je 0,5 mm. Wie breit ist die Kollimation und welche Bilder lassen sich ableiten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein CT-Detektor hat 320 Reihen mit je 0,5 mm. Wie breit ist die Kollimation und welche Bilder lassen sich ableiten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "0,5 mm; pro Rotation nur eine Schicht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "320 mm, zwingend 320 Schichten zu je 1 mm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "160 mm; wahlweise 320×0,5 mm, 160×1 mm oder 80×2 mm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Breite ergibt sich nur aus der kVp."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "872033108c2a17eee7bd480bda6da9b6b1c48717f6bd2c82b9e2b1214022200c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "0,5 mm; pro Rotation nur eine Schicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "0,5 mm; pro Rotation nur eine Schicht."
+            }
+          ]
+        },
+        {
+          "id": "ef02b166bf6c27b2623bc9cb5d666fb55b65feb8b7ff757d10e8afad78b8b98d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "320 mm, zwingend 320 Schichten zu je 1 mm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "320 mm, zwingend 320 Schichten zu je 1 mm."
+            }
+          ]
+        },
+        {
+          "id": "d15bd62ffb527003917f22be2b3c43dd9da84cb0c3b6b8318e0c5e6e4ca576d0",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "160 mm; wahlweise 320×0,5 mm, 160×1 mm oder 80×2 mm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "160 mm; wahlweise 320×0,5 mm, 160×1 mm oder 80×2 mm."
+            }
+          ]
+        },
+        {
+          "id": "592a0c8e67fabe4e8d312bdc684ff5224a9607636472b6951c4c3788db474b0a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Breite ergibt sich nur aus der kVp.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Breite ergibt sich nur aus der kVp."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d15bd62ffb527003917f22be2b3c43dd9da84cb0c3b6b8318e0c5e6e4ca576d0"
+        ],
+        "explanation": "Unterschiedliche Rekonstruktionsdicken können aus derselben volumetrischen Erfassung erzeugt werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Unterschiedliche Rekonstruktionsdicken können aus derselben volumetrischen Erfassung erzeugt werden."
+          }
+        ],
+        "observedAt": "2026-11-17T17:20:21.212Z"
+      }
+    },
+    {
+      "id": "question:27872",
+      "sourceId": "27872",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 73.3333%;",
+      "contentKey": "4551a2f4565b688b285e32304a43121be990b12a0c21f9c44cfdfc4c155c74f2",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Abwägung besteht zwischen Knochen- und Weichteilkernel?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Abwägung besteht zwischen Knochen- und Weichteilkernel?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Knochenkernel entfernt sämtliche Weichteile vollständig."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Knochenkernel ist immer rauschärmer; Weichteilkern stets schärfer."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie unterscheiden sich nur in der Fensterbreite."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Knochenkernel erzeugt schärfere Details mit mehr Rauschen, Weichteilkern glattere Bilder mit besserer Kontrastauflösung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8beffe7f8578ff2f6f38b8abd26a6ab987ce3150296c8b70c653d5ee8d89ddbb",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Knochenkernel entfernt sämtliche Weichteile vollständig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Knochenkernel entfernt sämtliche Weichteile vollständig."
+            }
+          ]
+        },
+        {
+          "id": "4a1f6d2ab5bf0af0c0a2ff445cd8cf89bce4ee8a619104fbb72c90688e8ad488",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Knochenkernel ist immer rauschärmer; Weichteilkern stets schärfer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Knochenkernel ist immer rauschärmer; Weichteilkern stets schärfer."
+            }
+          ]
+        },
+        {
+          "id": "7e08be24c89a3c3c06c661a6e766f8951af2e550b42e17dbf5550a852b3ac8af",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie unterscheiden sich nur in der Fensterbreite.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie unterscheiden sich nur in der Fensterbreite."
+            }
+          ]
+        },
+        {
+          "id": "f70aacb90e67643285fe399d48e6b21f80a5fc041a0b60eaa367f3233fbda667",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Knochenkernel erzeugt schärfere Details mit mehr Rauschen, Weichteilkern glattere Bilder mit besserer Kontrastauflösung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Knochenkernel erzeugt schärfere Details mit mehr Rauschen, Weichteilkern glattere Bilder mit besserer Kontrastauflösung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f70aacb90e67643285fe399d48e6b21f80a5fc041a0b60eaa367f3233fbda667"
+        ],
+        "explanation": "Räumliche Schärfe und Bildrauschen stehen in einem Zielkonflikt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Räumliche Schärfe und Bildrauschen stehen in einem Zielkonflikt."
+          }
+        ],
+        "observedAt": "2026-11-17T17:20:27.760Z"
+      }
+    },
+    {
+      "id": "question:27876",
+      "sourceId": "27876",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 80%;",
+      "contentKey": "73ebb9e9fe0ee72a1191395a3fc2faaf467c52f3c7cbb16edbe39dd37ebe6cc4",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Klassifikation jodhaltiger Kontrastmittel nennt die Quelle?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Klassifikation jodhaltiger Kontrastmittel nennt die Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es gibt nur einen weltweit identischen Produkttyp."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hauptsächlich hochosmolares ionisches Präparat zum Trinken eine Stunde zuvor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Intravenös, ionisch/nichtionisch und hoch-/niedrigosmolar; häufig nichtionische niedrigosmolare Mittel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur inhalativ und deshalb weitgehend systemisch unwirksam."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "81ae6990ea6d459e6c36424a67f0ab5e6643e3e269f92146ac8f44f24d635779",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es gibt nur einen weltweit identischen Produkttyp.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es gibt nur einen weltweit identischen Produkttyp."
+            }
+          ]
+        },
+        {
+          "id": "7d8276177064acd94da054c2e16ea940afce0fb0aa33c679a07f3335aab6be79",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Hauptsächlich hochosmolares ionisches Präparat zum Trinken eine Stunde zuvor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hauptsächlich hochosmolares ionisches Präparat zum Trinken eine Stunde zuvor."
+            }
+          ]
+        },
+        {
+          "id": "b32777ae71ac420773bca39f21efdc4dd4b7cb9a288cdb606474b2753a587808",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Intravenös, ionisch/nichtionisch und hoch-/niedrigosmolar; häufig nichtionische niedrigosmolare Mittel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Intravenös, ionisch/nichtionisch und hoch-/niedrigosmolar; häufig nichtionische niedrigosmolare Mittel."
+            }
+          ]
+        },
+        {
+          "id": "c4ca4f93950ab2049fe3fb48d27279332dff27b774d14ba969604ce549ca9ae0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur inhalativ und deshalb weitgehend systemisch unwirksam.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur inhalativ und deshalb weitgehend systemisch unwirksam."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "b32777ae71ac420773bca39f21efdc4dd4b7cb9a288cdb606474b2753a587808"
+        ],
+        "explanation": "Die Wahl richtet sich nach Indikation und patientenspezifischen Sicherheitsfaktoren.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Wahl richtet sich nach Indikation und patientenspezifischen Sicherheitsfaktoren."
+          }
+        ],
+        "observedAt": "2026-11-17T17:20:47.851Z"
+      }
+    },
+    {
+      "id": "question:27878",
+      "sourceId": "27878",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 81.25%;",
+      "contentKey": "13611a080699e809af1e2ff365fd81d46d47d3860c6cb93915b23ddc4c12a6ca",
+      "position": 14,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche historische MDCT-Kennwertkombination entspricht der Lehrübersicht?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche historische MDCT-Kennwertkombination entspricht der Lehrübersicht?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "64–640 Detektorzeilen; ca. 8 Millionen Wärmeeinheiten gegenüber 20 000 intraoral; oft 120 kVp und 200–800 mA; ca. 90 % Szintillatoraufnahme; FOV-Durchmesser 25 cm; Knochen 0,5 mm, Weichteile 1 mm; bis 0,125 mm Auflösung; Matrix 512–2048; Jod Z=53."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur 16–32 Detektorkanäle, 20 000 Wärmeeinheiten, 70 kVp, 7 mA, 30 % Detektorabsorption und Jod Z=13."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Für keines der Parameter gibt es historische typische Bereiche."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle diese Parameter betreffen ausschließlich DVT und nicht MDCT."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ef0d06478a31e2e4c0b93aea85eaa7b05e9fed5d20f75f574d25038fd9bc880f",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "64–640 Detektorzeilen; ca. 8 Millionen Wärmeeinheiten gegenüber 20 000 intraoral; oft 120 kVp und 200–800 mA; ca. 90 % Szintillatoraufnahme; FOV-Durchmesser 25 cm; Knochen 0,5 mm, Weichteile 1 mm; bis 0,125 mm Auflösung; Matrix 512–2048; Jod Z=53.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "64–640 Detektorzeilen; ca. 8 Millionen Wärmeeinheiten gegenüber 20 000 intraoral; oft 120 kVp und 200–800 mA; ca. 90 % Szintillatoraufnahme; FOV-Durchmesser 25 cm; Knochen 0,5 mm, Weichteile 1 mm; bis 0,125 mm Auflösung; Matrix 512–2048; Jod Z=53."
+            }
+          ]
+        },
+        {
+          "id": "1ce12096f7cd60bba6dfdb548af9c5fd869609d57da92d436e9a88163554bf8f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur 16–32 Detektorkanäle, 20 000 Wärmeeinheiten, 70 kVp, 7 mA, 30 % Detektorabsorption und Jod Z=13.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur 16–32 Detektorkanäle, 20 000 Wärmeeinheiten, 70 kVp, 7 mA, 30 % Detektorabsorption und Jod Z=13."
+            }
+          ]
+        },
+        {
+          "id": "0fcbf4bdc6bf5329094a1fc093769adb2114039e8443a20c41b4985f5444743c",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Für keines der Parameter gibt es historische typische Bereiche.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Für keines der Parameter gibt es historische typische Bereiche."
+            }
+          ]
+        },
+        {
+          "id": "96d504d06646a2e6b1fd58a5962fbd45d6ed752e4ef6020b6c0467cace00c84b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Alle diese Parameter betreffen ausschließlich DVT und nicht MDCT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle diese Parameter betreffen ausschließlich DVT und nicht MDCT."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ef0d06478a31e2e4c0b93aea85eaa7b05e9fed5d20f75f574d25038fd9bc880f"
+        ],
+        "explanation": "Die Zahlen sind quellbezogene Größenordnungen, keine universellen Standardwerte.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Zahlen sind quellbezogene Größenordnungen, keine universellen Standardwerte."
+          }
+        ],
+        "observedAt": "2026-11-17T17:20:51.398Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:d6e3b08b22a6b823fb39b43ab4ffee5a03b0f3dc1d9562960e1de031a5432c40",
+      "at": "2026-11-17T17:19:01.976Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:27842",
+      "at": "2026-11-17T17:19:03.603Z",
+      "progress": "width: 7.14286%;"
+    },
+    {
+      "stepId": "question:27846",
+      "at": "2026-11-17T17:19:24.461Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:27850",
+      "at": "2026-11-17T17:19:30.438Z",
+      "progress": "width: 21.4286%;"
+    },
+    {
+      "stepId": "question:27851",
+      "at": "2026-11-17T17:19:36.942Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:27854",
+      "at": "2026-11-17T17:19:43.528Z",
+      "progress": "width: 35.7143%;"
+    },
+    {
+      "stepId": "question:27857",
+      "at": "2026-11-17T17:19:49.748Z",
+      "progress": "width: 40%;"
+    },
+    {
+      "stepId": "question:27862",
+      "at": "2026-11-17T17:19:56.343Z",
+      "progress": "width: 46.6667%;"
+    },
+    {
+      "stepId": "question:27865",
+      "at": "2026-11-17T17:20:02.974Z",
+      "progress": "width: 53.3333%;"
+    },
+    {
+      "stepId": "question:27867",
+      "at": "2026-11-17T17:20:09.613Z",
+      "progress": "width: 60%;"
+    },
+    {
+      "stepId": "question:27870",
+      "at": "2026-11-17T17:20:16.250Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:27872",
+      "at": "2026-11-17T17:20:22.842Z",
+      "progress": "width: 73.3333%;"
+    },
+    {
+      "stepId": "question:27876",
+      "at": "2026-11-17T17:20:29.368Z",
+      "progress": "width: 80%;"
+    },
+    {
+      "stepId": "question:27878",
+      "at": "2026-11-17T17:20:35.468Z",
+      "progress": "width: 81.25%;"
+    },
+    {
+      "stepId": "question:27854",
+      "at": "2026-11-17T17:20:42.385Z",
+      "progress": "width: 82.3529%;"
+    },
+    {
+      "stepId": "question:27876",
+      "at": "2026-11-17T17:20:45.932Z",
+      "progress": "width: 88.2353%;"
+    },
+    {
+      "stepId": "question:27878",
+      "at": "2026-11-17T17:20:49.454Z",
+      "progress": "width: 94.1176%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

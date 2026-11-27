@@ -1,0 +1,1598 @@
+{
+  "schemaVersion": 3,
+  "id": "1562",
+  "sourceUrl": "https://app.dentigoapp.com/fa/lesson/1562",
+  "title": "Lektion 2: Vom Radon-Transformationsdatensatz zu Sinogramm und Voxel",
+  "specialtyKey": "578cf1df5257e51f",
+  "specialtyName": "Orale und maxillofaziale Radiologie",
+  "chapterId": "327",
+  "chapterTitle": "Einheit 21: Computertomographie und Mehrzeilen-CT",
+  "chapterPosition": 21,
+  "lessonPosition": 2,
+  "runId": "2026-11-17T14-53-57-014Z",
+  "startedAt": "2026-11-17T17:15:38.453Z",
+  "updatedAt": "2026-11-17T17:16:40.603Z",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "theory:7b5e0e9180b8226995b9a095a097b1ccb1d97a9d5ec71d8252158ad696a46865",
+      "position": 1,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 0%;",
+      "questionType": "unknown",
+      "title": "Lektion 2: Vom Radon-Transformationsdatensatz zu Sinogramm und Voxel",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Mathematische Rekonstruktion der Schwächungsdaten"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**1. Radon-Transformation:** Nach dem Mathematiker **Johann Radon**. Eine Projektion beschreibt die **Linienintegrale der Strahlabschwächung** auf verschiedenen Wegen durch das Untersuchungsgebiet für jeden Aufnahmewinkel."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**2. Sinogramm:** Zweidimensionale Darstellung der Messdaten. Entsprechend der Darstellung im Ausgangstext steht die **Rotationsposition/Winkel auf der x-Achse**, die **Detektorposition auf der y-Achse**. Die Kurven vieler anatomischer Punkte ergeben ein sinusförmiges Muster."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**3. Filterung:** Rekonstruktionsfilter bearbeiten die Projektionsdaten, um Artefakte zu begrenzen und räumliche/Kontrastauflösung zu beeinflussen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**4. Fourier-Transformation:** Zerlegt Signale in ihre **Frequenzanteile**, was die Filterung und Rekonstruktion mathematisch ermöglicht."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**5. Rückprojektion:** Die schwächungsbezogenen Linienintegrale werden über den Bildraum rückprojiziert. **Beiträge aller Winkel werden pro Bildpunkt aufsummiert**, danach nach der Datenabdeckung **normalisiert**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das resultierende Verfahren heißt **gefilterte Rückprojektion (Filtered Backprojection, FBP)** und ist rechnerisch vergleichsweise **effizient und schnell**. Die Schritte erläutern die Quellenlogik; für technische Spezialfragen ist die genaue mathematische Rekonstruktionsimplementierung des Gerätes maßgeblich."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-24.webp",
+              "alt": "Multiplanare Rekonstruktion (MPR) eines Volumendatensatzes",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/ec898fd9268a063d9afe96a322738db0a330b355470294f44adfed2a8f6ed3fb.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Multiplanare Rekonstruktion (MPR) eines Volumendatensatzes"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.24)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:590447b204aaf436be3c41ea0d67e354bf465c392932ae9a55e3fdb84afcb25f",
+      "position": 2,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 14.2857%;",
+      "questionType": "unknown",
+      "title": "Lektion 2: Vom Radon-Transformationsdatensatz zu Sinogramm und Voxel",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# MDCT, DVT, isotrope Voxel und DICOM"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**MDCT** verwendet einen **Fächerstrahl mit mehreren Detektorzeilen**, deren Projektionen parallel verarbeitet werden. **DVT/CBCT** verwendet einen **breiten Kegelstrahl mit zweidimensionalem Detektor**, der die Daten eines Bildvolumens während einer Rotation aufnimmt. Für die konische Geometrie nennt die Quelle den **Feldkamp–Davis–Kress-Algorithmus (FDK)**. **Iterative Rekonstruktion** wiederholt die Vorwärtsprojektion eines Zwischenbildes und minimiert die Abweichung zu den Messdaten. Dies kann **Rauschen und Artefakte reduzieren** und dosisoptimierte Protokolle ermöglichen, benötigt jedoch Rechenzeit."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Primärrekonstruktion** erstellt das Volumen aus Messdaten. **Sekundärrekonstruktion** bedeutet daraus abgeleitete Ansichten, etwa **orthogonale multiplanare Rekonstruktionen (MPR)** und eine **gebogene Panoramarekonstruktion**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei **isotropen Voxeln** sind die Abmessungen in drei Raumrichtungen gleich. Dadurch kann man in praktisch beliebigen Ebenen MPR erzeugen, ohne die charakteristischen projektionsbedingten Verzerrungen der konventionellen intraoralen, Panorama- und Kephalometrieradiographie. Für Implantatplanung sind **lineare und Winkelmessungen** dadurch wesentlich zuverlässiger."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Historische Quellbeispiele: **MDCT 512 × 512 Matrix bei etwa 0,5 mm**, **HRCT 1024 × 1024 bei 0,23–0,35 mm**, **U-HRCT 2048 × 2048 bis 0,15 mm**. **DICOM (Digital Imaging and Communications in Medicine)** regelt **Bildverwaltung, Speicherung, Übertragung und Darstellung** und enthält Metadaten zu **Gerät, Exposition, Modalität, Schichtdicke** sowie **Patientendaten** einschließlich potenziell besonders schutzbedürftiger Identifikatoren. Der Standard unterstützt Drittsoftware und die Herstellung von Operationsschablonen; Gesundheitsdaten benötigen Datenschutz."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-19.webp",
+              "alt": "Standardansichten für die Darstellung von Volumendatensätzen",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/490b273619901019135b39e2b286f308ccd546557ac78640d02c568340eb823e.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Standardansichten für die Darstellung von Volumendatensätzen"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.19)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:27698",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "27698",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Vom Radon-Transformationsdatensatz zu Sinogramm und Voxel",
+      "prompt": "Wie unterscheiden sich Primär- und Sekundärrekonstruktion?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie unterscheiden sich Primär- und Sekundärrekonstruktion?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sekundärrekonstruktion gewinnt erst Rohprojektionen; Primärrekonstruktion zeigt nur das fertige Bild."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide sind Bezeichnungen für neue Röntgenbelichtungen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sekundärrekonstruktion ist ausschließlich eine mathematische Umrechnung des HU-Nullpunktes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Primärrekonstruktion erstellt das Volumen aus Projektionsdaten; Sekundärrekonstruktion erzeugt daraus MPR- und gebogene Panoramabilder."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Sekundärrekonstruktion gewinnt erst Rohprojektionen; Primärrekonstruktion zeigt nur das fertige Bild.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sekundärrekonstruktion gewinnt erst Rohprojektionen; Primärrekonstruktion zeigt nur das fertige Bild."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Beide sind Bezeichnungen für neue Röntgenbelichtungen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide sind Bezeichnungen für neue Röntgenbelichtungen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Sekundärrekonstruktion ist ausschließlich eine mathematische Umrechnung des HU-Nullpunktes.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sekundärrekonstruktion ist ausschließlich eine mathematische Umrechnung des HU-Nullpunktes."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Primärrekonstruktion erstellt das Volumen aus Projektionsdaten; Sekundärrekonstruktion erzeugt daraus MPR- und gebogene Panoramabilder.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Primärrekonstruktion erstellt das Volumen aus Projektionsdaten; Sekundärrekonstruktion erzeugt daraus MPR- und gebogene Panoramabilder."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "fa431db5ba2e121d30364344bbe726881f9c13d261f65ee299f53400c632128d"
+        ],
+        "correctOptionTexts": [
+          "Primärrekonstruktion erstellt das Volumen aus Projektionsdaten; Sekundärrekonstruktion erzeugt daraus MPR- und gebogene Panoramabilder."
+        ],
+        "explanation": "Zunächst entsteht der Volumendatensatz, anschließend werden spezielle Ansichtsebenen erstellt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Zunächst entsteht der Volumendatensatz, anschließend werden spezielle Ansichtsebenen erstellt."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Sekundärrekonstruktion gewinnt erst Rohprojektionen; Primärrekonstruktion zeigt nur das fertige Bild.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sekundärrekonstruktion gewinnt erst Rohprojektionen; Primärrekonstruktion zeigt nur das fertige Bild."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Beide sind Bezeichnungen für neue Röntgenbelichtungen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Beide sind Bezeichnungen für neue Röntgenbelichtungen."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Sekundärrekonstruktion ist ausschließlich eine mathematische Umrechnung des HU-Nullpunktes.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sekundärrekonstruktion ist ausschließlich eine mathematische Umrechnung des HU-Nullpunktes."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Primärrekonstruktion erstellt das Volumen aus Projektionsdaten; Sekundärrekonstruktion erzeugt daraus MPR- und gebogene Panoramabilder.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Primärrekonstruktion erstellt das Volumen aus Projektionsdaten; Sekundärrekonstruktion erzeugt daraus MPR- und gebogene Panoramabilder."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:16:11.129Z"
+      }
+    },
+    {
+      "id": "question:27702",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "27702",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Vom Radon-Transformationsdatensatz zu Sinogramm und Voxel",
+      "prompt": "Welche Aussage über eine DICOM-Datei trifft zu?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage über eine DICOM-Datei trifft zu?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie enthält Bilddaten und strukturierte Metadaten zu Aufnahmegerät, Exposition, Schichtdicke und Patient, die für Speicherung, Austausch und Zusatzsoftware genutzt werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DICOM speichert nur die nackten Bildpixel ohne medizinische Metadaten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DICOM ist ausschließlich ein CT-Algorithmus ohne Austauschfunktion."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DICOM enthält nur demografische Daten, aber keine Bilder."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Sie enthält Bilddaten und strukturierte Metadaten zu Aufnahmegerät, Exposition, Schichtdicke und Patient, die für Speicherung, Austausch und Zusatzsoftware genutzt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie enthält Bilddaten und strukturierte Metadaten zu Aufnahmegerät, Exposition, Schichtdicke und Patient, die für Speicherung, Austausch und Zusatzsoftware genutzt werden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "DICOM speichert nur die nackten Bildpixel ohne medizinische Metadaten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DICOM speichert nur die nackten Bildpixel ohne medizinische Metadaten."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "DICOM ist ausschließlich ein CT-Algorithmus ohne Austauschfunktion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DICOM ist ausschließlich ein CT-Algorithmus ohne Austauschfunktion."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "DICOM enthält nur demografische Daten, aber keine Bilder.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DICOM enthält nur demografische Daten, aber keine Bilder."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "1931116b4ea58eb0de16ab1de603332c50b842bce595c1086f3918f00035eb15"
+        ],
+        "correctOptionTexts": [
+          "Sie enthält Bilddaten und strukturierte Metadaten zu Aufnahmegerät, Exposition, Schichtdicke und Patient, die für Speicherung, Austausch und Zusatzsoftware genutzt werden."
+        ],
+        "explanation": "DICOM standardisiert den Austausch medizinischer Bilder und zugehöriger Informationen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "DICOM standardisiert den Austausch medizinischer Bilder und zugehöriger Informationen."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Sie enthält Bilddaten und strukturierte Metadaten zu Aufnahmegerät, Exposition, Schichtdicke und Patient, die für Speicherung, Austausch und Zusatzsoftware genutzt werden.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie enthält Bilddaten und strukturierte Metadaten zu Aufnahmegerät, Exposition, Schichtdicke und Patient, die für Speicherung, Austausch und Zusatzsoftware genutzt werden."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "DICOM speichert nur die nackten Bildpixel ohne medizinische Metadaten.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "DICOM speichert nur die nackten Bildpixel ohne medizinische Metadaten."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "DICOM ist ausschließlich ein CT-Algorithmus ohne Austauschfunktion.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "DICOM ist ausschließlich ein CT-Algorithmus ohne Austauschfunktion."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "DICOM enthält nur demografische Daten, aber keine Bilder.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "DICOM enthält nur demografische Daten, aber keine Bilder."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:16:18.074Z"
+      }
+    },
+    {
+      "id": "question:27705",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "27705",
+      "sourceStepId": null,
+      "sourceProgress": "width: 57.1429%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Vom Radon-Transformationsdatensatz zu Sinogramm und Voxel",
+      "prompt": "Welche Eigenschaft der iterativen Rekonstruktion wird im Ausgangstext beschrieben?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Eigenschaft der iterativen Rekonstruktion wird im Ausgangstext beschrieben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie ersetzt die Detektion von Projektionen vollständig durch eine Schätzung ohne Messung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie kann ausschließlich die Auflösung erhöhen, nicht aber Rauschen reduzieren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie ist immer schneller als jede Rückprojektion und benötigt keine wiederholte Rechnung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie reduziert durch wiederholte Abstimmung von Vorwärtsprojektion und Messdaten Rauschen/Artefakte und kann Dosisprotokolle verbessern."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Sie ersetzt die Detektion von Projektionen vollständig durch eine Schätzung ohne Messung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie ersetzt die Detektion von Projektionen vollständig durch eine Schätzung ohne Messung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Sie kann ausschließlich die Auflösung erhöhen, nicht aber Rauschen reduzieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie kann ausschließlich die Auflösung erhöhen, nicht aber Rauschen reduzieren."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Sie ist immer schneller als jede Rückprojektion und benötigt keine wiederholte Rechnung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie ist immer schneller als jede Rückprojektion und benötigt keine wiederholte Rechnung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Sie reduziert durch wiederholte Abstimmung von Vorwärtsprojektion und Messdaten Rauschen/Artefakte und kann Dosisprotokolle verbessern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie reduziert durch wiederholte Abstimmung von Vorwärtsprojektion und Messdaten Rauschen/Artefakte und kann Dosisprotokolle verbessern."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "a48d0e25f6fbe292b2d70d2992c9251335c2830359111ee72e18ab4266549f86"
+        ],
+        "correctOptionTexts": [
+          "Sie reduziert durch wiederholte Abstimmung von Vorwärtsprojektion und Messdaten Rauschen/Artefakte und kann Dosisprotokolle verbessern."
+        ],
+        "explanation": "Iterative Verfahren erfordern mehr Rechenaufwand, können aber die Bildqualität und Dosiseffizienz verbessern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Iterative Verfahren erfordern mehr Rechenaufwand, können aber die Bildqualität und Dosiseffizienz verbessern."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Sie ersetzt die Detektion von Projektionen vollständig durch eine Schätzung ohne Messung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie ersetzt die Detektion von Projektionen vollständig durch eine Schätzung ohne Messung."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Sie kann ausschließlich die Auflösung erhöhen, nicht aber Rauschen reduzieren.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie kann ausschließlich die Auflösung erhöhen, nicht aber Rauschen reduzieren."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Sie ist immer schneller als jede Rückprojektion und benötigt keine wiederholte Rechnung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie ist immer schneller als jede Rückprojektion und benötigt keine wiederholte Rechnung."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Sie reduziert durch wiederholte Abstimmung von Vorwärtsprojektion und Messdaten Rauschen/Artefakte und kann Dosisprotokolle verbessern.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie reduziert durch wiederholte Abstimmung von Vorwärtsprojektion und Messdaten Rauschen/Artefakte und kann Dosisprotokolle verbessern."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:16:25.173Z"
+      }
+    },
+    {
+      "id": "question:27709",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "27709",
+      "sourceStepId": null,
+      "sourceProgress": "width: 71.4286%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Vom Radon-Transformationsdatensatz zu Sinogramm und Voxel",
+      "prompt": "Warum lassen sich aus isotropen Voxeln geometrisch zuverlässige Schrägschnitte erzeugen?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum lassen sich aus isotropen Voxeln geometrisch zuverlässige Schrägschnitte erzeugen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil dieselben anatomischen Strukturen in jedem Winkel denselben Schwächungskoeffizienten besitzen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Voxel stets flache Rechtecke mit nur einer korrekt darstellbaren Ebene sind."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil die Kantenlängen in allen drei Achsen gleich sind und eine sekundäre Rekonstruktion praktisch jeder Ebene erlauben."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil jedes Voxel seine Kantenlängen während der Aufnahme automatisch ändert."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Weil dieselben anatomischen Strukturen in jedem Winkel denselben Schwächungskoeffizienten besitzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil dieselben anatomischen Strukturen in jedem Winkel denselben Schwächungskoeffizienten besitzen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Weil Voxel stets flache Rechtecke mit nur einer korrekt darstellbaren Ebene sind.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Voxel stets flache Rechtecke mit nur einer korrekt darstellbaren Ebene sind."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Weil die Kantenlängen in allen drei Achsen gleich sind und eine sekundäre Rekonstruktion praktisch jeder Ebene erlauben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil die Kantenlängen in allen drei Achsen gleich sind und eine sekundäre Rekonstruktion praktisch jeder Ebene erlauben."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Weil jedes Voxel seine Kantenlängen während der Aufnahme automatisch ändert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil jedes Voxel seine Kantenlängen während der Aufnahme automatisch ändert."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "368de641c057350c145634ab045f7c2ee0da009815797d0dba2fd03a2f13159e"
+        ],
+        "correctOptionTexts": [
+          "Weil die Kantenlängen in allen drei Achsen gleich sind und eine sekundäre Rekonstruktion praktisch jeder Ebene erlauben."
+        ],
+        "explanation": "Die würfelförmige Volumenabtastung ist Grundlage für präzise MPR-Messungen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die würfelförmige Volumenabtastung ist Grundlage für präzise MPR-Messungen."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Weil dieselben anatomischen Strukturen in jedem Winkel denselben Schwächungskoeffizienten besitzen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Weil dieselben anatomischen Strukturen in jedem Winkel denselben Schwächungskoeffizienten besitzen."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Weil Voxel stets flache Rechtecke mit nur einer korrekt darstellbaren Ebene sind.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Weil Voxel stets flache Rechtecke mit nur einer korrekt darstellbaren Ebene sind."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Weil die Kantenlängen in allen drei Achsen gleich sind und eine sekundäre Rekonstruktion praktisch jeder Ebene erlauben.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Weil die Kantenlängen in allen drei Achsen gleich sind und eine sekundäre Rekonstruktion praktisch jeder Ebene erlauben."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Weil jedes Voxel seine Kantenlängen während der Aufnahme automatisch ändert.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Weil jedes Voxel seine Kantenlängen während der Aufnahme automatisch ändert."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:16:32.065Z"
+      }
+    },
+    {
+      "id": "question:27710",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "27710",
+      "sourceStepId": null,
+      "sourceProgress": "width: 85.7143%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Vom Radon-Transformationsdatensatz zu Sinogramm und Voxel",
+      "prompt": "Welche Zuordnung der Rekonstruktionsalgorithmen stimmt?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zuordnung der Rekonstruktionsalgorithmen stimmt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "FBP nur für Kegelstrahl, FDK für einfachen Fächerstrahl, iterativ ohne Rauscheffekt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Verfahren sind identisch und unterscheiden sich nur im Handelsnamen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "FBP und FDK werden heute nirgendwo mehr eingesetzt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "FBP ist schnell, FDK berücksichtigt Kegelstrahlgeometrie, iterative Verfahren können Rauschen/Artefakte bei geeignetem Protokoll verringern."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "FBP nur für Kegelstrahl, FDK für einfachen Fächerstrahl, iterativ ohne Rauscheffekt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "FBP nur für Kegelstrahl, FDK für einfachen Fächerstrahl, iterativ ohne Rauscheffekt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Alle Verfahren sind identisch und unterscheiden sich nur im Handelsnamen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Verfahren sind identisch und unterscheiden sich nur im Handelsnamen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "FBP und FDK werden heute nirgendwo mehr eingesetzt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "FBP und FDK werden heute nirgendwo mehr eingesetzt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "FBP ist schnell, FDK berücksichtigt Kegelstrahlgeometrie, iterative Verfahren können Rauschen/Artefakte bei geeignetem Protokoll verringern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "FBP ist schnell, FDK berücksichtigt Kegelstrahlgeometrie, iterative Verfahren können Rauschen/Artefakte bei geeignetem Protokoll verringern."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "b47ce5dda17ebc24980435c23adb2ddacafb102b86161819bdc49b2b5a16b909"
+        ],
+        "correctOptionTexts": [
+          "FBP ist schnell, FDK berücksichtigt Kegelstrahlgeometrie, iterative Verfahren können Rauschen/Artefakte bei geeignetem Protokoll verringern."
+        ],
+        "explanation": "Die drei Verfahren haben unterschiedliche Geometrie- und Rechenmerkmale.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die drei Verfahren haben unterschiedliche Geometrie- und Rechenmerkmale."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "FBP nur für Kegelstrahl, FDK für einfachen Fächerstrahl, iterativ ohne Rauscheffekt.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "FBP nur für Kegelstrahl, FDK für einfachen Fächerstrahl, iterativ ohne Rauscheffekt."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Alle Verfahren sind identisch und unterscheiden sich nur im Handelsnamen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Alle Verfahren sind identisch und unterscheiden sich nur im Handelsnamen."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "FBP und FDK werden heute nirgendwo mehr eingesetzt.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "FBP und FDK werden heute nirgendwo mehr eingesetzt."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "FBP ist schnell, FDK berücksichtigt Kegelstrahlgeometrie, iterative Verfahren können Rauschen/Artefakte bei geeignetem Protokoll verringern.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "FBP ist schnell, FDK berücksichtigt Kegelstrahlgeometrie, iterative Verfahren können Rauschen/Artefakte bei geeignetem Protokoll verringern."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:16:38.509Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:7b5e0e9180b8226995b9a095a097b1ccb1d97a9d5ec71d8252158ad696a46865",
+      "at": "2026-11-17T17:15:40.373Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:590447b204aaf436be3c41ea0d67e354bf465c392932ae9a55e3fdb84afcb25f",
+      "at": "2026-11-17T17:15:42.480Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:27698",
+      "at": "2026-11-17T17:15:44.101Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:27702",
+      "at": "2026-11-17T17:16:12.752Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:27705",
+      "at": "2026-11-17T17:16:19.708Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:27709",
+      "at": "2026-11-17T17:16:26.786Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:27710",
+      "at": "2026-11-17T17:16:33.680Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "warnings": [],
+  "theoryPageCount": 2,
+  "questionCount": 5,
+  "completion": {
+    "heading": "Herzlichen Glückwunsch!",
+    "at": "2026-11-17T17:16:40.602Z"
+  },
+  "validation": {
+    "issues": [],
+    "countsVerified": false,
+    "sourceFinished": true
+  }
+}

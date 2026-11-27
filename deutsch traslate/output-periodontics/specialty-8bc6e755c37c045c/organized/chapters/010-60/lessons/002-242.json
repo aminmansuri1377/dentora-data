@@ -1,0 +1,2001 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/242/lesson.json",
+  "id": "242",
+  "title": "Lektion 2: CAL und PD – Messung und Interpretation des Attachmentverlusts",
+  "specialtyKey": "8bc6e755c37c045c",
+  "chapter": {
+    "id": "60",
+    "title": "Klinische Untersuchung",
+    "position": 10
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:a51f4f55c2bb278fb45fdc66ef64826c6bb609ca59924d0f26352c6e7c048ecf",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "b2657818ec2301eb5838020ec1cfa81fa908ed26025308c70c34944b4cb32485",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "1"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "h2",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "📐 Zwei Messwerte, zwei Bedeutungen"
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sondierungstiefe (PD, probing depth)"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Abstand vom "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gingivarand"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zum "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Taschenboden"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "figure",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "img",
+                  "src": "https://app.dentigoapp.com/storage/slides/attachments/gsimUimtlIXS9tHakLSzlOcZtK9PQU73WG1pcFdf.webp",
+                  "alt": "Nahaufnahme einer Parodontalsonde in einer tiefen Tasche",
+                  "attributes": {
+                    "width": "",
+                    "height": ""
+                  },
+                  "assetPath": "assets/8ef45414f1aad0cf5b201e6b08b69fd78e7eaa7b6767edb04cdd5e07f40edc34.webp"
+                },
+                {
+                  "tag": "figcaption",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Abbildung 27: Sonde in einer tiefen Tasche. Der abgelesene Wert beginnt am Gingivarand und nicht an der Schmelz-Zement-Grenze. Lindhe, 7. Auflage, Abb. 21-9."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "⚠️ Problem: Der Ausgangspunkt der Messung, der Gingivarand, ist "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "veränderlich"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Bei Schwellung verlagert er sich nach koronal, bei Rezession nach apikal. PD kann somit ohne Veränderung der Erkrankung zu- oder abnehmen."
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Klinisches Attachmentniveau (CAL, clinical attachment level)"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Abstand von der "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schmelz-Zement-Grenze (CEJ)"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zum "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Taschenboden"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "✅ Vorteil: Der Ausgangspunkt CEJ ist eine "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "feste anatomische Referenz"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ", die durch Entzündung oder Rezession nicht verändert wird."
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "🏆 Warum CAL der Goldstandard ist"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "CAL beschreibt unabhängig vom Gingivazustand den tatsächlichen Attachmentverlust. Deshalb beruhen "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "sowohl die Falldefinition als auch das Staging der Parodontitis auf CAL"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " und nicht auf PD."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:9b829fae74b6e1404a5e9be585b5619e7a0e1f375b2baeb2fb5fb0a72604f715",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 12.5%;",
+      "contentKey": "479b910adf01cda7d70264b753ac885c5dc2a7bc71dc1c0add10b8e4aea35be0",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "2"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "🧮 CAL-Berechnung: drei Situationen"
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Fall 1: Gingivarand apikal der CEJ – Gingivarezession"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CAL = PD + Rezessionshöhe"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Beispiel: PD 4 mm und Rezession 2 mm → CAL 6 mm."
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Fall 2: Gingivarand koronal der CEJ – Vergrößerung oder Schwellung"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CAL = PD − Abstand zwischen CEJ und Gingivarand"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Beispiel: PD 5 mm und Gingivarand 2 mm koronal der CEJ → CAL 3 mm."
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Fall 3: Gingivarand genau auf Höhe der CEJ"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CAL = PD"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "🔍 Pseudotasche und echte Tasche"
+                }
+              ]
+            },
+            {
+              "tag": "table",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tbody",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "th",
+                          "attributes": {},
+                          "children": []
+                        },
+                        {
+                          "tag": "th",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Pseudotasche"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "th",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Echte Tasche"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Ursache"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Gingivaschwellung und -vergrößerung"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Apikale Migration des Saumepithels"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "CAL"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Null oder minimal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "strong",
+                              "attributes": {},
+                              "children": [
+                                {
+                                  "tag": "text",
+                                  "text": "Erhöht"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "tr",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Nach Entzündungskontrolle"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Verschwindet"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "td",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Bleibt bestehen"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "📌 Deshalb lässt sich anhand von PD allein niemals zwischen Gingivitis und Parodontitis unterscheiden."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "⚠️ Pseudotaschen durch Gingivavergrößerung sind bei kieferorthopädischen Patienten und unter Phenytoin, Ciclosporin oder Nifedipin häufig. Vor jeder Interpretation CAL messen."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:b0444fba564f5e516cb8226f59df5c50e3b0efecbc2ff1f539fe661dd32be7ca",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 25%;",
+      "contentKey": "83a39f77116a18f63f7f4100b3a93e3fb0db012364d62dbf979f82f6fb685104",
+      "position": 3,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "3"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "h3",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "📈 Verlaufskontrolle: Welche Veränderung ist tatsächlich relevant?"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Der übliche Fehler parodontaler Messungen beträgt etwa "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "±1 mm"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Daraus folgt unmittelbar:"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "⚠️ "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine Veränderung um 1 mm lässt sich nicht als tatsächliche Progression oder Verbesserung werten."
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Für eine bedeutsame Veränderung sind gewöhnlich "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "mindestens 2 mm"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " erforderlich."
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Warum eignet sich CAL besser zur Verlaufskontrolle als PD?"
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "PD kann durch Veränderungen der Gingiva schwanken, ohne dass sich die Erkrankung verändert."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Wichtiges Beispiel: Nach resektiver Chirurgie nimmt PD ab, während CAL sich möglicherweise "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "verschlechtert"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " hat, weil der Gingivarand nach apikal verlagert wurde. Bei alleiniger Beurteilung von PD könnte dies als Therapieerfolg erscheinen."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "📊 Dokumentationsstandard"
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei jeder Verlaufskontrolle beide Werte erfassen: "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "PD"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zur Beurteilung der Reinigbarkeit und "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CAL"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zur Beurteilung des tatsächlichen Erkrankungszustands."
+                }
+              ]
+            },
+            {
+              "tag": "h4",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "📌 Häufige Fehler"
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "⚠️ "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Häufiger Fehler 1:"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " Bei Gingivarezession ist CAL "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "größer als PD"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": "."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "⚠️ "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Häufiger Fehler 2:"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " Eine PD-Abnahme bedeutet nicht immer eine Verbesserung; CAL mitbeurteilen."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "p",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "⚠️ "
+                        },
+                        {
+                          "tag": "strong",
+                          "attributes": {},
+                          "children": [
+                            {
+                              "tag": "text",
+                              "text": "Häufiger Fehler 3:"
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "text",
+                          "text": " Eine Veränderung um 1 mm liegt im Fehlerbereich und belegt keine Progression."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:2402",
+      "sourceId": "2402",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "c01f190c817ab83972528c229693d0bd17c09f4472c987a633e0851314cd1804",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aussage zum Unterschied zwischen PD und CAL ist\nfalsch\n?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage zum Unterschied zwischen PD und CAL ist "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "falsch"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Falldefinition der Parodontitis beruht auf der Sondierungstiefe PD."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "PD besitzt mit dem Gingivarand einen veränderlichen Bezugspunkt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CAL besitzt mit der Schmelz-Zement-Grenze einen festen Bezugspunkt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das Staging der Klassifikation 2017 beruht auf CAL."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "cadfbbe477fbf57a0bf20af53995adc2d760b45f7686e29c029de11635d9eb5b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Falldefinition der Parodontitis beruht auf der Sondierungstiefe PD.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Falldefinition der Parodontitis beruht auf der Sondierungstiefe PD."
+            }
+          ]
+        },
+        {
+          "id": "14491fbd603b2df81144eda53cca10d2637d045ee7b2515eaa7997a3121738f2",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "PD besitzt mit dem Gingivarand einen veränderlichen Bezugspunkt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "PD besitzt mit dem Gingivarand einen veränderlichen Bezugspunkt."
+            }
+          ]
+        },
+        {
+          "id": "14ba7b334586c4144db34e41e10e22a5268701d177c4a9970b9155a34e727242",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "CAL besitzt mit der Schmelz-Zement-Grenze einen festen Bezugspunkt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "CAL besitzt mit der Schmelz-Zement-Grenze einen festen Bezugspunkt."
+            }
+          ]
+        },
+        {
+          "id": "0d85f7cb4806768691530df99bd6a2c5ee2689f637a332869b348de3584bb42a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Das Staging der Klassifikation 2017 beruht auf CAL.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Staging der Klassifikation 2017 beruht auf CAL."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "cadfbbe477fbf57a0bf20af53995adc2d760b45f7686e29c029de11635d9eb5b"
+        ],
+        "explanation": "Richtig erkannt. Die Falldefinition der Parodontitis beruht auf CAL und nicht auf PD, da PD auch eine Pseudotasche erfassen kann.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig erkannt. Die Falldefinition der Parodontitis beruht auf "
+          },
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "CAL"
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " und nicht auf PD, da PD auch eine Pseudotasche erfassen kann."
+          }
+        ],
+        "observedAt": "2026-11-16T13:28:14.835Z"
+      }
+    },
+    {
+      "id": "question:2404",
+      "sourceId": "2404",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 44.4444%;",
+      "contentKey": "faf66eca2d8fea881b9a73385f44d5e62d0868aa9cbfb6ab65f6851758777d66",
+      "position": 5,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Ergänze die Lücke: Liegt der Gingivarand apikal der CEJ, muss man zur CAL-Berechnung die Rezessionshöhe und die Sondierungstiefe ............ .",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ergänze die Lücke: Liegt der Gingivarand apikal der CEJ, muss man zur CAL-Berechnung die Rezessionshöhe und die Sondierungstiefe ............ ."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Tippen Sie die Buchstaben in der richtigen Reihenfolge an."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "d"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "d"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "n"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "addieren",
+        "explanation": "Richtig ergänzt. Bei Rezession wird die Rezessionshöhe zur Sondierungstiefe addiert, da ein Teil des Attachmentverlusts außerhalb der Tasche liegt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig ergänzt. Bei Rezession wird die Rezessionshöhe zur Sondierungstiefe addiert, da ein Teil des Attachmentverlusts außerhalb der Tasche liegt."
+          }
+        ],
+        "observedAt": "2026-11-16T13:28:18.248Z"
+      },
+      "letterLayout": {
+        "unit": "letter",
+        "slotCount": 8,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "a"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "r"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "d"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "d"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "e"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "i"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "n"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:2408",
+      "sourceId": "2408",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "055830ce9675ca016e53113d63c3492d3bb64b5ce9b9d3a4e3eb4c8ed2ba0f6d",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Schlussfolgerung aus einer Taschentiefe von 5 mm ist\nfalsch\n?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Schlussfolgerung aus einer Taschentiefe von 5 mm ist "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "falsch"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es kann eine Pseudotasche durch Schwellung oder Gingivavergrößerung vorliegen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es kann eine echte Tasche vorliegen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dieser Wert allein sichert die Diagnose einer Parodontitis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zur Unterscheidung zwischen Pseudotasche und echter Tasche muss CAL bestimmt werden."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1780b538dc8917d9243db2649e8181204be20ae0d79ea169dea0a8a07047db1e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Es kann eine Pseudotasche durch Schwellung oder Gingivavergrößerung vorliegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es kann eine Pseudotasche durch Schwellung oder Gingivavergrößerung vorliegen."
+            }
+          ]
+        },
+        {
+          "id": "6f59120446fde8b6a051dae32ed24f0cf204cb82f29d9d8a1e9318f7c47fe99e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Es kann eine echte Tasche vorliegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es kann eine echte Tasche vorliegen."
+            }
+          ]
+        },
+        {
+          "id": "2673cb4b940e061a6130fae14a2069fdb36de6b54327a4a784a4ae1c2ee23cdb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Dieser Wert allein sichert die Diagnose einer Parodontitis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dieser Wert allein sichert die Diagnose einer Parodontitis."
+            }
+          ]
+        },
+        {
+          "id": "fe412acd095ae0cf13e369d84be8d62347002c4c444856992cdad8f71f36fb4c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Zur Unterscheidung zwischen Pseudotasche und echter Tasche muss CAL bestimmt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zur Unterscheidung zwischen Pseudotasche und echter Tasche muss CAL bestimmt werden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "2673cb4b940e061a6130fae14a2069fdb36de6b54327a4a784a4ae1c2ee23cdb"
+        ],
+        "explanation": "Richtig erkannt. Die Taschentiefe allein sichert die Diagnose niemals; ohne CAL bleibt unklar, ob eine echte Tasche oder eine Pseudotasche vorliegt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig erkannt. Die Taschentiefe allein sichert die Diagnose niemals; ohne CAL bleibt unklar, ob eine echte Tasche oder eine Pseudotasche vorliegt."
+          }
+        ],
+        "observedAt": "2026-11-16T13:27:59.930Z"
+      }
+    },
+    {
+      "id": "question:2411",
+      "sourceId": "2411",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 60%;",
+      "contentKey": "70c0f05efbea1dc65758c3d1a5564d39af6d091d658a08052156edd486eff0c5",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum müssen bei jeder Verlaufskontrolle sowohl PD als auch CAL dokumentiert werden?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum müssen bei jeder Verlaufskontrolle sowohl PD als auch CAL dokumentiert werden?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zum Ausfüllen des Versicherungsformulars"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil PD die Reinigbarkeit der Stelle und CAL den tatsächlichen Erkrankungszustand beschreibt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil beide dasselbe messen und die doppelte Dokumentation die Messgenauigkeit erhöht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil PD für jüngere und CAL für ältere Menschen vorgesehen ist."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7db48b49a683eb79b2b97e1ceb02f155b84d39d4bec9a8d0835eabb6e1de1c5e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Zum Ausfüllen des Versicherungsformulars",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zum Ausfüllen des Versicherungsformulars"
+            }
+          ]
+        },
+        {
+          "id": "38f9c013c521702dd1a4794386f4b91176cff0ce0e15fb5625094a0a6cd2e276",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil PD die Reinigbarkeit der Stelle und CAL den tatsächlichen Erkrankungszustand beschreibt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil PD die Reinigbarkeit der Stelle und CAL den tatsächlichen Erkrankungszustand beschreibt."
+            }
+          ]
+        },
+        {
+          "id": "1ae66069aac5351df1eff39ac365ed864693431ec8faa26f1f528faace5828a0",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil beide dasselbe messen und die doppelte Dokumentation die Messgenauigkeit erhöht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil beide dasselbe messen und die doppelte Dokumentation die Messgenauigkeit erhöht."
+            }
+          ]
+        },
+        {
+          "id": "3ba93fd41a210973c8cf85cf2503b885d966d2caad839e09af8c10c67146f7be",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil PD für jüngere und CAL für ältere Menschen vorgesehen ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil PD für jüngere und CAL für ältere Menschen vorgesehen ist."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "38f9c013c521702dd1a4794386f4b91176cff0ce0e15fb5625094a0a6cd2e276"
+        ],
+        "explanation": "Sehr gut. Beide ergänzen sich: PD beschreibt, wie gut Behandler und Patient eine Stelle reinigen können; CAL beschreibt den tatsächlichen Erkrankungszustand.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Sehr gut. Beide ergänzen sich: PD beschreibt, wie gut Behandler und Patient eine Stelle reinigen können; CAL beschreibt den tatsächlichen Erkrankungszustand."
+          }
+        ],
+        "observedAt": "2026-11-16T13:28:05.881Z"
+      }
+    },
+    {
+      "id": "question:2413",
+      "sourceId": "2413",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 70%;",
+      "contentKey": "ee5b7bedfc31758da0c13d2c62c1533f1aaed843108b3ca492b0cfbaccf95738",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine Änderung der Sondierungstiefe um 1 mm zwischen zwei Terminen belegt für sich allein keine Krankheitsprogression.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Änderung der Sondierungstiefe um 1 mm zwischen zwei Terminen belegt für sich allein keine Krankheitsprogression."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Genau. Diese Änderung liegt im üblichen Messfehlerbereich. Darauf zu reagieren hieße, die Therapie aufgrund von Messschwankungen zu ändern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Genau. Diese Änderung liegt im üblichen Messfehlerbereich. Darauf zu reagieren hieße, die Therapie aufgrund von Messschwankungen zu ändern."
+          }
+        ],
+        "observedAt": "2026-11-16T13:28:11.344Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:a51f4f55c2bb278fb45fdc66ef64826c6bb609ca59924d0f26352c6e7c048ecf",
+      "at": "2026-11-16T13:27:17.875Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:9b829fae74b6e1404a5e9be585b5619e7a0e1f375b2baeb2fb5fb0a72604f715",
+      "at": "2026-11-16T13:27:19.518Z",
+      "progress": "width: 12.5%;"
+    },
+    {
+      "stepId": "theory:b0444fba564f5e516cb8226f59df5c50e3b0efecbc2ff1f539fe661dd32be7ca",
+      "at": "2026-11-16T13:27:21.143Z",
+      "progress": "width: 25%;"
+    },
+    {
+      "stepId": "question:2402",
+      "at": "2026-11-16T13:27:22.578Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:2404",
+      "at": "2026-11-16T13:27:38.913Z",
+      "progress": "width: 44.4444%;"
+    },
+    {
+      "stepId": "question:2408",
+      "at": "2026-11-16T13:27:55.596Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:2411",
+      "at": "2026-11-16T13:28:01.550Z",
+      "progress": "width: 60%;"
+    },
+    {
+      "stepId": "question:2413",
+      "at": "2026-11-16T13:28:07.497Z",
+      "progress": "width: 70%;"
+    },
+    {
+      "stepId": "question:2402",
+      "at": "2026-11-16T13:28:12.945Z",
+      "progress": "width: 80%;"
+    },
+    {
+      "stepId": "question:2404",
+      "at": "2026-11-16T13:28:16.441Z",
+      "progress": "width: 90%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

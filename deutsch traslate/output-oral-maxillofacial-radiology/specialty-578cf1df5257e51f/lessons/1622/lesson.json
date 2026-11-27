@@ -1,0 +1,1803 @@
+{
+  "schemaVersion": 3,
+  "id": "1622",
+  "sourceUrl": "https://app.dentigoapp.com/fa/lesson/1622",
+  "title": "Lektion 2: Festkörperdetektoren – CCD, CMOS und Flachdetektoren",
+  "specialtyKey": "578cf1df5257e51f",
+  "specialtyName": "Orale und maxillofaziale Radiologie",
+  "chapterId": "339",
+  "chapterTitle": "Einheit 31: Bildempfänger und digitale Radiographie",
+  "chapterPosition": 31,
+  "lessonPosition": 2,
+  "runId": "2026-11-17T14-53-57-014Z",
+  "startedAt": "2026-11-17T18:30:45.975Z",
+  "updatedAt": "2026-11-17T18:32:24.056Z",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "theory:67ddb32b7e763a0088536bccb4c493616470fd06a79a736e9879cebb7aeea619",
+      "position": 1,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 0%;",
+      "questionType": "unknown",
+      "title": "Lektion 2: Festkörperdetektoren – CCD, CMOS und Flachdetektoren",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Festkörpersensor, CCD und die Bedeutung der Ladungsübertragung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Festkörperdetektoren** erfassen elektrische Ladungen, die durch absorbierte Röntgenenergie in einem geeigneten Halbleiter erzeugt werden. Klinischer Vorteil ist die **schnelle Verfügbarkeit** des Bildes. Sensorarray, Leseverstärker und Schaltung sind in einem **Kunststoffgehäuse** vor dem Mundmilieu geschützt; die Elektronik verkleinert die **aktive Bildfläche** im Verhältnis zur Außenfläche und macht den Empfänger relativ dick und starr."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kabelgebundene Sensoren** erschweren die Positionierung und sind durch mechanische Belastung der Kabelanschlüsse anfällig für Schäden. Technische Gegenmaßnahmen umfassen Anschluss an einer Sensorecke, magnetische oder induktive Kontakte sowie verstärkte Kabel. **Drahtlose Radiofrequenzsysteme** vermeiden ein äußeres Kabel, können durch zusätzliche Elektronik jedoch dicker werden. Mit größerer Sensormatrix steigt tendenziell der Fertigungs- und Anschaffungspreis. Genannte Pixelgrößen reichen historisch von **unter 20 bis etwa 70 µm**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**CCD (Charge-Coupled Device):** 1987 wurde diese Technik in die zahnärztliche intraorale Bildgebung eingeführt. Ein **Siliziumchip** mit Pixelmatrix bildet den Kern. Die absorbierte Energie erzeugt **Elektron-Loch-Paare**; deren Zahl steht im jeweiligen Bereich näherungsweise in Beziehung zur Exposition. Die Elektronen wandern zu Potentialmulden und bilden **Ladungspakete**, jeweils einem Pixel zugeordnet. Das räumliche Muster der Ladungspakete repräsentiert das **latente Bild**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Auslesung erfolgt über die **Eimerkette (Bucket-Brigade)**: Pixel für Pixel werden Ladungspakete in einer Reihe weitergereicht und am Ende von einem **Ausleseverstärker** als Spannung registriert, anschließend mit einem **Analog-Digital-Wandler** digitalisiert."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Szintillator:** Ein CCD reagiert auf sichtbares Licht günstiger als auf Röntgenphotonen. Deshalb werden **Szintillatoren** wie **Gadoliniumoxy­bromid** oder **Cäsiumiodid** vor den Sensor oder an eine faseroptische Kopplung angebracht. Der Umwandlungsweg lautet: **Röntgenphoton → Lichtphoton im Szintillator → Elektron-Loch-Paar im Silizium → Ladungspaket → digitale Pixelinformation**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Extraorale Anwendung:** Lange schmale **lineare CCD-Arrays** werden für Panoramageräte fest gegenüber dem Röntgenstrahler ausgerichtet; die Längsachse ist zur **fächerförmigen Strahlengeometrie** parallel. Solche Sensoren können teilweise an ältere Panoramasysteme nachgerüstet werden. Für die Kephalometrie kann eine **schlitzförmige Abtastung mit linearer Sensorbewegung** die Kosten großflächiger CCDs vermeiden, erhöht aber das **Risiko bewegungsbedingter Artefakte** während des mehrsekündigen Scans."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-4-10.webp",
+              "alt": "Prüfphantom-Aufnahmen zur Linienpaarauflösung mit verschiedenen Detektoren",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/32516715899a2e24dde4d2ea7a32e4619067b9e200b0ab325b436eca7fa0fda0.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Prüfphantom-Aufnahmen zur Linienpaarauflösung mit verschiedenen Detektoren"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 4.10)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:947002eb9e17b31a05d93b530442328cb89e967a03f7183ba06041c1e6ade342",
+      "position": 2,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 14.2857%;",
+      "questionType": "unknown",
+      "title": "Lektion 2: Festkörperdetektoren – CCD, CMOS und Flachdetektoren",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# CMOS, Flachdetektoren und Photonen zählende Verfahren"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**CMOS (Complementary Metal–Oxide–Semiconductor):** Diese aus Digitalkameras und Mikroelektronik bekannte Siliziumtechnik unterscheidet sich von CCD vor allem in der **Pixeladressierung**. Bei CMOS ist jedes Pixel **separat mit einem Transistor** verbunden; das durch absorbierte Strahlung bzw. durch den Szintillator erzeugte Elektron-Loch-Signal wird pixelweise als **Spannung** abgerufen, zum Beispiel mit einem **Framegrabber**, in Grauwerte umgewandelt und gespeichert. Es findet keine sequentielle „Eimerketten“-Übertragung von Ladungspaketen entlang ganzer Reihen wie beim CCD statt. Die weit verbreitete CMOS-Fertigung ist typischerweise kostengünstiger."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Flachdetektoren (Flat Panel Detectors):** In großen Matrizen mit historischen Pixelweiten von **unter 100 µm** ermöglichen sie digitale Großfeldaufnahmen etwa des Kopfes und sind besonders in der **Kegelstrahl-Computertomographie (CBCT/DVT)** verbreitet."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Indirekte Flachdetektoren:** Röntgenphotonen werden in einer **Verstärker- bzw. Szintillatorschicht** (beispielsweise **Gadoliniumoxysulfid, Gd Z=64**, oder **Cäsiumiodid, Cs Z=55**) zu **sichtbarem Licht**. Eine **dickere Schicht** absorbiert mehr Strahlung und ist empfindlicher, verursacht aber auch **größere Lichtstreuung** und mindert die Bildschärfe."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Direkte Flachdetektoren:** Eine lichtfreie Umwandlung erfolgt in einem **Photoleiter aus Selen (Z=34)**. Unter elektrischem Feld werden Ladungen zu einem **TFT-Array (Thin-Film-Transistoren)** geführt. Die direkte Umwandlung ist schärfer, aber in bestimmten Vergleichen **weniger effizient** als ein indirekter Detektor mit Gd- oder Cs-Szintillator."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die erzeugte elektrische Ladung ist zur Exposition proportional und wird in **Pixelkondensatoren** gespeichert; eine Zeilen-/Spaltenadressierung gibt die Signale zur Verarbeitung frei. Die großen Flachdetektoren sind vergleichsweise teuer."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Direkt photonenzählende Detektoren** wandeln Röntgenenergie ohne Zwischenszintillator in Ladung um und registrieren **einzelne Photonen und deren Energien** anstatt nur die summierte Ladung. Dadurch werden insbesondere in der CT **Mehrenergieverfahren** möglich; der ausbleibende Lichtstreuungsschritt kann die räumliche Auflösung verbessern."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Drei Signalwege:** CCD/CMOS (in den beschriebenen Systemen) und indirektes Flat Panel: **Röntgen → Licht → Ladung**. Direkter Selen-Flachdetektor: **Röntgen → Ladung**. Photonenzählung: **Röntgen → einzelne Ladungsereignisse inklusive Photonenergie**."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-4-9.webp",
+              "alt": "Kontrastauflösung: Grauwertkeile mit unterschiedlicher Stufenzahl",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/1d6368a77c74ac52b6670cffce0df54bbb25c5a073ec94f852cbc170542146d7.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kontrastauflösung: Grauwertkeile mit unterschiedlicher Stufenzahl"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 4.9)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:29201",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "29201",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Festkörperdetektoren – CCD, CMOS und Flachdetektoren",
+      "prompt": "Wie arbeiten Festkörperdetektoren, und was ist ihr entscheidender klinischer Vorteil?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie arbeiten Festkörperdetektoren, und was ist ihr entscheidender klinischer Vorteil?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie sammeln Ladung in einem Halbleiter, sind aber vor allem wegen hoher Flexibilität und hohen Patientenkomforts überlegen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie speichern Energie in einem Phosphorkristall und setzen diese später per Laser frei; dadurch besitzen sie den größten Belichtungsspielraum."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie erfassen durch Röntgenstrahlung erzeugte Ladung in einem festen Halbleiter und stellen das Bild schnell zur Verfügung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie wandeln Röntgenenergie direkt in ein analoges Videosignal um und brauchen grundsätzlich keinen Computer."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Sie sammeln Ladung in einem Halbleiter, sind aber vor allem wegen hoher Flexibilität und hohen Patientenkomforts überlegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie sammeln Ladung in einem Halbleiter, sind aber vor allem wegen hoher Flexibilität und hohen Patientenkomforts überlegen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Sie speichern Energie in einem Phosphorkristall und setzen diese später per Laser frei; dadurch besitzen sie den größten Belichtungsspielraum.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie speichern Energie in einem Phosphorkristall und setzen diese später per Laser frei; dadurch besitzen sie den größten Belichtungsspielraum."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Sie erfassen durch Röntgenstrahlung erzeugte Ladung in einem festen Halbleiter und stellen das Bild schnell zur Verfügung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie erfassen durch Röntgenstrahlung erzeugte Ladung in einem festen Halbleiter und stellen das Bild schnell zur Verfügung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Sie wandeln Röntgenenergie direkt in ein analoges Videosignal um und brauchen grundsätzlich keinen Computer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie wandeln Röntgenenergie direkt in ein analoges Videosignal um und brauchen grundsätzlich keinen Computer."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "3dc23162758372a3ab0738dc0d7a8e1cb3cb36fffac87ecf183707a8edd0ca97"
+        ],
+        "correctOptionTexts": [
+          "Sie erfassen durch Röntgenstrahlung erzeugte Ladung in einem festen Halbleiter und stellen das Bild schnell zur Verfügung."
+        ],
+        "explanation": "Kristall-Lichtstimulation beschreibt PSP, nicht CCD/CMOS; Festkörpersensoren zeichnen sich durch eine nahezu unmittelbare Bildverfügbarkeit aus.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Kristall-Lichtstimulation beschreibt PSP, nicht CCD/CMOS; Festkörpersensoren zeichnen sich durch eine nahezu unmittelbare Bildverfügbarkeit aus."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Sie sammeln Ladung in einem Halbleiter, sind aber vor allem wegen hoher Flexibilität und hohen Patientenkomforts überlegen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie sammeln Ladung in einem Halbleiter, sind aber vor allem wegen hoher Flexibilität und hohen Patientenkomforts überlegen."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Sie speichern Energie in einem Phosphorkristall und setzen diese später per Laser frei; dadurch besitzen sie den größten Belichtungsspielraum.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie speichern Energie in einem Phosphorkristall und setzen diese später per Laser frei; dadurch besitzen sie den größten Belichtungsspielraum."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Sie erfassen durch Röntgenstrahlung erzeugte Ladung in einem festen Halbleiter und stellen das Bild schnell zur Verfügung.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie erfassen durch Röntgenstrahlung erzeugte Ladung in einem festen Halbleiter und stellen das Bild schnell zur Verfügung."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Sie wandeln Röntgenenergie direkt in ein analoges Videosignal um und brauchen grundsätzlich keinen Computer.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie wandeln Röntgenenergie direkt in ein analoges Videosignal um und brauchen grundsätzlich keinen Computer."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:31:25.606Z"
+      }
+    },
+    {
+      "id": "question:29205",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "29205",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "E"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "t"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "k"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "m"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "r"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "i"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "e"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "e"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "e"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "t"
+          }
+        ],
+        "slotCount": 10,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      },
+      "title": "Lektion 2: Festkörperdetektoren – CCD, CMOS und Flachdetektoren",
+      "prompt": "CCD wird durch Übertragung ganzer Ladungsreihen von Pixel zu Pixel nach dem Prinzip einer „[…]“ ausgelesen.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "CCD wird durch Übertragung ganzer Ladungsreihen von Pixel zu Pixel nach dem Prinzip einer „[…]“ ausgelesen."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "E"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "k"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "m"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "Eimerkette",
+        "textEvidence": {
+          "submittedText": "Eimerkette",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Die Eimerkettenschaltung unterscheidet die serielle Ladungsübertragung bei CCD von der unabhängigen Pixeladressierung bei CMOS.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Eimerkettenschaltung unterscheidet die serielle Ladungsübertragung bei CCD von der unabhängigen Pixeladressierung bei CMOS."
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-17T18:32:00.176Z"
+      }
+    },
+    {
+      "id": "question:29207",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "29207",
+      "sourceStepId": null,
+      "sourceProgress": "width: 57.1429%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Festkörperdetektoren – CCD, CMOS und Flachdetektoren",
+      "prompt": "Wie ist das CCD-Array in einem Panoramaröntgengerät angeordnet?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie ist das CCD-Array in einem Panoramaröntgengerät angeordnet?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als langes, schmales lineares Array gegenüber der Röntgenquelle, dessen Längsachse parallel zum fächerförmigen Strahl verläuft."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als große quadratische Matrix zur simultanen Aufnahme des gesamten Zahnbogens ohne Gerätebewegung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als lineares Array mit der Längsachse senkrecht zum fächerförmigen Strahlenfeld."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als mehrere unabhängige kleine quadratische Sensoren, deren Bilder nachträglich immer zusammengesetzt werden."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Als langes, schmales lineares Array gegenüber der Röntgenquelle, dessen Längsachse parallel zum fächerförmigen Strahl verläuft.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als langes, schmales lineares Array gegenüber der Röntgenquelle, dessen Längsachse parallel zum fächerförmigen Strahl verläuft."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Als große quadratische Matrix zur simultanen Aufnahme des gesamten Zahnbogens ohne Gerätebewegung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als große quadratische Matrix zur simultanen Aufnahme des gesamten Zahnbogens ohne Gerätebewegung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Als lineares Array mit der Längsachse senkrecht zum fächerförmigen Strahlenfeld.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als lineares Array mit der Längsachse senkrecht zum fächerförmigen Strahlenfeld."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Als mehrere unabhängige kleine quadratische Sensoren, deren Bilder nachträglich immer zusammengesetzt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als mehrere unabhängige kleine quadratische Sensoren, deren Bilder nachträglich immer zusammengesetzt werden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "93493fc9237070adc5c44ebea0d808dfdef437cc9ec628b50f940e55a05fbd25"
+        ],
+        "correctOptionTexts": [
+          "Als langes, schmales lineares Array gegenüber der Röntgenquelle, dessen Längsachse parallel zum fächerförmigen Strahl verläuft."
+        ],
+        "explanation": "Einige CCD-Panoramasensoren lassen sich sogar in ältere Panoramasysteme nachrüsten.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Einige CCD-Panoramasensoren lassen sich sogar in ältere Panoramasysteme nachrüsten."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Als langes, schmales lineares Array gegenüber der Röntgenquelle, dessen Längsachse parallel zum fächerförmigen Strahl verläuft.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Als langes, schmales lineares Array gegenüber der Röntgenquelle, dessen Längsachse parallel zum fächerförmigen Strahl verläuft."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Als große quadratische Matrix zur simultanen Aufnahme des gesamten Zahnbogens ohne Gerätebewegung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Als große quadratische Matrix zur simultanen Aufnahme des gesamten Zahnbogens ohne Gerätebewegung."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Als lineares Array mit der Längsachse senkrecht zum fächerförmigen Strahlenfeld.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Als lineares Array mit der Längsachse senkrecht zum fächerförmigen Strahlenfeld."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Als mehrere unabhängige kleine quadratische Sensoren, deren Bilder nachträglich immer zusammengesetzt werden.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Als mehrere unabhängige kleine quadratische Sensoren, deren Bilder nachträglich immer zusammengesetzt werden."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:32:07.837Z"
+      }
+    },
+    {
+      "id": "question:29212",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "29212",
+      "sourceStepId": null,
+      "sourceProgress": "width: 71.4286%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: Festkörperdetektoren – CCD, CMOS und Flachdetektoren",
+      "prompt": "Welcher Ablauf beschreibt die Signalauslesung eines CMOS-Sensors richtig?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Ablauf beschreibt die Signalauslesung eines CMOS-Sensors richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Elektron-Loch-Paare erzeugen eine kleine Pixelsignalspannung; jedes Pixel besitzt einen eigenen Transistor, wird adressiert und über einen Framegrabber digitalisiert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Ladungspakete werden bei CMOS seriell wie eine Eimerkette zur letzten Pixelreihe übertragen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Elektronen werden in F-Zentren des Phosphors gespeichert, durch roten Laser freigesetzt und als grünes Licht ausgelesen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein direktes Selen-Fotoleiterpanel gibt die Ladungen über gemeinsame Zeilen- und Spaltenkondensatoren frei."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Elektron-Loch-Paare erzeugen eine kleine Pixelsignalspannung; jedes Pixel besitzt einen eigenen Transistor, wird adressiert und über einen Framegrabber digitalisiert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Elektron-Loch-Paare erzeugen eine kleine Pixelsignalspannung; jedes Pixel besitzt einen eigenen Transistor, wird adressiert und über einen Framegrabber digitalisiert."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die Ladungspakete werden bei CMOS seriell wie eine Eimerkette zur letzten Pixelreihe übertragen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Ladungspakete werden bei CMOS seriell wie eine Eimerkette zur letzten Pixelreihe übertragen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Elektronen werden in F-Zentren des Phosphors gespeichert, durch roten Laser freigesetzt und als grünes Licht ausgelesen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Elektronen werden in F-Zentren des Phosphors gespeichert, durch roten Laser freigesetzt und als grünes Licht ausgelesen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Ein direktes Selen-Fotoleiterpanel gibt die Ladungen über gemeinsame Zeilen- und Spaltenkondensatoren frei.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein direktes Selen-Fotoleiterpanel gibt die Ladungen über gemeinsame Zeilen- und Spaltenkondensatoren frei."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "d4b967521199715afdeee643f0c8f3a8c8d1e266080afdd6146830e85fa37184"
+        ],
+        "correctOptionTexts": [
+          "Elektron-Loch-Paare erzeugen eine kleine Pixelsignalspannung; jedes Pixel besitzt einen eigenen Transistor, wird adressiert und über einen Framegrabber digitalisiert."
+        ],
+        "explanation": "Eimerkette = CCD; F-Zentren und Laser = PSP; Selen/TFT = direkter Flat-Panel-Detektor.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Eimerkette = CCD; F-Zentren und Laser = PSP; Selen/TFT = direkter Flat-Panel-Detektor."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Elektron-Loch-Paare erzeugen eine kleine Pixelsignalspannung; jedes Pixel besitzt einen eigenen Transistor, wird adressiert und über einen Framegrabber digitalisiert.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Elektron-Loch-Paare erzeugen eine kleine Pixelsignalspannung; jedes Pixel besitzt einen eigenen Transistor, wird adressiert und über einen Framegrabber digitalisiert."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die Ladungspakete werden bei CMOS seriell wie eine Eimerkette zur letzten Pixelreihe übertragen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Ladungspakete werden bei CMOS seriell wie eine Eimerkette zur letzten Pixelreihe übertragen."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Elektronen werden in F-Zentren des Phosphors gespeichert, durch roten Laser freigesetzt und als grünes Licht ausgelesen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Elektronen werden in F-Zentren des Phosphors gespeichert, durch roten Laser freigesetzt und als grünes Licht ausgelesen."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Ein direktes Selen-Fotoleiterpanel gibt die Ladungen über gemeinsame Zeilen- und Spaltenkondensatoren frei.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Ein direktes Selen-Fotoleiterpanel gibt die Ladungen über gemeinsame Zeilen- und Spaltenkondensatoren frei."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:32:15.005Z"
+      }
+    },
+    {
+      "id": "question:29214",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "29214",
+      "sourceStepId": null,
+      "sourceProgress": "width: 85.7143%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "h"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "K"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "g"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "l"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "e"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "a"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "e"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "l"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "t"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "s"
+          },
+          {
+            "key": "10",
+            "position": 11,
+            "text": "r"
+          }
+        ],
+        "slotCount": 11,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      },
+      "title": "Lektion 2: Festkörperdetektoren – CCD, CMOS und Flachdetektoren",
+      "prompt": "Großflächige digitale Flachdetektoren werden in der Zahnmedizin besonders bei der […]-Computertomographie verwendet.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Großflächige digitale Flachdetektoren werden in der Zahnmedizin besonders bei der […]-Computertomographie verwendet."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "h"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "K"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "g"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "s"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "Kegelstrahl",
+        "textEvidence": {
+          "submittedText": "Kegelstrahl",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "DVT/CBCT verwendet große Flachdetektoren mit kleinen Pixelabständen, historisch unter 100 µm.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "DVT/CBCT verwendet große Flachdetektoren mit kleinen Pixelabständen, historisch unter 100 µm."
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-17T18:32:22.112Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:67ddb32b7e763a0088536bccb4c493616470fd06a79a736e9879cebb7aeea619",
+      "at": "2026-11-17T18:30:48.143Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:947002eb9e17b31a05d93b530442328cb89e967a03f7183ba06041c1e6ade342",
+      "at": "2026-11-17T18:30:50.246Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:29201",
+      "at": "2026-11-17T18:30:51.856Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:29205",
+      "at": "2026-11-17T18:31:27.221Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:29207",
+      "at": "2026-11-17T18:32:01.788Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:29212",
+      "at": "2026-11-17T18:32:09.468Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:29214",
+      "at": "2026-11-17T18:32:16.604Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "warnings": [],
+  "theoryPageCount": 2,
+  "questionCount": 5,
+  "completion": {
+    "heading": "Herzlichen Glückwunsch!",
+    "at": "2026-11-17T18:32:24.056Z"
+  },
+  "validation": {
+    "issues": [],
+    "countsVerified": false,
+    "sourceFinished": true
+  }
+}

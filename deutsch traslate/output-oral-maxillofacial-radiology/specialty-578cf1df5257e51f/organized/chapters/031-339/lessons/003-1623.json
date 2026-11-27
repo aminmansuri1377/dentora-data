@@ -1,0 +1,1204 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1623/lesson.json",
+  "id": "1623",
+  "title": "Lektion 3: Photostimulierbare Speicherfolien (PSP)",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "339",
+    "title": "Einheit 31: Bildempfänger und digitale Radiographie",
+    "position": 31
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:6202cabe6451be2b54f1a21db16311f2c33032a1f5ecc2a760cd6cdad82d17fb",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "1032008a0b4eee136fdf4fd874262c2759c9df5e8fc89c9fe4c547dcf1d98e7e",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Phosphorplatte: Kristallgitter, F-Zentren und latentes Bild"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Photostimulierbare Speicherfolien (PSP)** speichern nach der Belichtung zunächst ein **latentes Bild**, das anschließend durch **rote Laserstrahlung** ausgelesen wird. Typisches Material ist **mit Europium dotiertes Bariumfluorohalogenid** (mit Halogenen wie Brom, Chlor oder Iod); der Kristall wird mit Polymer auf einen meist **polyesterbasierten Träger** aufgebracht. Es gibt intraorale Standardformate und größere Formate für Panoramik und Kephalometrie."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Schritt 1 – Vorbelichtung löschen:** Vor jeder Wiederverwendung muss die Folie mit **hellem Licht** vollständig von gespeicherten Restsignalen befreit werden. Ansonsten können **Doppelbilder** entstehen, die unter Umständen nicht mehr diagnostisch auswertbar sind."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Schritt 2 – Röntgenexposition:** Röntgenenergie regt Elektronen in **Europium-Dotierungszentren** an. Elektronen gelangen in das Leitungsband und werden anschließend in **Halogen-Leerstellen, den F-Zentren**, in einem metastabilen Zustand eingeschlossen. **Die Zahl gefangener Elektronen ist proportional zur örtlichen Exposition** und bildet das latente Bild. Wichtig: **Europium stellt angeregte Elektronen bereit, die eigentlichen Fallen sind die F-Zentren**, nicht Europium selbst."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Schritt 3 – Laserabtastung:** Rotes Laserlicht um **600 nm** befreit Elektronen aus den Fallen. Bei deren Rückkehr an Europiumzentren entsteht **photostimulierte Lumineszenz**, nach dem historischen Quellentext grün/blaugrün im Bereich ungefähr **300–500 nm**. Die Wellenlängen unterscheiden sich vom Rot der stimulierenden Lichtquelle; diese spektrale Trennung ist die Grundlage des Auslesens."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Signalweg:** Lumineszenz → **Lichtleiter** → **Photomultiplier-Röhre**, die Licht in ein elektrisches Spannungssignal umwandelt → **Analog-Digital-Wandler** → Bildmatrix. Ein **Rotfilter** unterdrückt das stimulierende Laserlicht, damit die grüne Lumineszenz gemessen werden kann – nicht umgekehrt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Speicherfolie ähnelt in Abmessung und Handhabung dem intraoralen Film; sie kann jedoch durch mechanisches Biegen beschädigt werden. Einige Scanner akzeptieren sowohl intraorale als auch extraorale Formate, andere sind auf einzelne Formate beschränkt."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-4-39.webp",
+              "alt": "Schema zweier Verstärkerfolien um einen Röntgenfilm",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/ddbe40c79c77763628b697fc852f9ce306dfc9db4c77ad8a13745a83da26caa1.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Schema zweier Verstärkerfolien um einen Röntgenfilm"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 4.39)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:d01cafd5aaef996c64d1b846d60e1b4774deb0e360fa0d0dc6d8605089c2b5fa",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "5094e39b08cd333b8d6f60b95fe1d5ee5d44a7ecae364792f2de177c99241443",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Löschen, Fading, Lichtschutz und Scannertechnik"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Löschen:** Moderne PSP-Scanner enthalten häufig einen **automatischen Löschschritt** nach dem Auslesen. Manuelles Löschen kann im beschriebenen System durch eine starke Lichtquelle erfolgen, etwa die phosphortragende Seite **1–2 Minuten** an einer Röntgenbildbetrachtungsleuchte; stärkere Lichtquellen benötigen weniger Zeit. Vor der erneuten Aufnahme werden die gereinigten Platten in **licht- und flüssigkeitsdichte, verschließbare Polyvinylhüllen** eingelegt. Großformatige Speicherfolien benötigen **Kassetten ohne zusätzliche Verstärkerfolien**, denn sie sind selbst die empfangende Schicht."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Latentbildabnahme / Fading:** Die eingeschlossenen Elektronen können sich nach Exposition spontan lösen. Diese Abnahme hängt von **Phosphorzusammensetzung und Umgebungstemperatur** ab, ist anfangs am stärksten. Bei manchen Folien gehen historisch etwa **23 % nach 30 Minuten** und **30 % nach einer Stunde** verloren. Weil der Verlust oft relativ gleichmäßig auftritt, kann eine ausreichend exponierte Platte **12–24 Stunden** auswertbar bleiben; bei knapper Exposition steigt dagegen insbesondere das **Bildrauschen**. Diese Angaben sind geräte- und materialabhängige Quellwerte, keine heutige Freigabe für beliebiges langes Lagern."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Umgebungslicht:** Deutlich relevanter als ein kurzer gleichmäßiger Speicherverlust kann die Lichtbelastung beim Entpacken sein: **Je heller und länger die Platte exponiert wird, desto stärker die Bildverschlechterung**. Auch das für Film benutzte **rote Dunkelkammer-Sicherheitslicht ist für PSP nicht sicher** – es entspricht dem stimulierenden Spektralbereich. Eine **gedämpft beleuchtete Arbeitsumgebung** ist sinnvoll."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Laserscanner:** In beschriebenen Digora-/OpTime- und ScanX-Geräten richtet ein **schnell rotierender polygonaler Spiegel** den roten Laser Zeile für Zeile über die Folie. Der Laserablenkweg heißt **Fast Scan**, der langsamere Plattenvorschub **Slow Scan**. Moderne Geräte wie die historisch genannten CS 7600 und ProScanner löschen häufig automatisch nach dem Scan."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Fehlervermeidung:** Manche Systeme benötigen rückseitig eine **Metallscheibe**, die sowohl beim Einzug als auch zur Kennzeichnung einer **Rückseitenbelichtung** hilft. **RFID** kann die Folie der richtigen Patientenakte zuordnen und ebenfalls eine Fehlorientierung signalisieren. Die Quelle unterscheidet heute verbreitete **Einzelplattenzufuhr** von älteren Mehrplatten-Trommelkonstruktionen, die dort als nicht mehr regulär hergestellt beschrieben werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-4-37.webp",
+              "alt": "8 × 10 Zoll große Filmkassette mit Speicherfolie",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/8769ca05323e8f7d9909c194bce24a0e84ed5155edf35ee3709b7c64db699095.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "8 × 10 Zoll große Filmkassette mit Speicherfolie"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 4.37)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:29218",
+      "sourceId": "29218",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "448d8f8fc47834e911fa55c5e6ae4c35fd67f00edf5a45106a16f89d15ad9148",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum lässt sich das Lumineszenzsignal vom Stimulationslicht trennen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum lässt sich das Lumineszenzsignal vom Stimulationslicht trennen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil die Lumineszenz grundsätzlich erst mehrere Sekunden später ausgesendet wird, sodass eine rein zeitliche Trennung genügt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil die Lumineszenz das Laserlicht stets um ein Vielfaches an Intensität übertrifft, weshalb kein optischer Filter nötig ist."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil stimulierender roter Laser und emittiertes grünliches Licht unterschiedliche Wellenlängen besitzen; das Lumineszenzsignal dient als Maß für gespeicherte Röntgenenergie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil nur der rote Laser polarisiert ist und ein Polarisationsfilter allein beide Signale trennt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4d0475da8e93b69e6a6bca53b59fb0384dd542839b0d86e9a9ba6767e6dcc5c8",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil die Lumineszenz grundsätzlich erst mehrere Sekunden später ausgesendet wird, sodass eine rein zeitliche Trennung genügt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil die Lumineszenz grundsätzlich erst mehrere Sekunden später ausgesendet wird, sodass eine rein zeitliche Trennung genügt."
+            }
+          ]
+        },
+        {
+          "id": "314bbe40898143c670b99b0ae9b31d0cf0b7ea1b737ef4c24e2f63d56aa042db",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil die Lumineszenz das Laserlicht stets um ein Vielfaches an Intensität übertrifft, weshalb kein optischer Filter nötig ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil die Lumineszenz das Laserlicht stets um ein Vielfaches an Intensität übertrifft, weshalb kein optischer Filter nötig ist."
+            }
+          ]
+        },
+        {
+          "id": "7c1a672ffe4041f303356bde99ac12f90fc33057a58e6928c50626f4502f98ea",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil stimulierender roter Laser und emittiertes grünliches Licht unterschiedliche Wellenlängen besitzen; das Lumineszenzsignal dient als Maß für gespeicherte Röntgenenergie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil stimulierender roter Laser und emittiertes grünliches Licht unterschiedliche Wellenlängen besitzen; das Lumineszenzsignal dient als Maß für gespeicherte Röntgenenergie."
+            }
+          ]
+        },
+        {
+          "id": "2cb38c13e94823c92659073b84e11f646a4f7fd94eeee4f12184eef42b7f6bdb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil nur der rote Laser polarisiert ist und ein Polarisationsfilter allein beide Signale trennt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil nur der rote Laser polarisiert ist und ein Polarisationsfilter allein beide Signale trennt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "7c1a672ffe4041f303356bde99ac12f90fc33057a58e6928c50626f4502f98ea"
+        ],
+        "explanation": "Die Trennung des roten Stimulationslichtes von der grünen Emission ist entscheidend für die PSP-Auslesung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Trennung des roten Stimulationslichtes von der grünen Emission ist entscheidend für die PSP-Auslesung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:33:06.137Z"
+      }
+    },
+    {
+      "id": "question:29221",
+      "sourceId": "29221",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "fbb215f05cefbc4941a5d87312bb5f101ee22cc63886d51700a6f5e69f9c9a28",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welcher Signalweg führt bei einer PSP zum digitalen Bild und welche Aufgabe hat dabei der Rotfilter?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Signalweg führt bei einer PSP zum digitalen Bild und welche Aufgabe hat dabei der Rotfilter?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lumineszenz wird auf einer zweiten Speicherfolie erneut gespeichert; der Rotfilter gleicht die Intensität aus."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lichtleiter übertragen das Licht an eine CCD-Matrix; der Rotfilter entfernt die grüne Emission und lässt nur den Laser zur Auslesung durch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lichtleiter → Photomultiplier → elektrisches Signal → A/D-Wandlung; der Rotfilter entfernt das stimulierende rote Laserlicht, sodass die Lumineszenz messbar bleibt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lumineszenz wird an TFT-Transistoren übertragen; der Rotfilter schützt sie gegen zu hohe Exposition."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "01ac19b82a85942bd55608db72220058f92c1d53e8b23645d2ae6fc4433e1eaf",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Lumineszenz wird auf einer zweiten Speicherfolie erneut gespeichert; der Rotfilter gleicht die Intensität aus.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lumineszenz wird auf einer zweiten Speicherfolie erneut gespeichert; der Rotfilter gleicht die Intensität aus."
+            }
+          ]
+        },
+        {
+          "id": "eae6109d608610da89ebd476fc120a771f69b2f25ccaaf97a37829608f8ce3fe",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Lichtleiter übertragen das Licht an eine CCD-Matrix; der Rotfilter entfernt die grüne Emission und lässt nur den Laser zur Auslesung durch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lichtleiter übertragen das Licht an eine CCD-Matrix; der Rotfilter entfernt die grüne Emission und lässt nur den Laser zur Auslesung durch."
+            }
+          ]
+        },
+        {
+          "id": "8c4cddb8efd23d5b219f866cb79f17056dc6b42cc2ea5c58aebbe098c861b6ec",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Lichtleiter → Photomultiplier → elektrisches Signal → A/D-Wandlung; der Rotfilter entfernt das stimulierende rote Laserlicht, sodass die Lumineszenz messbar bleibt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lichtleiter → Photomultiplier → elektrisches Signal → A/D-Wandlung; der Rotfilter entfernt das stimulierende rote Laserlicht, sodass die Lumineszenz messbar bleibt."
+            }
+          ]
+        },
+        {
+          "id": "442f130df78443aa0fa4f88c46a01d3f2215a1758b54779dd55acd1ee752ed0d",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Lumineszenz wird an TFT-Transistoren übertragen; der Rotfilter schützt sie gegen zu hohe Exposition.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lumineszenz wird an TFT-Transistoren übertragen; der Rotfilter schützt sie gegen zu hohe Exposition."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8c4cddb8efd23d5b219f866cb79f17056dc6b42cc2ea5c58aebbe098c861b6ec"
+        ],
+        "explanation": "Würde man das grüne Nutzsignal statt des Lasers ausfiltern, erhielte man kein Bild.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Würde man das grüne Nutzsignal statt des Lasers ausfiltern, erhielte man kein Bild."
+          }
+        ],
+        "observedAt": "2026-11-17T18:33:13.285Z"
+      }
+    },
+    {
+      "id": "question:29223",
+      "sourceId": "29223",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "c4db6d3f30d64bc9964dfc2df11bbbb9bbf7517b31ef08e0041e3b1e7d7cb86d",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Gelöschte intraorale PSP-Platten werden licht- und flüssigkeitsdicht verpackt; für Großformate eignen sich Kassetten ohne zusätzliche Verstärkerfolien.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Gelöschte intraorale PSP-Platten werden licht- und flüssigkeitsdicht verpackt; für Großformate eignen sich Kassetten ohne zusätzliche Verstärkerfolien."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig. Die PSP-Platte selbst ist der Bildempfänger und benötigt keine weitere Verstärkerfolie.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Die PSP-Platte selbst ist der Bildempfänger und benötigt keine weitere Verstärkerfolie."
+          }
+        ],
+        "observedAt": "2026-11-17T18:33:19.105Z"
+      }
+    },
+    {
+      "id": "question:29225",
+      "sourceId": "29225",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "1f5747942534768d0bb15aef93b023786c5e026f9d5ac7e126060c4e2a074d4b",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche historischen Fading-Werte und Lagerzeiten werden für bestimmte PSP-Phosphore genannt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche historischen Fading-Werte und Lagerzeiten werden für bestimmte PSP-Phosphore genannt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "23 % nach 30 Minuten und 30 % nach einer Stunde, jedoch sind Bilder in jedem Fall nach 30 Minuten unbrauchbar."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "30 % nach 30 Minuten und 23 % nach einer Stunde, ohne weiteren Qualitätsverlust während 24 Stunden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Etwa 23 % Verlust nach 30 Minuten und 30 % nach einer Stunde; bei ausreichend belichteten Platten können Bilder 12–24 Stunden weitgehend brauchbar bleiben."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "5 % nach 30 Minuten und 10 % nach einer Stunde; die Platte kann mehrere Tage ungeschützt bleiben."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "d97f291c343d344498dde38ef00886089c74c3a83cf8e95d5014893c7ce9b637",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "23 % nach 30 Minuten und 30 % nach einer Stunde, jedoch sind Bilder in jedem Fall nach 30 Minuten unbrauchbar.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "23 % nach 30 Minuten und 30 % nach einer Stunde, jedoch sind Bilder in jedem Fall nach 30 Minuten unbrauchbar."
+            }
+          ]
+        },
+        {
+          "id": "dc3f6c2b8e317c185ad45e6948f9a4cf19bc4c2aee0bce725579a3c94f430165",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "30 % nach 30 Minuten und 23 % nach einer Stunde, ohne weiteren Qualitätsverlust während 24 Stunden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "30 % nach 30 Minuten und 23 % nach einer Stunde, ohne weiteren Qualitätsverlust während 24 Stunden."
+            }
+          ]
+        },
+        {
+          "id": "e7cb9e2b1dc2de19d41dbeca0175b31431aad4a9eff1fc6ee6089eaa27f6c05e",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Etwa 23 % Verlust nach 30 Minuten und 30 % nach einer Stunde; bei ausreichend belichteten Platten können Bilder 12–24 Stunden weitgehend brauchbar bleiben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Etwa 23 % Verlust nach 30 Minuten und 30 % nach einer Stunde; bei ausreichend belichteten Platten können Bilder 12–24 Stunden weitgehend brauchbar bleiben."
+            }
+          ]
+        },
+        {
+          "id": "b8e1eee710c37bd2219597e66a54a4178519d29b8bf6f9ca08aa54686d202c28",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "5 % nach 30 Minuten und 10 % nach einer Stunde; die Platte kann mehrere Tage ungeschützt bleiben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "5 % nach 30 Minuten und 10 % nach einer Stunde; die Platte kann mehrere Tage ungeschützt bleiben."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e7cb9e2b1dc2de19d41dbeca0175b31431aad4a9eff1fc6ee6089eaa27f6c05e"
+        ],
+        "explanation": "Die Verlustrate ist zu Beginn größer: In den ersten 30 Minuten 23 Prozentpunkte, in den nächsten 30 Minuten nur etwa sieben.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Verlustrate ist zu Beginn größer: In den ersten 30 Minuten 23 Prozentpunkte, in den nächsten 30 Minuten nur etwa sieben."
+          }
+        ],
+        "observedAt": "2026-11-17T18:33:26.153Z"
+      }
+    },
+    {
+      "id": "question:29228",
+      "sourceId": "29228",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "4282b486233db490230010a2f78813ef0e0ddcb704cf9e72361ea8c4aaea26cf",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche vollständige Aussage über PSP-Scanner stimmt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche vollständige Aussage über PSP-Scanner stimmt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein grüner Laser wird in Slow-Scan-Richtung vom Spiegel geführt, der Plattenvorschub heißt Fast Scan; RFID ist ausschließlich ein Bildverstärker."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein rotierender Polygonspiegel führt den roten Laser (Fast Scan), die Platte bewegt sich langsam (Slow Scan); eine Rückseiten-Metallscheibe kann Fehlbelichtung anzeigen, RFID unterstützt die Patientenzuordnung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der rote Laser wird als Fast Scan geführt, die Metallscheibe dient aber ausschließlich der Zuführung und kann keine Rückseitenbelichtung anzeigen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Fast Scan nutzt rotes Laserlicht und die Metallscheibe kann Rückseitenbelichtung anzeigen, doch alle heutigen Scanner verwenden ausschließlich Mehrplatten-Trommeln."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "be3b5fefeea0ea2aa3722d31f51af04833e6b367e7fdd31d588e87e518202684",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ein grüner Laser wird in Slow-Scan-Richtung vom Spiegel geführt, der Plattenvorschub heißt Fast Scan; RFID ist ausschließlich ein Bildverstärker.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein grüner Laser wird in Slow-Scan-Richtung vom Spiegel geführt, der Plattenvorschub heißt Fast Scan; RFID ist ausschließlich ein Bildverstärker."
+            }
+          ]
+        },
+        {
+          "id": "f3fde01dad45de4f0f8607dbc27ccbdf6eca196280e86f98c867ad57eb586f11",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ein rotierender Polygonspiegel führt den roten Laser (Fast Scan), die Platte bewegt sich langsam (Slow Scan); eine Rückseiten-Metallscheibe kann Fehlbelichtung anzeigen, RFID unterstützt die Patientenzuordnung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein rotierender Polygonspiegel führt den roten Laser (Fast Scan), die Platte bewegt sich langsam (Slow Scan); eine Rückseiten-Metallscheibe kann Fehlbelichtung anzeigen, RFID unterstützt die Patientenzuordnung."
+            }
+          ]
+        },
+        {
+          "id": "1088d8bd0824732848623f950d7efa372c8b71988a29a20e6d48da40164d56ed",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Der rote Laser wird als Fast Scan geführt, die Metallscheibe dient aber ausschließlich der Zuführung und kann keine Rückseitenbelichtung anzeigen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der rote Laser wird als Fast Scan geführt, die Metallscheibe dient aber ausschließlich der Zuführung und kann keine Rückseitenbelichtung anzeigen."
+            }
+          ]
+        },
+        {
+          "id": "b3ee2866ce53d531b0ee32850b9347dc7b97d91792193af019d0a3fa13f5e41f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Fast Scan nutzt rotes Laserlicht und die Metallscheibe kann Rückseitenbelichtung anzeigen, doch alle heutigen Scanner verwenden ausschließlich Mehrplatten-Trommeln.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Fast Scan nutzt rotes Laserlicht und die Metallscheibe kann Rückseitenbelichtung anzeigen, doch alle heutigen Scanner verwenden ausschließlich Mehrplatten-Trommeln."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f3fde01dad45de4f0f8607dbc27ccbdf6eca196280e86f98c867ad57eb586f11"
+        ],
+        "explanation": "Die vier Merkmale gehören zusammen; die Quelle beschreibt Einzelplattenzufuhr statt der älteren Trommel als gegenwärtiges Prinzip.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die vier Merkmale gehören zusammen; die Quelle beschreibt Einzelplattenzufuhr statt der älteren Trommel als gegenwärtiges Prinzip."
+          }
+        ],
+        "observedAt": "2026-11-17T18:33:33.528Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:6202cabe6451be2b54f1a21db16311f2c33032a1f5ecc2a760cd6cdad82d17fb",
+      "at": "2026-11-17T18:32:28.930Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:d01cafd5aaef996c64d1b846d60e1b4774deb0e360fa0d0dc6d8605089c2b5fa",
+      "at": "2026-11-17T18:32:31.019Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:29218",
+      "at": "2026-11-17T18:32:32.638Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:29221",
+      "at": "2026-11-17T18:33:07.756Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:29223",
+      "at": "2026-11-17T18:33:14.886Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:29225",
+      "at": "2026-11-17T18:33:20.755Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:29228",
+      "at": "2026-11-17T18:33:27.764Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

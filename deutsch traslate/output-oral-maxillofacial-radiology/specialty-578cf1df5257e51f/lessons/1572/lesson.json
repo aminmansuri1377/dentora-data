@@ -1,0 +1,1614 @@
+{
+  "schemaVersion": 3,
+  "id": "1572",
+  "sourceUrl": "https://app.dentigoapp.com/fa/lesson/1572",
+  "title": "Lektion 2: DVT-FOV, Kollimation, Exposition und Auflösungsprotokolle",
+  "specialtyKey": "578cf1df5257e51f",
+  "specialtyName": "Orale und maxillofaziale Radiologie",
+  "chapterId": "329",
+  "chapterTitle": "Einheit 22: DVT/CBCT – Artefakte und Modalitätswahl",
+  "chapterPosition": 22,
+  "lessonPosition": 2,
+  "runId": "2026-11-17T14-53-57-014Z",
+  "startedAt": "2026-11-17T17:22:04.611Z",
+  "updatedAt": "2026-11-17T17:23:15.975Z",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "theory:d88d7e4ca7be9006eeb1f2991ca023d34384a4ef08acb44d95191e1b22593a78",
+      "position": 1,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 0%;",
+      "questionType": "unknown",
+      "title": "Lektion 2: DVT-FOV, Kollimation, Exposition und Auflösungsprotokolle",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# FOV klein halten – und drei Arten der Erweiterung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Größe und Form des **Field of View (FOV)** hängen von **Detektorgeometrie, Projektionsstrahlengang und Kollimationsfähigkeit** ab. Meist ist das erfasste Volumen **zylindrisch**. Als Sonderform nennt die Quelle ein **konvex-dreieckiges Reuleaux-FOV**, das einem Zahnbogen besser folgen und so weniger unnötiges Volumen bestrahlen kann. Gerätetypen: **kraniofaziales, maxillofaziales, begrenztes und zusammengesetztes („stitched“) FOV**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Zur Erweiterung über den Einzeldetektor hinaus nennt die Vorlage:"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Stitching:** Zwei überlappende Volumina werden anhand korrespondierender Landmarken registriert und zusammengefügt. Nach einer Aufnahme wird die Gantry verschoben, der Patient bleibt fixiert, dann folgt eine zweite Aufnahme. **Überlappende Regionen werden zweimal bestrahlt.** Historisch nutzen laut Quelle ungefähr ein Viertel der Geräte diese Methode."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Lateraler Detektoroffset:** Der Flachdetektor wird seitlich verschoben, ein **asymmetrischer Kegelstrahl** erfasst unterschiedliche Hälften des Volumens. **Rauschen, Kontrast und Artefakte** können im Zentrum und in der Peripherie unterschiedlich ausfallen. Die Zielregion sollte günstig im FOV-Zentrum liegen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "**Kollimation:** **Mechanische Kollimation** schränkt das bestrahlte Feld durch einstellbare metallische Blenden an der Quelle tatsächlich ein. **„Elektronische Kollimation“** schneidet dagegen bereits erfasste Randdaten nur digital ab und verhindert die zuvor erfolgte Exposition **nicht**; sie ist deshalb für echte Dosisbegrenzung unerwünscht."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein **kleineres mechanisch begrenztes FOV** reduziert Streustrahlung, Randdivergenz und in den historischen Untersuchungen häufig die Patientendosis um etwa **25–66 %**, abhängig von Gerät, Anatomie und FOV-Lage. **Individuell stets das kleinste Feld wählen, das die diagnostisch erforderliche Anatomie vollständig enthält.**"
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-8.webp",
+              "alt": "FOV-Erweiterung durch Stitching überlappender Volumina",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/1715b4635e69bed324fc636117a8f1cf7036c94c8ad1ff5449b879f29fec9488.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "FOV-Erweiterung durch Stitching überlappender Volumina"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.8)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:422d4dd851b4afd8f0889b3028f930cac4b7feb9dd2987e6c35df9153c389a36",
+      "position": 2,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 14.2857%;",
+      "questionType": "unknown",
+      "title": "Lektion 2: DVT-FOV, Kollimation, Exposition und Auflösungsprotokolle",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# mA/kVp, Dixelgröße, Rotationswinkel und Rauschen"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Gerätebedingte Faktoren:** Brennfleckgröße, Abstände zwischen Quelle/Objekt/Detektor, Filtration, Strahlcharakteristik. **Vom Bediener wählbare Faktoren:** **mA, kVp, Belichtungsdauer**. Viele in der Quelle besprochene DVT-Anlagen arbeiten **mit 90 kVp oder weniger**, einige bis etwa **120 kVp**. Die Anpassungsmöglichkeiten reichen von festen Parametern über Patientengrößen-Presets bis zu manueller Wahl."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**ALARA / strahlenschutzrechtliche Optimierung:** ausreichende **diagnostische Bildqualität bei möglichst niedriger angemessener Exposition**. Bei größenabhängiger Anpassung wird in der Quelle oft **mA-Reduktion vor starker kVp-Änderung** bevorzugt; mA beeinflusst die Dosis annähernd proportional. Eine Erhöhung um **10 kVp** könne bei ansonsten gleichen Parametern die Dosis ungefähr verdoppeln – eine geräteabhängige historische Faustregel. Höhere kVp können bei **metallischen Implantaten/Wurzelfüllungen** zur Verminderung von Strahlenaufhärtung beitragen. **AEC** ist in der historischen DVT-Marktübersicht deutlich weniger verbreitet als bei MDCT."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kleinere Detektorelemente (Dixel)** können räumliche Details besser abtasten, erhalten pro Element aber **weniger Photonen** und erzeugen **mehr Quantenrauschen**; hochauflösende DVT kann daher **mehr Dosis** zur Aufrechterhaltung eines akzeptablen Signal-Rausch-Verhältnisses erfordern. **Detektor-Binning** fasst benachbarte Pixel horizontal/vertikal zusammen und verringert die Datenmenge; **Akquisitionsvoxel** und nachträglich **rekonstruierte Voxelgröße** unterscheiden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Projektionszahl hängt von **Detektorbildrate, Rotationswinkel und Rotationsgeschwindigkeit** ab. Höhere Bildrate kann **Rauschen und Metallartefakte senken**, kostet bei gleichen Einzelparametern Dosis und Rekonstruktionszeit. **Schnellscans** mit weniger Projektionen sparen Dosis, können aber für feine diagnostische Fragen unzureichend sein. Eine **Teilrotation** (etwa 200–270° statt 360°) spart Aufnahmezeit und Dosis, kann jedoch **Limited-Angle-Artefakte**, orientierte Randstreifen, Cupping und Photon-Starvation begünstigen. Kürzere Scans sind möglich durch höhere Frame Rate, weniger Projektionen oder kleineren Rotationsbogen; im Quellvergleich hat **höhere Frame Rate** die beste Rekonstruktionsqualität."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Meist hat DVT eine **herstellerseitig vorgegebene Primärrekonstruktion** statt individuell auswählbarer MDCT-Kernels. Neuere Verfahren umfassen **iterative/deep-learning-basierte Rekonstruktion, Metal Artifact Reduction (MAR)** und **Motion Artifact Correction (MAC)**. Ihre Wirksamkeit hängt vom Produkt ab."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-29.webp",
+              "alt": "DVT zur Beurteilung eines Implantatstandorts",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/23dbc6524ab031eb3183234195e3b7614139e40030433d555b62857c9c9b34d9.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "DVT zur Beurteilung eines Implantatstandorts"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.29)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:27898",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "27898",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT-FOV, Kollimation, Exposition und Auflösungsprotokolle",
+      "prompt": "Wie funktioniert Stitching, und welche Strahlenbelastung entsteht im Überlappungsbereich?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie funktioniert Stitching, und welche Strahlenbelastung entsteht im Überlappungsbereich?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein 360°-Scan wird mathematisch ohne weitere Bestrahlung verlängert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zwei Detektoren nehmen gleichzeitig ohne Mehrdosis auf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Benachbarte überlappende Volumina werden anhand gleicher Landmarken verbunden; im Überlappungsfeld erfolgt eine doppelte Exposition."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Einzelscan wird allein durch Extrapolation verlängert."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Ein 360°-Scan wird mathematisch ohne weitere Bestrahlung verlängert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein 360°-Scan wird mathematisch ohne weitere Bestrahlung verlängert."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Zwei Detektoren nehmen gleichzeitig ohne Mehrdosis auf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zwei Detektoren nehmen gleichzeitig ohne Mehrdosis auf."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Benachbarte überlappende Volumina werden anhand gleicher Landmarken verbunden; im Überlappungsfeld erfolgt eine doppelte Exposition.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Benachbarte überlappende Volumina werden anhand gleicher Landmarken verbunden; im Überlappungsfeld erfolgt eine doppelte Exposition."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Ein Einzelscan wird allein durch Extrapolation verlängert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Einzelscan wird allein durch Extrapolation verlängert."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "cfc37b776232baf76e784ef8219a2ba4185333e4492f5595886995fe4f21346b"
+        ],
+        "correctOptionTexts": [
+          "Benachbarte überlappende Volumina werden anhand gleicher Landmarken verbunden; im Überlappungsfeld erfolgt eine doppelte Exposition."
+        ],
+        "explanation": "Stitching benötigt mehrere echte Aufnahmen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Stitching benötigt mehrere echte Aufnahmen."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Ein 360°-Scan wird mathematisch ohne weitere Bestrahlung verlängert.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Ein 360°-Scan wird mathematisch ohne weitere Bestrahlung verlängert."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Zwei Detektoren nehmen gleichzeitig ohne Mehrdosis auf.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Zwei Detektoren nehmen gleichzeitig ohne Mehrdosis auf."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Benachbarte überlappende Volumina werden anhand gleicher Landmarken verbunden; im Überlappungsfeld erfolgt eine doppelte Exposition.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Benachbarte überlappende Volumina werden anhand gleicher Landmarken verbunden; im Überlappungsfeld erfolgt eine doppelte Exposition."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Ein Einzelscan wird allein durch Extrapolation verlängert.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Ein Einzelscan wird allein durch Extrapolation verlängert."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:22:44.585Z"
+      }
+    },
+    {
+      "id": "question:27899",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "27899",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT-FOV, Kollimation, Exposition und Auflösungsprotokolle",
+      "prompt": "Was unterscheidet mechanische und elektronische Kollimation?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was unterscheidet mechanische und elektronische Kollimation?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Metallblenden begrenzen das reale Strahlenfeld; elektronisches Abschneiden bereits erfasster Randdaten spart diese Exposition nicht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mechanische Blenden führen immer zu höherer Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide bestehen ausschließlich aus Blenden an der Röhre."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Elektronische Kollimation schützt immer besser als reale Blenden."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Metallblenden begrenzen das reale Strahlenfeld; elektronisches Abschneiden bereits erfasster Randdaten spart diese Exposition nicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Metallblenden begrenzen das reale Strahlenfeld; elektronisches Abschneiden bereits erfasster Randdaten spart diese Exposition nicht."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Mechanische Blenden führen immer zu höherer Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mechanische Blenden führen immer zu höherer Dosis."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Beide bestehen ausschließlich aus Blenden an der Röhre.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide bestehen ausschließlich aus Blenden an der Röhre."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Elektronische Kollimation schützt immer besser als reale Blenden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Elektronische Kollimation schützt immer besser als reale Blenden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "5abc332c30a7a21c33957dbec37783a4567b401de123c3f25baa7e896d5eb452"
+        ],
+        "correctOptionTexts": [
+          "Metallblenden begrenzen das reale Strahlenfeld; elektronisches Abschneiden bereits erfasster Randdaten spart diese Exposition nicht."
+        ],
+        "explanation": "Digitales Cropping kann eine schon erfolgte Bestrahlung nicht verhindern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Digitales Cropping kann eine schon erfolgte Bestrahlung nicht verhindern."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Metallblenden begrenzen das reale Strahlenfeld; elektronisches Abschneiden bereits erfasster Randdaten spart diese Exposition nicht.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Metallblenden begrenzen das reale Strahlenfeld; elektronisches Abschneiden bereits erfasster Randdaten spart diese Exposition nicht."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Mechanische Blenden führen immer zu höherer Dosis.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Mechanische Blenden führen immer zu höherer Dosis."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Beide bestehen ausschließlich aus Blenden an der Röhre.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Beide bestehen ausschließlich aus Blenden an der Röhre."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Elektronische Kollimation schützt immer besser als reale Blenden.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Elektronische Kollimation schützt immer besser als reale Blenden."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:22:51.769Z"
+      }
+    },
+    {
+      "id": "question:27904",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "27904",
+      "sourceStepId": null,
+      "sourceProgress": "width: 57.1429%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT-FOV, Kollimation, Exposition und Auflösungsprotokolle",
+      "prompt": "Welchen Entwicklungsstand hatte AEC bei maxillofazialen DVT-Geräten in der Vorlage?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welchen Entwicklungsstand hatte AEC bei maxillofazialen DVT-Geräten in der Vorlage?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Im Vergleich mit MDCT war sie noch wenig verbreitet; eine automatische Anpassung an die Patientengröße könnte die manuelle Einstellung entlasten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "AEC war bei jedem DVT-Gerät bereits vorgeschrieben."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "AEC war physikalisch wegen gepulster Strahlung grundsätzlich unmöglich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "AEC war durch Behörden überall verboten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Im Vergleich mit MDCT war sie noch wenig verbreitet; eine automatische Anpassung an die Patientengröße könnte die manuelle Einstellung entlasten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Im Vergleich mit MDCT war sie noch wenig verbreitet; eine automatische Anpassung an die Patientengröße könnte die manuelle Einstellung entlasten."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "AEC war bei jedem DVT-Gerät bereits vorgeschrieben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AEC war bei jedem DVT-Gerät bereits vorgeschrieben."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "AEC war physikalisch wegen gepulster Strahlung grundsätzlich unmöglich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AEC war physikalisch wegen gepulster Strahlung grundsätzlich unmöglich."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "AEC war durch Behörden überall verboten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AEC war durch Behörden überall verboten."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "82fd3159e2a87e84bd5b0e8f24596b35a8a28ed59f62c9795e0a64bcda8239ff"
+        ],
+        "correctOptionTexts": [
+          "Im Vergleich mit MDCT war sie noch wenig verbreitet; eine automatische Anpassung an die Patientengröße könnte die manuelle Einstellung entlasten."
+        ],
+        "explanation": "Die historische Marktbeschreibung ist keine Aussage über jedes aktuelle Gerät.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die historische Marktbeschreibung ist keine Aussage über jedes aktuelle Gerät."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Im Vergleich mit MDCT war sie noch wenig verbreitet; eine automatische Anpassung an die Patientengröße könnte die manuelle Einstellung entlasten.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Im Vergleich mit MDCT war sie noch wenig verbreitet; eine automatische Anpassung an die Patientengröße könnte die manuelle Einstellung entlasten."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "AEC war bei jedem DVT-Gerät bereits vorgeschrieben.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "AEC war bei jedem DVT-Gerät bereits vorgeschrieben."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "AEC war physikalisch wegen gepulster Strahlung grundsätzlich unmöglich.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "AEC war physikalisch wegen gepulster Strahlung grundsätzlich unmöglich."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "AEC war durch Behörden überall verboten.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "AEC war durch Behörden überall verboten."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:22:58.947Z"
+      }
+    },
+    {
+      "id": "question:27905",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "27905",
+      "sourceStepId": null,
+      "sourceProgress": "width: 71.4286%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT-FOV, Kollimation, Exposition und Auflösungsprotokolle",
+      "prompt": "Welche Kette folgt aus einer Verkleinerung der Dixelgröße?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Kette folgt aus einer Verkleinerung der Dixelgröße?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mehr Photonen und automatisch weniger Rauschen bei immer geringerer Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur größere Dateien, Rauschen und Dosis bleiben grundsätzlich gleich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bessere nominelle räumliche Abtastung, aber weniger Photonen pro Element, mehr Rauschen und eventuell höherer Dosisbedarf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Detektorgröße ist für räumliche Auflösung belanglos."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Mehr Photonen und automatisch weniger Rauschen bei immer geringerer Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mehr Photonen und automatisch weniger Rauschen bei immer geringerer Dosis."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Nur größere Dateien, Rauschen und Dosis bleiben grundsätzlich gleich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur größere Dateien, Rauschen und Dosis bleiben grundsätzlich gleich."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Bessere nominelle räumliche Abtastung, aber weniger Photonen pro Element, mehr Rauschen und eventuell höherer Dosisbedarf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bessere nominelle räumliche Abtastung, aber weniger Photonen pro Element, mehr Rauschen und eventuell höherer Dosisbedarf."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Die Detektorgröße ist für räumliche Auflösung belanglos.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Detektorgröße ist für räumliche Auflösung belanglos."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "f5e744cf8b534f2f06d66853e7b535bc5d0a69e0436ae31d21271ff3d947f600"
+        ],
+        "correctOptionTexts": [
+          "Bessere nominelle räumliche Abtastung, aber weniger Photonen pro Element, mehr Rauschen und eventuell höherer Dosisbedarf."
+        ],
+        "explanation": "Auflösungsgewinn kann mit schlechterer Quantenstatistik erkauft werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Auflösungsgewinn kann mit schlechterer Quantenstatistik erkauft werden."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Mehr Photonen und automatisch weniger Rauschen bei immer geringerer Dosis.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Mehr Photonen und automatisch weniger Rauschen bei immer geringerer Dosis."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Nur größere Dateien, Rauschen und Dosis bleiben grundsätzlich gleich.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Nur größere Dateien, Rauschen und Dosis bleiben grundsätzlich gleich."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Bessere nominelle räumliche Abtastung, aber weniger Photonen pro Element, mehr Rauschen und eventuell höherer Dosisbedarf.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Bessere nominelle räumliche Abtastung, aber weniger Photonen pro Element, mehr Rauschen und eventuell höherer Dosisbedarf."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Die Detektorgröße ist für räumliche Auflösung belanglos.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Detektorgröße ist für räumliche Auflösung belanglos."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:23:06.239Z"
+      }
+    },
+    {
+      "id": "question:27909",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "27909",
+      "sourceStepId": null,
+      "sourceProgress": "width: 85.7143%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT-FOV, Kollimation, Exposition und Auflösungsprotokolle",
+      "prompt": "Welche Folgen kann ein verkürzter DVT-Rotationsbogen haben?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Folgen kann ein verkürzter DVT-Rotationsbogen haben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Unveränderte Qualität unabhängig von fehlenden Winkeln."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Höhere Dosis und grundsätzlich geringeres Rauschen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weniger Aufnahmezeit/Dosis, jedoch mehr Rauschen und mögliche Limited-Angle- oder Interpolationsartefakte."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kein Effekt auf Hartgewebsbildgebung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Unveränderte Qualität unabhängig von fehlenden Winkeln.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Unveränderte Qualität unabhängig von fehlenden Winkeln."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Höhere Dosis und grundsätzlich geringeres Rauschen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Höhere Dosis und grundsätzlich geringeres Rauschen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Weniger Aufnahmezeit/Dosis, jedoch mehr Rauschen und mögliche Limited-Angle- oder Interpolationsartefakte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weniger Aufnahmezeit/Dosis, jedoch mehr Rauschen und mögliche Limited-Angle- oder Interpolationsartefakte."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Kein Effekt auf Hartgewebsbildgebung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kein Effekt auf Hartgewebsbildgebung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "829b90a7257b3761c95798e929163d141fc0b90dcb524a8dde7fd6fb60aecbe0"
+        ],
+        "correctOptionTexts": [
+          "Weniger Aufnahmezeit/Dosis, jedoch mehr Rauschen und mögliche Limited-Angle- oder Interpolationsartefakte."
+        ],
+        "explanation": "Fehlende Projektionen können trotz Rechenverfahren die Rekonstruktion begrenzen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Fehlende Projektionen können trotz Rechenverfahren die Rekonstruktion begrenzen."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Unveränderte Qualität unabhängig von fehlenden Winkeln.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Unveränderte Qualität unabhängig von fehlenden Winkeln."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Höhere Dosis und grundsätzlich geringeres Rauschen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Höhere Dosis und grundsätzlich geringeres Rauschen."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Weniger Aufnahmezeit/Dosis, jedoch mehr Rauschen und mögliche Limited-Angle- oder Interpolationsartefakte.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Weniger Aufnahmezeit/Dosis, jedoch mehr Rauschen und mögliche Limited-Angle- oder Interpolationsartefakte."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Kein Effekt auf Hartgewebsbildgebung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Kein Effekt auf Hartgewebsbildgebung."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:23:13.845Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:d88d7e4ca7be9006eeb1f2991ca023d34384a4ef08acb44d95191e1b22593a78",
+      "at": "2026-11-17T17:22:06.754Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:422d4dd851b4afd8f0889b3028f930cac4b7feb9dd2987e6c35df9153c389a36",
+      "at": "2026-11-17T17:22:08.904Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:27898",
+      "at": "2026-11-17T17:22:10.515Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:27899",
+      "at": "2026-11-17T17:22:46.181Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:27904",
+      "at": "2026-11-17T17:22:53.401Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:27905",
+      "at": "2026-11-17T17:23:00.558Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:27909",
+      "at": "2026-11-17T17:23:07.877Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "warnings": [],
+  "theoryPageCount": 2,
+  "questionCount": 5,
+  "completion": {
+    "heading": "Herzlichen Glückwunsch!",
+    "at": "2026-11-17T17:23:15.974Z"
+  },
+  "validation": {
+    "issues": [],
+    "countsVerified": false,
+    "sourceFinished": true
+  }
+}

@@ -1,0 +1,1380 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1032/lesson.json",
+  "id": "1032",
+  "title": "Lektion 135: Lernkontrolle – Differenzialdiagnostik der Wurzelresorption",
+  "specialtyKey": "67add4f767c7e6ed",
+  "chapter": {
+    "id": "221",
+    "title": "Kapitel 27: Ursachen, Diagnostik und Behandlung von Wurzelresorptionen",
+    "position": 27
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "question:15757",
+      "sourceId": "15757",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "acf2da9e7f7eee97de1c2aef8caf1e5a10698052fc476764d0292896cf268cd8",
+      "position": 1,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was haben Prädentin und Präzement gemeinsam?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was haben Prädentin und Präzement gemeinsam?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "9512d8d0ed809ba9c51868762e811f1d15a5e091bf3b647dde423869bcaf495e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Beide sind nichtmineralisierte schützende Gewebeschichten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide sind nichtmineralisierte schützende Gewebeschichten."
+            }
+          ]
+        },
+        {
+          "id": "f944e3355a31fc4f11c7bdb6d2f9754aa1d083f1c199226caee1ce36d07272b0",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Beide sind die härtesten mineralisierten Gewebe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide sind die härtesten mineralisierten Gewebe."
+            }
+          ]
+        },
+        {
+          "id": "20653b3b1e3689c48a8a5b56a59a06cc88c4ed2fa61f7405062aaccb0791cf99",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie kommen nur bei Milchzähnen vor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie kommen nur bei Milchzähnen vor."
+            }
+          ]
+        },
+        {
+          "id": "21493190d3337ce5f9db7220b79bae9b37ccce48b350493041c7535cd286ab0e",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beide gehen nach Zahndurchbruch vollständig verloren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide gehen nach Zahndurchbruch vollständig verloren."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "9512d8d0ed809ba9c51868762e811f1d15a5e091bf3b647dde423869bcaf495e"
+        ],
+        "explanation": "Ihre noch nicht mineralisierte Oberfläche erschwert die Anheftung klastischer Zellen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Ihre noch nicht mineralisierte Oberfläche erschwert die Anheftung klastischer Zellen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:25:45.664Z"
+      }
+    },
+    {
+      "id": "question:15761",
+      "sourceId": "15761",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 7.69231%;",
+      "contentKey": "c37f6f5dce485b1148ecee30da573fe32c8100075c42789f4204ed4f9d4d9743",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Resorption kann nach Beseitigung der mechanischen Ursache meist relativ rasch zum Stillstand kommen?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Resorption kann nach Beseitigung der mechanischen Ursache meist relativ rasch zum Stillstand kommen?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "79c39e5337d2beb8d89f50eca6935dcba6eef939c511851cf19d0eefff78823c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Invasive zervikale Resorption in jedem Fall.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Invasive zervikale Resorption in jedem Fall."
+            }
+          ]
+        },
+        {
+          "id": "7dd13043ea0506ac3888c239c3056b0d6d367c94595b0cea36120c66ad52d7a2",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Aktive interne entzündliche Resorption ohne Pulpatherapie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aktive interne entzündliche Resorption ohne Pulpatherapie."
+            }
+          ]
+        },
+        {
+          "id": "abc2697f61602f2cd1cf33f8912aef5ea7eda556121b10cd42a601a0aef1b57a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausgedehnte laterale externe infektionsbedingte Resorption.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausgedehnte laterale externe infektionsbedingte Resorption."
+            }
+          ]
+        },
+        {
+          "id": "8cd3184b030dae7640b85d211d07c46d2fd250bd7687af62b7811783566b4898",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Druckresorption.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Druckresorption."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8cd3184b030dae7640b85d211d07c46d2fd250bd7687af62b7811783566b4898"
+        ],
+        "explanation": "Eine Druckquelle wie zu hohe orthodontische Kräfte muss beseitigt werden.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Eine Druckquelle wie zu hohe orthodontische Kräfte muss beseitigt werden."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:26:55.718Z"
+      }
+    },
+    {
+      "id": "question:15765",
+      "sourceId": "15765",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "19f9f1b5a1c0e76cb3bdeecdd61f31a6323556cb605012f0cca58bba1b3cd47c",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was ist am pauschalen Beginn einer Wurzelkanalbehandlung bei jeder Resorption falsch?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was ist am pauschalen Beginn einer Wurzelkanalbehandlung bei jeder Resorption falsch?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "f67d911d259b8792449fa2c16fb4575cce2a8658df2e821fbbdbe0bc0d37b3df",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Endodontie stoppt ausnahmslos alle Typen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Endodontie stoppt ausnahmslos alle Typen."
+            }
+          ]
+        },
+        {
+          "id": "33c672e84e63bff1ecf59491b94cbb5639e6274f6c4d89ff1a4f6a8a00b2117e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Eine Wurzelkanalbehandlung ist bei Resorption immer verboten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine Wurzelkanalbehandlung ist bei Resorption immer verboten."
+            }
+          ]
+        },
+        {
+          "id": "8bd3310414beb0872fc07427412503b74eea7761eac18f1ca999b6d5833e62ec",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Jede Endodontie verschlechtert jede Resorption.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jede Endodontie verschlechtert jede Resorption."
+            }
+          ]
+        },
+        {
+          "id": "0f3b6bcc836c1d13110d7483be04f310479dd13359557aad5fe56e7be95eac0f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bei äußerem nichtinfektiösem Auslöser wird der eigentliche Stimulus durch Endodontie nicht entfernt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei äußerem nichtinfektiösem Auslöser wird der eigentliche Stimulus durch Endodontie nicht entfernt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "0f3b6bcc836c1d13110d7483be04f310479dd13359557aad5fe56e7be95eac0f"
+        ],
+        "explanation": "Die Lokalisation der Ursache muss vor jeder Behandlung geklärt werden.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Lokalisation der Ursache muss vor jeder Behandlung geklärt werden."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:26:59.063Z"
+      }
+    },
+    {
+      "id": "question:15766",
+      "sourceId": "15766",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 20%;",
+      "contentKey": "0b5e72a415e4432de804a22209e3786b1fd9465fffde6a5a9563ac6757ae8037",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Veränderung gehört nicht zu typischen prädisponierenden Ereignissen einer internen Resorption?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Veränderung gehört nicht zu typischen prädisponierenden Ereignissen einer internen Resorption?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "649ce6ddcdf53cdaa8d6e6b6a66cfcee2aa290c8a4aa143a386e8bc74ae08cc4",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Orthodontische Zahnbewegung als alleinige mechanische Belastung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Orthodontische Zahnbewegung als alleinige mechanische Belastung."
+            }
+          ]
+        },
+        {
+          "id": "6aa752704dd07401ebb172723d4f45bad124fe2d0d706da8ff875a25b5e38226",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zahntrauma.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zahntrauma."
+            }
+          ]
+        },
+        {
+          "id": "76b3e1edb80066c056a4bcec34491d52ae6ba36e881bc107ec9a9240befe88b2",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Pulpotomie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Pulpotomie."
+            }
+          ]
+        },
+        {
+          "id": "7480dd815d326e8b3091c9229047745aca6b3b4582c06130df8cfbb448e5e4c9",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Restaurative Präparation ohne ausreichende Kühlung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Restaurative Präparation ohne ausreichende Kühlung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "649ce6ddcdf53cdaa8d6e6b6a66cfcee2aa290c8a4aa143a386e8bc74ae08cc4"
+        ],
+        "explanation": "Orthodontie wird vor allem mit Druckresorption und als Assoziation der ECR diskutiert.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Orthodontie wird vor allem mit Druckresorption und als Assoziation der ECR diskutiert."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:27:02.598Z"
+      }
+    },
+    {
+      "id": "question:15770",
+      "sourceId": "15770",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 25%;",
+      "contentKey": "6fd82de85bf6caa8a7dae0709c4913dfce73bfe497f05fef1bcc46368b900660",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum darf man bei interner aktiver Resorption nicht auf vollständige Pulpanekrose warten?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum darf man bei interner aktiver Resorption nicht auf vollständige Pulpanekrose warten?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "212eada401f74131bf9670d1c57f1b050d7a8779c7af8e30d48e515ec022525b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Bis dahin kann die Resorption weitergehen und irreversibel Dentin zerstören.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bis dahin kann die Resorption weitergehen und irreversibel Dentin zerstören."
+            }
+          ]
+        },
+        {
+          "id": "83a149600c20dfa971ebb9bfc7634fbb06cefd335914e3585578b767b893da4a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Eine vollständige Nekrose ist grundsätzlich biologisch ausgeschlossen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine vollständige Nekrose ist grundsätzlich biologisch ausgeschlossen."
+            }
+          ]
+        },
+        {
+          "id": "7c38bf48b2c58983c3c7cbd47854e3cee5152d5a1ae06a28a89552cbd4a9b7f4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Eine Nekrose verstärkt in jedem Fall die interne Resorption.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine Nekrose verstärkt in jedem Fall die interne Resorption."
+            }
+          ]
+        },
+        {
+          "id": "bad06cad6a2280e027d64d6e101a48a1e4c46c72ea2354795a9c5d3627f46fdb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil alle Patienten währenddessen ständig heftigen Schmerz hätten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil alle Patienten währenddessen ständig heftigen Schmerz hätten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "212eada401f74131bf9670d1c57f1b050d7a8779c7af8e30d48e515ec022525b"
+        ],
+        "explanation": "Ein möglicherweise späterer Stillstand ist keine verantwortbare Therapie.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Ein möglicherweise späterer Stillstand ist keine verantwortbare Therapie."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:26:07.862Z"
+      }
+    },
+    {
+      "id": "question:15773",
+      "sourceId": "15773",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 31.25%;",
+      "contentKey": "d1cfea61438a3238f3feb31e5dc9a1aac50b854e154653d5b85942881ef62910",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum verschlechtert die Perforation häufig die Prognose einer inneren Resorption?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum verschlechtert die Perforation häufig die Prognose einer inneren Resorption?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "98dc2a53ed8720131e8ce510c90d499afc3718479655fd1a9c2dff5c80cdf538",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ausschließlich durch Farbveränderung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich durch Farbveränderung."
+            }
+          ]
+        },
+        {
+          "id": "6eface9d0b7189997c5a530319d7a1861dd7c48e565f2b65dbe16fd959b5b609",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil sie jede Pulpa sofort irreversibel nekrotisch macht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil sie jede Pulpa sofort irreversibel nekrotisch macht."
+            }
+          ]
+        },
+        {
+          "id": "0ef5a74656f272d2bbeaee579626d8289fab94f08e4da7ec53e177a5a2883ef7",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil danach überhaupt kein Zugang zum Kanal möglich ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil danach überhaupt kein Zugang zum Kanal möglich ist."
+            }
+          ]
+        },
+        {
+          "id": "ea7a84d2f6d03106d2e80a404c166e75ed16f5d6905c280a21827418119edb2c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil eine zusätzliche Verbindung zwischen Kanallumen und Parodont bakterien­dicht versorgt werden muss.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil eine zusätzliche Verbindung zwischen Kanallumen und Parodont bakterien­dicht versorgt werden muss."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ea7a84d2f6d03106d2e80a404c166e75ed16f5d6905c280a21827418119edb2c"
+        ],
+        "explanation": "Die Perforation erschwert den zuverlässigen Verschluss.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Perforation erschwert den zuverlässigen Verschluss."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:26:13.346Z"
+      }
+    },
+    {
+      "id": "question:15775",
+      "sourceId": "15775",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "62d0b75e35bb9245249eaf3fea0b07a035be697b803bde31df2fb35415f1e44a",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Entstehungszuordnung ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Entstehungszuordnung ist richtig?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "9ea51dbae6664cd72b8192b9870e1209a718dcf197ab8b425d6aa9a8c0e4ba1a",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Apikale externe Entzündungsresorption aus pulpaler apikaler Entzündung, laterale oft nach schwerer Luxation/Avulsion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Apikale externe Entzündungsresorption aus pulpaler apikaler Entzündung, laterale oft nach schwerer Luxation/Avulsion."
+            }
+          ]
+        },
+        {
+          "id": "3c4a00b77ee6afd8131d3473cb55caa3d99a8563e18e98fea32289a0bbaf62d8",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Apikale immer ausschließlich Trauma, laterale immer nur pulpale Entzündung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Apikale immer ausschließlich Trauma, laterale immer nur pulpale Entzündung."
+            }
+          ]
+        },
+        {
+          "id": "9505f23d2d1650390b7e95eba88710cdded69241bba7b473ec6e2c43e0000efe",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Apikale durch Orthodontie, laterale durch Herpes.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Apikale durch Orthodontie, laterale durch Herpes."
+            }
+          ]
+        },
+        {
+          "id": "e32715872f2c4a7b03b7350e805d00c0a7e6327b65f942449afd6fb8b58525e8",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beide nur durch internes Bleaching.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide nur durch internes Bleaching."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "9ea51dbae6664cd72b8192b9870e1209a718dcf197ab8b425d6aa9a8c0e4ba1a"
+        ],
+        "explanation": "Die Herkunft des auslösenden Stimulus beeinflusst die Wirksamkeit endodontischer Therapie.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Herkunft des auslösenden Stimulus beeinflusst die Wirksamkeit endodontischer Therapie."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:27:05.916Z"
+      }
+    },
+    {
+      "id": "question:15780",
+      "sourceId": "15780",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 41.1765%;",
+      "contentKey": "ba607938acffca57c49a1c85690e542c724b8de034dcf5afb93f4c529c5d3010",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Veränderung kann eine Druckresorption verursachen?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Veränderung kann eine Druckresorption verursachen?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8d92ab0cee91693c3f59cb8903c1e11c795b865b0ec66a8f18d1bb51af2c2ceb",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sekundärkaries unter einer Krone.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sekundärkaries unter einer Krone."
+            }
+          ]
+        },
+        {
+          "id": "a14057bb7d26027697f4c8795b4ee1d6015282d6d80817a8735b8c9bd2973932",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Langsam wachsende Kieferzyste bzw. Tumor mit dauerhaftem Druck.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Langsam wachsende Kieferzyste bzw. Tumor mit dauerhaftem Druck."
+            }
+          ]
+        },
+        {
+          "id": "00fe787b862e17d59a4ec36bebe0d766e5285ffc22d4035d9fd019d54e50b721",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Allein Pulpanekrose.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein Pulpanekrose."
+            }
+          ]
+        },
+        {
+          "id": "4f6a26a2c68f83fc4020f0bd0be398e5a5cb5db444bd9e31c91d1feb350c2c0f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Allein internes Bleaching.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein internes Bleaching."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a14057bb7d26027697f4c8795b4ee1d6015282d6d80817a8735b8c9bd2973932"
+        ],
+        "explanation": "Mechanische Dauerbelastung kann den Zementschutz verletzen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Mechanische Dauerbelastung kann den Zementschutz verletzen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:26:24.196Z"
+      }
+    },
+    {
+      "id": "question:15782",
+      "sourceId": "15782",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 47.0588%;",
+      "contentKey": "363fc42c2a0f0f9101fea66282c44895320cdbd0b7976031916c4cd0d82399f2",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum bleibt ECR häufig zunächst unerkannt?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum bleibt ECR häufig zunächst unerkannt?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "80e5a8d1f9e859c2d916ff6dd5e171b0a2a8463e8de79e14af56708eb8e600b2",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Durch starke sofortige Zahnverfärbung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch starke sofortige Zahnverfärbung."
+            }
+          ]
+        },
+        {
+          "id": "a1e3af451628786314a8154a8e0fa7192442976da8d3566d1ef7eafc229ff7f9",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Durch immer extreme akute Schmerzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch immer extreme akute Schmerzen."
+            }
+          ]
+        },
+        {
+          "id": "5958c9fb04ec02a6791d113f7540c1ac3d17bd899aab66fe30f78e244c83f374",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Wegen stets vollständiger Zahnlockerung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wegen stets vollständiger Zahnlockerung."
+            }
+          ]
+        },
+        {
+          "id": "1644ec1279ed097ac9161ee7e1ce3fff42ea67ee4e5d01beedc7b4fbd4003201",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Wegen häufig symptomarmem Verlauf und subgingivaler Lage.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wegen häufig symptomarmem Verlauf und subgingivaler Lage."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1644ec1279ed097ac9161ee7e1ce3fff42ea67ee4e5d01beedc7b4fbd4003201"
+        ],
+        "explanation": "Die Pulpa kann lange Zeit noch vital reagieren.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Pulpa kann lange Zeit noch vital reagieren."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:26:29.678Z"
+      }
+    },
+    {
+      "id": "question:15785",
+      "sourceId": "15785",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 52.9412%;",
+      "contentKey": "7f63573953e6a90933d6bf425c6497fd3b442813fcad8b756d61230e9ac917da",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Reihenfolge der ECR-Klassen ist im historischen Schema richtig?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Reihenfolge der ECR-Klassen ist im historischen Schema richtig?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "49db77de674ac00da1922ccc1c837e1352b4c98ce71db12454a9d16eb86dc25c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Über das koronale Drittel hinaus, tief, nahe Pulpa, klein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Über das koronale Drittel hinaus, tief, nahe Pulpa, klein."
+            }
+          ]
+        },
+        {
+          "id": "b83a5f1b0497760f906d14c8eee03d8ba8f9fa1fc3ae96eb06aefe7cba0dc0b3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nahe Pulpa, klein, tief, über Drittel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nahe Pulpa, klein, tief, über Drittel."
+            }
+          ]
+        },
+        {
+          "id": "7fb58e61b02793df58a82731edc3a664ca23dd8c70201790dd55d5977ae9a6ed",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Kleine Zervikalläsion, lokaler größerer Defekt, Einbruch ins koronale Wurzeldrittel, Ausdehnung darüber hinaus.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kleine Zervikalläsion, lokaler größerer Defekt, Einbruch ins koronale Wurzeldrittel, Ausdehnung darüber hinaus."
+            }
+          ]
+        },
+        {
+          "id": "1bca502a0cd571604fc85aaa8d129fd884183176a1f996340e0705a67d08bfa9",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Alle Klassen umfassen nur die Zervikalregion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Klassen umfassen nur die Zervikalregion."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "7fb58e61b02793df58a82731edc3a664ca23dd8c70201790dd55d5977ae9a6ed"
+        ],
+        "explanation": "Größe und Tiefe nehmen von Klasse 1 bis 4 zu.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Größe und Tiefe nehmen von Klasse 1 bis 4 zu."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:27:09.231Z"
+      }
+    },
+    {
+      "id": "question:15787",
+      "sourceId": "15787",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 55.5556%;",
+      "contentKey": "984e4d060aaa04eafda662d2314b74264d702c074060c997896c6ed75eec8549",
+      "position": 11,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Welche stark ätzende Säure nennt die historische Quelle bei der Behandlung von ECR-Gewebsausläufern? […]",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche stark ätzende Säure nennt die historische Quelle bei der Behandlung von ECR-Gewebsausläufern? […]"
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "Trichloressigsäure",
+        "explanation": "Die historische Erwähnung ist keine pauschale aktuelle klinische Sicherheitsfreigabe.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die historische Erwähnung ist keine pauschale aktuelle klinische Sicherheitsfreigabe."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:26:40.579Z",
+        "textEvidence": {
+          "submittedText": "Trichloressigsäure",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        }
+      },
+      "letterLayout": {
+        "unit": "word",
+        "slotCount": 18,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "ä"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "e"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "s"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "r"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "u"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "e"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "c"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "g"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "r"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "s"
+          },
+          {
+            "key": "10",
+            "position": 11,
+            "text": "T"
+          },
+          {
+            "key": "11",
+            "position": 12,
+            "text": "i"
+          },
+          {
+            "key": "12",
+            "position": 13,
+            "text": "s"
+          },
+          {
+            "key": "13",
+            "position": 14,
+            "text": "h"
+          },
+          {
+            "key": "14",
+            "position": 15,
+            "text": "r"
+          },
+          {
+            "key": "15",
+            "position": 16,
+            "text": "i"
+          },
+          {
+            "key": "16",
+            "position": 17,
+            "text": "o"
+          },
+          {
+            "key": "17",
+            "position": 18,
+            "text": "l"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:15791",
+      "sourceId": "15791",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 61.1111%;",
+      "contentKey": "835b7255aecda4f2e7e3949afbccb96915d835239f32304a010acc9223689cbf",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was muss beim Beobachten einer externen zervikalen Resorption erklärt werden?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was muss beim Beobachten einer externen zervikalen Resorption erklärt werden?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7f21c2638a3ce8e429e5269f79598caecbbbeb1c1c3a5d1134dafaa84a13de4e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Läsion kann auch während der Beobachtung fortschreiten und eine Behandlungsänderung notwendig machen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Läsion kann auch während der Beobachtung fortschreiten und eine Behandlungsänderung notwendig machen."
+            }
+          ]
+        },
+        {
+          "id": "cd6c0c494b7d7f8f1769eb6ea869fb43f91f3945306eeefb0ceb4d88e67fa029",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nach zwei Jahren bildet sich die ganze Wurzel stets zurück.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nach zwei Jahren bildet sich die ganze Wurzel stets zurück."
+            }
+          ]
+        },
+        {
+          "id": "2ca75ea510ecadfe15a108dd957dab24164337b29143e304f1075732d2ea6122",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beobachtung bedeutet keine Termine mehr.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beobachtung bedeutet keine Termine mehr."
+            }
+          ]
+        },
+        {
+          "id": "9d14d8bf74b7f2e098b0e85e84fd2268a845ce5ac531795b459a0b69d6e55634",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Monitoring ist ausschließlich bei Klasse 1 erlaubt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Monitoring ist ausschließlich bei Klasse 1 erlaubt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "7f21c2638a3ce8e429e5269f79598caecbbbeb1c1c3a5d1134dafaa84a13de4e"
+        ],
+        "explanation": "Die Strategie erfordert wiederholte klinische und radiologische Untersuchungen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Strategie erfordert wiederholte klinische und radiologische Untersuchungen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:26:46.380Z"
+      }
+    },
+    {
+      "id": "question:15794",
+      "sourceId": "15794",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 66.6667%;",
+      "contentKey": "bf3547b0d1c94be2bf4b8d6005d348467689036fc7af53746b619e47f77fcb81",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein kaltesensibler Zahn zeigt einen zufällig gefundenen äußeren Defekt am Zahnhals nach Orthodontie. Warum spricht das gegen eine klassische interne Resorption?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein kaltesensibler Zahn zeigt einen zufällig gefundenen äußeren Defekt am Zahnhals nach Orthodontie. Warum spricht das gegen eine klassische interne Resorption?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "b34b1ed1993a84c80b48fcfb4c0cd1ca1ceb5e329be70b384fe2f26a557b4f03",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Orthodontie beweist interne Resorption.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Orthodontie beweist interne Resorption."
+            }
+          ]
+        },
+        {
+          "id": "d92da951783bec08efc1b30ce30747d270dc36f49f67363094d18a9658a1b895",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Interne Resorption ist immer akut stark schmerzhaft.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Interne Resorption ist immer akut stark schmerzhaft."
+            }
+          ]
+        },
+        {
+          "id": "86122e1d5c030f65fa1aae3ad0bfe566dc2738b6dda2276e420f383f359c569b",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie kommt nur bei Milchzähnen vor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie kommt nur bei Milchzähnen vor."
+            }
+          ]
+        },
+        {
+          "id": "0b624c950ea0c963528cc782888e1d4bae7fc1bfa5bdaed114da9704c6422d35",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Eine typische interne Läsion ist mit dem Pulpakanallumen kontinuierlich verbunden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine typische interne Läsion ist mit dem Pulpakanallumen kontinuierlich verbunden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "0b624c950ea0c963528cc782888e1d4bae7fc1bfa5bdaed114da9704c6422d35"
+        ],
+        "explanation": "Die räumliche Beziehung zur Pulpa ist ein wesentlicher differenzialdiagnostischer Hinweis.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die räumliche Beziehung zur Pulpa ist ein wesentlicher differenzialdiagnostischer Hinweis."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:27:12.742Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "question:15757",
+      "at": "2026-11-16T11:25:41.587Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:15761",
+      "at": "2026-11-16T11:25:47.264Z",
+      "progress": "width: 7.69231%;"
+    },
+    {
+      "stepId": "question:15765",
+      "at": "2026-11-16T11:25:52.843Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:15766",
+      "at": "2026-11-16T11:25:58.169Z",
+      "progress": "width: 20%;"
+    },
+    {
+      "stepId": "question:15770",
+      "at": "2026-11-16T11:26:03.703Z",
+      "progress": "width: 25%;"
+    },
+    {
+      "stepId": "question:15773",
+      "at": "2026-11-16T11:26:09.428Z",
+      "progress": "width: 31.25%;"
+    },
+    {
+      "stepId": "question:15775",
+      "at": "2026-11-16T11:26:14.952Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:15780",
+      "at": "2026-11-16T11:26:20.457Z",
+      "progress": "width: 41.1765%;"
+    },
+    {
+      "stepId": "question:15782",
+      "at": "2026-11-16T11:26:25.800Z",
+      "progress": "width: 47.0588%;"
+    },
+    {
+      "stepId": "question:15785",
+      "at": "2026-11-16T11:26:31.274Z",
+      "progress": "width: 52.9412%;"
+    },
+    {
+      "stepId": "question:15787",
+      "at": "2026-11-16T11:26:36.334Z",
+      "progress": "width: 55.5556%;"
+    },
+    {
+      "stepId": "question:15791",
+      "at": "2026-11-16T11:26:42.195Z",
+      "progress": "width: 61.1111%;"
+    },
+    {
+      "stepId": "question:15794",
+      "at": "2026-11-16T11:26:47.992Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:15761",
+      "at": "2026-11-16T11:26:53.787Z",
+      "progress": "width: 68.4211%;"
+    },
+    {
+      "stepId": "question:15765",
+      "at": "2026-11-16T11:26:57.314Z",
+      "progress": "width: 73.6842%;"
+    },
+    {
+      "stepId": "question:15766",
+      "at": "2026-11-16T11:27:00.673Z",
+      "progress": "width: 78.9474%;"
+    },
+    {
+      "stepId": "question:15775",
+      "at": "2026-11-16T11:27:04.198Z",
+      "progress": "width: 84.2105%;"
+    },
+    {
+      "stepId": "question:15785",
+      "at": "2026-11-16T11:27:07.534Z",
+      "progress": "width: 89.4737%;"
+    },
+    {
+      "stepId": "question:15794",
+      "at": "2026-11-16T11:27:10.823Z",
+      "progress": "width: 94.7368%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

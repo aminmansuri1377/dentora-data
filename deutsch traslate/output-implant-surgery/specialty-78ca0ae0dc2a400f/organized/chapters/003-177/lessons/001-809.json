@@ -1,0 +1,2068 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/809/lesson.json",
+  "id": "809",
+  "title": "Lektion 1: Systemische Risikobewertung und ASA-Klassifikation",
+  "specialtyKey": "78ca0ae0dc2a400f",
+  "chapter": {
+    "id": "177",
+    "title": "Kapitel 3: Präoperative Patientenbeurteilung und medizinische Risikofaktoren",
+    "position": 3
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:be3e2dcdf1d93e1cfe68ff5c5ef6daad0077d0f1c4d8689586cf5f02756efc3d",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "d170e80fc8ac9fa4200ed5a8e6735d8e7bdcb308afedbe91bbb9c8c4735d679b",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# ASA als gemeinsame Sprache der präoperativen Risikostratifizierung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Vor einer elektiven Implantation müssen Allgemeinerkrankungen, Medikamente und mögliche Blutungsrisiken erhoben werden. **ASA I** beschreibt eine gesunde Person ohne systemische Erkrankung, **ASA II** eine milde, gut kompensierte systemische Erkrankung. **ASA IV/V** werden in der historischen Quelle als Situationen ohne Indikation zur **elektiven Implantatchirurgie** beschrieben; für ASA IV wird ausdrücklich „keine Behandlung“ genannt. Die Einstufung ersetzt keine individuelle anästhesiologische bzw. medizinische Beurteilung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein **Risikofaktor** ist nicht gleich eine **absolute Kontraindikation**: Er kann das Komplikationsrisiko erhöhen, ohne eine Intervention grundsätzlich auszuschließen. Er erfordert angepasste Planung, transparente Risikokommunikation, dokumentierte Einwilligung und gegebenenfalls engere Kontrollen. Ein möglicher Ausschlussgrund sollte zunächst auf **Behandelbarkeit und Reversibilität** geprüft werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Quelldarstellung verwendet eine vereinfachte Risikoentscheidungslogik: Befunde liegen entweder innerhalb akzeptabler Bedingungen, sind **kontrollierbare Risiken** oder begründen einen **vorläufigen Aufschub beziehungsweise Verzicht**. Aktuelle ASA-Kriterien und Versorgungsempfehlungen müssen separat konsultiert werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "svg",
+              "attributes": {
+                "viewBox": "0 0 880 430",
+                "width": "100%",
+                "role": "img",
+                "aria-label": "Oralchirurgische schematische Darstellung"
+              },
+              "children": [
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "856",
+                    "y": "32",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Von der Anamnese zur Operationsentscheidung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#7A8BD6",
+                    "stroke": "#7A8BD6",
+                    "stroke-width": "2",
+                    "x": "620",
+                    "y": "60",
+                    "width": "236",
+                    "height": "70"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "738",
+                    "y": "88",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Anamnese und Untersuchung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "738",
+                    "y": "112",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Medikation, Erkrankungen, Blutungsvorgeschichte"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "currentColor",
+                    "stroke-width": "2",
+                    "x1": "616",
+                    "y1": "95",
+                    "x2": "530",
+                    "y2": "95"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#7A8BD6",
+                    "stroke": "#7A8BD6",
+                    "stroke-width": "2",
+                    "x": "290",
+                    "y": "60",
+                    "width": "236",
+                    "height": "70"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "408",
+                    "y": "88",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Einstufung des Risikos"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "408",
+                    "y": "112",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "und ggf. erforderliche Laborwerte"
+                    }
+                  ]
+                },
+                {
+                  "tag": "line",
+                  "attributes": {
+                    "stroke": "currentColor",
+                    "stroke-width": "2",
+                    "x1": "408",
+                    "y1": "134",
+                    "x2": "408",
+                    "y2": "170"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "currentColor",
+                    "stroke": "currentColor",
+                    "stroke-width": "1.4",
+                    "x": "24",
+                    "y": "174",
+                    "width": "832",
+                    "height": "60"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "212",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zu welcher Kategorie gehört der Befund?"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#2E9E6B",
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "2",
+                    "x": "600",
+                    "y": "256",
+                    "width": "256",
+                    "height": "118"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "284",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Im Normalbereich"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "310",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Operationsplanung fortsetzen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "334",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "mit üblicher informierter Einwilligung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "358",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "und regulärem Recall"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#D6A756",
+                    "stroke": "#D6A756",
+                    "stroke-width": "2",
+                    "x": "312",
+                    "y": "256",
+                    "width": "256",
+                    "height": "118"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "544",
+                    "y": "284",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Risikofaktor"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "544",
+                    "y": "310",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Behandlung mit größerer Vorsicht"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "544",
+                    "y": "334",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Risiko dokumentieren, ärztlich abstimmen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "544",
+                    "y": "358",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "und Recall verdichten"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "stroke": "#E4572E",
+                    "stroke-width": "2",
+                    "x": "24",
+                    "y": "256",
+                    "width": "256",
+                    "height": "118"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "x": "256",
+                    "y": "284",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Absolute Kontraindikation"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "256",
+                    "y": "310",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aufschub oder keine Behandlung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "256",
+                    "y": "334",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei korrigierbarem Befund den Weg"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "256",
+                    "y": "358",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "zu geeigneten Bedingungen zeigen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "440",
+                    "y": "410",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Viele absolute Ausschlüsse sind vorübergehend: vor dem Nein fragen, ob der Zustand behandelbar ist"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Entscheidungsweg von der Anamnese bis zur Operation. Quelle: Misch’s Contemporary Implant Dentistry, 4. Aufl., Kap. 10"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:ad98c930882eba1918cda57cd6ccbf74795f810f8aa46e99bc48dda61ced4d1c",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "b1dc05c27c8ac08b77ae18a665340db791c681846eabbc24b70d4e6ae2715997",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Drei Bereiche der medizinischen Voruntersuchung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Diabetes/HbA1c:** Bei einem Nüchternblutzucker über **100 mg/dl** empfiehlt die Vorlage zusätzlich einen **HbA1c-Wert**. Als erwünschtes Diabetesziel nennt sie **unter 7 %**, und **über 8 %** betrachtet sie historisch als „absolute Kontraindikation“ für elektive Implantation. **Wichtig:** Dies sind schematische ältere Lehrschwellen, keine aktuelle allgemeingültige deutsche Operationsfreigabe. HbA1c beschreibt die mittlere Glukoselage über mehrere Monate; individuelle Zielwerte und Risikoabwägung müssen mit dem behandelnden Arzt erfolgen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Antikoagulation/INR:** Bei nicht antikoagulierten Patienten liegt der INR ungefähr bei **1**. Ein häufiges therapeutisches Ziel unter Vitamin-K-Antagonisten liegt bei **2–3**, bei manchen mechanischen Herzklappen kann die Zielspanne höher sein. Eine eigenmächtige Pause oder Umstellung der Antikoagulation ist gefährlich. Behandlungsplanung und eventuell erforderliche Änderungen sind **mit der zuständigen behandelnden Ärztin/dem Arzt** abzustimmen, gegebenenfalls mit zeitnahem INR."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Blutungsabklärung:** Die Quelle nennt Thrombozytenzahl, Blutungszeit, PT/INR, aPTT und Thrombinzeit. Die tatsächlich benötigte Diagnostik ist indikationsbezogen; speziell bei Vitamin-K-Antagonisten sind **INR und Prothrombinzeit** relevant. Nicht jeder dieser Tests ist als universelles Screening in der heutigen Praxis geeignet."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "svg",
+              "attributes": {
+                "viewBox": "0 0 880 440",
+                "width": "100%",
+                "role": "img",
+                "aria-label": "Oralchirurgische schematische Darstellung"
+              },
+              "children": [
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "856",
+                    "y": "32",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Von der Risikoklasse zu drei Kennzahlen"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#2E9E6B",
+                    "stroke": "#2E9E6B",
+                    "stroke-width": "1.8",
+                    "x": "470",
+                    "y": "58",
+                    "width": "386",
+                    "height": "120"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "86",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kandidat für elektive Operation"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "114",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gesund, keine Systemerkrankung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "140",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Milde bis mäßige Systemerkrankung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "164",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ASA-Klassen I und II"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "stroke": "#E4572E",
+                    "stroke-width": "1.8",
+                    "x": "470",
+                    "y": "192",
+                    "width": "386",
+                    "height": "96"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "x": "832",
+                    "y": "220",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Elektive Operation nicht indiziert"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "248",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ASA-Klassen IV und V"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "274",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Für ASA IV fordert die historische Quelle: keine elektive Behandlung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#D6A756",
+                    "stroke": "#D6A756",
+                    "stroke-width": "1.8",
+                    "x": "470",
+                    "y": "302",
+                    "width": "386",
+                    "height": "90"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "330",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Risikofaktor ist keine absolute Kontraindikation"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "356",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Risikofaktor verbietet nicht grundsätzlich eine Operation,"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "832",
+                    "y": "378",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "erhöht aber die Komplikationshäufigkeit deutlich"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#7A8BD6",
+                    "stroke": "#7A8BD6",
+                    "stroke-width": "1.8",
+                    "x": "24",
+                    "y": "58",
+                    "width": "410",
+                    "height": "102"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "410",
+                    "y": "86",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Diabetes"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "410",
+                    "y": "112",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Historisches Ziel: unter 7 %"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#E4572E",
+                    "x": "410",
+                    "y": "140",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Über 8 %: in der historischen Quelle als absolute Kontraindikation bezeichnet"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#7A8BD6",
+                    "stroke": "#7A8BD6",
+                    "stroke-width": "1.8",
+                    "x": "24",
+                    "y": "174",
+                    "width": "410",
+                    "height": "102"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "410",
+                    "y": "202",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Antikoagulation"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "410",
+                    "y": "228",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ohne Antikoagulation ungefähr 1"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "410",
+                    "y": "256",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Üblicher therapeutischer Bereich: 2–3"
+                    }
+                  ]
+                },
+                {
+                  "tag": "rect",
+                  "attributes": {
+                    "fill": "#7A8BD6",
+                    "stroke": "#7A8BD6",
+                    "stroke-width": "1.8",
+                    "x": "24",
+                    "y": "290",
+                    "width": "410",
+                    "height": "102"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "410",
+                    "y": "318",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Abklärung eines Blutungsrisikos"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "410",
+                    "y": "344",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Thrombozyten, Blutungszeit, Thrombinzeit"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "410",
+                    "y": "370",
+                    "text-anchor": "end",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "International Normalized Ratio und Prothrombinzeit"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "attributes": {
+                    "fill": "#172033",
+                    "x": "440",
+                    "y": "424",
+                    "text-anchor": "middle",
+                    "font-family": "Arial, sans-serif",
+                    "font-size": "12"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jede Kennzahl verlangt Entscheidung: fortfahren, verschieben oder mit behandelndem Arzt abstimmen"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Risikoklassifikation und drei wichtige präoperative Parameter. Quelle: Misch’s Contemporary Implant Dentistry, 4. Aufl., Kap. 10 (Medical Evaluation of the Dental Implant Patient)"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:10648",
+      "sourceId": "10648",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "e24b3901111b8d0f6e2232907a09da6ec6590777aa5adc1e2dff43792e6a96c3",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Für welche ASA-Gruppen wird in der historischen Quelle eine elektive Implantation als nicht indiziert beschrieben?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Für welche ASA-Gruppen wird in der historischen Quelle eine elektive Implantation als nicht indiziert beschrieben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur ASA III."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ASA I und II."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ASA IV und V."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Für keine ASA-Gruppe."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "46cfd55d21827927b7369505c9b8595aaeb1d9e6a0113363980db367c5d39750",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur ASA III.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur ASA III."
+            }
+          ]
+        },
+        {
+          "id": "eec8675fef410191d965c26259ec433fbd96de74ebf265b22b5c69e22d4488eb",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "ASA I und II.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ASA I und II."
+            }
+          ]
+        },
+        {
+          "id": "de9b7e0595557b9b8844e4a17b70ad707c1e9ea0ec2c79948d3b889908eeb047",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "ASA IV und V.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ASA IV und V."
+            }
+          ]
+        },
+        {
+          "id": "4ba7268605a577d2b2089f1bc072384a6ee9c5f1b16c1681404b550fea906ac2",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Für keine ASA-Gruppe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Für keine ASA-Gruppe."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "de9b7e0595557b9b8844e4a17b70ad707c1e9ea0ec2c79948d3b889908eeb047"
+        ],
+        "explanation": "Die Vorlage betrachtet ASA IV/V als Ausschluss für planbare Implantatoperationen. Die Aussage betrifft elektive Eingriffe, nicht medizinische Notfälle, und muss nach heutigem Risikomanagement individualisiert werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Vorlage betrachtet ASA IV/V als Ausschluss für planbare Implantatoperationen. Die Aussage betrifft elektive Eingriffe, nicht medizinische Notfälle, und muss nach heutigem Risikomanagement individualisiert werden."
+          }
+        ],
+        "observedAt": "2026-11-17T06:08:19.359Z"
+      }
+    },
+    {
+      "id": "question:10652",
+      "sourceId": "10652",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "023d4ce5f4216b45863b5711e81f1d2604c7a0194301d9f1cc1cd72738c99a55",
+      "position": 4,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Liegt der […]blutzucker über 100 mg/dl, verlangt die historische Quelle zusätzlich die HbA1c-Bestimmung.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Liegt der […]blutzucker über 100 mg/dl, verlangt die historische Quelle zusätzlich die HbA1c-Bestimmung."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ü"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "n"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "N"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "h"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "c"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "Nüchtern",
+        "explanation": "Der Nüchternblutzucker ist eine Momentaufnahme; HbA1c ergänzt Informationen über die längerfristige Stoffwechseleinstellung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Nüchternblutzucker ist eine Momentaufnahme; HbA1c ergänzt Informationen über die längerfristige Stoffwechseleinstellung."
+          }
+        ],
+        "observedAt": "2026-11-17T06:08:26.782Z"
+      },
+      "letterLayout": {
+        "unit": "letter",
+        "slotCount": 8,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "ü"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "n"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "r"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "t"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "e"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "N"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "h"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:10656",
+      "sourceId": "10656",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "8cbacfa45a7b0947acf609d7a14c6a8b5ac53fa4cc14c8eee163daf8f839fd8d",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine Person mit mechanischer Herzklappe unter Warfarin kündigt an, das Mittel vor der Implantation mehrere Tage selbst abzusetzen. Wie ist das Vorgehen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Person mit mechanischer Herzklappe unter Warfarin kündigt an, das Mittel vor der Implantation mehrere Tage selbst abzusetzen. Wie ist das Vorgehen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eigenständiges Absetzen fünf Tage zuvor empfehlen, weil Blutungen immer gefährlicher sind als Klappenthrombosen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Keinesfalls eigenmächtig absetzen; Änderungen nur in Abstimmung mit der behandelnden Ärztin/dem Arzt und mit geeigneter zeitnaher INR-Kontrolle."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ohne Prüfung operieren, da die Implantatoperation keine Blutungen verursache."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Warfarin ohne medizinische Rücksprache durch Aspirin ersetzen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "dd847a52876505e29912b4362677e5ca88b14e37420478cdec1e48d0d98ee8af",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Eigenständiges Absetzen fünf Tage zuvor empfehlen, weil Blutungen immer gefährlicher sind als Klappenthrombosen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eigenständiges Absetzen fünf Tage zuvor empfehlen, weil Blutungen immer gefährlicher sind als Klappenthrombosen."
+            }
+          ]
+        },
+        {
+          "id": "e2b2b810c3b08dc2bf14e13c8f7b76e27dce5b8f27eb21a4d5d4a0a935cb4289",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Keinesfalls eigenmächtig absetzen; Änderungen nur in Abstimmung mit der behandelnden Ärztin/dem Arzt und mit geeigneter zeitnaher INR-Kontrolle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keinesfalls eigenmächtig absetzen; Änderungen nur in Abstimmung mit der behandelnden Ärztin/dem Arzt und mit geeigneter zeitnaher INR-Kontrolle."
+            }
+          ]
+        },
+        {
+          "id": "d5fa78f4c09c3691d58a76726af1b607d2043a0bf3467a4252a930a253bb9024",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ohne Prüfung operieren, da die Implantatoperation keine Blutungen verursache.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ohne Prüfung operieren, da die Implantatoperation keine Blutungen verursache."
+            }
+          ]
+        },
+        {
+          "id": "dc70b6178ee9758cbeaceda23bafa6c21d71e85f2d512a599b8d5cae0601efed",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Warfarin ohne medizinische Rücksprache durch Aspirin ersetzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Warfarin ohne medizinische Rücksprache durch Aspirin ersetzen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e2b2b810c3b08dc2bf14e13c8f7b76e27dce5b8f27eb21a4d5d4a0a935cb4289"
+        ],
+        "explanation": "Eine mechanische Klappe kann eine lebenswichtige Antikoagulation erfordern; der Zahnarzt sollte perioperativ koordinieren und lokale Blutstillung planen, aber keine unkoordinierte Medikamentenpause veranlassen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Eine mechanische Klappe kann eine lebenswichtige Antikoagulation erfordern; der Zahnarzt sollte perioperativ koordinieren und lokale Blutstillung planen, aber keine unkoordinierte Medikamentenpause veranlassen."
+          }
+        ],
+        "observedAt": "2026-11-17T06:08:32.791Z"
+      }
+    },
+    {
+      "id": "question:10658",
+      "sourceId": "10658",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "07b5647dc5e9140fc8e838b66626eee8f8249c558838c6c5629d0c184536438c",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Die Literatur beschreibt nach Aussage der Quelle bei implantologischen Eingriffen unter Antiresorptiva höhere MRONJ-Raten als bei Extraktionen.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Literatur beschreibt nach Aussage der Quelle bei implantologischen Eingriffen unter Antiresorptiva höhere MRONJ-Raten als bei Extraktionen."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Falsch: Die im Ausgangsmaterial herangezogene Vergleichsliteratur berichtete niedrigere MRONJ-Raten nach Implantation als nach Extraktion; dies ist kein Freibrief und muss studienspezifisch bewertet werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Die im Ausgangsmaterial herangezogene Vergleichsliteratur berichtete niedrigere MRONJ-Raten nach Implantation als nach Extraktion; dies ist kein Freibrief und muss studienspezifisch bewertet werden."
+          }
+        ],
+        "observedAt": "2026-11-17T06:08:47.521Z"
+      }
+    },
+    {
+      "id": "question:10660",
+      "sourceId": "10660",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "1cf154111950245b0a2404cddabeffb4cf46992d43241e51041a1fd5d0c8e542",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Zuordnung von Patientenbefund und präoperativem Schritt ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zuordnung von Patientenbefund und präoperativem Schritt ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nüchternblutzucker 120 mg/dl → HbA1c als zusätzliche Abklärung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nüchternblutzucker 120 mg/dl → ohne weitere Prüfung operieren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Warfarin → vom Zahnarzt selbstständig absetzen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ASA IV → elektive Implantation nur mit etwas mehr Vorsicht durchführen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "79c2f0334b557f6db8062898f1f1bf362fff8164721a49aff26a5788612e7e2d",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nüchternblutzucker 120 mg/dl → HbA1c als zusätzliche Abklärung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nüchternblutzucker 120 mg/dl → HbA1c als zusätzliche Abklärung."
+            }
+          ]
+        },
+        {
+          "id": "eb52cf3e3e243f6bc0ccb758e4d9d2aca1879b7fbb78fccd8e8851ce93f3fa26",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nüchternblutzucker 120 mg/dl → ohne weitere Prüfung operieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nüchternblutzucker 120 mg/dl → ohne weitere Prüfung operieren."
+            }
+          ]
+        },
+        {
+          "id": "325e7c1c405042ab696a376b441a23251570c360d0d008a6a97cbd2d21f5af08",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Warfarin → vom Zahnarzt selbstständig absetzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Warfarin → vom Zahnarzt selbstständig absetzen."
+            }
+          ]
+        },
+        {
+          "id": "314d6d019d699beae0cc2cae96847a60ddef0902369b479945250ec2da751e45",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "ASA IV → elektive Implantation nur mit etwas mehr Vorsicht durchführen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ASA IV → elektive Implantation nur mit etwas mehr Vorsicht durchführen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "79c2f0334b557f6db8062898f1f1bf362fff8164721a49aff26a5788612e7e2d"
+        ],
+        "explanation": "Die Quelle fordert bei einem Nüchternblutzucker über 100 mg/dl die ergänzende HbA1c-Prüfung, um das längerfristige Stoffwechselrisiko einzuschätzen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Quelle fordert bei einem Nüchternblutzucker über 100 mg/dl die ergänzende HbA1c-Prüfung, um das längerfristige Stoffwechselrisiko einzuschätzen."
+          }
+        ],
+        "observedAt": "2026-11-17T06:08:51.005Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:be3e2dcdf1d93e1cfe68ff5c5ef6daad0077d0f1c4d8689586cf5f02756efc3d",
+      "at": "2026-11-17T06:08:10.202Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:ad98c930882eba1918cda57cd6ccbf74795f810f8aa46e99bc48dda61ced4d1c",
+      "at": "2026-11-17T06:08:11.846Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:10648",
+      "at": "2026-11-17T06:08:13.468Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:10652",
+      "at": "2026-11-17T06:08:20.919Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:10656",
+      "at": "2026-11-17T06:08:28.396Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:10658",
+      "at": "2026-11-17T06:08:34.402Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:10660",
+      "at": "2026-11-17T06:08:40.013Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:10658",
+      "at": "2026-11-17T06:08:45.638Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:10660",
+      "at": "2026-11-17T06:08:49.115Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

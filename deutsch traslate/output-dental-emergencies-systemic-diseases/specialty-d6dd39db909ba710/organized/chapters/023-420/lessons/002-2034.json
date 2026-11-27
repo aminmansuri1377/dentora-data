@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/2034/lesson.json",
+  "id": "2034",
+  "title": "Lektion 112: Hämodialyse und Peritonealdialyse",
+  "specialtyKey": "d6dd39db909ba710",
+  "chapter": {
+    "id": "420",
+    "title": "Chronische Nierenerkrankung, Dialyse und Organtransplantation",
+    "position": 23
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:1284c7e91073fa60028c0604fc86e76cc707191cd75edbfd87c8301849e111ca",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "fafd5cd0bd3cab7903ea0b84a420cfa111fdd66d642811113d59f1508ee23453",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Dialyseverfahren und arteriovenöse Fistel"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine 55-Jährige erhält montags, mittwochs und samstags Hämodialyse. Vor Molarenextraktion ist die Planung von Wochentag und Blutdruckmessarm wichtig. Die pulsierende Unterarmfistel darf nicht komprimiert werden."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Peritonealdialyse: Dialysat wird über einen dauerhaft liegenden Bauchkatheter in die Peritonealhöhle gegeben und wieder entfernt; routinemäßig kein systemisches Heparin notwendig."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Hämodialyse: meist drei Sitzungen pro Woche von drei bis vier Stunden, Zugang über arteriovenöse Fistel/Graft oder Dialysekatheter; während der Sitzung häufig Antikoagulation mit Heparin."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Dialyse ersetzt nur einen Teil der physiologischen Nierenfunktion; Anämie, urämische Plättchenstörung, Hypertonie und medikamentöse Dosisprobleme können fortbestehen."
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Fistelarm vor Blutdruckmanschette, Venenpunktion, Staubinde und Infusion schützen. Kompression kann Gefäßzugang und Thromboserisiko negativ beeinflussen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei neuem Schmerz, fehlendem Fistelgeräusch oder auffälliger Schwellung nephrologischen Zugang prüfen lassen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/med-fig-12-11.webp",
+              "alt": "Arteriovenöse Hämodialysefistel am Unterarm; kein Blutdruckmanschettendruck oder venöser Zugang auf dieser Seite.",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/42da1e8a43869db7f461d49257b95cd49f097ab23a9ff633ec53bfbb92c8c8e8.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "AV-Fistel als Dialysezugang am Unterarm. Bildnachweis der Quelle: Little und Falace, 10. Aufl., Abb. 12.11."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:905cd5ef4eccc16e9548e6e888b16ab75b5114693a60927d011f00677d583c1f",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "a076d67e87506b351bf7aca1694bb2573b20a2489aef8ed611feab30f0fe8ac9",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Operationstag, Blutstillung und Infektion"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eingriffe häufig am dialysefreien Tag nach einer Sitzung planen; am Dialysetag können Erschöpfung und Heparinwirkung relevant sein. Historische Wirkungsschätzung 3–6 Stunden."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei größeren Eingriffen genug Zeit für primäre Hämostase vor der nächsten Dialyse lassen; die Quelle bevorzugt den Tag nach der letzten Wochen-Hämodialyse."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Thrombozytenzahl, Blutungsanamnese und erforderlichenfalls Gerinnungsparameter wie aPTT gemeinsam mit Nephrologie beurteilen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Primärer Wundverschluss, Kompression, Gelatineschwamm und andere lokale Hämostatika; Tranexamsäure wenn medizinisch und renal vertretbar."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei erheblichem Blutungsrisiko Dialyseantikoagulation nur nach nephrologischer Abstimmung reduzieren. Protamin kann bei passender ärztlicher Indikation Heparin neutralisieren, nicht als Routine-Zahnarztmaßnahme."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "h3",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Infektionsprophylaxe"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Dialysezugänge können Staphylokokkeninfektionen verursachen und eine Endokarditis begünstigen. AHA sieht für AV-Fistel/Graft allein keine routinemäßige dentale IE-Prophylaxe vor. Die Quellbehauptung, bei jeder Abszessinzision bestehe zwingend eine Fistel-spezifische Prophylaxe, ist von der tatsächlich therapeutischen Antibiotikaindikation zu unterscheiden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "HBV/HCV-Exposition kann bei Dialyse erhöht sein; negative historische Tests ersetzen nie Standardhygiene für alle Patienten."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:38520",
+      "sourceId": "38520",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "dd59c3cea10bf8c83eb3ece651f9e7faabbaa61694958464f705741755993c30",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Peritonealdialyse erfordert routinemäßig eine systemische Heparingabe wie die Hämodialyse.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Peritonealdialyse erfordert routinemäßig eine systemische Heparingabe wie die Hämodialyse."
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "false"
+        ],
+        "correctOptionHashes": [
+          "75eea2128f5260c0e0d8dfbd01c9437eec6c00356bc72ebcea091dd3c46a5933"
+        ],
+        "correctOptionTexts": [
+          "Falsch"
+        ],
+        "explanation": "Falsch. Routinemäßige systemische Heparinisierung gehört nicht zur Peritonealdialyse.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Falsch. Routinemäßige systemische Heparinisierung gehört nicht zur Peritonealdialyse."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": false
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-19T15:22:37.366Z",
+        "sourceCorrectOptionHashes": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "34b9a95eb2038f7c9a6d5a8507afdaad9014929864a6bd0f6b6776f18d8a983c"
+        ]
+      }
+    },
+    {
+      "id": "question:38523",
+      "sourceId": "38523",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "980e239e6ef97aedc2ca8ff65869a960f4cc4b1c8e38f3f7d0bdea2df2f566d4",
+      "position": 4,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Während der Hämodialyse wird häufig das Antikoagulans […] verabreicht; seine Wirkung kann über Stunden nachwirken.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Während der Hämodialyse wird häufig das Antikoagulans […] verabreicht; seine Wirkung kann über Stunden nachwirken."
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "Heparin",
+        "textEvidence": {
+          "submittedText": "Heparin",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Heparin reduziert die Gerinnung im extrakorporalen Kreislauf. Die tatsächliche Nachwirkzeit hängt von Dosis und Verfahren ab.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Heparin reduziert die Gerinnung im extrakorporalen Kreislauf. Die tatsächliche Nachwirkzeit hängt von Dosis und Verfahren ab."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-19T15:22:53.869Z",
+        "sourceCorrectTextSHA256": "16c0f1494cdd5a24e9164374ce8f4a1fb461e046ce7e266bd85dccabc1eee8a3"
+      },
+      "letterLayout": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "n"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "H"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "i"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "r"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "a"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "p"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "e"
+          }
+        ],
+        "slotCount": 7,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      }
+    },
+    {
+      "id": "question:38525",
+      "sourceId": "38525",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "5f577d7f615d23c9d190838fd88209fdd52842bcba64d54593045f2564d26fdc",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine Person hat links am Unterarm eine funktionierende AV-Fistel. Welche Maßnahme ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Person hat links am Unterarm eine funktionierende AV-Fistel. Welche Maßnahme ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Links Blutdruck messen und links für i.v. Sedierung punktieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Links Blutdruck messen und links für i.v. Sedierung punktieren."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die linke Fistel vor Blutabnahme mit einer Staubinde abschnüren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die linke Fistel vor Blutabnahme mit einer Staubinde abschnüren."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Rechts Blutdruck messen und gegebenenfalls den venösen Zugang rechts anlegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Rechts Blutdruck messen und gegebenenfalls den venösen Zugang rechts anlegen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Die Fistel vor dem Eingriff eine Minute zusammendrücken.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Fistel vor dem Eingriff eine Minute zusammendrücken."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "e64f0a03e25f54eddb00bb9e64f1f70c6897b3186cf6ec611cf6f0a55c4b5102"
+        ],
+        "correctOptionTexts": [
+          "Rechts Blutdruck messen und gegebenenfalls den venösen Zugang rechts anlegen."
+        ],
+        "explanation": "Der Fistelarm muss vor äußerer Kompression und Punktion geschützt werden.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Der Fistelarm muss vor äußerer Kompression und Punktion geschützt werden."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Links Blutdruck messen und links für i.v. Sedierung punktieren.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die linke Fistel vor Blutabnahme mit einer Staubinde abschnüren.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Rechts Blutdruck messen und gegebenenfalls den venösen Zugang rechts anlegen.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Die Fistel vor dem Eingriff eine Minute zusammendrücken.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T15:23:15.535Z",
+        "sourceCorrectOptionHashes": [
+          "252d2136412c931357f8d0417ec860fd72ab3d8eb8a4e3190b7157524fe93f61"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "07d81669c9d919869b702e7809b85b8d5cb11ada157f467f510c2ba56227e663"
+        ]
+      }
+    },
+    {
+      "id": "question:38530",
+      "sourceId": "38530",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "b484d8a082b5db16891c753b8f73017ca80c43564ce8f5fe21b0a43c6123e9a0",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine Kollegin verordnet bei AV-Fistel allein Amoxicillin vor einer Klasse-II-Füllung und Routine-Scaling. Wo liegt der Fehler?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Kollegin verordnet bei AV-Fistel allein Amoxicillin vor einer Klasse-II-Füllung und Routine-Scaling. Wo liegt der Fehler?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "AV-Fistel verlangt immer doppelte Prophylaxe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AV-Fistel verlangt immer doppelte Prophylaxe."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "AV-Fistel allein begründet keine dentale Endokarditisprophylaxe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AV-Fistel allein begründet keine dentale Endokarditisprophylaxe."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Eine Klasse-II-Füllung wird nur unter Vollnarkose durchgeführt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine Klasse-II-Füllung wird nur unter Vollnarkose durchgeführt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Amoxicillin ist bei jedem Hämodialysepatienten grundsätzlich verboten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Amoxicillin ist bei jedem Hämodialysepatienten grundsätzlich verboten."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "ab4627715dd09a5b9221b01d934634f93bf04952a39687bf9ba35da43aa2e04d"
+        ],
+        "correctOptionTexts": [
+          "AV-Fistel allein begründet keine dentale Endokarditisprophylaxe."
+        ],
+        "explanation": "AHA-Prophylaxeindikation hängt von Hochrisiko-Herzkrankheit und relevanter Dentalmanipulation ab.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "AHA-Prophylaxeindikation hängt von Hochrisiko-Herzkrankheit und relevanter Dentalmanipulation ab."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "AV-Fistel verlangt immer doppelte Prophylaxe.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "AV-Fistel allein begründet keine dentale Endokarditisprophylaxe.",
+            "isCorrect": true
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Eine Klasse-II-Füllung wird nur unter Vollnarkose durchgeführt.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Amoxicillin ist bei jedem Hämodialysepatienten grundsätzlich verboten.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T15:23:05.898Z",
+        "sourceCorrectOptionHashes": [
+          "315f089e8e9da8e741523e1d51dcb355684c66ba6e2edb780cd935a5075f9be3"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "6171bfbcb17e3feb6b61c2da00f64b2598e5833fd6fa6b76615ef12797f0eca7"
+        ]
+      }
+    },
+    {
+      "id": "question:38531",
+      "sourceId": "38531",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "211371cd6a3588c53d6925d2563218cdd70cd0d5ebbd50d8dd83ac257ccb1322",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Hämodialysepatient erhält montags, mittwochs und samstags seine Sitzungen. Welcher Plan ist für multiple Extraktionen nach dem Quellprinzip günstig?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Hämodialysepatient erhält montags, mittwochs und samstags seine Sitzungen. Welcher Plan ist für multiple Extraktionen nach dem Quellprinzip günstig?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "An einem geeigneten Tag nach der letzten Wochenbehandlung, mit primärem Wundverschluss, lokalen Hämostatika und nephrologisch abgesprochener Dialyseantikoagulation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "An einem geeigneten Tag nach der letzten Wochenbehandlung, mit primärem Wundverschluss, lokalen Hämostatika und nephrologisch abgesprochener Dialyseantikoagulation."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Unmittelbar mitten in der Dialysesitzung ohne Gerinnungskontrolle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Unmittelbar mitten in der Dialysesitzung ohne Gerinnungskontrolle."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Nur auf der Fistelseite punktieren und anschließend ohne Hämostase entlassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur auf der Fistelseite punktieren und anschließend ohne Hämostase entlassen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Antikoagulation jeder zukünftigen Dialyse eigenmächtig dauerhaft absetzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Antikoagulation jeder zukünftigen Dialyse eigenmächtig dauerhaft absetzen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "70dd70644a8d3d0aa5be12c50f5c3bd66ab8e8c9d2ac49f8ee21cd5461f18a74"
+        ],
+        "correctOptionTexts": [
+          "An einem geeigneten Tag nach der letzten Wochenbehandlung, mit primärem Wundverschluss, lokalen Hämostatika und nephrologisch abgesprochener Dialyseantikoagulation."
+        ],
+        "explanation": "Die Zeit nach einer Sitzung soll stabile Hämostase vor weiterer systemischer Antikoagulation ermöglichen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Zeit nach einer Sitzung soll stabile Hämostase vor weiterer systemischer Antikoagulation ermöglichen."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "An einem geeigneten Tag nach der letzten Wochenbehandlung, mit primärem Wundverschluss, lokalen Hämostatika und nephrologisch abgesprochener Dialyseantikoagulation.",
+            "isCorrect": true
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Unmittelbar mitten in der Dialysesitzung ohne Gerinnungskontrolle.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Nur auf der Fistelseite punktieren und anschließend ohne Hämostase entlassen.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Antikoagulation jeder zukünftigen Dialyse eigenmächtig dauerhaft absetzen.",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-19T15:23:11.971Z",
+        "sourceCorrectOptionHashes": [
+          "ca572ceef033e00ba8cf9b59f5a533f01b4f3c51d8463e515730d4a07334c85e"
+        ],
+        "sourceCorrectOptionTextsSHA256": [
+          "3ad011601ccf172f53de18018186a87e14c200107dafb91375f1433891825445"
+        ]
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:1284c7e91073fa60028c0604fc86e76cc707191cd75edbfd87c8301849e111ca",
+      "at": "2026-11-19T15:22:19.663Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:905cd5ef4eccc16e9548e6e888b16ab75b5114693a60927d011f00677d583c1f",
+      "at": "2026-11-19T15:22:21.270Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:38520",
+      "at": "2026-11-19T15:22:22.838Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:38523",
+      "at": "2026-11-19T15:22:38.975Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:38525",
+      "at": "2026-11-19T15:22:55.491Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:38530",
+      "at": "2026-11-19T15:23:01.662Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:38531",
+      "at": "2026-11-19T15:23:07.510Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:38525",
+      "at": "2026-11-19T15:23:13.604Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

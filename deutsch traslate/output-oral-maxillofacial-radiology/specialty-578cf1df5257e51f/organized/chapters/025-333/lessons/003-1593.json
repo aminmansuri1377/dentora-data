@@ -1,0 +1,1526 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1593/lesson.json",
+  "id": "1593",
+  "title": "Lektion 3: Stochastische Strahlenwirkungen versus Gewebereaktionen",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "333",
+    "title": "Einheit 25: Biologische Wirkungen ionisierender Strahlung",
+    "position": 25
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:6504dea958356e7e4864f2d007d252b48ba1ae506c9e286119c12d00d42c91ff",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "22c5c975d728d6c81735ef9080c7beda8652e0d3649ebf1af6431d74a3f84437",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Zwei fundamental verschiedene Wirkmechanismen"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Biologische Strahlenfolgen werden in **stochastische Effekte** und **Gewebereaktionen (früher deterministische Effekte)** eingeteilt. Der Kernunterschied betrifft nach dem Lehrmodell den **Schwellenwert** und die Reaktion auf zunehmende Dosis:"
+            }
+          ]
+        },
+        {
+          "tag": "table",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "thead",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Merkmal"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Stochastische Wirkung"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Gewebereaktion"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "tbody",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Zentrale Ursache"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**nicht letale DNA-Mutation**, überlebende veränderte Zelle"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**Zelltod** und Funktionseinbuße eines Gewebes"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Dosisgrenze"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**Keine gesicherte Schwelle** im Schutzmodell angenommen"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**Schwellenwert**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Häufigkeit"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**Wahrscheinlichkeit steigt mit der Dosis**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Nach Überschreiten der Schwelle häufig hohe Auftretensrate"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Ausprägung"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**Schwere eines bereits aufgetretenen Effekts nicht dosisabhängig**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**Schwere nimmt bei steigender Dosis zu**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Beispiele"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Radiogene **Krebsentstehung**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**Mukositis, Osteoradionekrose, Linsentrübung, Hautreaktion**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Diagnostische dentalradiologische Dosen"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Betrachtung eines möglicherweise sehr kleinen stochastischen Risikos"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Normalerweise **weit unter Schwellen**"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei stochastischen Folgen bedeutet höhere Dosis ein höheres **Risiko, ob** ein Tumor entsteht, **nicht**, dass der entstandene Tumor zwangsläufig aggressiver ist. Bei Gewebereaktionen können **größere bestrahlte Zellmengen sterben** und dadurch beispielsweise schwerere Mukositis hervorrufen. Die vereinfachte Tabelle behauptet nicht, dass jeder Patient oberhalb derselben absoluten Dosis sicher exakt dieselben Schäden entwickelt."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-2-6.webp",
+              "alt": "Dosis-Risiko-Beziehung: stochastische Effekte und Gewebereaktionen",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/e7c79b021469018ef96944e6384ea6b44dd0f44102b6879ae5d23092101d2452.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Dosis-Risiko-Beziehung: stochastische Effekte und Gewebereaktionen"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 2.6)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:4282436ce658acf3f54cf4f7b29116c9e03519853806068b60315ffd0eb7da52",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "c786245e94053cc8e71605cfa580a2e1b9d0a7907c87aaaa7867f0e23c1af4f1",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Warum wird beim stochastischen Schutzmodell keine sichere Schwelle angenommen?"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine einzelne **DNA-geschädigte Zelle kann überleben** und bei einer bestimmten, wachstumsbegünstigenden Mutation langfristig einen neoplastischen Klon begründen. Die sogenannte **Linear-No-Threshold-Annahme** (LNT) berücksichtigt das theoretische Potential eines **einzelnen ionisierenden Ereignisses** zur relevanten Mutation. Daher wird für Strahlenschutzplanung **keine erwiesene Nullrisiko-Schwelle** angenommen; mit steigender Dosis entstehen mehr potenziell mutagene Ereignisse. Dass **sehr kleine diagnostische Dosen** konkret einen **messbaren individuellen Krebsfall** verursachen, ist damit nicht belegt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Gewebereaktionen** entstehen, wenn der Verlust funktionsfähiger Zellen die Regenerationskapazität eines Organs überschreitet. Der Quellenlehrtext definiert einen Schwellenwert näherungsweise als Dosis mit einer Reaktion bei **1 % der Exponierten**. Die tatsächliche Schwelle variiert nach **Gewebe, Volumen, Fraktionierung und Person**. Unterhalb dieser Dosis wird keine entsprechende klinische Gewebereaktion erwartet, oberhalb nimmt die Ausprägung häufig zu."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die zugehörige schematische Grafik zeigt einen **annähernd linearen Krebsrisikoanstieg oberhalb ca. 0,1 Gy**, mit **extrapolierter hypothetischer Linie bei niedrigeren Dosen**. Ein Beispiel für eine Schwelle nennt das historische Schema bei **oraler Mukositis ungefähr 30 Gy**, mit rasch zunehmender Auftretensrate jenseits dieser Dosis. **Diagnostische dentalradiologische Expositionen liegen in einer um Größenordnungen niedrigeren Dosisregion**. Fachliche Risiko- und Rechtfertigungsentscheidungen richten sich nicht allein nach einer vereinfachten Schaubildlinie."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-2-4.webp",
+              "alt": "Zellzyklus und DNA-Abweichungen",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/28fffecd65e3623afdacbbac7d2dfe35294fe84b7b6cda164e2e1e3788a31ce0.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zellzyklus und DNA-Abweichungen"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 2.4)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28622",
+      "sourceId": "28622",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "5375dbbfa76738bd3c8115048df960f9473ea5f7bb45e5159c86552432069e59",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche beiden Wirkungsgruppen werden bei ionisierender Strahlung unterschieden?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche beiden Wirkungsgruppen werden bei ionisierender Strahlung unterschieden?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur kurzfristige und langfristige Schäden, ohne Schwellenwertunterschied."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kumulative und nichtkumulative Effekte mit stets gleicher Schwere."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stochastische Wirkungen und Gewebereaktionen, wobei vor allem das Vorhandensein einer Dosis-Schwelle unterscheidet."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hautschäden und Zellschäden, jeweils ohne Bezug zur Dosis."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a5e71b3745555927eccbd0f473a95fccbfab1c9e44eddc4b5b33df91979967d3",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur kurzfristige und langfristige Schäden, ohne Schwellenwertunterschied.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur kurzfristige und langfristige Schäden, ohne Schwellenwertunterschied."
+            }
+          ]
+        },
+        {
+          "id": "df99ac2af1d18e8fb35c6bd17566dcaa25ec0ab03acc38abbf19d4f716bc5e9e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Kumulative und nichtkumulative Effekte mit stets gleicher Schwere.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kumulative und nichtkumulative Effekte mit stets gleicher Schwere."
+            }
+          ]
+        },
+        {
+          "id": "c4bf15603eb6b364170a208233be72e7ac78ca963c7467d93407611fcb5e3e3c",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Stochastische Wirkungen und Gewebereaktionen, wobei vor allem das Vorhandensein einer Dosis-Schwelle unterscheidet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Stochastische Wirkungen und Gewebereaktionen, wobei vor allem das Vorhandensein einer Dosis-Schwelle unterscheidet."
+            }
+          ]
+        },
+        {
+          "id": "b4c67777a26da586b71e338e272b0bede312611f781d510749eac8d29aac0095",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Hautschäden und Zellschäden, jeweils ohne Bezug zur Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hautschäden und Zellschäden, jeweils ohne Bezug zur Dosis."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "b4c67777a26da586b71e338e272b0bede312611f781d510749eac8d29aac0095"
+        ],
+        "explanation": "Stochastische Effekte folgen dem nicht letalen Mutationsmodell; Gewebereaktionen entstehen durch ausreichenden Zelltod.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Stochastische Effekte folgen dem nicht letalen Mutationsmodell; Gewebereaktionen entstehen durch ausreichenden Zelltod."
+          }
+        ],
+        "observedAt": "2026-11-17T17:45:23.298Z"
+      }
+    },
+    {
+      "id": "question:28625",
+      "sourceId": "28625",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "e795138260505720ebf0d6c01bb1f8f31b72ba8e3b4e642a5f1e019b6523a02e",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was ändert die Dosis bei einem stochastischen Effekt nach dem Schutzmodell?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was ändert die Dosis bei einem stochastischen Effekt nach dem Schutzmodell?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Aggressivität jedes schon entstandenen Krebses muss proportional steigen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ab einem Schwellenwert tritt bei jedem Patienten derselbe Tumor auf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Wahrscheinlichkeit des Auftretens wächst; die Schwere eines aufgetretenen Tumors ist nicht durch die Dosis determiniert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Unter 100 mSv ist ein solcher Effekt experimentell unmöglich."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e8db7d7ddd9b54f37d37ac323ee1452a81f32d23d81fdbe636974c1143b62352",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Aggressivität jedes schon entstandenen Krebses muss proportional steigen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Aggressivität jedes schon entstandenen Krebses muss proportional steigen."
+            }
+          ]
+        },
+        {
+          "id": "84682ec49ec8e46c9080e4a862bbba6059627f892dda7ca07754c3193058e21c",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ab einem Schwellenwert tritt bei jedem Patienten derselbe Tumor auf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ab einem Schwellenwert tritt bei jedem Patienten derselbe Tumor auf."
+            }
+          ]
+        },
+        {
+          "id": "a74e4ddb31ffb092c2930c1b5d5922298a755be5de9db429e9b561044ef1df76",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die Wahrscheinlichkeit des Auftretens wächst; die Schwere eines aufgetretenen Tumors ist nicht durch die Dosis determiniert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Wahrscheinlichkeit des Auftretens wächst; die Schwere eines aufgetretenen Tumors ist nicht durch die Dosis determiniert."
+            }
+          ]
+        },
+        {
+          "id": "4b79ff6db29091b60fb8617d0f686c1102c12c4df728b3870fa67c092cd0bb05",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Unter 100 mSv ist ein solcher Effekt experimentell unmöglich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Unter 100 mSv ist ein solcher Effekt experimentell unmöglich."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a74e4ddb31ffb092c2930c1b5d5922298a755be5de9db429e9b561044ef1df76"
+        ],
+        "explanation": "Wahrscheinlichkeit und klinische Schwere sind unterschiedliche Eigenschaften.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Wahrscheinlichkeit und klinische Schwere sind unterschiedliche Eigenschaften."
+          }
+        ],
+        "observedAt": "2026-11-17T17:45:30.152Z"
+      }
+    },
+    {
+      "id": "question:28630",
+      "sourceId": "28630",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "379bc9aca8adcd27fdf7c5296e4007a155b6c93b4b7092202300de18c9a995a9",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum ist die Entstehung eines strahleninduzierten Tumors grundsätzlich auch bei niedriger Exposition denkbar?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum ist die Entstehung eines strahleninduzierten Tumors grundsätzlich auch bei niedriger Exposition denkbar?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine einzelne überlebende Zelle könnte eine wachstumsbegünstigende Mutation tragen; deshalb nimmt das Schutzmodell keine sichere Schwelle an."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil diagnostische Röntgenstrahlung immer eine vollständige Tumorzerstörung bewirkt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil jeder kleine Zellschaden sofort eine klinische Mukositis auslöst."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Krebs grundsätzlich keine DNA-Veränderung benötigt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1097e79404394072bac390bb730874bcb75f70b3745b795571ac7ad524e44fc3",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Eine einzelne überlebende Zelle könnte eine wachstumsbegünstigende Mutation tragen; deshalb nimmt das Schutzmodell keine sichere Schwelle an.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine einzelne überlebende Zelle könnte eine wachstumsbegünstigende Mutation tragen; deshalb nimmt das Schutzmodell keine sichere Schwelle an."
+            }
+          ]
+        },
+        {
+          "id": "8f813cb26cb5ebd777fe740654c54027d2c76665b6fab26a9aabd4ccb96ac063",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil diagnostische Röntgenstrahlung immer eine vollständige Tumorzerstörung bewirkt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil diagnostische Röntgenstrahlung immer eine vollständige Tumorzerstörung bewirkt."
+            }
+          ]
+        },
+        {
+          "id": "a836b946165ceeacedc2283e76f3970e56bba31bb426480f9da9c182ccb156c9",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil jeder kleine Zellschaden sofort eine klinische Mukositis auslöst.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil jeder kleine Zellschaden sofort eine klinische Mukositis auslöst."
+            }
+          ]
+        },
+        {
+          "id": "2c3477e5c6919de88b4ad27111d88e3f30ad326b94a5055db4b908af7576c115",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil Krebs grundsätzlich keine DNA-Veränderung benötigt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Krebs grundsätzlich keine DNA-Veränderung benötigt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1097e79404394072bac390bb730874bcb75f70b3745b795571ac7ad524e44fc3"
+        ],
+        "explanation": "Der theoretische Mechanismus ist keine individuelle beweisbare Tumorursache für jede niedrige Dosis.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der theoretische Mechanismus ist keine individuelle beweisbare Tumorursache für jede niedrige Dosis."
+          }
+        ],
+        "observedAt": "2026-11-17T17:45:36.018Z"
+      }
+    },
+    {
+      "id": "question:28631",
+      "sourceId": "28631",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "c1c51c51273f46232cbcec8c75787f82b97be34299516b21dab08138d13ca5d2",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie unterscheiden sich Dosis und Schwere bei einer Gewebereaktion?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie unterscheiden sich Dosis und Schwere bei einer Gewebereaktion?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schwere ist unabhängig von der Dosis, nur Häufigkeit steigt ohne Schwelle."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ab einer gewebespezifischen Schwelle kann eine Reaktion auftreten und mit weiterer Dosis stärker werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gewebereaktionen entstehen bei jedem Röntgenphoton durch punktuelle Mutation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie entstehen ausschließlich bei der Bestrahlung von Gonaden."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "6299ec44b738aa3e0759ed7292456b29a01414a0735f753693713f069892137d",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Schwere ist unabhängig von der Dosis, nur Häufigkeit steigt ohne Schwelle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schwere ist unabhängig von der Dosis, nur Häufigkeit steigt ohne Schwelle."
+            }
+          ]
+        },
+        {
+          "id": "ac60d9f92f73d87c8076991f039bb0072eeb9d4daeecd3edfea8da00c105ce65",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ab einer gewebespezifischen Schwelle kann eine Reaktion auftreten und mit weiterer Dosis stärker werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ab einer gewebespezifischen Schwelle kann eine Reaktion auftreten und mit weiterer Dosis stärker werden."
+            }
+          ]
+        },
+        {
+          "id": "c3c81bb079e14cfa8b12ac1dd9b0a235e346c9b124158b97c247949a684ee226",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Gewebereaktionen entstehen bei jedem Röntgenphoton durch punktuelle Mutation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gewebereaktionen entstehen bei jedem Röntgenphoton durch punktuelle Mutation."
+            }
+          ]
+        },
+        {
+          "id": "6daf57e50e6f5d7563b292e40b0516b427e3506fda8c8bfb128145d2478e493e",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Sie entstehen ausschließlich bei der Bestrahlung von Gonaden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie entstehen ausschließlich bei der Bestrahlung von Gonaden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ac60d9f92f73d87c8076991f039bb0072eeb9d4daeecd3edfea8da00c105ce65"
+        ],
+        "explanation": "Bei erheblichem Zellverlust kann die Organfunktion beeinträchtigt werden; die Schwelle ist nicht für jedes Gewebe identisch.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bei erheblichem Zellverlust kann die Organfunktion beeinträchtigt werden; die Schwelle ist nicht für jedes Gewebe identisch."
+          }
+        ],
+        "observedAt": "2026-11-17T17:45:42.448Z"
+      }
+    },
+    {
+      "id": "question:28635",
+      "sourceId": "28635",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "f2f857b74001ed75b54c6abc3575ec0f29d5789bd84b1c03275830d02b773326",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Strahlenwirkung ist bei den Dosen der üblichen zahnärztlichen Diagnostik nach Quelle hauptsächlich Gegenstand der Risikoabwägung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Strahlenwirkung ist bei den Dosen der üblichen zahnärztlichen Diagnostik nach Quelle hauptsächlich Gegenstand der Risikoabwägung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein mögliches kleines stochastisches Krebsrisiko; dosisabhängige Gewebereaktionen liegen regelmäßig weit jenseits dieser Exposition."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine sichere Osteoradionekrose nach jeder Panoramaschichtaufnahme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Tödliche Mukositis nach einzelnen intraoralen Aufnahmen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Katarakt als häufigster unmittelbarer Effekt einer Bissflügelaufnahme."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "053c343cf875e05a7bb17c2f7c817067944ea66930cead0f6ae5af1757316576",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ein mögliches kleines stochastisches Krebsrisiko; dosisabhängige Gewebereaktionen liegen regelmäßig weit jenseits dieser Exposition.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein mögliches kleines stochastisches Krebsrisiko; dosisabhängige Gewebereaktionen liegen regelmäßig weit jenseits dieser Exposition."
+            }
+          ]
+        },
+        {
+          "id": "16af57ad1cb992ab0ac5a8f13a27e2eacaae5d2da6b8a34acbd3f5822f339228",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Eine sichere Osteoradionekrose nach jeder Panoramaschichtaufnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine sichere Osteoradionekrose nach jeder Panoramaschichtaufnahme."
+            }
+          ]
+        },
+        {
+          "id": "3a57f6d0d9f7e3750b29dd94de8a2b4295dc7a47d08b94ff12b6d28a2cf4ed45",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Tödliche Mukositis nach einzelnen intraoralen Aufnahmen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Tödliche Mukositis nach einzelnen intraoralen Aufnahmen."
+            }
+          ]
+        },
+        {
+          "id": "1f7f4dd6bf918e5aa504fb51d504cf691b4343d43b01712f0c62314cb229c42c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Katarakt als häufigster unmittelbarer Effekt einer Bissflügelaufnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Katarakt als häufigster unmittelbarer Effekt einer Bissflügelaufnahme."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "053c343cf875e05a7bb17c2f7c817067944ea66930cead0f6ae5af1757316576"
+        ],
+        "explanation": "Die Rechtfertigung betrifft vor allem das Niedrigdosisrisiko und die diagnostische Nutzenfrage.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Rechtfertigung betrifft vor allem das Niedrigdosisrisiko und die diagnostische Nutzenfrage."
+          }
+        ],
+        "observedAt": "2026-11-17T17:45:48.981Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:6504dea958356e7e4864f2d007d252b48ba1ae506c9e286119c12d00d42c91ff",
+      "at": "2026-11-17T17:44:53.267Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:4282436ce658acf3f54cf4f7b29116c9e03519853806068b60315ffd0eb7da52",
+      "at": "2026-11-17T17:44:55.342Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28622",
+      "at": "2026-11-17T17:44:56.957Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28625",
+      "at": "2026-11-17T17:45:24.913Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28630",
+      "at": "2026-11-17T17:45:31.791Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28631",
+      "at": "2026-11-17T17:45:37.633Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28635",
+      "at": "2026-11-17T17:45:44.058Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

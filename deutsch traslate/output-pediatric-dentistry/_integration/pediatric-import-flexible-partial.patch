@@ -1,0 +1,52 @@
+--- a/scripts/import-pediatric-de.ts
++++ b/scripts/import-pediatric-de.ts
+@@ -86,10 +86,26 @@
+ }
+ 
+ async function inspect() {
+   const catalog = await readJson<Catalog>(join(specialtyDir,'catalog.json'));
+-  const expected = PARTIAL ? 5 : 131;
+-  if (catalog.lessons.length !== expected) throw new Error(`Expected ${expected} lessons; got ${catalog.lessons.length}`);
++  if (PARTIAL) {
++    if (!catalog.lessons.length || catalog.lessons.length >= 131)
++      throw new Error('A partial import must contain 1–130 German lessons.');
++  } else if (catalog.lessons.length !== 131) {
++    throw new Error(`Expected all 131 lessons; got ${catalog.lessons.length}`);
++  }
++  // A translated partial package beyond the 5-lesson legacy unit must carry
++  // a structure/QC manifest. This is NOT scientific approval.
++  const partialReport = PARTIAL && catalog.lessons.length !== 5
++    ? await readJson<{
++        status: string; germanLessons: number; germanTheoryPages: number;
++        germanQuestions: number; letterAnswerQuestions: number;
++      }>(join(root, '_translation-audit', 'status.json'))
++    : null;
++  if (partialReport && (
++    partialReport.status !== 'PARTIAL_TRANSLATION_NOT_FOR_PUBLICATION' ||
++    partialReport.germanLessons !== catalog.lessons.length
++  )) throw new Error('Missing or inconsistent translated-partial QC manifest.');
+   if (!PARTIAL) {
+     const report = await readJson<{textLocalizationComplete?:boolean;letterTasksValidated?:number}>(
+       join(root,'_translation-audit','full-run.json'));
+     if (!report.textLocalizationComplete || report.letterTasksValidated !== 106) {
+@@ -126,11 +142,17 @@
+     theoryPages:blockCount,questions:questionCount,letterQuestions:lettersCount},null,2));
+   if(!PARTIAL && (questionCount!==863 || blockCount!==213 || lettersCount!==106)) {
+     throw new Error('Unexpected counts; import was aborted');
+   }
+-  if(PARTIAL && (questionCount!==33 || blockCount!==10 || lettersCount!==2)) {
+-    throw new Error('Partial unit has unexpected counts; import aborted');
+-  }
++  if (PARTIAL && catalog.lessons.length === 5 &&
++      (questionCount !== 33 || blockCount !== 10 || lettersCount !== 2)) {
++    throw new Error('Original 5-lesson unit count mismatch; import aborted');
++  }
++  if (partialReport && (
++    partialReport.germanQuestions !== questionCount ||
++    partialReport.germanTheoryPages !== blockCount ||
++    partialReport.letterAnswerQuestions !== lettersCount
++  )) throw new Error('Partial package counts mismatch; import aborted');
+   return lessons;
+ }
+ 
+ async function copyAssets() {

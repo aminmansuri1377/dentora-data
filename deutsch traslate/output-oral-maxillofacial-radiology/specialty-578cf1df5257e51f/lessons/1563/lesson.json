@@ -1,0 +1,2002 @@
+{
+  "schemaVersion": 3,
+  "id": "1563",
+  "sourceUrl": "https://app.dentigoapp.com/fa/lesson/1563",
+  "title": "Lektion 3: Hounsfield-Einheiten und Grenzen quantitativer DVT-Grauwerte",
+  "specialtyKey": "578cf1df5257e51f",
+  "specialtyName": "Orale und maxillofaziale Radiologie",
+  "chapterId": "327",
+  "chapterTitle": "Einheit 21: Computertomographie und Mehrzeilen-CT",
+  "chapterPosition": 21,
+  "lessonPosition": 3,
+  "runId": "2026-11-17T14-53-57-014Z",
+  "startedAt": "2026-11-17T17:16:43.671Z",
+  "updatedAt": "2026-11-17T17:17:41.898Z",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "theory:2048cc6bb86ab4782ee7d363c34cde5edf046f075f461c95909295778918a713",
+      "position": 1,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 0%;",
+      "questionType": "unknown",
+      "title": "Lektion 3: Hounsfield-Einheiten und Grenzen quantitativer DVT-Grauwerte",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Definition der Hounsfield-Skala und typische Gewebeangaben"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Im MDCT steht der Grauwert eines rekonstruierten Voxels im Zusammenhang mit dem errechneten **linearen Schwächungskoeffizienten μ**. Standardisierte **CT-Zahlen** werden auf der nach Godfrey Hounsfield benannten **Hounsfield-Skala (HU)** dargestellt:"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**HU = 1000 × (μ Gewebe − μ Wasser) / μ Wasser**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Daher liegt **Wasser bei 0 HU**, **Luft ungefähr bei −1000 HU**. HU ist ein **dimensionsloser, nicht zum SI gehöriger Skalenwert**. Die historische Quelle nennt für 12-Bit-CT ungefähr **−1024 bis +3071** und für 16-Bit-Bildspeicherung einen rechnerischen positiven Grenzwert von **64 511**; die angezeigte Spanne ist häufig **−1000 bis +3000 HU**. Die konkrete digitale Kodierung ist systemspezifisch."
+            }
+          ]
+        },
+        {
+          "tag": "table",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "thead",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Gewebe"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "HU nach historischer Quelltabelle"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "tbody",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---:"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Zahnschmelz"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "+1500 bis +3000"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Kortikaler Knochen"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "+1000 bis +3000"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Spongiöser Knochen"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "+150 bis +600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Muskel"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "+20 bis +140"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Flüssiges Blut"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "+13 bis +30"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Frische Blutung"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "+50 bis +75"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Hämatom"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "+4 bis +90"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Weiße/Graue Hirnsubstanz"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "+25 / +40"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Eiter"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "0 bis +45"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Liquor"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "ungefähr +15"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Wasser"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "0"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Fett"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "−50 bis −200"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Lungenparenchym"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "−600 bis −800"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Luft"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "−1000"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Höhere HU erscheinen bei üblicher Fensterung heller**, geringere Werte dunkler. Daher erscheinen Zahnschmelz, Kortikalis und Metall gewöhnlich hell. Die Gewebewerte sind **Orientierungsangaben**, keine invarianten Diagnoseschwellen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-22.webp",
+              "alt": "Auswirkung der Bildoptimierung auf die Datendarstellung",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/09fbf077d6217630e56b6fe369ff555f268f1ea058b7a3ad93214013d7d3defb.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Auswirkung der Bildoptimierung auf die Datendarstellung"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.22)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:1bf06d3595b554f3bc6b11fa2c0a439f523c7fdf522e0f27f4f66048699b1b0a",
+      "position": 2,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 14.2857%;",
+      "questionType": "unknown",
+      "title": "Lektion 3: Hounsfield-Einheiten und Grenzen quantitativer DVT-Grauwerte",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Warum sich HU ändern und DVT-Grauwerte nicht als HU gelten"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der rekonstruierte Schwächungskoeffizient wird beeinflusst durch **effektive Ordnungszahl**, **physikalische Dichte** und **Röntgenphotonenenergie**. Steigt die Röhrenspannung **kVp**, können die CT-Zahlen sinken, insbesondere bei Geweben hoher effektiver Ordnungszahl wie **Schmelz, Dentin und Knochen**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**DVT/CBCT-Grauwerte sind kein verlässlich kalibriertes Äquivalent zu MDCT-HU.** Die Quelllektion nennt vier Ursachen: (1) häufig **geringere Dosis/Photonenausbeute**, (2) **mehr Streustrahlung am großen Flächendetektor**, (3) **begrenztes Aufnahmevolumen** und (4) **begrenzte Korrektur dieser Einflüsse durch Rekonstruktionsverfahren**. Hinzu kommt, dass die Schwächung hoch mineralisierter Gewebe stark **energieabhängig** ist."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Anzeige „HU“ in einer CBCT-Software belegt weder absolute HU-Kalibrierung noch eine sichere **quantitative Knochenmineraldichtemessung**. Für die Implantatplanung müssen die **system- und protokollabhängigen Grenzen** beachtet werden. Eine willkürliche CBCT-Zahl wie 850 darf nicht als sichere Klassifizierung guter Knochenqualität ausgegeben werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-5.webp",
+              "alt": "Kontrastmittel: intravenöses Jod zur Kontrastverstärkung",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/336e41faf887aff1b99a754eb36b4332c24e6a1559cf66695500734f61be311c.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Kontrastmittel: intravenöses Jod zur Kontrastverstärkung"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.5)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:27812",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "27812",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "single-choice",
+      "title": "Lektion 3: Hounsfield-Einheiten und Grenzen quantitativer DVT-Grauwerte",
+      "prompt": "Womit entspricht der CT-Grauwert eines Voxels unmittelbar?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Womit entspricht der CT-Grauwert eines Voxels unmittelbar?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Allein der effektiven Ordnungszahl, unabhängig von der Röhrenenergie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der physikalischen Dichte in g/cm³ ohne Rekonstruktionsmodell."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dem berechneten linearen Schwächungskoeffizienten am entsprechenden Ort, der selbst unter anderem von Dichte und Ordnungszahl abhängt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Allein den in das Gewebe eintretenden Photonen ohne Berücksichtigung der Abschwächung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Allein der effektiven Ordnungszahl, unabhängig von der Röhrenenergie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein der effektiven Ordnungszahl, unabhängig von der Röhrenenergie."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Der physikalischen Dichte in g/cm³ ohne Rekonstruktionsmodell.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der physikalischen Dichte in g/cm³ ohne Rekonstruktionsmodell."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Dem berechneten linearen Schwächungskoeffizienten am entsprechenden Ort, der selbst unter anderem von Dichte und Ordnungszahl abhängt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dem berechneten linearen Schwächungskoeffizienten am entsprechenden Ort, der selbst unter anderem von Dichte und Ordnungszahl abhängt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Allein den in das Gewebe eintretenden Photonen ohne Berücksichtigung der Abschwächung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein den in das Gewebe eintretenden Photonen ohne Berücksichtigung der Abschwächung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "4741c3da751de3676ba03fb74df5e380801bc54376f93a11cb144ffbac21e08f"
+        ],
+        "correctOptionTexts": [
+          "Dem berechneten linearen Schwächungskoeffizienten am entsprechenden Ort, der selbst unter anderem von Dichte und Ordnungszahl abhängt."
+        ],
+        "explanation": "Dichte und Zusammensetzung beeinflussen die Schwächung, werden aber nicht direkt als Dichtewert gemessen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Dichte und Zusammensetzung beeinflussen die Schwächung, werden aber nicht direkt als Dichtewert gemessen."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Allein der effektiven Ordnungszahl, unabhängig von der Röhrenenergie.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Allein der effektiven Ordnungszahl, unabhängig von der Röhrenenergie."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Der physikalischen Dichte in g/cm³ ohne Rekonstruktionsmodell.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Der physikalischen Dichte in g/cm³ ohne Rekonstruktionsmodell."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Dem berechneten linearen Schwächungskoeffizienten am entsprechenden Ort, der selbst unter anderem von Dichte und Ordnungszahl abhängt.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Dem berechneten linearen Schwächungskoeffizienten am entsprechenden Ort, der selbst unter anderem von Dichte und Ordnungszahl abhängt."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Allein den in das Gewebe eintretenden Photonen ohne Berücksichtigung der Abschwächung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Allein den in das Gewebe eintretenden Photonen ohne Berücksichtigung der Abschwächung."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:17:13.680Z"
+      }
+    },
+    {
+      "id": "question:27817",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "27817",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "single-choice",
+      "title": "Lektion 3: Hounsfield-Einheiten und Grenzen quantitativer DVT-Grauwerte",
+      "prompt": "Wie verhalten sich HU und Helligkeit bei üblicher CT-Graustufendarstellung?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie verhalten sich HU und Helligkeit bei üblicher CT-Graustufendarstellung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es existiert nie eine Beziehung, unabhängig von der Fensterung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Höhere HU sind dunkler und niedrige HU immer heller."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Höhere HU werden heller und niedrige HU dunkler dargestellt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Negative HU lassen sich grundsätzlich nicht differenziert anzeigen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Es existiert nie eine Beziehung, unabhängig von der Fensterung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es existiert nie eine Beziehung, unabhängig von der Fensterung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Höhere HU sind dunkler und niedrige HU immer heller.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Höhere HU sind dunkler und niedrige HU immer heller."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Höhere HU werden heller und niedrige HU dunkler dargestellt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Höhere HU werden heller und niedrige HU dunkler dargestellt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Negative HU lassen sich grundsätzlich nicht differenziert anzeigen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Negative HU lassen sich grundsätzlich nicht differenziert anzeigen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "ffb7b30615ad28c7a56c3dae643b5cc946e76104acbb936985a01baf05061adf"
+        ],
+        "correctOptionTexts": [
+          "Höhere HU werden heller und niedrige HU dunkler dargestellt."
+        ],
+        "explanation": "Knochen und Metall besitzen hohe Schwächung und erscheinen meistens hell.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Knochen und Metall besitzen hohe Schwächung und erscheinen meistens hell."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Es existiert nie eine Beziehung, unabhängig von der Fensterung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Es existiert nie eine Beziehung, unabhängig von der Fensterung."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Höhere HU sind dunkler und niedrige HU immer heller.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Höhere HU sind dunkler und niedrige HU immer heller."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Höhere HU werden heller und niedrige HU dunkler dargestellt.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Höhere HU werden heller und niedrige HU dunkler dargestellt."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Negative HU lassen sich grundsätzlich nicht differenziert anzeigen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Negative HU lassen sich grundsätzlich nicht differenziert anzeigen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:17:19.990Z"
+      }
+    },
+    {
+      "id": "question:27820",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "27820",
+      "sourceStepId": null,
+      "sourceProgress": "width: 57.1429%;",
+      "questionType": "single-choice",
+      "title": "Lektion 3: Hounsfield-Einheiten und Grenzen quantitativer DVT-Grauwerte",
+      "prompt": "Welche historischen HU-Angaben entsprechen der Quelltabelle?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche historischen HU-Angaben entsprechen der Quelltabelle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weiße Hirnsubstanz +25, graue +40; Eiter 0 bis +45; Flüssigblut +13 bis +30 und frische Blutung +50 bis +75."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weiße Substanz +40, graue +25; Eiter nur negative Werte; Blut stets negativ."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Grau und Weiß sind auf CT grundsätzlich nicht unterscheidbar."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eiter und Blut besitzen immer HU über +1000 wie Kortikalis."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Weiße Hirnsubstanz +25, graue +40; Eiter 0 bis +45; Flüssigblut +13 bis +30 und frische Blutung +50 bis +75.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weiße Hirnsubstanz +25, graue +40; Eiter 0 bis +45; Flüssigblut +13 bis +30 und frische Blutung +50 bis +75."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Weiße Substanz +40, graue +25; Eiter nur negative Werte; Blut stets negativ.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weiße Substanz +40, graue +25; Eiter nur negative Werte; Blut stets negativ."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Grau und Weiß sind auf CT grundsätzlich nicht unterscheidbar.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Grau und Weiß sind auf CT grundsätzlich nicht unterscheidbar."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Eiter und Blut besitzen immer HU über +1000 wie Kortikalis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eiter und Blut besitzen immer HU über +1000 wie Kortikalis."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "c5f1b189cebaabda0cc2eb307a9217ea7d77a6dda26abe388e1f9e17da86e833"
+        ],
+        "correctOptionTexts": [
+          "Weiße Hirnsubstanz +25, graue +40; Eiter 0 bis +45; Flüssigblut +13 bis +30 und frische Blutung +50 bis +75."
+        ],
+        "explanation": "Ein Hämatom kann in der Quelltabelle etwa +4 bis +90 HU aufweisen; sein Zustand beeinflusst den Messwert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein Hämatom kann in der Quelltabelle etwa +4 bis +90 HU aufweisen; sein Zustand beeinflusst den Messwert."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Weiße Hirnsubstanz +25, graue +40; Eiter 0 bis +45; Flüssigblut +13 bis +30 und frische Blutung +50 bis +75.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Weiße Hirnsubstanz +25, graue +40; Eiter 0 bis +45; Flüssigblut +13 bis +30 und frische Blutung +50 bis +75."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Weiße Substanz +40, graue +25; Eiter nur negative Werte; Blut stets negativ.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Weiße Substanz +40, graue +25; Eiter nur negative Werte; Blut stets negativ."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Grau und Weiß sind auf CT grundsätzlich nicht unterscheidbar.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Grau und Weiß sind auf CT grundsätzlich nicht unterscheidbar."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Eiter und Blut besitzen immer HU über +1000 wie Kortikalis.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Eiter und Blut besitzen immer HU über +1000 wie Kortikalis."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:17:26.858Z"
+      }
+    },
+    {
+      "id": "question:27822",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "27822",
+      "sourceStepId": null,
+      "sourceProgress": "width: 71.4286%;",
+      "questionType": "single-choice",
+      "title": "Lektion 3: Hounsfield-Einheiten und Grenzen quantitativer DVT-Grauwerte",
+      "prompt": "Was geschieht nach der beschriebenen Quellregel mit CT-Zahlen bei steigender kVp?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was geschieht nach der beschriebenen Quellregel mit CT-Zahlen bei steigender kVp?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nichts; die Normierung auf Wasser entfernt alle Energieeinflüsse."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie steigen besonders bei Hartgeweben immer an."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie sinken nur in Weichgewebe, Hartgewebe bleibt konstant."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie sinken besonders bei hoch mineralisierten Geweben wie Schmelz, Dentin und Knochen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Nichts; die Normierung auf Wasser entfernt alle Energieeinflüsse.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nichts; die Normierung auf Wasser entfernt alle Energieeinflüsse."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Sie steigen besonders bei Hartgeweben immer an.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie steigen besonders bei Hartgeweben immer an."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Sie sinken nur in Weichgewebe, Hartgewebe bleibt konstant.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie sinken nur in Weichgewebe, Hartgewebe bleibt konstant."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Sie sinken besonders bei hoch mineralisierten Geweben wie Schmelz, Dentin und Knochen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie sinken besonders bei hoch mineralisierten Geweben wie Schmelz, Dentin und Knochen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "4db47713ed400287065d295fac1249a77c23e5d46d60addb3d2f9b0d198b099b"
+        ],
+        "correctOptionTexts": [
+          "Sie sinken besonders bei hoch mineralisierten Geweben wie Schmelz, Dentin und Knochen."
+        ],
+        "explanation": "Röhrenenergie beeinflusst Schwächung und damit den gemessenen CT-Wert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Röhrenenergie beeinflusst Schwächung und damit den gemessenen CT-Wert."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Nichts; die Normierung auf Wasser entfernt alle Energieeinflüsse.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Nichts; die Normierung auf Wasser entfernt alle Energieeinflüsse."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Sie steigen besonders bei Hartgeweben immer an.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie steigen besonders bei Hartgeweben immer an."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Sie sinken nur in Weichgewebe, Hartgewebe bleibt konstant.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie sinken nur in Weichgewebe, Hartgewebe bleibt konstant."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Sie sinken besonders bei hoch mineralisierten Geweben wie Schmelz, Dentin und Knochen.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie sinken besonders bei hoch mineralisierten Geweben wie Schmelz, Dentin und Knochen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:17:33.143Z"
+      }
+    },
+    {
+      "id": "question:27824",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "27824",
+      "sourceStepId": null,
+      "sourceProgress": "width: 85.7143%;",
+      "questionType": "single-choice",
+      "title": "Lektion 3: Hounsfield-Einheiten und Grenzen quantitativer DVT-Grauwerte",
+      "prompt": "Warum sind CBCT-Grauwerte als quantitative HU wenig verlässlich?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum sind CBCT-Grauwerte als quantitative HU wenig verlässlich?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Wegen niedrigerer Photonenausbeute, größerer Streustrahlungsanteile, begrenzten Volumens und unvollständiger Korrektur dieser Einflüsse."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur wegen größerer Voxel; kleinste Voxel lösen das Problem vollständig."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur weil kein Jodkontrastmittel verabreicht wird."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur wegen längerer Untersuchungszeit, die durch Fixierung beseitigt wird."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Wegen niedrigerer Photonenausbeute, größerer Streustrahlungsanteile, begrenzten Volumens und unvollständiger Korrektur dieser Einflüsse.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wegen niedrigerer Photonenausbeute, größerer Streustrahlungsanteile, begrenzten Volumens und unvollständiger Korrektur dieser Einflüsse."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Nur wegen größerer Voxel; kleinste Voxel lösen das Problem vollständig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur wegen größerer Voxel; kleinste Voxel lösen das Problem vollständig."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Nur weil kein Jodkontrastmittel verabreicht wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur weil kein Jodkontrastmittel verabreicht wird."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Nur wegen längerer Untersuchungszeit, die durch Fixierung beseitigt wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur wegen längerer Untersuchungszeit, die durch Fixierung beseitigt wird."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "4b46014a163835b725eafb80e0579cbdf5018bc1de755f69acb7e6ac8428173b"
+        ],
+        "correctOptionTexts": [
+          "Wegen niedrigerer Photonenausbeute, größerer Streustrahlungsanteile, begrenzten Volumens und unvollständiger Korrektur dieser Einflüsse."
+        ],
+        "explanation": "Ein numerisches Softwarefeld macht CBCT-Grauwerte nicht zu kalibrierten MDCT-HU.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein numerisches Softwarefeld macht CBCT-Grauwerte nicht zu kalibrierten MDCT-HU."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Wegen niedrigerer Photonenausbeute, größerer Streustrahlungsanteile, begrenzten Volumens und unvollständiger Korrektur dieser Einflüsse.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Wegen niedrigerer Photonenausbeute, größerer Streustrahlungsanteile, begrenzten Volumens und unvollständiger Korrektur dieser Einflüsse."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Nur wegen größerer Voxel; kleinste Voxel lösen das Problem vollständig.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Nur wegen größerer Voxel; kleinste Voxel lösen das Problem vollständig."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Nur weil kein Jodkontrastmittel verabreicht wird.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Nur weil kein Jodkontrastmittel verabreicht wird."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Nur wegen längerer Untersuchungszeit, die durch Fixierung beseitigt wird.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Nur wegen längerer Untersuchungszeit, die durch Fixierung beseitigt wird."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T17:17:39.772Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:2048cc6bb86ab4782ee7d363c34cde5edf046f075f461c95909295778918a713",
+      "at": "2026-11-17T17:16:45.627Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:1bf06d3595b554f3bc6b11fa2c0a439f523c7fdf522e0f27f4f66048699b1b0a",
+      "at": "2026-11-17T17:16:47.710Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:27812",
+      "at": "2026-11-17T17:16:49.348Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:27817",
+      "at": "2026-11-17T17:17:15.276Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:27820",
+      "at": "2026-11-17T17:17:21.449Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:27822",
+      "at": "2026-11-17T17:17:28.478Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:27824",
+      "at": "2026-11-17T17:17:34.760Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "warnings": [],
+  "theoryPageCount": 2,
+  "questionCount": 5,
+  "completion": {
+    "heading": "Herzlichen Glückwunsch!",
+    "at": "2026-11-17T17:17:41.897Z"
+  },
+  "validation": {
+    "issues": [],
+    "countsVerified": false,
+    "sourceFinished": true
+  }
+}

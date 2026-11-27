@@ -1,0 +1,938 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/2448/lesson.json",
+  "id": "2448",
+  "title": "Lektion 3: Warum sehr glänzende Kronen oder sehr weiße Komposite schwer zu scannen sind",
+  "specialtyKey": "4ed2aa7d30e2a50c",
+  "chapter": {
+    "id": "496",
+    "title": "Präzise Intraoralscans – Feuchtigkeit, Blut, Oberflächen und Stitching",
+    "position": 42
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:9fc72009a5c0c77026266253d687121c97e6bcc456d118b4c558f95684904675",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "c3246bdf586237777336b2a4cd466c8bbcdecd11138887a2716c027d28ee420b",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Lichtreflexion kann optische Referenzpunkte zerstören"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Intraoralscanner rekonstruieren Oberflächen anhand "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "reflektierten Lichts"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Bei sehr glänzenden Kronen, stark weißen beziehungsweise transluzenten Kompositen und Metalloberflächen kann übermäßige Reflexion ("
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Overexposure"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ") die Erkennung und Zuordnung optischer Referenzpunkte behindern. Die resultierenden Datensätze sind gelegentlich "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "lückenhaft oder verrauscht"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Der Fehler kann unabhängig von Feuchtigkeit und Blutung vorliegen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Quelle betont, dass die Schwierigkeit nicht auf helle Kunststoffe oder Keramiken beschränkt ist: "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Metallkronen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " mit spiegelnden Oberflächen zeigen ähnliche Probleme. Die Reflexionseigenschaften des Werkstoffs beeinflussen damit die Scanqualität."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:f3b22a922b4999266a64b90b345c2c79ad346c36e4aafa4b34ee489659daf701",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "fc5b8bc13bdcba31dd4e8783470e1b871328dd48ff2aeb55a88d004fbb002b9b",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Gewichtung durch AI und ein als experimentell beschriebener Workaround"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Manche moderne Intraoralscanner verwenden eine "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "KI-basierte Verarbeitungsschicht"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", die jedem Messpunkt einen "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Confidence Score"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " gibt. Der Score beeinflusst seine "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Gewichtung"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " und Verknüpfung ("
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Stitching"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ") im 3D-Modell. Auf glatten, sehr hellen und stark reflektierenden Flächen ohne deutliche Textur kann die Zuverlässigkeitsbewertung fehlerhaft sein: Gerade schwierige Punkte werden möglicherweise "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "abgewertet oder verworfen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", weshalb der Scan unvollständig und verrauscht wird."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Als "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "empirischen Anwender-Workaround"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " nennt die Quelle das vorübergehende "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Deaktivieren eines AI-Modus"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", sodass der Scanner möglichst unmittelbare Rohdaten verwendet. Bei manchen Geräten könne dies helfen. "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Das Verfahren ist keine offiziell abgesicherte Herstellerempfehlung und der genaue Mechanismus ist in der beschriebenen Datenlage nicht abschließend dokumentiert."
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " Gerätespezifische Handbücher, neue Softwaregenerationen und klinische Validierung bleiben relevant."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:41426",
+      "sourceId": "41426",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "51943b283f48dee7666638ae48b85e2f10ab685f688b9bc21639524003d3d34b",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum können sehr glänzende Keramik oder extrem weiße/transluzente Komposite unvollständig gescannt werden?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum können sehr glänzende Keramik oder extrem weiße/transluzente Komposite unvollständig gescannt werden?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sie produzieren Wärme und lassen die Scannerlinse beschlagen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sie absorbieren sämtliches Licht, sodass der Sensor überhaupt kein Signal erhält."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Übermäßige Reflexion (Overexposure) erschwert dem Algorithmus die Zuordnung von Oberflächenreferenzpunkten."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Ihre Farbe verändert sich während des Scans chemisch und verhindert die Rekonstruktion."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "d2bb33fdd20feae16df46c2195bbc5393c06b9db688ea8a034b1e98664717458",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie produzieren Wärme und lassen die Scannerlinse beschlagen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie produzieren Wärme und lassen die Scannerlinse beschlagen."
+            }
+          ]
+        },
+        {
+          "id": "5e13f1370ede0659eec926cd55456cfdb6b370fe7762ac25f564dbd746396eb7",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie absorbieren sämtliches Licht, sodass der Sensor überhaupt kein Signal erhält.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie absorbieren sämtliches Licht, sodass der Sensor überhaupt kein Signal erhält."
+            }
+          ]
+        },
+        {
+          "id": "079ceea9b505e1254ace2a6818b5e510fcb29db016ae5ab97ba3c02a433bfb90",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Übermäßige Reflexion (Overexposure) erschwert dem Algorithmus die Zuordnung von Oberflächenreferenzpunkten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Übermäßige Reflexion (Overexposure) erschwert dem Algorithmus die Zuordnung von Oberflächenreferenzpunkten."
+            }
+          ]
+        },
+        {
+          "id": "74cce8a94413e7784105539c54a72b139eb3c6e57f1f3e5837a5955b45c70bf4",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ihre Farbe verändert sich während des Scans chemisch und verhindert die Rekonstruktion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ihre Farbe verändert sich während des Scans chemisch und verhindert die Rekonstruktion."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "079ceea9b505e1254ace2a6818b5e510fcb29db016ae5ab97ba3c02a433bfb90"
+        ],
+        "explanation": "Der Quellmechanismus betrifft die optische Referenzpunkt-Erkennung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Quellmechanismus betrifft die optische Referenzpunkt-Erkennung."
+          }
+        ],
+        "observedAt": "2026-11-18T15:51:15.497Z"
+      }
+    },
+    {
+      "id": "question:41431",
+      "sourceId": "41431",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "01d853f8d2f32d47bcedebeb988402ccdae0928fa540f1b3c59bb9de0bb8fdef",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wo sind bei einer Metallkrone und einer hochglänzenden Keramikkrone Fehler möglich?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wo sind bei einer Metallkrone und einer hochglänzenden Keramikkrone Fehler möglich?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nur bei Keramik, weil Metall Licht vollständig absorbiert."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei beiden stark reflektierenden Oberflächen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nur bei Metall, weil Keramik niemals reflektiert."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei keiner, denn ausschließlich Speichel beeinflusst die Qualität."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e22d8384f6ff2856eb2660969ead8349dbe581d9d5404a5b11a99ccb7c2fa26c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur bei Keramik, weil Metall Licht vollständig absorbiert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur bei Keramik, weil Metall Licht vollständig absorbiert."
+            }
+          ]
+        },
+        {
+          "id": "b07a820e1efac4b12460df4199347affd481af4ef32042ea441dead78bf264f3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Bei beiden stark reflektierenden Oberflächen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei beiden stark reflektierenden Oberflächen."
+            }
+          ]
+        },
+        {
+          "id": "dd5ecf78e8de7eaad7f55e46b01faee3b4151387e93e8418ee6e2442e2af548c",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur bei Metall, weil Keramik niemals reflektiert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur bei Metall, weil Keramik niemals reflektiert."
+            }
+          ]
+        },
+        {
+          "id": "cbf7f0485c2dbbd473904eb89e293261699f385db6d04baac96defc3a85631da",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bei keiner, denn ausschließlich Speichel beeinflusst die Qualität.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei keiner, denn ausschließlich Speichel beeinflusst die Qualität."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "b07a820e1efac4b12460df4199347affd481af4ef32042ea441dead78bf264f3"
+        ],
+        "explanation": "Überreflexion kann sowohl metallische als auch keramische Werkstoffe betreffen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Überreflexion kann sowohl metallische als auch keramische Werkstoffe betreffen."
+          }
+        ],
+        "observedAt": "2026-11-18T15:51:21.241Z"
+      }
+    },
+    {
+      "id": "question:41433",
+      "sourceId": "41433",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "f009ee2e799c6a8b4a6ba4207493586461918e18a3b296cbac91e684edd3deee",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bei KI-basierten Intraoralscannern kann die Gewichtung eines gemessenen Punktes von der ihm zugewiesenen algorithmischen Zuverlässigkeit abhängen.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei KI-basierten Intraoralscannern kann die Gewichtung eines gemessenen Punktes von der ihm zugewiesenen algorithmischen Zuverlässigkeit abhängen."
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Richtig"
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig. Die Punkte werden nach Confidence Score für die Rekonstruktion bewertet.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Die Punkte werden nach Confidence Score für die Rekonstruktion bewertet."
+          }
+        ],
+        "observedAt": "2026-11-18T15:51:26.266Z"
+      }
+    },
+    {
+      "id": "question:41435",
+      "sourceId": "41435",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "59247158846bdd2bb637dc93eec934b6db5003e2a2c285421e89a3267ca2f15c",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welcher Fehler ist bei der KI-Verarbeitung besonders heller oder glatter Oberflächen möglich?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Fehler ist bei der KI-Verarbeitung besonders heller oder glatter Oberflächen möglich?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Der Algorithmus gibt schwierigen Punkten grundsätzlich immer das größte Gewicht und die Krone wird nur dicker."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Alle Punkte bekommen identische Gewichte und der Scan wird lediglich langsamer."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Schwierige Punkte werden falsch bewertet, herabgestuft oder verworfen, mit Datenlücken und Rauschen als Folge."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Das Gerät blockiert jeden Scan bis zur vollständigen mechanischen Mattierung."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "aa752893b69f2d9ffc27aebaa2e39b7639d8a1442c2e5ed905341e54797638ec",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Der Algorithmus gibt schwierigen Punkten grundsätzlich immer das größte Gewicht und die Krone wird nur dicker.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Algorithmus gibt schwierigen Punkten grundsätzlich immer das größte Gewicht und die Krone wird nur dicker."
+            }
+          ]
+        },
+        {
+          "id": "af15dfc41eaa25361e6fd967ea3a19d8544d962eeb7b68f419d0334e314a10ca",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Alle Punkte bekommen identische Gewichte und der Scan wird lediglich langsamer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Punkte bekommen identische Gewichte und der Scan wird lediglich langsamer."
+            }
+          ]
+        },
+        {
+          "id": "abafe517c83701ccfdfa982d97931d3fc57cdfb3b508940d563c9fdc769d9de9",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Schwierige Punkte werden falsch bewertet, herabgestuft oder verworfen, mit Datenlücken und Rauschen als Folge.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schwierige Punkte werden falsch bewertet, herabgestuft oder verworfen, mit Datenlücken und Rauschen als Folge."
+            }
+          ]
+        },
+        {
+          "id": "2cd9996e358a345a5b19548fe5d3252b0180334dad2a4628bc69d36f0d1f6701",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Das Gerät blockiert jeden Scan bis zur vollständigen mechanischen Mattierung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Gerät blockiert jeden Scan bis zur vollständigen mechanischen Mattierung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "abafe517c83701ccfdfa982d97931d3fc57cdfb3b508940d563c9fdc769d9de9"
+        ],
+        "explanation": "Die falsche Confidence-Gewichtung kann das 3D-Modell unvollständig machen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die falsche Confidence-Gewichtung kann das 3D-Modell unvollständig machen."
+          }
+        ],
+        "observedAt": "2026-11-18T15:51:32.349Z"
+      }
+    },
+    {
+      "id": "question:41438",
+      "sourceId": "41438",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "aac1aee492cb0ddb4020fb7aa27dc1c353125ec9e7ab2742d205e304ed016d78",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein stark glänzender Zahn ist wiederholt schlecht gescannt. Welcher Versuch und welche Einschränkung werden genannt?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein stark glänzender Zahn ist wiederholt schlecht gescannt. Welcher Versuch und welche Einschränkung werden genannt?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "AI-Modus ausschalten, weil dies von allen Herstellern offiziell als Standard vorgeschrieben ist."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "AI aktiviert lassen und denselben Scan wiederholen, weil AI immer genauer ist als Rohdaten."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "AI-Verarbeitung versuchsweise deaktivieren, damit Rohdaten besser genutzt werden; dies ist ein empirischer Anwenderhinweis und keine gesicherte Herstellernorm."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Digitale Abformung bei jeder glänzenden Krone grundsätzlich dauerhaft aufgeben."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "3ba303bb750798dd9e33a51689b866a09d420dd48761649ecf967cd097cd57c6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "AI-Modus ausschalten, weil dies von allen Herstellern offiziell als Standard vorgeschrieben ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AI-Modus ausschalten, weil dies von allen Herstellern offiziell als Standard vorgeschrieben ist."
+            }
+          ]
+        },
+        {
+          "id": "f0f5f3748d345cf6d474029305f7214528005bcb18b6ebf88b972bc069a35b42",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "AI aktiviert lassen und denselben Scan wiederholen, weil AI immer genauer ist als Rohdaten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AI aktiviert lassen und denselben Scan wiederholen, weil AI immer genauer ist als Rohdaten."
+            }
+          ]
+        },
+        {
+          "id": "4b7a713c714d9355924e0dc20ec2fc933282fe54cc23c85b9043e56a4aca8c10",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "AI-Verarbeitung versuchsweise deaktivieren, damit Rohdaten besser genutzt werden; dies ist ein empirischer Anwenderhinweis und keine gesicherte Herstellernorm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "AI-Verarbeitung versuchsweise deaktivieren, damit Rohdaten besser genutzt werden; dies ist ein empirischer Anwenderhinweis und keine gesicherte Herstellernorm."
+            }
+          ]
+        },
+        {
+          "id": "8b49c663927e5e22528160aa8fb0d33c5acca339601f8d0a6fc1b78b58835641",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Digitale Abformung bei jeder glänzenden Krone grundsätzlich dauerhaft aufgeben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Digitale Abformung bei jeder glänzenden Krone grundsätzlich dauerhaft aufgeben."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "4b7a713c714d9355924e0dc20ec2fc933282fe54cc23c85b9043e56a4aca8c10"
+        ],
+        "explanation": "Die Quelle beschreibt einen pragmatischen, noch nicht umfassend wissenschaftlich bestätigten Lösungsversuch.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Quelle beschreibt einen pragmatischen, noch nicht umfassend wissenschaftlich bestätigten Lösungsversuch."
+          }
+        ],
+        "observedAt": "2026-11-18T15:51:38.441Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:9fc72009a5c0c77026266253d687121c97e6bcc456d118b4c558f95684904675",
+      "at": "2026-11-18T15:51:05.447Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:f3b22a922b4999266a64b90b345c2c79ad346c36e4aafa4b34ee489659daf701",
+      "at": "2026-11-18T15:51:07.020Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:41426",
+      "at": "2026-11-18T15:51:08.649Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:41431",
+      "at": "2026-11-18T15:51:17.098Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:41433",
+      "at": "2026-11-18T15:51:22.864Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:41435",
+      "at": "2026-11-18T15:51:27.886Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:41438",
+      "at": "2026-11-18T15:51:34.002Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

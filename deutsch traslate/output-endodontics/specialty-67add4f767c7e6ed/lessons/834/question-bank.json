@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "question:11159",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "11159",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "K"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "p"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "a"
+          }
+        ],
+        "slotCount": 3,
+        "slotTexts": [
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      },
+      "title": "Lektion 31: Anästhetikum in der Kartusche – die freie Base",
+      "prompt": "Je näher der pH-Wert der Lösung am […] des Anästhetikums liegt, desto günstiger ist unter den beschriebenen Bedingungen der Anteil der freien Base.",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Je näher der pH-Wert der Lösung am […] des Anästhetikums liegt, desto günstiger ist unter den beschriebenen Bedingungen der Anteil der freien Base."
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "pKa",
+        "textEvidence": {
+          "submittedText": "pKa",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Das Verhältnis von pH und pKa bestimmt den nichtionisierten Wirkstoffanteil.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Das Verhältnis von pH und pKa bestimmt den nichtionisierten Wirkstoffanteil."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-16T09:56:47.773Z"
+      }
+    },
+    {
+      "id": "question:11161",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "11161",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "single-choice",
+      "title": "Lektion 31: Anästhetikum in der Kartusche – die freie Base",
+      "prompt": "Ein niedrigerer pH im entzündeten Gewebe erhöht den Anteil der freien Base des Lokalanästhetikums.",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein niedrigerer pH im entzündeten Gewebe erhöht den Anteil der freien Base des Lokalanästhetikums."
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "false"
+        ],
+        "correctOptionHashes": [
+          "75eea2128f5260c0e0d8dfbd01c9437eec6c00356bc72ebcea091dd3c46a5933"
+        ],
+        "correctOptionTexts": [
+          "Falsch"
+        ],
+        "explanation": "Falsch. Im sauren Milieu wird ein größerer Anteil protoniert; weniger Wirkstoff überwindet die Nervenmembran.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Falsch. Im sauren Milieu wird ein größerer Anteil protoniert; weniger Wirkstoff überwindet die Nervenmembran."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": false
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-16T09:56:54.971Z",
+        "sourceCorrectOptionHashes": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ]
+      }
+    },
+    {
+      "id": "question:11165",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "11165",
+      "sourceStepId": null,
+      "sourceProgress": "width: 57.1429%;",
+      "questionType": "single-choice",
+      "title": "Lektion 31: Anästhetikum in der Kartusche – die freie Base",
+      "prompt": "Welche Lösung wurde als ungefähr gleichwertig zu 2 % Lidocain mit Adrenalin für etwa eine Stunde pulpal wirksame Anästhesie genannt?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Lösung wurde als ungefähr gleichwertig zu 2 % Lidocain mit Adrenalin für etwa eine Stunde pulpal wirksame Anästhesie genannt?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "0,5 % Bupivacain mit Adrenalin 1:200.000",
+          "content": [
+            {
+              "tag": "text",
+              "text": "0,5 % Bupivacain mit Adrenalin 1:200.000"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "4 % Prilocain mit Adrenalin 1:200.000",
+          "content": [
+            {
+              "tag": "text",
+              "text": "4 % Prilocain mit Adrenalin 1:200.000"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Physiologische Kochsalzlösung",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Physiologische Kochsalzlösung"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Reines Adrenalin",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Reines Adrenalin"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "4a099a1bc7a1b8eb1d3e11b0aa7fe1cd8b273690fb534bd02c77d6cd9ae1a255"
+        ],
+        "correctOptionTexts": [
+          "4 % Prilocain mit Adrenalin 1:200.000"
+        ],
+        "explanation": "4 % Prilocain mit Adrenalin 1:200.000 gehört zur angeführten Vergleichsgruppe.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "4 % Prilocain mit Adrenalin 1:200.000 gehört zur angeführten Vergleichsgruppe."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "0,5 % Bupivacain mit Adrenalin 1:200.000",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "4 % Prilocain mit Adrenalin 1:200.000",
+            "isCorrect": true
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Physiologische Kochsalzlösung",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Reines Adrenalin",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-16T09:57:00.077Z",
+        "sourceCorrectOptionHashes": [
+          "45441b2c4c4f7c78957f22d370a9c609be9205ff26292ae945644a361e08dfe7"
+        ]
+      }
+    },
+    {
+      "id": "question:11168",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "11168",
+      "sourceStepId": null,
+      "sourceProgress": "width: 71.4286%;",
+      "questionType": "single-choice",
+      "title": "Lektion 31: Anästhetikum in der Kartusche – die freie Base",
+      "prompt": "Was ergab die höhere Adrenalinkonzentration von 1:50.000 bei der Infiltrationsanästhesie des Oberkiefers?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was ergab die höhere Adrenalinkonzentration von 1:50.000 bei der Infiltrationsanästhesie des Oberkiefers?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Keinen Effekt bei irgendeinem Oberkieferzahn",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keinen Effekt bei irgendeinem Oberkieferzahn"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Eine Verdoppelung der Dauer an sämtlichen Oberkieferzähnen",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine Verdoppelung der Dauer an sämtlichen Oberkieferzähnen"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Einen Wirkungseintritt unter einer Minute",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Einen Wirkungseintritt unter einer Minute"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Eine längere Dauer beim lateralen Schneidezahn, aber nicht bei sämtlichen Zähnen",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine längere Dauer beim lateralen Schneidezahn, aber nicht bei sämtlichen Zähnen"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "e6ae5149655553129225b730fe08a7c83e6b3587140f25b9eb178e6eef022a4d"
+        ],
+        "correctOptionTexts": [
+          "Eine längere Dauer beim lateralen Schneidezahn, aber nicht bei sämtlichen Zähnen"
+        ],
+        "explanation": "Der beschriebene Effekt war zahnbezogen und nicht universell.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Der beschriebene Effekt war zahnbezogen und nicht universell."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Keinen Effekt bei irgendeinem Oberkieferzahn",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Eine Verdoppelung der Dauer an sämtlichen Oberkieferzähnen",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Einen Wirkungseintritt unter einer Minute",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Eine längere Dauer beim lateralen Schneidezahn, aber nicht bei sämtlichen Zähnen",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-16T09:57:13.832Z",
+        "sourceCorrectOptionHashes": [
+          "e130adee24939e619b7852832391c5c9f9a9fbd32093e05043e12b02d1ec219d"
+        ]
+      }
+    },
+    {
+      "id": "question:11170",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "11170",
+      "sourceStepId": null,
+      "sourceProgress": "width: 75%;",
+      "questionType": "single-choice",
+      "title": "Lektion 31: Anästhetikum in der Kartusche – die freie Base",
+      "prompt": "Welche typische Eigenschaft unterscheidet Bupivacain von Lidocain?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche typische Eigenschaft unterscheidet Bupivacain von Lidocain?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Langsamerer Wirkungseintritt, aber etwa doppelt so lange Pulpa-Anästhesie im Unterkiefer",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Langsamerer Wirkungseintritt, aber etwa doppelt so lange Pulpa-Anästhesie im Unterkiefer"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Schnellerer Beginn und kürzere Wirkungsdauer wegen geringerer Proteinbindung",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schnellerer Beginn und kürzere Wirkungsdauer wegen geringerer Proteinbindung"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Schnellerer Wirkungseintritt bei längerer Dauer",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schnellerer Wirkungseintritt bei längerer Dauer"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Gleiche Wirkungseintrittszeit und Dauer in Ober- und Unterkiefer",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gleiche Wirkungseintrittszeit und Dauer in Ober- und Unterkiefer"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "1be5e85c4bc0f6480c9346e35477d63786aaee93c77143dfe79daf976ee1f1e9"
+        ],
+        "correctOptionTexts": [
+          "Langsamerer Wirkungseintritt, aber etwa doppelt so lange Pulpa-Anästhesie im Unterkiefer"
+        ],
+        "explanation": "Bupivacain wird für den längeren Wirkungszeitraum mit langsameren Beginn in Kauf genommen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Bupivacain wird für den längeren Wirkungszeitraum mit langsameren Beginn in Kauf genommen."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Langsamerer Wirkungseintritt, aber etwa doppelt so lange Pulpa-Anästhesie im Unterkiefer",
+            "isCorrect": true
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Schnellerer Beginn und kürzere Wirkungsdauer wegen geringerer Proteinbindung",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Schnellerer Wirkungseintritt bei längerer Dauer",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Gleiche Wirkungseintrittszeit und Dauer in Ober- und Unterkiefer",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-16T09:57:10.496Z",
+        "sourceCorrectOptionHashes": [
+          "51a88856830171a059fc7cec93d57a648ec032434fb3a2076d4f1be33ee7dcd4"
+        ]
+      }
+    }
+  ]
+}

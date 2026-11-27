@@ -1,0 +1,1169 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1618/lesson.json",
+  "id": "1618",
+  "title": "Lektion 3: Strahlenabschwächung, Halbwertschicht und Strahlenhärtung",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "338",
+    "title": "Einheit 30: Belichtungssteuerung und Wechselwirkung mit Materie",
+    "position": 30
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:541042068490304f1f24c02fd0154a93396a8ffa6fed46b7b02bbccd2bd46423",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "4ae1f1e4814c25232514084f855ca35176e7c56ca7a0366a836cf8f2a0c9a2bb",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Dichte, Ordnungszahl und Strahlenergie bestimmen die Schwächung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Attenuation / Abschwächung** bedeutet die Verringerung der Anzahl Photonen in der **primären Strahlenrichtung** durch **Absorption und Streuung** in einem Material. Die Stärke hängt ab von **Dichte, effektiver Ordnungszahl/Zusammensetzung, Schichtdicke und Photonenenergie**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei gleicher Weglänge schwächt ein **dichterer Absorber** im Allgemeinen stärker, weil die räumliche Wahrscheinlichkeit für photoelektrische und Compton-Wechselwirkungen steigt. **Hoch-Z-Materialien** fördern besonders photoelektrische Absorption, während höhere Photonenergie im normalen diagnostischen Bereich meist die Durchdringung erhöht."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Für einen **monoenergetischen Strahl** folgt das grundlegende Modell dem Exponentialgesetz: **I(x)=I₀e^(−µx)**, wobei **µ** der lineare Schwächungskoeffizient ist. Nach aufeinanderfolgenden gleichen Materialdicken sinkt die Intensität jeweils um denselben relativen Anteil, wenn Spektrum und Material unverändert bleiben."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die **Half-Value Layer (HVL) / Halbwertschicht** ist die Dicke eines spezifizierten Absorbers, die die **Primärphotonenzahl/Intensität um 50 %** vermindert. Bei einem monoenergetischen Strahl gilt **HVL = ln(2)/µ**. Mit größerer mittlerer Energie benötigt man meist **eine dickere Absorberschicht** zum Halbieren der Intensität. **Vier HVL** hintereinander ergeben **(1/2)⁴ = 6,25 %** der ursprünglichen Intensität."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-25.webp",
+              "alt": "Exponentielle Abnahme der Strahlenintensität mit der Absorberdicke",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/301cf961c72527929589d3b22106a285b3203a1703a608c442420b47cb047921.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Exponentielle Abnahme der Strahlenintensität mit der Absorberdicke"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.25)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:6b69c0d104f29f594fafc75dd0b842a07609ddceb0ca18f839f46e03fa8c384a",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "f611ee229103447f8a05062fbecc2a97bd71fa5a39723197174424b88cdb20bc",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Mehrenergiestrahlen und K-Absorptionskante"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein reales dentales Röntgenspektrum besitzt viele Photonenenergien. **Niedrigenergetische Photonen** werden zuerst stärker absorbiert; die verbleibende Strahlung hat eine **höhere mittlere Energie**. Dieser Vorgang heißt **Beam Hardening / Strahlenhärtung**. Der Intensitätsabfall eines **polyenergetischen Strahls** folgt daher nicht exakt derselben einzigen Exponentialkurve wie ein monoenergetischer Strahl, weil sich sein Spektrum mit der Materialdicke ändert."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Gesamtfiltration** ist die tatsächliche vorgeschaltete Absorberdicke (oft als Aluminiumäquivalent angegeben); **HVL** dagegen ist eine **gemessene Eigenschaft der austretenden Strahlung**. Beide dürfen trotz gleicher Maßeinheit nicht gleichgesetzt werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**K-Kante (K-Absorptionskante):** Erreicht die Photonenergie die **Bindungsenergie eines K-Schalen-Elektrons (1s)** im Absorbermaterial, steigt die Wahrscheinlichkeit des **photoelektrischen Effekts abrupt** an. Dies ist eine Ausnahme zur einfachen Regel, dass höhere Energie grundsätzlich besser durchdringt. **Seltene-Erden-/K-Edge-Filter** können dadurch bestimmte energiereiche oder schwach zum Bildkontrast beitragende Teile des Spektrums selektiv entfernen, während Aluminiumfilter vor allem **sehr niedrigenergetische Photonen** reduzieren. Der Nutzen hängt von Filtermaterial und konkretem Diagnosespektrum ab."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-21.webp",
+              "alt": "Welcher Anteil der Photonen ohne Wechselwirkung bleibt",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/2d999dd0ac45f3ed7e07968166c726dee786bc2f53581540a149b7a99d9392b1.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Welcher Anteil der Photonen ohne Wechselwirkung bleibt"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.21)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:29119",
+      "sourceId": "29119",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "af180deda9f7afeef74ba7fe0e954839c9fa25e3a5d8578230aa1c6d29ee7304",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche von zwei gleich dicken Schichten unterschiedlicher Dichte schwächt den Strahl gewöhnlich stärker?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche von zwei gleich dicken Schichten unterschiedlicher Dichte schwächt den Strahl gewöhnlich stärker?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die weniger dichte Schicht, weil sie mehr Poren besitzt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die dichtere Schicht, weil pro Volumen mehr photoelektrische Absorption und Compton-Wechselwirkungen stattfinden können."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide müssen bei gleicher geometrischer Dicke exakt dieselbe Abschwächung zeigen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Dichte beeinflusst niemals Wechselwirkungen, nur die Farbe."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "50002e84c2b628d7056df622c18ec05689cf348b3acab28ce3c8915c959506a9",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die weniger dichte Schicht, weil sie mehr Poren besitzt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die weniger dichte Schicht, weil sie mehr Poren besitzt."
+            }
+          ]
+        },
+        {
+          "id": "af1f0cdf59467a05992634f4837b7d680665c9e65364ee45a49f0a7f5d010d04",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die dichtere Schicht, weil pro Volumen mehr photoelektrische Absorption und Compton-Wechselwirkungen stattfinden können.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die dichtere Schicht, weil pro Volumen mehr photoelektrische Absorption und Compton-Wechselwirkungen stattfinden können."
+            }
+          ]
+        },
+        {
+          "id": "ab9143deee2f79f50d0ef6eb9e49e7da693cf6f7e4526557a0894fc2bd5164e9",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide müssen bei gleicher geometrischer Dicke exakt dieselbe Abschwächung zeigen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide müssen bei gleicher geometrischer Dicke exakt dieselbe Abschwächung zeigen."
+            }
+          ]
+        },
+        {
+          "id": "02883085cbc9739fd94d35087c49ecb067472526bf928253f805d8a0b3da523b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Dichte beeinflusst niemals Wechselwirkungen, nur die Farbe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Dichte beeinflusst niemals Wechselwirkungen, nur die Farbe."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "af1f0cdf59467a05992634f4837b7d680665c9e65364ee45a49f0a7f5d010d04"
+        ],
+        "explanation": "Bei gleicher Zusammensetzung und Weglänge steigert größere Dichte die Schwächung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bei gleicher Zusammensetzung und Weglänge steigert größere Dichte die Schwächung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:23:54.631Z"
+      }
+    },
+    {
+      "id": "question:29120",
+      "sourceId": "29120",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "c4def4874f410bf80958c8d1868c426e4aa4bd3ebf231976509e6a1b1f9e9829",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was bezeichnet die Halbwertschicht und wie verändert sie sich mit steigender mittlerer Energie?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was bezeichnet die Halbwertschicht und wie verändert sie sich mit steigender mittlerer Energie?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Dicke, die 100 % aller Photonen sicher entfernt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine reine Gerätedicke unabhängig vom Strahlenspektrum."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die HVL wird bei höherer Photonenenergie immer kleiner."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Absorberdicke für 50 % Schwächung der Primärintensität; mit größerer mittlerer Energie wird sie gewöhnlich größer."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1b6e0611b515168df4fed9af718797795a163e21b884b2f11bb619aabf75705a",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Dicke, die 100 % aller Photonen sicher entfernt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Dicke, die 100 % aller Photonen sicher entfernt."
+            }
+          ]
+        },
+        {
+          "id": "44cac20ea3ea753676d6e144521f9c70cf56b6c7d0b5335c402bc8e707f7d7b8",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Eine reine Gerätedicke unabhängig vom Strahlenspektrum.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine reine Gerätedicke unabhängig vom Strahlenspektrum."
+            }
+          ]
+        },
+        {
+          "id": "e1542501620dab043cbac48155ceb173a50c4982bc9e2c13aa764436cb312bc6",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die HVL wird bei höherer Photonenenergie immer kleiner.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die HVL wird bei höherer Photonenenergie immer kleiner."
+            }
+          ]
+        },
+        {
+          "id": "43889de19f983da99ca7f67cad2e2ebf102c5982b103de99dae80f856d025673",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Absorberdicke für 50 % Schwächung der Primärintensität; mit größerer mittlerer Energie wird sie gewöhnlich größer.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Absorberdicke für 50 % Schwächung der Primärintensität; mit größerer mittlerer Energie wird sie gewöhnlich größer."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "43889de19f983da99ca7f67cad2e2ebf102c5982b103de99dae80f856d025673"
+        ],
+        "explanation": "Härtere Strahlung braucht gewöhnlich mehr Material, um die Primärintensität zu halbieren.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Härtere Strahlung braucht gewöhnlich mehr Material, um die Primärintensität zu halbieren."
+          }
+        ],
+        "observedAt": "2026-11-17T18:24:23.791Z"
+      }
+    },
+    {
+      "id": "question:29124",
+      "sourceId": "29124",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "0c38ede27b94b4ddcc16da3422793740d5bf7672d8f046cdc4fc5d4ad8fba902",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bei einem polyenergetischen Röntgenstrahl werden niederenergetische Photonen bevorzugt entfernt; der Abfall unterscheidet sich deshalb von einer einzelnen monoenergetischen Exponentialkurve.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei einem polyenergetischen Röntgenstrahl werden niederenergetische Photonen bevorzugt entfernt; der Abfall unterscheidet sich deshalb von einer einzelnen monoenergetischen Exponentialkurve."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig: Die mittlere Energie steigt während der Abschwächung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig: Die mittlere Energie steigt während der Abschwächung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:24:07.196Z"
+      }
+    },
+    {
+      "id": "question:29126",
+      "sourceId": "29126",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "7494b58e953eee85b79acb76294c8497e71ca80fb888669efffb71a1a8cca616",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was bedeutet „Beam Hardening“?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was bedeutet „Beam Hardening“?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zunahme der mechanischen Härte des Röntgenrohrs."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich eine Erhöhung der Filamenttemperatur."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die bevorzugte Entfernung niederenergetischer Photonen mit Zunahme der mittleren Energie des Reststrahls."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Umwandlung aller Photonen in Alphateilchen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "15b2844e969168ef4924892dcefc5079182368ced844542cddfbfe5c27c8b865",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Zunahme der mechanischen Härte des Röntgenrohrs.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zunahme der mechanischen Härte des Röntgenrohrs."
+            }
+          ]
+        },
+        {
+          "id": "2b8c1ef9040d62d16f73302d93c61206849593c84744b04144fc9efaad7a49a5",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ausschließlich eine Erhöhung der Filamenttemperatur.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich eine Erhöhung der Filamenttemperatur."
+            }
+          ]
+        },
+        {
+          "id": "2e3c7f673d67fdbdb139e765ad9f48b23665d817b53b7590eec75c9ab3904104",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die bevorzugte Entfernung niederenergetischer Photonen mit Zunahme der mittleren Energie des Reststrahls.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die bevorzugte Entfernung niederenergetischer Photonen mit Zunahme der mittleren Energie des Reststrahls."
+            }
+          ]
+        },
+        {
+          "id": "91f2fbab823849ef2c49cca08d1eb5eb389eb2ef6b62776e64a4b3860b509ba8",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Umwandlung aller Photonen in Alphateilchen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Umwandlung aller Photonen in Alphateilchen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "2e3c7f673d67fdbdb139e765ad9f48b23665d817b53b7590eec75c9ab3904104"
+        ],
+        "explanation": "Strahlenhärtung ist eine Änderung der Photonenenergieverteilung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Strahlenhärtung ist eine Änderung der Photonenenergieverteilung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:24:13.445Z"
+      }
+    },
+    {
+      "id": "question:29131",
+      "sourceId": "29131",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "d9e64f83c6166c17dd1173f67eda882e054b8302cb92b7cc070dc423b468079c",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum können bestimmte Seltene-Erden-Filter im Unterschied zum klassischen Aluminiumfilter einen höherenergetischen Spektralanteil reduzieren?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum können bestimmte Seltene-Erden-Filter im Unterschied zum klassischen Aluminiumfilter einen höherenergetischen Spektralanteil reduzieren?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Aluminium ausschließlich Gammastrahlen filtert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil höherenergetische Photonen grundsätzlich nie absorbiert werden können."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Seltene-Erden-Materialien keinerlei Bindungsenergien der Elektronen besitzen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ihre materialspezifische K-Absorptionskante kann Photonen in einem entsprechenden Energiebereich besonders stark absorbieren, um bildkontrastmindernde Komponenten zu filtern."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "5338d08fc293517147b30e539ccc8958498449e85fe9cacb1b64007699240465",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil Aluminium ausschließlich Gammastrahlen filtert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Aluminium ausschließlich Gammastrahlen filtert."
+            }
+          ]
+        },
+        {
+          "id": "e9fbf9e869e00f4d512e4eb9f22e2c5d2e0cfb88a8acc443c5942d5f48dfbaff",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil höherenergetische Photonen grundsätzlich nie absorbiert werden können.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil höherenergetische Photonen grundsätzlich nie absorbiert werden können."
+            }
+          ]
+        },
+        {
+          "id": "1838908eb4a47ba43c1f49eb18ecbaffd1190d896fb26953abf4b8899b971634",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil Seltene-Erden-Materialien keinerlei Bindungsenergien der Elektronen besitzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Seltene-Erden-Materialien keinerlei Bindungsenergien der Elektronen besitzen."
+            }
+          ]
+        },
+        {
+          "id": "54191d0f2462be7eb0d803bce99e41936aa9837c9caf68847a29c035a03e0acf",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ihre materialspezifische K-Absorptionskante kann Photonen in einem entsprechenden Energiebereich besonders stark absorbieren, um bildkontrastmindernde Komponenten zu filtern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ihre materialspezifische K-Absorptionskante kann Photonen in einem entsprechenden Energiebereich besonders stark absorbieren, um bildkontrastmindernde Komponenten zu filtern."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "54191d0f2462be7eb0d803bce99e41936aa9837c9caf68847a29c035a03e0acf"
+        ],
+        "explanation": "Der Anstieg der Photoeffektwahrscheinlichkeit an der K-Kante bewirkt die selektive Filtration.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Anstieg der Photoeffektwahrscheinlichkeit an der K-Kante bewirkt die selektive Filtration."
+          }
+        ],
+        "observedAt": "2026-11-17T18:24:20.317Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:541042068490304f1f24c02fd0154a93396a8ffa6fed46b7b02bbccd2bd46423",
+      "at": "2026-11-17T18:23:21.384Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:6b69c0d104f29f594fafc75dd0b842a07609ddceb0ca18f839f46e03fa8c384a",
+      "at": "2026-11-17T18:23:23.393Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:29119",
+      "at": "2026-11-17T18:23:24.997Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:29120",
+      "at": "2026-11-17T18:23:56.259Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:29124",
+      "at": "2026-11-17T18:24:03.025Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:29126",
+      "at": "2026-11-17T18:24:08.809Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:29131",
+      "at": "2026-11-17T18:24:15.026Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:29120",
+      "at": "2026-11-17T18:24:21.899Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

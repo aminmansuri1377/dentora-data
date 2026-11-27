@@ -1,0 +1,1255 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1573/lesson.json",
+  "id": "1573",
+  "title": "Lektion 3: DVT-Artefakte – intrinsisch, technisch, metallbedingt und bewegungsbedingt",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "329",
+    "title": "Einheit 22: DVT/CBCT – Artefakte und Modalitätswahl",
+    "position": 22
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:51a5220aea21c6f50c9ed20a81584fc8a8431e2993c750ddab1de2ef88323f6e",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "5ee0212ccd6252897f7a95047ab51c1521da36bc57f9ddbd780391ad690f9203",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Drei intrinsische Artefakte"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**1. Streustrahlung:** Durch Materialinteraktion abgelenkte Photonen erreichen den großflächigen DVT-Detektor und enthalten keine eindeutige Schwächungsinformation mehr für den direkten Strahlweg. Die Quelle beschreibt **mehr Quantenrauschen, Kontrastverlust und streifenförmige Muster** als bei stärker kollimierter MDCT."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**2. Partial-Volume-Effekt (Volumenmittelung):** Wenn ein rekonstruiertes **Voxel größer als eine feine Struktur** ist, beispielsweise **1 mm** und es sowohl Knochen als auch umgebendes Weichgewebe enthält, entspricht sein Grauwert **dem Mittel verschiedener Gewebe** statt einem davon. An Grenzflächen entstehen **Stufenbildung und scheinbar fehlende dünne Kortikalis**, etwa in **Temporalbein- oder Ethmoidalwänden**. Besonders kritisch bei raschem Profilwechsel in z-Richtung. Eine **kleinere echte Akquisitionsvoxelgröße** kann die Darstellung verbessern – bei erhöhtem Rauschen und gegebenenfalls Dosisbedarf."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**3. Kegelstrahleffekt:** Durch die **Divergenz des Kegelstrahls** stehen in peripheren Volumenabschnitten weniger konsistente Messinformationen zur Verfügung als zentral. Interpolationen erzeugen **periphere V-förmige Artefakte, Streifen, Verzerrung, Rauschen und geringeren Kontrast**. Die **Zielregion in der zentralen horizontalen Strahlenebene** günstig platzieren."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Diese Artefakte stammen aus Strahlengeometrie und Rekonstruktion und können auch ohne Patientenbewegung und Metall auftreten."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-14.webp",
+              "alt": "Schematische Darstellung eines Kegelstrahlartefakts",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/616754a5d4a42d217a9a8db57c0ed045d0fcedb36caa445152e80d8e800f9866.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Schematische Darstellung eines Kegelstrahlartefakts"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.14)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:a7de628a382386a64d2beb1ed4ed3431a590cfa78100d1797721dfdf349af81e",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "d8b176f734600772b86fae937adbb081f2224ad38daeea0797f70730ac19aead",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Unterabtastung, Ring- und Alignmentfehler, Strahlenaufhärtung und Bewegung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Unterabtastung:** Zu wenige Projektionen oder unvollständige Winkel verursachen **Aliasing und feine Moiré-Streifen**, vor allem peripher. Die Verbesserung der Sampling-Dichte muss gegen Dosis und diagnostischen Mehrwert abgewogen werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Ringartefakte:** Konzentrierte **kreisförmige Spuren um die Rotationsachse in axialen Bildern** entstehen durch fehlerhafte Detektorelemente oder **unzureichende Detektorkalibrierung**, deren falsche Messwerte sich über den ganzen Umlauf wiederholen. **Fehlausrichtung von Röhre und Detektor** erzeugt dagegen **Doppelkonturen** und erfordert eine gelegentliche **geometrische Rekalibration**. Persistierende Artefakte in allen Patientenaufnahmen sprechen eher für ein Geräteproblem."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Strahlenaufhärtung (Beam Hardening):** Dichte Stoffe absorbieren bevorzugt **niederenergetische Photonen**. Dadurch können **Cupping-Verzerrungen** sowie **dunkle Bänder und Streifen zwischen Metallobjekten** mit **Photon Starvation/Extinktion** entstehen. Klinische Minderungsmaßnahmen: **FOV verkleinern, Position ändern, Zahnreihen trennen und entfernbaren Schmuck/Metall entfernen**. Auch **außerhalb der dargestellten ROI befindliche Metallteile** können im Strahlenweg liegen und das begrenzte rekonstruierte Volumen beeinflussen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Patientenbewegung** zählt zu den häufigsten DVT-Artefakten und führt durch fehlerhafte Registrierung zu **Doppelkonturen in mehreren Ebenen**. Je **kleiner das Voxel**, desto **bewegungsempfindlicher** ein hochauflösendes Protokoll. **Kopffixation und möglichst kurzer, dennoch diagnostisch angemessener Scan** sind entscheidend. Bei anderen Patienten desselben Untersuchungstages normale Bilder → eher Bewegung als konstante Gerätemisalignment."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-13.webp",
+              "alt": "Quantenrausch-Artefakt der DVT",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/6f0283e6cb62b8f1c3e0a179279d76d2a945609e397e1eb509bcbe9cc2960549.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Quantenrausch-Artefakt der DVT"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.13)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28049",
+      "sourceId": "28049",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "1db92901c81ebbcb31cfb7c504114e5c17f6c31f6a351052e84684a198935e4a",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche drei Artefakte sind den physikalischen Grenzen der DVT selbst zuzuordnen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche drei Artefakte sind den physikalischen Grenzen der DVT selbst zuzuordnen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Elektronikrauschen, defekte Pixel und DICOM-Dateikompression."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Strahlenaufhärtung, Kopfbewegung und Kalibrierungsringe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Unterabtastung, Fehljustierung und metallbedingtes Cupping."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Streustrahlung, Partial-Volume-Effekt und Kegelstrahleffekt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "315dc6d9f13d82e3366ddb3758ed3edc8dfd4dfae356d57130ffaba22d48c026",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Elektronikrauschen, defekte Pixel und DICOM-Dateikompression.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Elektronikrauschen, defekte Pixel und DICOM-Dateikompression."
+            }
+          ]
+        },
+        {
+          "id": "130a8ee5e08507cab92d1c8b6b9727eea76741ab53259b792ad5c92820c8c38b",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Strahlenaufhärtung, Kopfbewegung und Kalibrierungsringe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Strahlenaufhärtung, Kopfbewegung und Kalibrierungsringe."
+            }
+          ]
+        },
+        {
+          "id": "bcc68213b2449da8bd0129f87e3199286de7bacb7117b6efc535a7333ae649a9",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Unterabtastung, Fehljustierung und metallbedingtes Cupping.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Unterabtastung, Fehljustierung und metallbedingtes Cupping."
+            }
+          ]
+        },
+        {
+          "id": "296e8b17c28b4524093b6c260c0684e2db402c6505cc07c8918565b6e114930c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Streustrahlung, Partial-Volume-Effekt und Kegelstrahleffekt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Streustrahlung, Partial-Volume-Effekt und Kegelstrahleffekt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "296e8b17c28b4524093b6c260c0684e2db402c6505cc07c8918565b6e114930c"
+        ],
+        "explanation": "Diese drei können aus Geometrie, Photonenausbreitung und Rekonstruktion selbst entstehen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Diese drei können aus Geometrie, Photonenausbreitung und Rekonstruktion selbst entstehen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:23:53.009Z"
+      }
+    },
+    {
+      "id": "question:28054",
+      "sourceId": "28054",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "811e790b3052c4677ed0b0db6f1e033bf2d05d73a585290980ea4f055111ec40",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie entsteht der Kegelstrahleffekt und wie lässt er sich minimieren?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie entsteht der Kegelstrahleffekt und wie lässt er sich minimieren?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch defekte Detektorelemente, die ausschließlich konzentrische Ringe erzeugen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch zu viele Messungen im Zentrum; man soll die ROI randständig platzieren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur durch Patientenbewegung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch Strahlendivergenz und weniger verlässliche periphere Informationen, mit V-förmigen Randartefakten; Zielregion möglichst in der zentralen horizontalen Strahlenebene platzieren."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "aa28c6c01ed1fe038881eba64f97b409dc4e08e6c74cc7e279216a30788566eb",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Durch defekte Detektorelemente, die ausschließlich konzentrische Ringe erzeugen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch defekte Detektorelemente, die ausschließlich konzentrische Ringe erzeugen."
+            }
+          ]
+        },
+        {
+          "id": "270181f4d938df3920863c90a07a4e45773f591ebf220e532c3546332d0e5b35",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Durch zu viele Messungen im Zentrum; man soll die ROI randständig platzieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch zu viele Messungen im Zentrum; man soll die ROI randständig platzieren."
+            }
+          ]
+        },
+        {
+          "id": "4654a7cfeb22fa5fd32dadb1d89096c8754a9df709da08c1cbf26bf09b874923",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur durch Patientenbewegung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur durch Patientenbewegung."
+            }
+          ]
+        },
+        {
+          "id": "bd61e91c5b00c061965c36046434d21ae4571ceebf6cbed635349f1def04c227",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Durch Strahlendivergenz und weniger verlässliche periphere Informationen, mit V-förmigen Randartefakten; Zielregion möglichst in der zentralen horizontalen Strahlenebene platzieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch Strahlendivergenz und weniger verlässliche periphere Informationen, mit V-förmigen Randartefakten; Zielregion möglichst in der zentralen horizontalen Strahlenebene platzieren."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "bd61e91c5b00c061965c36046434d21ae4571ceebf6cbed635349f1def04c227"
+        ],
+        "explanation": "Im Zentrum stehen bessere geometrische Messbedingungen zur Verfügung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Im Zentrum stehen bessere geometrische Messbedingungen zur Verfügung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:24:00.526Z"
+      }
+    },
+    {
+      "id": "question:28056",
+      "sourceId": "28056",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "905334ac14efae7aa04c5d5189bea2c08a5bdd181f11fa8c751730125f943004",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was kennzeichnet einen scannerbedingten Ringartefakt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was kennzeichnet einen scannerbedingten Ringartefakt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Konzentrische Kreislinien in axialen Bildern um die Rotationsachse durch Detektorfehler oder mangelhafte Kalibrierung, die sich bei jedem Winkel wiederholen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lineare Streifen ausschließlich bei Kopfbewegung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dunkle Bänder zwischen Metallkörpern durch Strahlenaufhärtung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gleichmäßiger verschwommener Halo ausschließlich durch zu großen Brennfleck."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "082cd9795d68c120daf7772be44e39cccfe14a34978caa63912dfafe258e1d1c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Konzentrische Kreislinien in axialen Bildern um die Rotationsachse durch Detektorfehler oder mangelhafte Kalibrierung, die sich bei jedem Winkel wiederholen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Konzentrische Kreislinien in axialen Bildern um die Rotationsachse durch Detektorfehler oder mangelhafte Kalibrierung, die sich bei jedem Winkel wiederholen."
+            }
+          ]
+        },
+        {
+          "id": "d4b117abe1ffed4021bf202bc9480d9a7258b07dc8c1042dcf7c197020a97924",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Lineare Streifen ausschließlich bei Kopfbewegung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lineare Streifen ausschließlich bei Kopfbewegung."
+            }
+          ]
+        },
+        {
+          "id": "ad9aa19491b48ca19a97829e2a620aa16afc68814f6035e40c3fca7b3ad2768a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Dunkle Bänder zwischen Metallkörpern durch Strahlenaufhärtung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dunkle Bänder zwischen Metallkörpern durch Strahlenaufhärtung."
+            }
+          ]
+        },
+        {
+          "id": "96963b646600f8c5b36847fa201cae5c134817bc5eb765a20b67b5653ae91cf8",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Gleichmäßiger verschwommener Halo ausschließlich durch zu großen Brennfleck.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gleichmäßiger verschwommener Halo ausschließlich durch zu großen Brennfleck."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "082cd9795d68c120daf7772be44e39cccfe14a34978caa63912dfafe258e1d1c"
+        ],
+        "explanation": "Eine konstante fehlerhafte Detektorantwort zeichnet bei Rotation einen Ring.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Eine konstante fehlerhafte Detektorantwort zeichnet bei Rotation einen Ring."
+          }
+        ],
+        "observedAt": "2026-11-17T17:24:07.702Z"
+      }
+    },
+    {
+      "id": "question:28059",
+      "sourceId": "28059",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "e3a9a27a9134df368c4fd6735be5ddb3eee6e1054d16778fb63f83de602f63be",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie lassen sich Strahlenaufhärtungsartefakte klinisch vermindern?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie lassen sich Strahlenaufhärtungsartefakte klinisch vermindern?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch stets niedrigere kVp, größere FOV und geschlossene Zahnreihen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch Beibehalten von Schmuck als geometrischer Referenz."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Durch kleineres Feld, geeignete Lagerung, Trennung der Zahnreihen und Entfernen abnehmbaren Metalls."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur durch andere Rekonstruktion; vor dem Scan ist nichts möglich."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1bed4d9c9237c6b1da0db59975f300384bc5f8f5d756bba8c945d25ce54759e1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Durch stets niedrigere kVp, größere FOV und geschlossene Zahnreihen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch stets niedrigere kVp, größere FOV und geschlossene Zahnreihen."
+            }
+          ]
+        },
+        {
+          "id": "7aae27ae7bae81916d0a3b1d40e66e38f7cae93e0c2874753d54092b60566378",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Durch Beibehalten von Schmuck als geometrischer Referenz.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch Beibehalten von Schmuck als geometrischer Referenz."
+            }
+          ]
+        },
+        {
+          "id": "a57b761ce57eba5996b95c4b990cf402c6e7d4c21f93f22b85a6de811a41bcdc",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Durch kleineres Feld, geeignete Lagerung, Trennung der Zahnreihen und Entfernen abnehmbaren Metalls.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Durch kleineres Feld, geeignete Lagerung, Trennung der Zahnreihen und Entfernen abnehmbaren Metalls."
+            }
+          ]
+        },
+        {
+          "id": "7fed040e2f70f0285fae8d24881fd339368acf47f0a501a3ddbee98dd2ece41b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur durch andere Rekonstruktion; vor dem Scan ist nichts möglich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur durch andere Rekonstruktion; vor dem Scan ist nichts möglich."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a57b761ce57eba5996b95c4b990cf402c6e7d4c21f93f22b85a6de811a41bcdc"
+        ],
+        "explanation": "Metall im direkten Strahlenweg kann auch außerhalb der abgebildeten ROI Artefakte verursachen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Metall im direkten Strahlenweg kann auch außerhalb der abgebildeten ROI Artefakte verursachen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:24:14.820Z"
+      }
+    },
+    {
+      "id": "question:28063",
+      "sourceId": "28063",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "ec34de8deed4168082c8bcbc035717c092a02ad65bd97ced3200c14e6769ad2f",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Patient zeigt Doppelkonturen, die Aufnahmen anderer Patienten desselben Tages sind normal. Was ist wahrscheinlich?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Patient zeigt Doppelkonturen, die Aufnahmen anderer Patienten desselben Tages sind normal. Was ist wahrscheinlich?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Patientenbewegung; bei einem möglichen neuen Scan Kopf besser fixieren und geeignete kürzere Aufnahme wählen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dauerhafte Fehljustierung von Quelle und Detektor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Allgemein schlechte Detektorkalibrierung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Strahlenaufhärtung als einzige mögliche Ursache."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e592e4b06d9a26c293608c0da438be00369154ac982e9dc4826972452802ff8b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Patientenbewegung; bei einem möglichen neuen Scan Kopf besser fixieren und geeignete kürzere Aufnahme wählen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Patientenbewegung; bei einem möglichen neuen Scan Kopf besser fixieren und geeignete kürzere Aufnahme wählen."
+            }
+          ]
+        },
+        {
+          "id": "d379ca439667e81501c0bdbf9a138408330691952d2003a66d50712ae0a866c8",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Dauerhafte Fehljustierung von Quelle und Detektor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dauerhafte Fehljustierung von Quelle und Detektor."
+            }
+          ]
+        },
+        {
+          "id": "f5ad7cb92c8d44f42e21efb36b603b2cd3b0ee5d2863067fbb4f4c124f55918a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Allgemein schlechte Detektorkalibrierung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allgemein schlechte Detektorkalibrierung."
+            }
+          ]
+        },
+        {
+          "id": "2358abcf10232d8fc828759d135dd34bf66bdf8122ea18e2b793fc1eaedcdc2b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Strahlenaufhärtung als einzige mögliche Ursache.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Strahlenaufhärtung als einzige mögliche Ursache."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e592e4b06d9a26c293608c0da438be00369154ac982e9dc4826972452802ff8b"
+        ],
+        "explanation": "Ein auf einen Patienten begrenztes Problem spricht eher für Bewegung als für einen systematischen Scannerfehler.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein auf einen Patienten begrenztes Problem spricht eher für Bewegung als für einen systematischen Scannerfehler."
+          }
+        ],
+        "observedAt": "2026-11-17T17:24:24.820Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:51a5220aea21c6f50c9ed20a81584fc8a8431e2993c750ddab1de2ef88323f6e",
+      "at": "2026-11-17T17:23:21.208Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:a7de628a382386a64d2beb1ed4ed3431a590cfa78100d1797721dfdf349af81e",
+      "at": "2026-11-17T17:23:23.323Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28049",
+      "at": "2026-11-17T17:23:24.936Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28054",
+      "at": "2026-11-17T17:23:54.582Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28056",
+      "at": "2026-11-17T17:24:02.123Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28059",
+      "at": "2026-11-17T17:24:09.309Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28063",
+      "at": "2026-11-17T17:24:16.285Z",
+      "progress": "width: 85.7143%;"
+    },
+    {
+      "stepId": "question:28063",
+      "at": "2026-11-17T17:24:22.957Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

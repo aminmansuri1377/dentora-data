@@ -1,0 +1,1313 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1087/lesson.json",
+  "id": "1087",
+  "title": "Lektion 165: Abschlussprüfung – Behandlungsplanung und Einwilligung",
+  "specialtyKey": "67add4f767c7e6ed",
+  "chapter": {
+    "id": "232",
+    "title": "Kapitel 33: Endodontische Behandlungsplanung und informierte Einwilligung",
+    "position": 33
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "question:16847",
+      "sourceId": "16847",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "a15f496deba465fbd653af0a5bd86d04ff527de26505357b0b9824a58839b1f5",
+      "position": 1,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was ist bei reversibler Pulpitis ein primäres Therapieziel?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was ist bei reversibler Pulpitis ein primäres Therapieziel?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "36db79b2d594b9bf15bf18bd3eca400243250bcc15e64f0bf4b75db29c6b121b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Vollständige Entfernung aller Pulpainhalte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vollständige Entfernung aller Pulpainhalte."
+            }
+          ]
+        },
+        {
+          "id": "898cda5becb8b49bb767e71c2f4e9a28a9c95f5c99fe972309d0e4f5c69bf06a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Entfernung oder Umkehr des entzündungsauslösenden Reizes.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Entfernung oder Umkehr des entzündungsauslösenden Reizes."
+            }
+          ]
+        },
+        {
+          "id": "1ba4f750f0dd09851943e28f92b64f41d7981de098c9ab8392fdb31aefd802d2",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Dreidimensionale Kanalobturation in jedem Fall.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Dreidimensionale Kanalobturation in jedem Fall."
+            }
+          ]
+        },
+        {
+          "id": "b42483837bdc759bd45b04f6683b1de7291fd55c2daf101a19c2c92afedc6a79",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Vollständige Präparation für eine keramische Krone.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vollständige Präparation für eine keramische Krone."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "898cda5becb8b49bb767e71c2f4e9a28a9c95f5c99fe972309d0e4f5c69bf06a"
+        ],
+        "explanation": "Die Pulpa kann sich nach Beseitigung der Ursache erholen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Pulpa kann sich nach Beseitigung der Ursache erholen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:20.450Z"
+      }
+    },
+    {
+      "id": "question:16851",
+      "sourceId": "16851",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 7.69231%;",
+      "contentKey": "cc8161d3cef6d8f8fcf1d56704ad45783c3d5d74c05b7cb38b409f898df4e4a1",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welches Kriterium bestimmt wesentlich die Notwendigkeit endodontischer Therapie?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welches Kriterium bestimmt wesentlich die Notwendigkeit endodontischer Therapie?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "33cc1c86e7c1532c315e812975612e9edb0c0f89f2ef76f5df5bd23bd34fbf56",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Allein Schmerz vorhanden oder nicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein Schmerz vorhanden oder nicht."
+            }
+          ]
+        },
+        {
+          "id": "0eabb671bc908e641fb3e243f525743df1c80a6922c397fa21927af5498fcd1b",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Der diagnostizierte pulpale und periapikale Krankheitszustand.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der diagnostizierte pulpale und periapikale Krankheitszustand."
+            }
+          ]
+        },
+        {
+          "id": "23df89569b5207bb54491a1aee3feead630e0bfd25b7485a8bf6752f60c084a3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Allein der erste Patientenwunsch ohne Befunde.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein der erste Patientenwunsch ohne Befunde."
+            }
+          ]
+        },
+        {
+          "id": "408da3bdef9bd6d7e9550963d52b384f031bbeca1d782881e542574fa0297240",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur die alte Restaurationsart.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die alte Restaurationsart."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "0eabb671bc908e641fb3e243f525743df1c80a6922c397fa21927af5498fcd1b"
+        ],
+        "explanation": "Beschwerden beeinflussen insbesondere die Dringlichkeit, aber nicht allein die Indikation.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Beschwerden beeinflussen insbesondere die Dringlichkeit, aber nicht allein die Indikation."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:23.812Z"
+      }
+    },
+    {
+      "id": "question:16854",
+      "sourceId": "16854",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 15.3846%;",
+      "contentKey": "39a58bc0348538d386369d293cf94007aaf1f8d8537a31f3f66f4f94776d426c",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein vor Monaten eröffneter Wurzelkanal wurde nur provisorisch verschlossen; nun fehlt Schmerz. Was ist angezeigt?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein vor Monaten eröffneter Wurzelkanal wurde nur provisorisch verschlossen; nun fehlt Schmerz. Was ist angezeigt?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e0ecf47ba385adf9dfa25b66632560d95232758155f7bacade6df58d3ace8b2d",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Den Zahn auf Erhaltungsfähigkeit untersuchen und eine sachgerechte definitive endodontische Versorgung beziehungsweise gegebenenfalls Extraktion planen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Den Zahn auf Erhaltungsfähigkeit untersuchen und eine sachgerechte definitive endodontische Versorgung beziehungsweise gegebenenfalls Extraktion planen."
+            }
+          ]
+        },
+        {
+          "id": "268e2ec91902ba1c198c1dbe57852515ca476a9efa6d814090be596ab5e3bc03",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ohne Kanalprüfung nur einen definitiven Kronenverschluss aufbringen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ohne Kanalprüfung nur einen definitiven Kronenverschluss aufbringen."
+            }
+          ]
+        },
+        {
+          "id": "85150fe69611edddcc5524912635dea5ad6673ec5b75d69146b7a569d0589231",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die nächsten Jahre ohne Diagnose abwarten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die nächsten Jahre ohne Diagnose abwarten."
+            }
+          ]
+        },
+        {
+          "id": "6a46131b8da12fcb3fbcbd6b9049faff2edb627cf09238616898201f064fc4e1",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur ein neues Provisorium einsetzen und auf Schmerzen warten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur ein neues Provisorium einsetzen und auf Schmerzen warten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e0ecf47ba385adf9dfa25b66632560d95232758155f7bacade6df58d3ace8b2d"
+        ],
+        "explanation": "Schmerzfreiheit garantiert keine hygienisch sichere Situation im eröffneten Kanal.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Schmerzfreiheit garantiert keine hygienisch sichere Situation im eröffneten Kanal."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:27.336Z"
+      }
+    },
+    {
+      "id": "question:16856",
+      "sourceId": "16856",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 23.0769%;",
+      "contentKey": "d104ce365ec61e13abf43a9ebde091d3a60116a34cde907b7e9e4687a2bef31d",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Zahn ist technisch endodontisch behandelbar, hat aber geringen strategischen Wert im Gesamtkonzept. Was zeigt dies?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Zahn ist technisch endodontisch behandelbar, hat aber geringen strategischen Wert im Gesamtkonzept. Was zeigt dies?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "640aeea9df9761d4a0aaef8dfff03b3fcc8c9732ecd401d821719f15d11e6a0c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Eine solche Differenz ist unmöglich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine solche Differenz ist unmöglich."
+            }
+          ]
+        },
+        {
+          "id": "1ba5a0820b95473bc17b0c217befe9479aaa34646479635eefd3b80804bc8ca3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Erhaltbarkeit hat immer ohne Ausnahme Vorrang.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Erhaltbarkeit hat immer ohne Ausnahme Vorrang."
+            }
+          ]
+        },
+        {
+          "id": "6a155b7fb1db7a24e0b45bdb5d6ea6cf13417d14545c5f7a04e646acae87b7a4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Technische Behandelbarkeit und strategischer Nutzen sind getrennte Entscheidungskriterien.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Technische Behandelbarkeit und strategischer Nutzen sind getrennte Entscheidungskriterien."
+            }
+          ]
+        },
+        {
+          "id": "8d25fc804f4031a1a681ac869aec504e1e6db7a723a252f4f0cfa0696fe639a9",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Strategischer Wert existiert nur bei Frontzähnen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Strategischer Wert existiert nur bei Frontzähnen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "6a155b7fb1db7a24e0b45bdb5d6ea6cf13417d14545c5f7a04e646acae87b7a4"
+        ],
+        "explanation": "Die Gesamtplanung kann trotz technischer Möglichkeit zu einer anderen Wahl führen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Gesamtplanung kann trotz technischer Möglichkeit zu einer anderen Wahl führen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:30.800Z"
+      }
+    },
+    {
+      "id": "question:16860",
+      "sourceId": "16860",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 30.7692%;",
+      "contentKey": "9fd4a07968436c6f0f15198511a0079627612d3912460e3c0040b55d96b1bea6",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche beiden Symptome erhöhen in der Triage häufig die Behandlungsdringlichkeit?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche beiden Symptome erhöhen in der Triage häufig die Behandlungsdringlichkeit?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e87b410a8c9afce868f3582b3690fa32b9c71f52a77a3dd4c39c9fb5ba5dad63",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Alte umfangreiche Füllung und diskrete Verfärbung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alte umfangreiche Füllung und diskrete Verfärbung."
+            }
+          ]
+        },
+        {
+          "id": "212f14a2aef82d791bf8d755fed6b9c54d6a37c1583024f6aba7064cd54c97a5",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur Abnutzung und Lockerung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Abnutzung und Lockerung."
+            }
+          ]
+        },
+        {
+          "id": "6115463041061f8eb7ed7f5f313e33c676ceeb364c3d2ef4801a18699e855973",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Schmerz und Schwellung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schmerz und Schwellung."
+            }
+          ]
+        },
+        {
+          "id": "c4c701323670183274a781b75c5180f05c68100989e6c639eed58af4e642f1ac",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Allein Süßempfindlichkeit und Xerostomie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein Süßempfindlichkeit und Xerostomie."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "6115463041061f8eb7ed7f5f313e33c676ceeb364c3d2ef4801a18699e855973"
+        ],
+        "explanation": "Akute Beschwerden können frühere Untersuchung und Versorgung erfordern.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Akute Beschwerden können frühere Untersuchung und Versorgung erfordern."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:34.156Z"
+      }
+    },
+    {
+      "id": "question:16861",
+      "sourceId": "16861",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 38.4615%;",
+      "contentKey": "7a048b9dd0479e21994172dea51cbb9e52fd9d9295bf581674c82e20dfff9a37",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie viele Kompetenzbereiche zählt die Ausgangsquelle für endodontische Notfälle?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie viele Kompetenzbereiche zählt die Ausgangsquelle für endodontische Notfälle?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "315b7120930d2902f8bf6c1e4441fdf58bd8ceceb7daa7334f0675036bd6ce7c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sieben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sieben."
+            }
+          ]
+        },
+        {
+          "id": "eb3015615b6eb3a1f55b259f189be421f96a07cf17c1e3ceeea2f6671342cd39",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zwei.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zwei."
+            }
+          ]
+        },
+        {
+          "id": "ade25d957dbb136a6963eeefc3eec944eb2c9545b328ada6a6baa0a77a8c191a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Drei.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Drei."
+            }
+          ]
+        },
+        {
+          "id": "e581c034f06437676e9ca9cffcb14161c9e65de0088e646fa499e6e587fc8831",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Fünf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Fünf."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e581c034f06437676e9ca9cffcb14161c9e65de0088e646fa499e6e587fc8831"
+        ],
+        "explanation": "Diagnose, Planung, Pharmakotherapie, Anästhesie und Patientenführung.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Diagnose, Planung, Pharmakotherapie, Anästhesie und Patientenführung."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:37.465Z"
+      }
+    },
+    {
+      "id": "question:16864",
+      "sourceId": "16864",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 46.1538%;",
+      "contentKey": "95dcba8868f6bbba63810657c17e0d0be3926c9a287bfd332aa6cb26d5546c10",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Maßnahmen beschreibt die Quelle als nicht dauerhaft, wenn sie nur im Rahmen einer Akutsitzung als Zwischenlösung erfolgen?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Maßnahmen beschreibt die Quelle als nicht dauerhaft, wenn sie nur im Rahmen einer Akutsitzung als Zwischenlösung erfolgen?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a0283e5ab893f141facf791066e118e89cfcfc608893d5696ee66190c0dcd57c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nichtchirurgische Revision, Wurzelspitzenresektion und Extraktion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nichtchirurgische Revision, Wurzelspitzenresektion und Extraktion."
+            }
+          ]
+        },
+        {
+          "id": "ca06cb6b734afeddd90218150038feb178bd310257ba223e62aa137a4e0f35e2",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Vollständige Wurzelfüllung und definitive Krone.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vollständige Wurzelfüllung und definitive Krone."
+            }
+          ]
+        },
+        {
+          "id": "f76c9d339ddb7cabb01363b2697753e3333223578ad47c92c49af903047dc599",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Notfallpulpotomie, unvollendete Pulpektomie und temporäre Restauration.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Notfallpulpotomie, unvollendete Pulpektomie und temporäre Restauration."
+            }
+          ]
+        },
+        {
+          "id": "d079c5c81bdd59640f171a36c4b1f9426f4a69be0a15e3f45a7ba3860d5bb04c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Kofferdam, Spülung und Kondensation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kofferdam, Spülung und Kondensation."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f76c9d339ddb7cabb01363b2697753e3333223578ad47c92c49af903047dc599"
+        ],
+        "explanation": "Eine fachlich indizierte definitive vitalerhaltende Pulpotomie kann hiervon abweichen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Eine fachlich indizierte definitive vitalerhaltende Pulpotomie kann hiervon abweichen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:40.801Z"
+      }
+    },
+    {
+      "id": "question:16867",
+      "sourceId": "16867",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 53.8462%;",
+      "contentKey": "adb0176da2244acfd3ea38ffc9544d58cefbbd7f94356c24797191c7d8f8e7a2",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Gruppe umfasst die klassischen endgültigen Therapieoptionen für einen ausgereiften Zahn?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Gruppe umfasst die klassischen endgültigen Therapieoptionen für einen ausgereiften Zahn?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "505712966530d584150dff70a31ecc179161c46d1a83b1f55e383d2756fb320c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Primäre Wurzelkanalbehandlung, Revision beziehungsweise indizierte Chirurgie und Extraktion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Primäre Wurzelkanalbehandlung, Revision beziehungsweise indizierte Chirurgie und Extraktion."
+            }
+          ]
+        },
+        {
+          "id": "636257e6fc89027b43057bd6510bc648ce31aec38e084607792d9e908d5d7229",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ausschließlich Notfallpulpotomie und temporäre Restauration.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich Notfallpulpotomie und temporäre Restauration."
+            }
+          ]
+        },
+        {
+          "id": "03ae1c4f9514a255aa4a8de58032c7f5b893e49b8bac1f91b57d5b6b3dc737b3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich Apexifikation und Apexogenese.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich Apexifikation und Apexogenese."
+            }
+          ]
+        },
+        {
+          "id": "4e696131ee0adb3797bf0af56b63d4d2d6c9bfc44f27f84a188c3cc8836a9e07",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Scaling, Routinekomposit und Keramikveneer ohne Pulpakontrolle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Scaling, Routinekomposit und Keramikveneer ohne Pulpakontrolle."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "505712966530d584150dff70a31ecc179161c46d1a83b1f55e383d2756fb320c"
+        ],
+        "explanation": "Extraktion ist eine echte Alternative unter spezifischen Voraussetzungen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Extraktion ist eine echte Alternative unter spezifischen Voraussetzungen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:53:15.471Z"
+      }
+    },
+    {
+      "id": "question:16871",
+      "sourceId": "16871",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "5e3fa0f5dafe4c476e160ddfd7a616e56200424683978882bc4a3d1673c16f31",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche zwei Konzepte sind bei unreifen bleibenden Zähnen besonders zu berücksichtigen?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche zwei Konzepte sind bei unreifen bleibenden Zähnen besonders zu berücksichtigen?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "fc587ea8b90e97f0597cd1097c4d3f0b7fe1715fd8207d630926a80bcd6d8bcf",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Apexifikation und Apexogenese beziehungsweise weitere moderne regenerative Verfahren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Apexifikation und Apexogenese beziehungsweise weitere moderne regenerative Verfahren."
+            }
+          ]
+        },
+        {
+          "id": "c935ae29bdb49e87ae7b409717a980a61bebdfd7857e2e841786c21fdb24ba58",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur apikale Revision ohne weitere Wahl.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur apikale Revision ohne weitere Wahl."
+            }
+          ]
+        },
+        {
+          "id": "892aaa70375bf3581f2a4e2876cc0f766b4e4784f8379a2373ae3d66b7f76472",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur Kronenverlängerung und Extrusion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Kronenverlängerung und Extrusion."
+            }
+          ]
+        },
+        {
+          "id": "0a55c5bdc5da563e13e0f2bbcde93a274a69a609b8db61c4cf84bad8c86c1914",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur Implantation und Brückenversorgung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Implantation und Brückenversorgung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "fc587ea8b90e97f0597cd1097c4d3f0b7fe1715fd8207d630926a80bcd6d8bcf"
+        ],
+        "explanation": "Der Stand der Wurzelentwicklung beeinflusst das Verfahren.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Der Stand der Wurzelentwicklung beeinflusst das Verfahren."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:50.096Z"
+      }
+    },
+    {
+      "id": "question:16873",
+      "sourceId": "16873",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 64.2857%;",
+      "contentKey": "ce8de61fadbd4b812f8f38147707cf06acad7a729a14b1acabe2f82ee4f0e7e8",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Hilfe kann bei schwerer schmerzhafter Pulpitis ein ruhiges Einwilligungsgespräch ermöglichen?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Hilfe kann bei schwerer schmerzhafter Pulpitis ein ruhiges Einwilligungsgespräch ermöglichen?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "2a4586d6b711228d1096ecdea845429d0ebc4c91b4d504154c2393d792b5aa94",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ohne Information sofort unterschreiben lassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ohne Information sofort unterschreiben lassen."
+            }
+          ]
+        },
+        {
+          "id": "f71cfb37885992816bba90c57d87711b361bbb20b2f4b241fb70bb25ca9221f7",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Das Aufklärungsgespräch grundsätzlich auf den Folgetermin verschieben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Aufklärungsgespräch grundsätzlich auf den Folgetermin verschieben."
+            }
+          ]
+        },
+        {
+          "id": "97e03315a687f5d260ea5dbacb665cec796fc4a6714af6f689ee415e7766487d",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Eine zunächst separat aufgeklärte und akzeptierte Lokalanästhesie zur Schmerzlinderung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine zunächst separat aufgeklärte und akzeptierte Lokalanästhesie zur Schmerzlinderung."
+            }
+          ]
+        },
+        {
+          "id": "9c33c1b1c344bc69d47239fbcf6798d9482328ec81c0fc578b14977f47580714",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die definitive Behandlung ohne Einwilligung starten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die definitive Behandlung ohne Einwilligung starten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "97e03315a687f5d260ea5dbacb665cec796fc4a6714af6f689ee415e7766487d"
+        ],
+        "explanation": "Nach Schmerzkontrolle kann die definitive Behandlung verständlicher besprochen werden.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Nach Schmerzkontrolle kann die definitive Behandlung verständlicher besprochen werden."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:52:55.688Z"
+      }
+    },
+    {
+      "id": "question:16876",
+      "sourceId": "16876",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "55adf864127a174c8f4db1d2b316666cae5afc173d2a7dc9082d10be662c06e9",
+      "position": 11,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Patient fragt nach den Folgen, wenn er nichts unternehmen lässt. Zu welchem Teil der Aufklärung gehört dies?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Patient fragt nach den Folgen, wenn er nichts unternehmen lässt. Zu welchem Teil der Aufklärung gehört dies?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e78e0bdeb37bc24618e95615396aac3ce6804ef9677c7da78e59c7fb0185d5a7",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur zur Erfolgsprognose einer gewählten Behandlung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur zur Erfolgsprognose einer gewählten Behandlung."
+            }
+          ]
+        },
+        {
+          "id": "122db102f07c27669110f25bcedf7bd06fc02db5664c3d96a788f6465c5c3ff8",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zur Alternative Nichtbehandlung und deren absehbaren Folgen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zur Alternative Nichtbehandlung und deren absehbaren Folgen."
+            }
+          ]
+        },
+        {
+          "id": "970f0351310ff398021ec8785e98ba617fc903e407b73dbbd8bf523faad6ed0d",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich zu den Behandlungskosten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich zu den Behandlungskosten."
+            }
+          ]
+        },
+        {
+          "id": "d592de65381f6b121629ba9316504ea33e6555f1488a8621890e0641486b6a1c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur zur Risikoliste einer geplanten Chirurgie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur zur Risikoliste einer geplanten Chirurgie."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "122db102f07c27669110f25bcedf7bd06fc02db5664c3d96a788f6465c5c3ff8"
+        ],
+        "explanation": "Auch das Unterlassen einer Therapie kann kurz- und langfristige Risiken besitzen.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Auch das Unterlassen einer Therapie kann kurz- und langfristige Risiken besitzen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:53:18.803Z"
+      }
+    },
+    {
+      "id": "question:16880",
+      "sourceId": "16880",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 73.3333%;",
+      "contentKey": "f9f8b0e2b6e0f9f7e322025e10e8448791660dc95277ad84c8be257a8903e860",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche beiden schwerwiegenden Folgen kann eine unkontrollierte odontogene Infektion hervorrufen?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche beiden schwerwiegenden Folgen kann eine unkontrollierte odontogene Infektion hervorrufen?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "797c463862ce4b8f5a8c346be7f80524118e7f8cd7c30d4d4ce88ac6ff1785f7",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur interne Resorption und Verkalkung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur interne Resorption und Verkalkung."
+            }
+          ]
+        },
+        {
+          "id": "344d9fdf3adb5805ba415e5f365032b0e466900e40a14eece1823179a276a165",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zellulitis/Phlegmone und Infektion anatomischer Geweberäume.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zellulitis/Phlegmone und Infektion anatomischer Geweberäume."
+            }
+          ]
+        },
+        {
+          "id": "55972fc11053bcaecf08a4a07e3f359fdea7499df2ad654131da6687b3fa110a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Lediglich eine kosmetische Zahnverfärbung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Lediglich eine kosmetische Zahnverfärbung."
+            }
+          ]
+        },
+        {
+          "id": "5dc9dfbc5d38e9f6eb592e215dfde0713dc15f58a74391382946946af26b25d8",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur Dentinhypersensibilität.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Dentinhypersensibilität."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "344d9fdf3adb5805ba415e5f365032b0e466900e40a14eece1823179a276a165"
+        ],
+        "explanation": "Die Ausbreitung in Weichgewebsräume erfordert rasche klinische Beurteilung.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Ausbreitung in Weichgewebsräume erfordert rasche klinische Beurteilung."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:53:06.513Z"
+      }
+    },
+    {
+      "id": "question:16882",
+      "sourceId": "16882",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 80%;",
+      "contentKey": "d625049ef66a862bf8432dd560267f5675d84f9e1d25f20c758d7bd5048e9e6d",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welcher Faktor ist allein noch kein ausreichender Grund, einen erhaltungsfähigen Zahn zwangsläufig zu extrahieren?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Faktor ist allein noch kein ausreichender Grund, einen erhaltungsfähigen Zahn zwangsläufig zu extrahieren?"
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "448669a4f5a1148d538d2cb648cf6a2b7399b0a006f584207a8f1e5f548c02e6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Geringe strategische Bedeutung in der Gesamtplanung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Geringe strategische Bedeutung in der Gesamtplanung."
+            }
+          ]
+        },
+        {
+          "id": "39f4b3dc111cc526dc66de48babe37c4e2bb48c4b9d0252be77b00066c3287e6",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Schwere nicht beherrschbare parodontale Schädigung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Schwere nicht beherrschbare parodontale Schädigung."
+            }
+          ]
+        },
+        {
+          "id": "234448ed52ba7108ef692152c1262c6e33670899debef958ca26858198632a0f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nachgewiesen fehlende Restaurierbarkeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nachgewiesen fehlende Restaurierbarkeit."
+            }
+          ]
+        },
+        {
+          "id": "45b3603187b04666c7d0258d44ba8f5cc7712a275fd9893f8ab4f45f0a54ffdb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Starke Schmerzen nur während der ersten Untersuchung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Starke Schmerzen nur während der ersten Untersuchung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "45b3603187b04666c7d0258d44ba8f5cc7712a275fd9893f8ab4f45f0a54ffdb"
+        ],
+        "explanation": "Der Schmerzgrad beeinflusst die Dringlichkeit, nicht automatisch die endgültige Behandlungsart.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Der Schmerzgrad beeinflusst die Dringlichkeit, nicht automatisch die endgültige Behandlungsart."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-16T11:53:22.353Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "question:16847",
+      "at": "2026-11-16T11:52:18.676Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:16851",
+      "at": "2026-11-16T11:52:22.067Z",
+      "progress": "width: 7.69231%;"
+    },
+    {
+      "stepId": "question:16854",
+      "at": "2026-11-16T11:52:25.416Z",
+      "progress": "width: 15.3846%;"
+    },
+    {
+      "stepId": "question:16856",
+      "at": "2026-11-16T11:52:28.899Z",
+      "progress": "width: 23.0769%;"
+    },
+    {
+      "stepId": "question:16860",
+      "at": "2026-11-16T11:52:32.403Z",
+      "progress": "width: 30.7692%;"
+    },
+    {
+      "stepId": "question:16861",
+      "at": "2026-11-16T11:52:35.744Z",
+      "progress": "width: 38.4615%;"
+    },
+    {
+      "stepId": "question:16864",
+      "at": "2026-11-16T11:52:39.074Z",
+      "progress": "width: 46.1538%;"
+    },
+    {
+      "stepId": "question:16867",
+      "at": "2026-11-16T11:52:42.371Z",
+      "progress": "width: 53.8462%;"
+    },
+    {
+      "stepId": "question:16871",
+      "at": "2026-11-16T11:52:46.282Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:16873",
+      "at": "2026-11-16T11:52:51.703Z",
+      "progress": "width: 64.2857%;"
+    },
+    {
+      "stepId": "question:16876",
+      "at": "2026-11-16T11:52:57.295Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:16880",
+      "at": "2026-11-16T11:53:03.091Z",
+      "progress": "width: 73.3333%;"
+    },
+    {
+      "stepId": "question:16882",
+      "at": "2026-11-16T11:53:08.113Z",
+      "progress": "width: 80%;"
+    },
+    {
+      "stepId": "question:16867",
+      "at": "2026-11-16T11:53:13.543Z",
+      "progress": "width: 81.25%;"
+    },
+    {
+      "stepId": "question:16876",
+      "at": "2026-11-16T11:53:17.087Z",
+      "progress": "width: 87.5%;"
+    },
+    {
+      "stepId": "question:16882",
+      "at": "2026-11-16T11:53:20.411Z",
+      "progress": "width: 93.75%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

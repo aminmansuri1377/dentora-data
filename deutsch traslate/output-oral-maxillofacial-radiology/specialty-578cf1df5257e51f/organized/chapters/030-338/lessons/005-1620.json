@@ -1,0 +1,2988 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1620/lesson.json",
+  "id": "1620",
+  "title": "Lektion 5: Wiederholung – Interaktion von Röntgenphotonen und dosimetrische Größen",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "338",
+    "title": "Einheit 30: Belichtungssteuerung und Wechselwirkung mit Materie",
+    "position": 30
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:7b4cfb6a5696f2a8fe6bc448078ae92dd3b4cf720394f43474f777183fc7c10a",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "808082fa856c1942de7ef04507ccc6bc05f60680d688e2d795b887471b7080f8",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Zusammenfassung von Röhreneinstellung bis Bildentstehung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Drei Regler:** **Zeit** beeinflusst die Photonenmenge, **mA** ebenfalls die Photonenmenge, **kVp** beeinflusst sowohl **Menge als auch Qualität/Energiebereich**. mAs ist das Produkt aus mA und Sekunden. **Inverse-Quadrat-Regel:** Bei dreifachem Abstand sinkt die Intensität auf **1/9** (9 mGy bei 1 m → 1 mGy bei 3 m, idealisiert)."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Filterdicke und HVL unterscheiden:** **Gesamtfiltration** ist eingebautes Material, **HVL** die gemessene Dicke zur **50%igen Abschwächung** des Strahls. Vier Halbwertschichten lassen **6,25 %** eines monoenergetischen Strahls übrig. **Strahlenhärtung** entsteht aus bevorzugter Filterung niederenergetischer Photonen. **K-Kante** steigert Photoeffektabsorption, wenn Photonenergie die Bindungsenergie der **inneren K-Schale** erreicht."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Schicksal diagnostischer Photonen in der vereinfachten Lehrverteilung:** **27 % Photoeffekt**, **57 % Compton**, **7 % kohärente/elastic Rayleigh-Streuung**, **9 % ohne Wechselwirkung zum Empfänger**. Folglich **91 %** der einfallenden Photonen werden im Patientengewebe absorbiert oder gestreut. **Photoeffekt:** Photoelektronenergie **E_photon − E_bindung**, höhere Wahrscheinlichkeit ungefähr proportional **Z³/E³**, die unterschiedlich starke Absorption verursacht **Radiopazitätskontraste**. **Compton:** zurückgestoßenes Elektron und weiter bestehendes, energieärmeres Streuphoton; relativ geringe Z-Abhängigkeit, mehr Streustrahlung/Bildschleier und Exposition. **Kohärent:** vorwiegend niedrige Energie unter 10 keV, Wechselwirkung mit ganzem Atom, nahezu kein Energieverlust und keine Ionisation."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Einheiten:** **Kerma und absorbierte Dosis in Gy**; **Äquivalent- und effektive Dosis in Sv**; **Aktivität in Bq**. Die Quelle nennt für den **Schilddrüsen-Wichtungsfaktor 0,04**, für rotes Knochenmark, Brust, Kolon, Lunge, Magen und Gruppe der Restgewebe **je 0,12** (auf Referenzsituation bezogen). Mundschleimhaut gehört zur Restgewebegruppe. **1 Bq = 1 Zerfall/s**, **1 mCi = 37 MBq**. Alte Diagramme und Zahlen sind nicht ohne den jeweiligen Publikationsstand als aktuelle DIN-/ICRP-Grenzwerte zu lesen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-21.webp",
+              "alt": "Vier mögliche Wege von Photonen – Wechselwirkungen mit Materie",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/2d999dd0ac45f3ed7e07968166c726dee786bc2f53581540a149b7a99d9392b1.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Vier mögliche Wege von Photonen – Wechselwirkungen mit Materie"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.21)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:29147",
+      "sourceId": "29147",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 7.14286%;",
+      "contentKey": "ecd11cc7d18c5de888a285f6e4e4b2aceac637ce06720e6909731886d39e2457",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie wirken Belichtungszeit, mA und kVp auf das Strahlenbündel?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie wirken Belichtungszeit, mA und kVp auf das Strahlenbündel?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zeit steuert Energie, mA ausschließlich Eindringtiefe, kVp nichts."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei verändern ausschließlich den Bildbetrachtungsmonitor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zeit: nur Photonenmenge; mA: nur Photonenmenge; kVp: Photonenmenge und Energieverteilung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "kVp beeinflusst nur Menge und keine Photonenenergie."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "0a3bde0bbcb5175811279432f2f87853a2257dbc5d225f83b167cc0536b0ff57",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Zeit steuert Energie, mA ausschließlich Eindringtiefe, kVp nichts.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zeit steuert Energie, mA ausschließlich Eindringtiefe, kVp nichts."
+            }
+          ]
+        },
+        {
+          "id": "786488951d3ecd42c7054ea8617268bc4c08b1f1fae21beec0a70b94214c6d6f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Alle drei verändern ausschließlich den Bildbetrachtungsmonitor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei verändern ausschließlich den Bildbetrachtungsmonitor."
+            }
+          ]
+        },
+        {
+          "id": "52d7f74f22f4bef5867d72a173555db4bdf979607b50bb64b6a91f13559fa80b",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Zeit: nur Photonenmenge; mA: nur Photonenmenge; kVp: Photonenmenge und Energieverteilung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zeit: nur Photonenmenge; mA: nur Photonenmenge; kVp: Photonenmenge und Energieverteilung."
+            }
+          ]
+        },
+        {
+          "id": "3505978e43455eb1773d48c4376ff0eb76d4fdff263bc16822ec7c5995c5b5ea",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "kVp beeinflusst nur Menge und keine Photonenenergie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "kVp beeinflusst nur Menge und keine Photonenenergie."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "52d7f74f22f4bef5867d72a173555db4bdf979607b50bb64b6a91f13559fa80b"
+        ],
+        "explanation": "Röhrenstrom und Expositionszeit skalieren hauptsächlich die Zahl der erzeugten Photonen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Röhrenstrom und Expositionszeit skalieren hauptsächlich die Zahl der erzeugten Photonen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:29.071Z"
+      }
+    },
+    {
+      "id": "question:29152",
+      "sourceId": "29152",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 13.3333%;",
+      "contentKey": "fc3795c3a2b863d970e4c382b3a13496acd5e5e6eb3b412e94982452c4c7b8cd",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Techniker setzt Gesamtfiltration von 1,5 mm Al mit HVL 1,5 mm Al gleich. Was ist falsch?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Techniker setzt Gesamtfiltration von 1,5 mm Al mit HVL 1,5 mm Al gleich. Was ist falsch?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gesamtfiltration beschreibt eingebaute Absorberdicke, HVL ist eine experimentell zu ermittelnde Strahlenqualitätseigenschaft."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Da beide mm Al verwenden, sind sie naturgesetzlich exakt identisch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die HVL ist stets nur die Dicke der Röntgenröhre."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "HVL beschreibt die Zahl der Bilder pro Sekunde."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "54552f6d64c641e995f746b44b8c32b844e06fd03d3ae1f336d4fa0194df22cf",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Gesamtfiltration beschreibt eingebaute Absorberdicke, HVL ist eine experimentell zu ermittelnde Strahlenqualitätseigenschaft.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gesamtfiltration beschreibt eingebaute Absorberdicke, HVL ist eine experimentell zu ermittelnde Strahlenqualitätseigenschaft."
+            }
+          ]
+        },
+        {
+          "id": "a0bf5a6b3179534698e5410565df087d34d456c94869b1335a1b6725665eb7ea",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Da beide mm Al verwenden, sind sie naturgesetzlich exakt identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Da beide mm Al verwenden, sind sie naturgesetzlich exakt identisch."
+            }
+          ]
+        },
+        {
+          "id": "c5a8073be1a8f318a55357935addd7b4f44390fd75de67f964ffdfba1a32276f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die HVL ist stets nur die Dicke der Röntgenröhre.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die HVL ist stets nur die Dicke der Röntgenröhre."
+            }
+          ]
+        },
+        {
+          "id": "00ab527b1cbe5089c16ae98636ad74af3e0453d205bb979015b260766c37fdf3",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "HVL beschreibt die Zahl der Bilder pro Sekunde.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "HVL beschreibt die Zahl der Bilder pro Sekunde."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "54552f6d64c641e995f746b44b8c32b844e06fd03d3ae1f336d4fa0194df22cf"
+        ],
+        "explanation": "Die HVL muss nach den einschlägigen Qualitäts- und Abnahmeverfahren gemessen werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die HVL muss nach den einschlägigen Qualitäts- und Abnahmeverfahren gemessen werden."
+          }
+        ],
+        "observedAt": "2026-11-17T18:27:00.578Z"
+      }
+    },
+    {
+      "id": "question:29154",
+      "sourceId": "29154",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 20%;",
+      "contentKey": "92bc2de36e824f2db65269935ea93cbc720d0a800273a5c825d7455f84ea9efb",
+      "position": 4,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Rund 91 % der Photonen werden absorbiert oder gestreut. Wie heißt die verbleibende Empfangseinheit, die etwa 9 % unveränderte Photonen erreichen? […]",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Rund 91 % der Photonen werden absorbiert oder gestreut. Wie heißt die verbleibende Empfangseinheit, die etwa 9 % unveränderte Photonen erreichen? […]"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "p"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "z"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "o"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "R"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "Rezeptor",
+        "explanation": "Ohne Wechselwirkung transmittierte Photonen können den Bildempfänger erreichen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ohne Wechselwirkung transmittierte Photonen können den Bildempfänger erreichen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:32.630Z"
+      },
+      "letterLayout": {
+        "unit": "word",
+        "slotCount": 8,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "p"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "r"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "e"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "e"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "z"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "o"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "t"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "R"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:29156",
+      "sourceId": "29156",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 25%;",
+      "contentKey": "574f9fb45382bbac4b0ce4d46484a475fcd62a2033a8ef56b9044c74fbe35c90",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Bei 1 m Abstand wurden idealisiert 9 mGy gemessen. Was ist bei 3 m Abstand zu erwarten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei 1 m Abstand wurden idealisiert 9 mGy gemessen. Was ist bei 3 m Abstand zu erwarten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "27 mGy, da dreifacher Abstand die Dosis verdreifacht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "9 mGy ohne jede Änderung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "3 mGy, da die Intensität linear mit dem Abstand abfällt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "1 mGy, weil dreifacher Abstand die Intensität auf ein Neuntel senkt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7f3ffac044aac9c20d603d5fce4df2ee102ff2635223050cad899d741a5ae325",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "27 mGy, da dreifacher Abstand die Dosis verdreifacht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "27 mGy, da dreifacher Abstand die Dosis verdreifacht."
+            }
+          ]
+        },
+        {
+          "id": "2fce583bb3082e23bb6bf42bc248b532acbd7a99b4e56532b50eb2edc3871a45",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "9 mGy ohne jede Änderung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "9 mGy ohne jede Änderung."
+            }
+          ]
+        },
+        {
+          "id": "5b203aeaa0428a96c110419a53ef53f836ad1569823ef08d7e8f7adefb5b5626",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "3 mGy, da die Intensität linear mit dem Abstand abfällt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "3 mGy, da die Intensität linear mit dem Abstand abfällt."
+            }
+          ]
+        },
+        {
+          "id": "a87e3f379c3c756b700ed863fbf2588d7f0de2ac4c755fb74612282492085955",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "1 mGy, weil dreifacher Abstand die Intensität auf ein Neuntel senkt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "1 mGy, weil dreifacher Abstand die Intensität auf ein Neuntel senkt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a87e3f379c3c756b700ed863fbf2588d7f0de2ac4c755fb74612282492085955"
+        ],
+        "explanation": "Das inverse Quadratgesetz gilt für Divergenz von einer punktähnlichen Quelle.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das inverse Quadratgesetz gilt für Divergenz von einer punktähnlichen Quelle."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:36.185Z"
+      }
+    },
+    {
+      "id": "question:29160",
+      "sourceId": "29160",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 29.4118%;",
+      "contentKey": "96a2a675f69823502bf44eae8a0a8e1f268042dd0e28f08fafd8af62cb680080",
+      "position": 6,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Sieben Prozent der Photonen zeigen eine Streuung ohne Ionisation. Wie heißt diese auch Rayleigh genannte Art? […]",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Sieben Prozent der Photonen zeigen eine Streuung ohne Ionisation. Wie heißt diese auch Rayleigh genannte Art? […]"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "h"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "n"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "o"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "k"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "kohaerente",
+        "explanation": "Kohärente bzw. elastische Streuung verändert primär die Richtung bei nahezu gleicher Energie.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Kohärente bzw. elastische Streuung verändert primär die Richtung bei nahezu gleicher Energie."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:39.763Z"
+      },
+      "letterLayout": {
+        "unit": "word",
+        "slotCount": 10,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "e"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "e"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "h"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "n"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "o"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "t"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "a"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "e"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "k"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "r"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:29164",
+      "sourceId": "29164",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 33.3333%;",
+      "contentKey": "6f1e232d9e15de6d36a46a50ca899d12b9559d54693c4ff883dc5f436b69a407",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie erscheinen unterschiedliche photoelektrische Absorptionsgrade von Schmelz, Dentin, Pulpa, Knochen und Weichgewebe im Bild?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie erscheinen unterschiedliche photoelektrische Absorptionsgrade von Schmelz, Dentin, Pulpa, Knochen und Weichgewebe im Bild?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als unterschiedliche Stufen der Röntgenopazität bzw. Radiopazität."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Als identische Grauwerte ohne strukturelle Unterschiede."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich als künstliche digitale Farbe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur als Unterschiede des Patientenalters."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "061892ad48ef6c3501e0bfc7a99647e5c20618ba3c64a4d99734f9a006b1c224",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Als unterschiedliche Stufen der Röntgenopazität bzw. Radiopazität.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als unterschiedliche Stufen der Röntgenopazität bzw. Radiopazität."
+            }
+          ]
+        },
+        {
+          "id": "f04a794709fff48cf6b19a4cbeb7c6a076c6acdb0513a68333d2289350845a3b",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Als identische Grauwerte ohne strukturelle Unterschiede.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Als identische Grauwerte ohne strukturelle Unterschiede."
+            }
+          ]
+        },
+        {
+          "id": "d88cede619e6bbefbd28913fc23d117538931f472801b6bf6dbf5d8dc1fdcf91",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ausschließlich als künstliche digitale Farbe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich als künstliche digitale Farbe."
+            }
+          ]
+        },
+        {
+          "id": "5b8e0138d1f2d7918f5d44df701496bf1fad7882a9ae7dc6b3687f481efa379b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur als Unterschiede des Patientenalters.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur als Unterschiede des Patientenalters."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "061892ad48ef6c3501e0bfc7a99647e5c20618ba3c64a4d99734f9a006b1c224"
+        ],
+        "explanation": "Mineralisierte und weniger mineralisierte Gewebe schwächen die Röntgenstrahlung unterschiedlich.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Mineralisierte und weniger mineralisierte Gewebe schwächen die Röntgenstrahlung unterschiedlich."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:43.306Z"
+      }
+    },
+    {
+      "id": "question:29167",
+      "sourceId": "29167",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 36.8421%;",
+      "contentKey": "be68762cbe9e1a6ce0eaced0ef8737d17a31e0d8e21289e42ea4d97bb1bf4c9f",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was unterscheidet Photoeffekt und Comptonstreuung bei der Energieverteilung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was unterscheidet Photoeffekt und Comptonstreuung bei der Energieverteilung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei Compton wird das Photon immer komplett absorbiert, beim Photoeffekt gestreut."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beim Photoeffekt verschwindet das Photon vollständig; E_Photoelektron=E_Photon−Bindung. Bei Compton bleibt ein gestreutes Photon mit geringerer Energie neben dem Rückstoßelektron."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide übertragen alle Energie ohne Sekundärteilchen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei beiden bleibt das Photon zwangsläufig mit unveränderter Energie bestehen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ab481e7b7fdcaba0843980b014db743d9b1b6e6967656a57d0f48ef57ae5c421",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Bei Compton wird das Photon immer komplett absorbiert, beim Photoeffekt gestreut.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei Compton wird das Photon immer komplett absorbiert, beim Photoeffekt gestreut."
+            }
+          ]
+        },
+        {
+          "id": "61ee323df7b794bb6d734b9a8cfe6e6eaddb0819d88496befa8f632a626334b0",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Beim Photoeffekt verschwindet das Photon vollständig; E_Photoelektron=E_Photon−Bindung. Bei Compton bleibt ein gestreutes Photon mit geringerer Energie neben dem Rückstoßelektron.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beim Photoeffekt verschwindet das Photon vollständig; E_Photoelektron=E_Photon−Bindung. Bei Compton bleibt ein gestreutes Photon mit geringerer Energie neben dem Rückstoßelektron."
+            }
+          ]
+        },
+        {
+          "id": "2dfc7119129b881a963a8e741b966fadcfca702d597b38f71504e9eea223e48b",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide übertragen alle Energie ohne Sekundärteilchen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide übertragen alle Energie ohne Sekundärteilchen."
+            }
+          ]
+        },
+        {
+          "id": "1ed4b5566b030b92d65d87610c0b632ff6e13ab3a577ce2327e0228fe21ce8d1",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bei beiden bleibt das Photon zwangsläufig mit unveränderter Energie bestehen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei beiden bleibt das Photon zwangsläufig mit unveränderter Energie bestehen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "61ee323df7b794bb6d734b9a8cfe6e6eaddb0819d88496befa8f632a626334b0"
+        ],
+        "explanation": "Compton lässt ein energieärmeres Streuphoton zurück.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Compton lässt ein energieärmeres Streuphoton zurück."
+          }
+        ],
+        "observedAt": "2026-11-17T18:27:47.579Z"
+      }
+    },
+    {
+      "id": "question:29168",
+      "sourceId": "29168",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.1053%;",
+      "contentKey": "a2dbfd61099ee6ca4c8f1a57c34d27fd86fad2907ed65c75d0159565f569daa1",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wann tritt kohärente Streuung nach der Quellenbeschreibung bevorzugt auf?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wann tritt kohärente Streuung nach der Quellenbeschreibung bevorzugt auf?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Erst oberhalb 10 MeV durch vollständige Elektron-Positron-Paarbildung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich durch hochgeladene Alphateilchen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur in radioaktiven Atomkernen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei Photonen unter ungefähr 10 keV mit dem Atom als Ganzem und ohne relevante Ionisation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "5d2eec73b51261eddb5f775f35e234b38a904011fd691ff653c5b4e4e39eb801",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Erst oberhalb 10 MeV durch vollständige Elektron-Positron-Paarbildung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Erst oberhalb 10 MeV durch vollständige Elektron-Positron-Paarbildung."
+            }
+          ]
+        },
+        {
+          "id": "074ee7889e796d837444a21986f1e202e7e8939c99c774556ffce20833af292d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ausschließlich durch hochgeladene Alphateilchen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich durch hochgeladene Alphateilchen."
+            }
+          ]
+        },
+        {
+          "id": "5906ca7096eb64a0812f5a06fbee08cde21883f1f3c227760bafc969db89872a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur in radioaktiven Atomkernen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur in radioaktiven Atomkernen."
+            }
+          ]
+        },
+        {
+          "id": "e64746297a9e46399d51f84962788180346b7b533cfd4386a61c61c8e8e2f8e8",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bei Photonen unter ungefähr 10 keV mit dem Atom als Ganzem und ohne relevante Ionisation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei Photonen unter ungefähr 10 keV mit dem Atom als Ganzem und ohne relevante Ionisation."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e64746297a9e46399d51f84962788180346b7b533cfd4386a61c61c8e8e2f8e8"
+        ],
+        "explanation": "Rayleigh-Streuung überträgt praktisch keine kinetische Energie auf herausgeschlagene Elektronen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Rayleigh-Streuung überträgt praktisch keine kinetische Energie auf herausgeschlagene Elektronen."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:46.858Z"
+      }
+    },
+    {
+      "id": "question:29171",
+      "sourceId": "29171",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 45%;",
+      "contentKey": "0dfeba57deeaeb994deec002dcfe35a1bf42cb3392f29fda262bd5c6831e1a66",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie viele HVL entsprechen einem Abfall auf 6,25 % der Ausgangsintensität?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie viele HVL entsprechen einem Abfall auf 6,25 % der Ausgangsintensität?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine Halbwertschicht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zwei Halbwertschichten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Vier, denn 100 % → 50 % → 25 % → 12,5 % → 6,25 %."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sechzehn Halbwertschichten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "b685660c91dd20a0da0d141605a95b50e80c7b95fa7b533bd77b53c878b2f928",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Eine Halbwertschicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine Halbwertschicht."
+            }
+          ]
+        },
+        {
+          "id": "0527dd1584406f1787d164df46f90d9f332bea1b25a394f3b6bc8934cbffe70a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zwei Halbwertschichten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zwei Halbwertschichten."
+            }
+          ]
+        },
+        {
+          "id": "dc92360fdd8e6d3af70a4b7ca563f9b82c2d115ab17b652e23a106e15bf03d63",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Vier, denn 100 % → 50 % → 25 % → 12,5 % → 6,25 %.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vier, denn 100 % → 50 % → 25 % → 12,5 % → 6,25 %."
+            }
+          ]
+        },
+        {
+          "id": "40d5c913974ada249b30f7654519cfc473b66d9fe7ef69d323f21eb337351b6a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Sechzehn Halbwertschichten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sechzehn Halbwertschichten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "dc92360fdd8e6d3af70a4b7ca563f9b82c2d115ab17b652e23a106e15bf03d63"
+        ],
+        "explanation": "Vier Halbierungen entsprechen dem Faktor 1/16.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Vier Halbierungen entsprechen dem Faktor 1/16."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:50.420Z"
+      }
+    },
+    {
+      "id": "question:29176",
+      "sourceId": "29176",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 47.619%;",
+      "contentKey": "8d351955425eb8adbd01cfc7fcdd689f9a893f519d8de30aa38ff43aefe93fb1",
+      "position": 11,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum kann an der K-Kante bei wachsender Photonenenergie ausnahmsweise mehr Absorption auftreten?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum kann an der K-Kante bei wachsender Photonenenergie ausnahmsweise mehr Absorption auftreten?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil das Material grundsätzlich bei jeder Energie vollständig transparent wird."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil die Compton-Streuung dann immer exakt null wird."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Wenn die Energie gerade die Bindungsenergie eines K-Schalen-Elektrons erreicht, steigt die Photoeffektwahrscheinlichkeit abrupt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil die Dichte des Absorbers durch das Photon schlagartig verschwindet."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "078b47e7477d21b9bd42d00252229ec948e93f9889978c79443d179a2100467f",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil das Material grundsätzlich bei jeder Energie vollständig transparent wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil das Material grundsätzlich bei jeder Energie vollständig transparent wird."
+            }
+          ]
+        },
+        {
+          "id": "1a39dd47825028e301e5f03b6db61e69551f7057d42562b051dfdfb786a01c65",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil die Compton-Streuung dann immer exakt null wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil die Compton-Streuung dann immer exakt null wird."
+            }
+          ]
+        },
+        {
+          "id": "c1493b7eeb0db6f210395ce70eb49a8bcfcfb9eee5647c8020d3f1cf6e684f22",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Wenn die Energie gerade die Bindungsenergie eines K-Schalen-Elektrons erreicht, steigt die Photoeffektwahrscheinlichkeit abrupt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wenn die Energie gerade die Bindungsenergie eines K-Schalen-Elektrons erreicht, steigt die Photoeffektwahrscheinlichkeit abrupt."
+            }
+          ]
+        },
+        {
+          "id": "1a8f960d0020488e0fb8abcc75c551b95b016e3504aecaf8dbbc03773144f09d",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil die Dichte des Absorbers durch das Photon schlagartig verschwindet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil die Dichte des Absorbers durch das Photon schlagartig verschwindet."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c1493b7eeb0db6f210395ce70eb49a8bcfcfb9eee5647c8020d3f1cf6e684f22"
+        ],
+        "explanation": "Die K-Schalen-Bindungsenergie markiert einen charakteristischen Sprung in der Absorptionswahrscheinlichkeit.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die K-Schalen-Bindungsenergie markiert einen charakteristischen Sprung in der Absorptionswahrscheinlichkeit."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:06.431Z"
+      }
+    },
+    {
+      "id": "question:29177",
+      "sourceId": "29177",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 52.381%;",
+      "contentKey": "b8ea4036fa961b39d89a465c0f867e4d98a9279535167f0a1a75213555e8b9cf",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Größen besitzen die Einheiten Gray und Sievert?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Größen besitzen die Einheiten Gray und Sievert?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gy: Kerma und absorbierte Dosis; Sv: Äquivalent- und effektive Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gy: Aktivität und effektive Dosis; Sv: Zeit und Spannung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide Größen nur in Becquerel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gray und Sievert sind reine Maße für die Zahl der Aufnahmen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8dbbbc0bfdd3438d762d8f560626bdb63d1718c60ee91614cfb3ae5447b71f07",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Gy: Kerma und absorbierte Dosis; Sv: Äquivalent- und effektive Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gy: Kerma und absorbierte Dosis; Sv: Äquivalent- und effektive Dosis."
+            }
+          ]
+        },
+        {
+          "id": "aee9b7f3f95af54c0ad8702a255f280ca3ab932b4f294d3a14411dc8136d0be4",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Gy: Aktivität und effektive Dosis; Sv: Zeit und Spannung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gy: Aktivität und effektive Dosis; Sv: Zeit und Spannung."
+            }
+          ]
+        },
+        {
+          "id": "cf0adf38ff3c93a4f72b2af57d468806a9dc48c8a7fbaa857b0c09140f32cb23",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide Größen nur in Becquerel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide Größen nur in Becquerel."
+            }
+          ]
+        },
+        {
+          "id": "253d1ed19c58ce985ffbcbf60ccc78d206bde7afee2de7ef752730c0529a0a16",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Gray und Sievert sind reine Maße für die Zahl der Aufnahmen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gray und Sievert sind reine Maße für die Zahl der Aufnahmen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8dbbbc0bfdd3438d762d8f560626bdb63d1718c60ee91614cfb3ae5447b71f07"
+        ],
+        "explanation": "Die biologisch gewichteten Größen verwenden Sievert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die biologisch gewichteten Größen verwenden Sievert."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:53.983Z"
+      }
+    },
+    {
+      "id": "question:29182",
+      "sourceId": "29182",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 54.5455%;",
+      "contentKey": "35c5909d12503079edfc20f70a1ff3cd211bbd8463f28d56d62d50295db08eac",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welchen Gewebewichtungsfaktor der Quelle besitzt die Schilddrüse?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welchen Gewebewichtungsfaktor der Quelle besitzt die Schilddrüse?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "0,12 als isoliert höchster Schilddrüsenfaktor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "1,0 bei jeder dentalen Untersuchung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "0,00, weil die Schilddrüse nicht strahlenempfindlich sei."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "0,04; 0,12 wird unter anderem für rotes Knochenmark, Brust, Kolon, Lunge, Magen und Restgewebe aufgeführt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "b731d218fcd0dd30cbaba2bfc20eac447ce0d8a1e08168b2bb8d427cbea574b1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "0,12 als isoliert höchster Schilddrüsenfaktor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "0,12 als isoliert höchster Schilddrüsenfaktor."
+            }
+          ]
+        },
+        {
+          "id": "9bbf07b3df4369b99fe3f88de9e7d38d11018af956e480056ea3dc9296524977",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "1,0 bei jeder dentalen Untersuchung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "1,0 bei jeder dentalen Untersuchung."
+            }
+          ]
+        },
+        {
+          "id": "ecbd33cd5128be464d39f22fa21c220402df721269abda75401892dc34410f38",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "0,00, weil die Schilddrüse nicht strahlenempfindlich sei.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "0,00, weil die Schilddrüse nicht strahlenempfindlich sei."
+            }
+          ]
+        },
+        {
+          "id": "897d048d9f5e084fa777f2042e513bbb9a22dbc3fb52bc0dfa5a8bb9693a6c8d",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "0,04; 0,12 wird unter anderem für rotes Knochenmark, Brust, Kolon, Lunge, Magen und Restgewebe aufgeführt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "0,04; 0,12 wird unter anderem für rotes Knochenmark, Brust, Kolon, Lunge, Magen und Restgewebe aufgeführt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "897d048d9f5e084fa777f2042e513bbb9a22dbc3fb52bc0dfa5a8bb9693a6c8d"
+        ],
+        "explanation": "Gewebewichtungsfaktoren sind tabellierte modellhafte Werte, nicht einfach eine Rangliste nach wahrgenommener Wichtigkeit.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Gewebewichtungsfaktoren sind tabellierte modellhafte Werte, nicht einfach eine Rangliste nach wahrgenommener Wichtigkeit."
+          }
+        ],
+        "observedAt": "2026-11-17T18:28:57.495Z"
+      }
+    },
+    {
+      "id": "question:29184",
+      "sourceId": "29184",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 56.5217%;",
+      "contentKey": "eb9ffbd263efebbd5416688233837a69670f71a5f7378a2a52425ba72a8585ea",
+      "position": 14,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche kombinierte Aussage zu Wechselwirkungen und HVL ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche kombinierte Aussage zu Wechselwirkungen und HVL ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Photoeffekt und Compton sind grundsätzlich ohne Z-Einfluss identisch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kohärente Streuung ionisiert zwingend ein äußeres Elektron."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "HVL steigt, wenn die mittlere Energie sinkt, und ist unabhängig vom Absorber."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Photoeffekt ungefähr ∝Z³/E³, Compton schwächer Z-abhängig, Rayleigh ohne Ionisation, HVL halbiert die Primärintensität und steigt gewöhnlich mit höherer mittlerer Energie."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e8b76e64498221bf3ee69a810a2929e2b7d64018c805659906bf0f7387e50436",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Photoeffekt und Compton sind grundsätzlich ohne Z-Einfluss identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Photoeffekt und Compton sind grundsätzlich ohne Z-Einfluss identisch."
+            }
+          ]
+        },
+        {
+          "id": "dfd2161428c3d52e50c5227f663c6ccb2cc6cfb589def6fee1ed714a7bcf32b9",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Kohärente Streuung ionisiert zwingend ein äußeres Elektron.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kohärente Streuung ionisiert zwingend ein äußeres Elektron."
+            }
+          ]
+        },
+        {
+          "id": "54e0d3aa260694b635dd1e463d00ac55cc474196c7cc11793b6768118728c921",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "HVL steigt, wenn die mittlere Energie sinkt, und ist unabhängig vom Absorber.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "HVL steigt, wenn die mittlere Energie sinkt, und ist unabhängig vom Absorber."
+            }
+          ]
+        },
+        {
+          "id": "f1581f9f7a4442afb619f4ee66ce68417cbcedb7e96bdbcda2489bac7a002e68",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Photoeffekt ungefähr ∝Z³/E³, Compton schwächer Z-abhängig, Rayleigh ohne Ionisation, HVL halbiert die Primärintensität und steigt gewöhnlich mit höherer mittlerer Energie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Photoeffekt ungefähr ∝Z³/E³, Compton schwächer Z-abhängig, Rayleigh ohne Ionisation, HVL halbiert die Primärintensität und steigt gewöhnlich mit höherer mittlerer Energie."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f1581f9f7a4442afb619f4ee66ce68417cbcedb7e96bdbcda2489bac7a002e68"
+        ],
+        "explanation": "Das Zusammenspiel dieser Prinzipien erklärt Bildkontrast, Streustrahlung und Filterwirkung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das Zusammenspiel dieser Prinzipien erklärt Bildkontrast, Streustrahlung und Filterwirkung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:29:01.065Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:7b4cfb6a5696f2a8fe6bc448078ae92dd3b4cf720394f43474f777183fc7c10a",
+      "at": "2026-11-17T18:26:31.895Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:29147",
+      "at": "2026-11-17T18:26:33.506Z",
+      "progress": "width: 7.14286%;"
+    },
+    {
+      "stepId": "question:29152",
+      "at": "2026-11-17T18:26:55.490Z",
+      "progress": "width: 13.3333%;"
+    },
+    {
+      "stepId": "question:29154",
+      "at": "2026-11-17T18:27:02.215Z",
+      "progress": "width: 20%;"
+    },
+    {
+      "stepId": "question:29156",
+      "at": "2026-11-17T18:27:23.418Z",
+      "progress": "width: 25%;"
+    },
+    {
+      "stepId": "question:29160",
+      "at": "2026-11-17T18:27:30.131Z",
+      "progress": "width: 29.4118%;"
+    },
+    {
+      "stepId": "question:29164",
+      "at": "2026-11-17T18:27:36.197Z",
+      "progress": "width: 33.3333%;"
+    },
+    {
+      "stepId": "question:29167",
+      "at": "2026-11-17T18:27:42.258Z",
+      "progress": "width: 36.8421%;"
+    },
+    {
+      "stepId": "question:29168",
+      "at": "2026-11-17T18:27:49.180Z",
+      "progress": "width: 42.1053%;"
+    },
+    {
+      "stepId": "question:29171",
+      "at": "2026-11-17T18:27:55.139Z",
+      "progress": "width: 45%;"
+    },
+    {
+      "stepId": "question:29176",
+      "at": "2026-11-17T18:28:01.288Z",
+      "progress": "width: 47.619%;"
+    },
+    {
+      "stepId": "question:29177",
+      "at": "2026-11-17T18:28:08.045Z",
+      "progress": "width: 52.381%;"
+    },
+    {
+      "stepId": "question:29182",
+      "at": "2026-11-17T18:28:13.591Z",
+      "progress": "width: 54.5455%;"
+    },
+    {
+      "stepId": "question:29184",
+      "at": "2026-11-17T18:28:20.154Z",
+      "progress": "width: 56.5217%;"
+    },
+    {
+      "stepId": "question:29147",
+      "at": "2026-11-17T18:28:27.135Z",
+      "progress": "width: 58.3333%;"
+    },
+    {
+      "stepId": "question:29154",
+      "at": "2026-11-17T18:28:30.666Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:29156",
+      "at": "2026-11-17T18:28:34.246Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:29160",
+      "at": "2026-11-17T18:28:37.782Z",
+      "progress": "width: 70.8333%;"
+    },
+    {
+      "stepId": "question:29164",
+      "at": "2026-11-17T18:28:41.376Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:29168",
+      "at": "2026-11-17T18:28:44.949Z",
+      "progress": "width: 79.1667%;"
+    },
+    {
+      "stepId": "question:29171",
+      "at": "2026-11-17T18:28:48.489Z",
+      "progress": "width: 83.3333%;"
+    },
+    {
+      "stepId": "question:29177",
+      "at": "2026-11-17T18:28:52.034Z",
+      "progress": "width: 87.5%;"
+    },
+    {
+      "stepId": "question:29182",
+      "at": "2026-11-17T18:28:55.576Z",
+      "progress": "width: 91.6667%;"
+    },
+    {
+      "stepId": "question:29184",
+      "at": "2026-11-17T18:28:59.135Z",
+      "progress": "width: 95.8333%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

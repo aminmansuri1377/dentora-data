@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/2444/lesson.json",
+  "id": "2444",
+  "title": "Lektion 5: GPT-4 allein versus Ärztinnen und Ärzte mit und ohne KI",
+  "specialtyKey": "4ed2aa7d30e2a50c",
+  "chapter": {
+    "id": "495",
+    "title": "Über den Scan hinaus – digitale Kieferrelation, wissenschaftliche Evidenz und AI-Mock-up",
+    "position": 43
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:966981b346595fd5d688345b407cd6d48d86663ff2ae767b7507681c95fd6f91",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "3d0bf00407d914f3b256316e7b66eb923e939c239669ee01e668e797d4278c60",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Randomisierte Studie: drei Vergleichsarme"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine randomisierte Studie mit "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "50 Ärztinnen und Ärzten"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " aus drei US-Universitäten verglich zwei Versorgungsbedingungen: "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "GPT-4 plus übliche Informationsquellen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " (z. B. UpToDate und Google) gegenüber "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "üblichen Quellen ohne Sprachmodell"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Jede Person bearbeitete "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "sechs komplexe diagnostische Fallbeschreibungen in einer Stunde"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Die Fälle beruhten auf "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "realen, zuvor nicht publizierten Fällen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bewertet wurde nicht ausschließlich die finale Diagnose, sondern die "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "klinische Begründung"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ": Differenzialdiagnosen, Pro- und Kontraargumente, nächste Schritte im Sinne einer strukturierten Assessment-/Plan-Notiz. Die Bewertung war "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "verblindet (blinded)"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ": Die Gutachter wussten nicht, von welchem Vergleichsarm die Antwort stammte oder ob sie von einem Menschen oder einem Modell verfasst worden war."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "dritte Arm"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " bestand nämlich aus "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "GPT-4 allein"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", das dieselben Fälle mit einem "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "sorgfältig vom Forschungsteam entwickelten Prompt"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " löste."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die in der Quelle berichteten Durchschnittsergebnisse:"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "| Gruppe | Ergebnis | |---|---| | Ärztinnen/Ärzte mit GPT-4 | "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "etwa 76 %"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " | | Ärztinnen/Ärzte mit üblichen Ressourcen | "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "etwa 74 %"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " | | GPT-4 allein mit optimiertem Prompt | "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "etwa 92 %"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " |"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Unterschied von zwei Prozentpunkten"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " zwischen den klinischen Gruppen war "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "statistisch nicht signifikant"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "; GPT-4 allein lag in dieser Fallaufgabe "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "signifikant höher"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Die Zahlen gelten für die konkrete Studie und nicht als universelle klinische Leistungsprognose."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:ac87f9d61ac7aadd3794d7ae517e919949338e06a67b48f3942f696b122c7a8c",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "97fdf3f2dd023e5af378ea6f0f6afc1a614a933bcb681f381fba39a5750561d6",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Interaktion kann der Flaschenhals sein"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Quelle beschreibt das gleiche Gesamtmuster in verschiedenen Untergruppen: "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "erfahrene Ärztinnen und Ärzte versus Residents"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " sowie Personen mit oder ohne frühere ChatGPT-Erfahrung. Die GPT-Gruppe arbeitete "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ungefähr eine Minute je Fall schneller"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", bei Vorwissen mit ChatGPT teils über zwei Minuten, aber ohne signifikanten Zeitvorteil."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Modellarm nutzte einen "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "sorgfältig vorgefertigten Prompt"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "; die teilnehmenden Kliniker erhielten keine systematische "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Prompting-Schulung"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Die Quelle interpretiert den geringen zusätzlichen Nutzen deshalb als mögliches "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Mensch–KI-Interaktionsproblem"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", nicht notwendigerweise als mangelnde Modellfähigkeit. Trainingsangebote oder gut konzipierte, vorgegebene Abfrageoberflächen könnten den Einsatz verbessern. Dies ist eine "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Interpretation"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " der Studie, nicht der Nachweis, dass jedes Prompttraining die Leistungsdifferenz aufhebt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nicht gleichsetzen mit autonomer klinischer Diagnostik:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " Die Studienfälle waren "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "vorstrukturierte, bereinigte Fallvignetten"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", aus denen der relevante Sachverhalt bereits extrahiert worden war. "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Reale Patienten"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " stellen unvollständige, widersprüchliche oder irrelevante Informationen vor; deren Gewinnung, körperliche Untersuchung, Differentialdiagnostik und verantwortliche Entscheidung bleiben ärztliche Aufgaben."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Quelllektion überträgt die Frage gedanklich auf die "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zahnmedizin"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ": Der bloße Zugang zu einem Sprachmodell verbessert Diagnostik "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "nicht automatisch"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". KI muss kritisch und fachlich überwacht eingesetzt werden; bei komplexen Fällen bleibt menschliche Urteilskraft unersetzbar."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:41359",
+      "sourceId": "41359",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "58bdaf30c0896f80e0c4eecac2e0b20b564ff678aa73f116ee575f8eb1690624",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was bildete neben den beiden Arztgruppen den dritten Arm dieser Studie?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was bildete neben den beiden Arztgruppen den dritten Arm dieser Studie?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Eine nur Google verwendende dritte Arztgruppe."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Medizinstudierende ohne Hilfsmittel."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "GPT-4 allein, mit einem sorgfältig durch das Forschungsteam entworfenen Prompt."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Spezialisten, die ausschließlich Modellantworten nachbearbeiteten."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "feda725ed1f001ed262c5d357978a393587c59700095486d7ef13891678fca50",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Eine nur Google verwendende dritte Arztgruppe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine nur Google verwendende dritte Arztgruppe."
+            }
+          ]
+        },
+        {
+          "id": "d1e7b1ab2221db3306c64b3a9af4235ce4a3c109ab3b53cc3340af8776f5b787",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Medizinstudierende ohne Hilfsmittel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Medizinstudierende ohne Hilfsmittel."
+            }
+          ]
+        },
+        {
+          "id": "831ff8714f2dcd2717002ef84b722e331b648428e56c12a5d61baff2631db743",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "GPT-4 allein, mit einem sorgfältig durch das Forschungsteam entworfenen Prompt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "GPT-4 allein, mit einem sorgfältig durch das Forschungsteam entworfenen Prompt."
+            }
+          ]
+        },
+        {
+          "id": "688baff28d8fb7b9adcfce28dcdeb9286a213b8c6fe05fbc79d72778638ef9df",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Spezialisten, die ausschließlich Modellantworten nachbearbeiteten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Spezialisten, die ausschließlich Modellantworten nachbearbeiteten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "831ff8714f2dcd2717002ef84b722e331b648428e56c12a5d61baff2631db743"
+        ],
+        "explanation": "Die KI allein war ein separater Vergleichsarm.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die KI allein war ein separater Vergleichsarm."
+          }
+        ],
+        "observedAt": "2026-11-18T15:57:28.218Z"
+      }
+    },
+    {
+      "id": "question:41362",
+      "sourceId": "41362",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "60de306dea634bead43edd75be6393a56a4f027dcca9a2e25e33c22b37480ed4",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was bedeutete die verblindete Bewertung?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was bedeutete die verblindete Bewertung?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Gutachter wussten nicht, von welcher Gruppe die Antworten stammten oder ob sie von Mensch beziehungsweise Modell kamen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die teilnehmenden Ärztinnen und Ärzte wussten nicht, ob sie GPT-4 verwenden durften."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "GPT-4 war die richtige Diagnose nicht zugänglich."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die Gutachter prüften nur die finale Diagnose ohne Differenzialdiagnosen."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "73766b8cc61fa1d18890ec012cbace024b32ac9734f9fde06b475e4625418fa2",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Gutachter wussten nicht, von welcher Gruppe die Antworten stammten oder ob sie von Mensch beziehungsweise Modell kamen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Gutachter wussten nicht, von welcher Gruppe die Antworten stammten oder ob sie von Mensch beziehungsweise Modell kamen."
+            }
+          ]
+        },
+        {
+          "id": "16ede116f385339b20df59514ea160637cc566bc3602ae859eb529ad52d86a5c",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die teilnehmenden Ärztinnen und Ärzte wussten nicht, ob sie GPT-4 verwenden durften.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die teilnehmenden Ärztinnen und Ärzte wussten nicht, ob sie GPT-4 verwenden durften."
+            }
+          ]
+        },
+        {
+          "id": "8028106b18a85d1f03ca724fcc62e6daa236de9576b5516d1f55f333a168f016",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "GPT-4 war die richtige Diagnose nicht zugänglich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "GPT-4 war die richtige Diagnose nicht zugänglich."
+            }
+          ]
+        },
+        {
+          "id": "06879b9fffb4de2f50905acf7c701cd46f1e61ea8b4348c9f8714dbbae48c32f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Gutachter prüften nur die finale Diagnose ohne Differenzialdiagnosen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Gutachter prüften nur die finale Diagnose ohne Differenzialdiagnosen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "73766b8cc61fa1d18890ec012cbace024b32ac9734f9fde06b475e4625418fa2"
+        ],
+        "explanation": "Verblindung betraf die Herkunft der bewerteten Antworten.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Verblindung betraf die Herkunft der bewerteten Antworten."
+          }
+        ],
+        "observedAt": "2026-11-18T15:57:33.572Z"
+      }
+    },
+    {
+      "id": "question:41364",
+      "sourceId": "41364",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "a85c6770b0f960d2393162f31c32d9537c4dd3dc7b8bb99dbff4a3c374dcbd59",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Die Differenz zwischen etwa 76 % mit GPT-4 und 74 % ohne GPT-4 war statistisch nicht signifikant.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Differenz zwischen etwa 76 % mit GPT-4 und 74 % ohne GPT-4 war statistisch nicht signifikant."
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Richtig"
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig. Ein gesicherter diagnostischer Zusatznutzen in diesem Vergleich wurde nicht gezeigt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Ein gesicherter diagnostischer Zusatznutzen in diesem Vergleich wurde nicht gezeigt."
+          }
+        ],
+        "observedAt": "2026-11-18T15:57:54.099Z"
+      }
+    },
+    {
+      "id": "question:41368",
+      "sourceId": "41368",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "649d3701fe6bbbf1599b504899559dd06a6a50c7a39dbea0e6c15acef26fc850",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Aussage über Untergruppen und Bearbeitungszeit trifft zu?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage über Untergruppen und Bearbeitungszeit trifft zu?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nur Residents profitierten statistisch signifikant von GPT-4."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Das Muster war über Erfahrungsgruppen vergleichbar; die KI-Gruppe war etwa eine Minute je Fall schneller, ohne signifikanten Zeitvorteil."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nur Personen mit früherer GPT-4-Erfahrung erreichten das Ergebnis des Modells allein."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Die KI-Gruppe war signifikant langsamer und nur erfahrene Kliniker wurden besser."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a5656b9dd2f9a636077c784b0a6b9c88e86e9ce642f6f1108894eb1040cdb6cf",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur Residents profitierten statistisch signifikant von GPT-4.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Residents profitierten statistisch signifikant von GPT-4."
+            }
+          ]
+        },
+        {
+          "id": "548fb008ac9f634bd48ba88de19ee1e430c865b7d167fe1ee489b9b664fcc458",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Das Muster war über Erfahrungsgruppen vergleichbar; die KI-Gruppe war etwa eine Minute je Fall schneller, ohne signifikanten Zeitvorteil.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Muster war über Erfahrungsgruppen vergleichbar; die KI-Gruppe war etwa eine Minute je Fall schneller, ohne signifikanten Zeitvorteil."
+            }
+          ]
+        },
+        {
+          "id": "76dedfa36178530d10262469eed38f0f983cd95083b528988762887888909916",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur Personen mit früherer GPT-4-Erfahrung erreichten das Ergebnis des Modells allein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Personen mit früherer GPT-4-Erfahrung erreichten das Ergebnis des Modells allein."
+            }
+          ]
+        },
+        {
+          "id": "ac51ef33b89008ba455811c2f1ab3a3490bc27f30fd6245d1e5f92b7311cb4ed",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die KI-Gruppe war signifikant langsamer und nur erfahrene Kliniker wurden besser.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die KI-Gruppe war signifikant langsamer und nur erfahrene Kliniker wurden besser."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "548fb008ac9f634bd48ba88de19ee1e430c865b7d167fe1ee489b9b664fcc458"
+        ],
+        "explanation": "Eine eindeutige Effektmodifikation nach Vorerfahrung wurde nicht gefunden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Eine eindeutige Effektmodifikation nach Vorerfahrung wurde nicht gefunden."
+          }
+        ],
+        "observedAt": "2026-11-18T15:57:44.494Z"
+      }
+    },
+    {
+      "id": "question:41369",
+      "sourceId": "41369",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "5b7eeb0708e7c0fc13c0defa50369461a5cd422373dde5a58955fb21856b3a39",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine Zahnarztpraxis plant KI für komplexe Diagnosen. Welche Folgerung passt zu dieser Studie?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Zahnarztpraxis plant KI für komplexe Diagnosen. Welche Folgerung passt zu dieser Studie?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "GPT-4 sollte ohne Aufsicht diagnostizieren, weil es im Studienarm 92 % erzielte."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Der bloße Zugang zu GPT-4 garantiert eine signifikant bessere Diagnostik."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nur die ärztliche Entscheidung ist grundsätzlich unbrauchbar; Modelle können alle Patienten selbst aufnehmen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "KI sollte mit Schulung, geeignetem Workflow und kritischer klinischer Kontrolle integriert werden; gute Fallvignetten-Ergebnisse ersetzen nicht das Erheben und Bewerten realer Befunde."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "05cb3d51ab45b9005680b3bca4f63e5c251347283c72d32809a02d86644c0738",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "GPT-4 sollte ohne Aufsicht diagnostizieren, weil es im Studienarm 92 % erzielte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "GPT-4 sollte ohne Aufsicht diagnostizieren, weil es im Studienarm 92 % erzielte."
+            }
+          ]
+        },
+        {
+          "id": "c15c2ab1bf95127f43b98ba2c5d12b5708b7fd4c95ac322da5dd315783571647",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Der bloße Zugang zu GPT-4 garantiert eine signifikant bessere Diagnostik.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der bloße Zugang zu GPT-4 garantiert eine signifikant bessere Diagnostik."
+            }
+          ]
+        },
+        {
+          "id": "1179411be5e48e0c54c9cf8573a07fb6e69d5e0f2a1de3962163dc98b1ec9884",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur die ärztliche Entscheidung ist grundsätzlich unbrauchbar; Modelle können alle Patienten selbst aufnehmen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die ärztliche Entscheidung ist grundsätzlich unbrauchbar; Modelle können alle Patienten selbst aufnehmen."
+            }
+          ]
+        },
+        {
+          "id": "1e15c82a60f145e56024102788f96a80386f2cad76160095c743dff39ea2c675",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "KI sollte mit Schulung, geeignetem Workflow und kritischer klinischer Kontrolle integriert werden; gute Fallvignetten-Ergebnisse ersetzen nicht das Erheben und Bewerten realer Befunde.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "KI sollte mit Schulung, geeignetem Workflow und kritischer klinischer Kontrolle integriert werden; gute Fallvignetten-Ergebnisse ersetzen nicht das Erheben und Bewerten realer Befunde."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1179411be5e48e0c54c9cf8573a07fb6e69d5e0f2a1de3962163dc98b1ec9884"
+        ],
+        "explanation": "Die Studie zeigt den Interaktionsbedarf und die Grenze zwischen Vignette und realem Patienten.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Studie zeigt den Interaktionsbedarf und die Grenze zwischen Vignette und realem Patienten."
+          }
+        ],
+        "observedAt": "2026-11-18T15:57:50.646Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:966981b346595fd5d688345b407cd6d48d86663ff2ae767b7507681c95fd6f91",
+      "at": "2026-11-18T15:57:16.392Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:ac87f9d61ac7aadd3794d7ae517e919949338e06a67b48f3942f696b122c7a8c",
+      "at": "2026-11-18T15:57:18.000Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:41359",
+      "at": "2026-11-18T15:57:19.584Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:41362",
+      "at": "2026-11-18T15:57:29.851Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:41364",
+      "at": "2026-11-18T15:57:35.166Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:41368",
+      "at": "2026-11-18T15:57:40.242Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:41369",
+      "at": "2026-11-18T15:57:46.106Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:41364",
+      "at": "2026-11-18T15:57:52.236Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

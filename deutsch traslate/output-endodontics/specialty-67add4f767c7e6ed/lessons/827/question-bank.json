@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "question:10991",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "10991",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "i"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "t"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "e"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "n"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "k"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "a"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "t"
+          }
+        ],
+        "slotCount": 7,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      },
+      "title": "Lektion 27: Die apikalen Diagnosen – von gesund bis Abszess",
+      "prompt": "Welches radiologische Konturmerkmal gehört zu gesundem apikalem Gewebe? Eine […] Lamina dura.",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welches radiologische Konturmerkmal gehört zu gesundem apikalem Gewebe? Eine […] Lamina dura."
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "intakte",
+        "textEvidence": {
+          "submittedText": "intakte",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Eine durchgehende Lamina dura und ein gleichmäßiger Parodontalspalt sprechen für einen unauffälligen apikalen Befund.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Eine durchgehende Lamina dura und ein gleichmäßiger Parodontalspalt sprechen für einen unauffälligen apikalen Befund."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-16T09:52:55.826Z"
+      }
+    },
+    {
+      "id": "question:10994",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "10994",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "single-choice",
+      "title": "Lektion 27: Die apikalen Diagnosen – von gesund bis Abszess",
+      "prompt": "Welche Zuordnung eines beschwerdefreien Zahns mit apikaler Radioluzenz, aber ohne Sinustrakt, ist in der klassischen endodontischen Klassifikation passend?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zuordnung eines beschwerdefreien Zahns mit apikaler Radioluzenz, aber ohne Sinustrakt, ist in der klassischen endodontischen Klassifikation passend?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Akuter apikaler Abszess mit Fieber",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Akuter apikaler Abszess mit Fieber"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Immer chronischer apikaler Abszess ohne Drainage",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Immer chronischer apikaler Abszess ohne Drainage"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Normales apikales Gewebe",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Normales apikales Gewebe"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Asymptomatische apikale Parodontitis",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Asymptomatische apikale Parodontitis"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "a299cad3757e0660953c5c27adf899ce32700921be03b193f61675a1e509a441"
+        ],
+        "correctOptionTexts": [
+          "Asymptomatische apikale Parodontitis"
+        ],
+        "explanation": "Ohne Sinustrakt spricht der Befund eher für asymptomatische apikale Parodontitis, sofern der Ursprung pulpaler Natur ist.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Ohne Sinustrakt spricht der Befund eher für asymptomatische apikale Parodontitis, sofern der Ursprung pulpaler Natur ist."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Akuter apikaler Abszess mit Fieber",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Immer chronischer apikaler Abszess ohne Drainage",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Normales apikales Gewebe",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Asymptomatische apikale Parodontitis",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-16T09:53:24.003Z",
+        "sourceCorrectOptionHashes": [
+          "f54198d1f2afd13d21d471fdc61f8c85fb4a8a8af49c2536d16679ad7cec5807"
+        ]
+      }
+    },
+    {
+      "id": "question:10998",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "10998",
+      "sourceStepId": null,
+      "sourceProgress": "width: 50%;",
+      "questionType": "single-choice",
+      "title": "Lektion 27: Die apikalen Diagnosen – von gesund bis Abszess",
+      "prompt": "Ein beschwerdefreier pulpanekrotischer Zahn zeigt eine apikale Radioluzenz und eine intermittierend sekretierende Gingivafistel. Wie sollte vorgegangen werden?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein beschwerdefreier pulpanekrotischer Zahn zeigt eine apikale Radioluzenz und eine intermittierend sekretierende Gingivafistel. Wie sollte vorgegangen werden?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Akuter apikaler Abszess, sofortige systemische Medikation unabhängig vom Zustand.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Akuter apikaler Abszess, sofortige systemische Medikation unabhängig vom Zustand."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Asymptomatische apikale Parodontitis; Fisteltracking ist unnötig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Asymptomatische apikale Parodontitis; Fisteltracking ist unnötig."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Chronischer apikaler Abszess; den Fistelgang mit Guttapercha darstellen, um den Ausgangszahn zuzuordnen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Chronischer apikaler Abszess; den Fistelgang mit Guttapercha darstellen, um den Ausgangszahn zuzuordnen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Normaler apikaler Zustand und unabhängige Gingivaschwellung",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Normaler apikaler Zustand und unabhängige Gingivaschwellung"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "0b2fc183ab52042950b8e4eb1f485ea025ca849eba93521027729b0c3fb61431"
+        ],
+        "correctOptionTexts": [
+          "Chronischer apikaler Abszess; den Fistelgang mit Guttapercha darstellen, um den Ausgangszahn zuzuordnen."
+        ],
+        "explanation": "Der drainierende Sinustrakt verändert die apikale Diagnose und hilft zugleich bei der Lokalisierung.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Der drainierende Sinustrakt verändert die apikale Diagnose und hilft zugleich bei der Lokalisierung."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Akuter apikaler Abszess, sofortige systemische Medikation unabhängig vom Zustand.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Asymptomatische apikale Parodontitis; Fisteltracking ist unnötig.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Chronischer apikaler Abszess; den Fistelgang mit Guttapercha darstellen, um den Ausgangszahn zuzuordnen.",
+            "isCorrect": true
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Normaler apikaler Zustand und unabhängige Gingivaschwellung",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-16T09:53:27.289Z",
+        "sourceCorrectOptionHashes": [
+          "f7df2d4a10de5c9ac270e63b44bdacef440acbb678fa4e8b9f43cafb67bc43e8"
+        ]
+      }
+    },
+    {
+      "id": "question:10999",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "10999",
+      "sourceStepId": null,
+      "sourceProgress": "width: 55.5556%;",
+      "questionType": "single-choice",
+      "title": "Lektion 27: Die apikalen Diagnosen – von gesund bis Abszess",
+      "prompt": "Warum ist die kondensierende Osteitis eine besondere periapikale Reaktion?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum ist die kondensierende Osteitis eine besondere periapikale Reaktion?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Sie ist ein anatomisch normaler Befund ohne Beziehung zum Zahn.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie ist ein anatomisch normaler Befund ohne Beziehung zum Zahn."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Sie beschreibt besonders raschen Knochenabbau nach akuter Infektion.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie beschreibt besonders raschen Knochenabbau nach akuter Infektion."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Es handelt sich definitionsgemäß um einen malignen Tumor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es handelt sich definitionsgemäß um einen malignen Tumor."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Chronische Reizung kann eine lokale Knochenverdichtung statt einer radioluzenten Resorption verursachen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Chronische Reizung kann eine lokale Knochenverdichtung statt einer radioluzenten Resorption verursachen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "ce3bba0bc6d2736a70d7477327c310d8b8cd07ef344989fd67c4ddae6e37f760"
+        ],
+        "correctOptionTexts": [
+          "Chronische Reizung kann eine lokale Knochenverdichtung statt einer radioluzenten Resorption verursachen."
+        ],
+        "explanation": "Die Wirtsreaktion kann auch osteosklerotisch sein.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Die Wirtsreaktion kann auch osteosklerotisch sein."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Sie ist ein anatomisch normaler Befund ohne Beziehung zum Zahn.",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Sie beschreibt besonders raschen Knochenabbau nach akuter Infektion.",
+            "isCorrect": false
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Es handelt sich definitionsgemäß um einen malignen Tumor.",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Chronische Reizung kann eine lokale Knochenverdichtung statt einer radioluzenten Resorption verursachen.",
+            "isCorrect": true
+          }
+        ],
+        "observedAt": "2026-11-16T09:53:14.638Z",
+        "sourceCorrectOptionHashes": [
+          "c768e13b2fe2d9e519f5556f824ff425c8ea6310fa79c8490e8079c65d9405cd"
+        ]
+      }
+    },
+    {
+      "id": "question:11002",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "11002",
+      "sourceStepId": null,
+      "sourceProgress": "width: 66.6667%;",
+      "questionType": "single-choice",
+      "title": "Lektion 27: Die apikalen Diagnosen – von gesund bis Abszess",
+      "prompt": "Wie wird ein symptomfreier Molar mit nekrotischer Pulpa und einer periapikalen Radioluzenz vollständig dokumentiert?",
+      "content": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie wird ein symptomfreier Molar mit nekrotischer Pulpa und einer periapikalen Radioluzenz vollständig dokumentiert?"
+            }
+          ]
+        },
+        {
+          "tag": "text",
+          "text": "\n"
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Nur „Pulpanekrose“",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur „Pulpanekrose“"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "„Pulpanekrose mit asymptomatischer apikaler Parodontitis“",
+          "content": [
+            {
+              "tag": "text",
+              "text": "„Pulpanekrose mit asymptomatischer apikaler Parodontitis“"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Nur „asymptomatische apikale Parodontitis“",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur „asymptomatische apikale Parodontitis“"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "„Asymptomatische irreversible Pulpitis mit normalem Apex“",
+          "content": [
+            {
+              "tag": "text",
+              "text": "„Asymptomatische irreversible Pulpitis mit normalem Apex“"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "9727e6c45aad72a196321d002c54dd2c6fb07ca39750b2bc90b3294fb72aca4e"
+        ],
+        "correctOptionTexts": [
+          "„Pulpanekrose mit asymptomatischer apikaler Parodontitis“"
+        ],
+        "explanation": "Pulpaler und apikaler Zustand sind eigenständige Teile der Diagnose.",
+        "content": [
+          {
+            "tag": "p",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Pulpaler und apikaler Zustand sind eigenständige Teile der Diagnose."
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "\n"
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Nur „Pulpanekrose“",
+            "isCorrect": false
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "„Pulpanekrose mit asymptomatischer apikaler Parodontitis“",
+            "isCorrect": true
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Nur „asymptomatische apikale Parodontitis“",
+            "isCorrect": false
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "„Asymptomatische irreversible Pulpitis mit normalem Apex“",
+            "isCorrect": false
+          }
+        ],
+        "observedAt": "2026-11-16T09:53:20.446Z",
+        "sourceCorrectOptionHashes": [
+          "f27c4d1cb170e492b76ba67d871679f85a4e0aa4768e59ba066e853d19747a34"
+        ]
+      }
+    }
+  ]
+}

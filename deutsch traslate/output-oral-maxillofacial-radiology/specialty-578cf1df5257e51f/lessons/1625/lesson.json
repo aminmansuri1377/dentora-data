@@ -1,0 +1,3502 @@
+{
+  "schemaVersion": 3,
+  "id": "1625",
+  "sourceUrl": "https://app.dentigoapp.com/fa/lesson/1625",
+  "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+  "specialtyKey": "578cf1df5257e51f",
+  "specialtyName": "Orale und maxillofaziale Radiologie",
+  "chapterId": "339",
+  "chapterTitle": "Einheit 31: Bildempfänger und digitale Radiographie",
+  "chapterPosition": 31,
+  "lessonPosition": 5,
+  "runId": "2026-11-17T14-53-57-014Z",
+  "startedAt": "2026-11-17T18:35:41.618Z",
+  "updatedAt": "2026-11-17T18:38:03.269Z",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "theory:8cae28029f4c72235b67a8bc5f030f9f15c74e8a6d1f09f829a14ead4e2dc721",
+      "position": 1,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 0%;",
+      "questionType": "unknown",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Zusammenfassende Übersicht der digitalen Bildempfänger"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**1. Technik und Alltag:** Festkörperdetektoren (CCD/CMOS) liefern ein digitales Bild ohne externen Folienlaser; PSP speichert ein latentes Bild und benötigt anschließend einen **Laserscanner** (Computerradiographie). **Film** kann gebogen werden; **CCD/CMOS** sind dick, starr und oft kabelgebunden; **PSP** passt häufig in Filmhalter, darf aber nicht verbogen werden. Für CCD/CMOS muss der **Rechner vor der Exposition aktiv** sein; das Bild ist nahezu sofort sichtbar. Für PSP sind Folienlöschung, lichtdichte Verpackung, korrekte Patientenzuordnung und Scan erforderlich; Film braucht Dunkelkammer und Chemie. Digitale Dateien sind **verlustfrei kopierbar**, Ausdrucke sind nicht automatisch verlustfrei."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**2. Bildqualität und Dosis:** Historisch intraoral **Film > CCD ≈ CMOS > PSP** in räumlicher Auflösung, panoramaähnlich alle ungefähr **5 lp/mm** durch Mechanik begrenzt. Belichtungsspielraum **PSP ≫ CCD ≥ CMOS > Film**. CCD/CMOS schneller als PSP/Film. Film kann bei optimaler Verarbeitung subjektiv gut aussehen, digitale Systeme sind diagnostisch oft vergleichbar. Historisch wird für PSP etwa **50 % weniger Dosis als F-Speed-Film** berichtet, Festkörpersensoren oft noch weniger; **überflüssige Wiederholungen oder Überbelichtung aufgrund attraktiverer Bilder** können den Dosisvorteil aufheben."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**3. Festkörperprinzip:** CCD (seit 1987 dental) nutzt **Silizium**, Elektron-Loch-Paare, **Ladungspakete** und eine **Eimerkettenauslesung**; häufig vermittelt ein **Szintillator** die Röntgenenergie über sichtbares Licht. CMOS besitzt einen Transistor je Pixel mit **eigener Adressierung**. Flachdetektoren können **indirekt** (Gd/Cs-Szintillator, Licht) oder **direkt** (Selen/TFT, Ladung) arbeiten. Dickere Szintillatoren sind empfindlicher, aber unschärfer. **Photonenzählende Detektoren** messen einzelne Photonen samt Energie ohne Szintillator und ermöglichen mehrenergetische CT-Verfahren."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**4. PSP-Leseweg:** **Europium-dotiertes Bariumfluorohalogenid** speichert Ladungen in **F-Zentren**. Vorher unter hellem Licht löschen; nach Exposition mit **rotem Laser (~600 nm)** stimulieren, **grünlich (300–500 nm)** emittieren, über Lichtleiter und Photomultiplier sowie Rotfilter zum A/D-Wandler bringen. Historisches Fading **23 % nach 30 Min. / 30 % nach 1 h**; ausreichend exponierte Aufnahmen können **12–24 h** noch nutzbar sein. Stärkeres/ längeres Umgebungslicht verschlechtert das latente Bild; **rote Dunkelkammerlampen** sind nicht PSP-sicher. Polygonspiegel = **Fast Scan**, Vorschub = **Slow Scan**, Metallscheibe/RFID können Rückseitenexposition und Patientenverwechslung anzeigen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**5. Digitale Bildkennwerte:** **8 bis 16 Bit = 256 bis 65 536** nominelle Graustufen; praktisch begrenzt durch **Rauschen**, Darstellung und Auge. Historische Lehrwerte: Display **242 Stufen**, Auge idealisiert **60**, in Praxisumgebung **unter 30**. Ortsauflösung: **ein Linienpaar = mindestens zwei Pixelspalten**; **20-µm-Pixel → 25 lp/mm**, Auge ohne Vergrößerung etwa **6 lp/mm**. Breiter Belichtungsspielraum darf nicht mit angemessener Exposition verwechselt werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-4-52.webp",
+              "alt": "Röntgenaufnahme eines trockenen Unterkiefers mit niedrigem und hohem Kontrast",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/1c7101981460e28080eea537d8d1d2b0c555c6578e10d9024bbde64997907c90.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Röntgenaufnahme eines trockenen Unterkiefers mit niedrigem und hohem Kontrast"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 4.52)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:29248",
+      "position": 2,
+      "kind": "question",
+      "sourceQuestionId": "29248",
+      "sourceStepId": null,
+      "sourceProgress": "width: 7.14286%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Welcher Empfänger bildet ein latentes Phosphorbild, das erst mit einem Laser in ein Digitalbild umgesetzt wird?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Empfänger bildet ein latentes Phosphorbild, das erst mit einem Laser in ein Digitalbild umgesetzt wird?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "PSP, in der medizinischen Terminologie Computerradiographie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Indirekter Flat-Panel-Detektor als einzige Form der Computerradiographie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "CCD, weil dessen Ladungspakete zwingend mit rotem Laser ausgelesen werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Direkt photonenzählender Sensor, weil jede Photonenenergie vor dem Lesen gespeichert werden muss."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "PSP, in der medizinischen Terminologie Computerradiographie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "PSP, in der medizinischen Terminologie Computerradiographie."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Indirekter Flat-Panel-Detektor als einzige Form der Computerradiographie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Indirekter Flat-Panel-Detektor als einzige Form der Computerradiographie."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "CCD, weil dessen Ladungspakete zwingend mit rotem Laser ausgelesen werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "CCD, weil dessen Ladungspakete zwingend mit rotem Laser ausgelesen werden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Direkt photonenzählender Sensor, weil jede Photonenenergie vor dem Lesen gespeichert werden muss.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Direkt photonenzählender Sensor, weil jede Photonenenergie vor dem Lesen gespeichert werden muss."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "3bd31074e9f3bcb41628f2a5ae43bc6914b1e26a0371f891b7d7de38414fc92d"
+        ],
+        "correctOptionTexts": [
+          "PSP, in der medizinischen Terminologie Computerradiographie."
+        ],
+        "explanation": "Latentes Bild plus Laserstimulation ist das typische Kennzeichen der photostimulierbaren Speicherfolie.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Latentes Bild plus Laserstimulation ist das typische Kennzeichen der photostimulierbaren Speicherfolie."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "PSP, in der medizinischen Terminologie Computerradiographie.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "PSP, in der medizinischen Terminologie Computerradiographie."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Indirekter Flat-Panel-Detektor als einzige Form der Computerradiographie.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Indirekter Flat-Panel-Detektor als einzige Form der Computerradiographie."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "CCD, weil dessen Ladungspakete zwingend mit rotem Laser ausgelesen werden.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "CCD, weil dessen Ladungspakete zwingend mit rotem Laser ausgelesen werden."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Direkt photonenzählender Sensor, weil jede Photonenenergie vor dem Lesen gespeichert werden muss.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Direkt photonenzählender Sensor, weil jede Photonenenergie vor dem Lesen gespeichert werden muss."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:36:06.852Z"
+      }
+    },
+    {
+      "id": "question:29249",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "29249",
+      "sourceStepId": null,
+      "sourceProgress": "width: 14.2857%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Was unterscheidet die Handhabung von Film, Festkörpersensor und PSP?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was unterscheidet die Handhabung von Film, Festkörpersensor und PSP?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Film ist unbiegsam, CCD/CMOS flexibel, PSP kann unbeschränkt gebogen werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Film ist biegbar; CCD/CMOS sind starr und voluminös; PSP passt in viele Filmhalter, kann durch Biegen aber irreversibel beschädigt werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei Materialien dürfen stark gebogen werden, nur Film bleibt dabei unverändert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Film und CCD/CMOS können gebogen werden; PSP ist ein dickes völlig starres Gehäuse."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Film ist unbiegsam, CCD/CMOS flexibel, PSP kann unbeschränkt gebogen werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Film ist unbiegsam, CCD/CMOS flexibel, PSP kann unbeschränkt gebogen werden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Film ist biegbar; CCD/CMOS sind starr und voluminös; PSP passt in viele Filmhalter, kann durch Biegen aber irreversibel beschädigt werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Film ist biegbar; CCD/CMOS sind starr und voluminös; PSP passt in viele Filmhalter, kann durch Biegen aber irreversibel beschädigt werden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Alle drei Materialien dürfen stark gebogen werden, nur Film bleibt dabei unverändert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei Materialien dürfen stark gebogen werden, nur Film bleibt dabei unverändert."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Film und CCD/CMOS können gebogen werden; PSP ist ein dickes völlig starres Gehäuse.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Film und CCD/CMOS können gebogen werden; PSP ist ein dickes völlig starres Gehäuse."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "f29e66d9c52e08cbe3ee028a7613eb8ce5f496089f94b9a6c73960a598069104"
+        ],
+        "correctOptionTexts": [
+          "Film ist biegbar; CCD/CMOS sind starr und voluminös; PSP passt in viele Filmhalter, kann durch Biegen aber irreversibel beschädigt werden."
+        ],
+        "explanation": "Die dünne PSP wirkt flexibler als ein Sensor, darf jedoch nicht als gefahrlos biegsamer Film behandelt werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die dünne PSP wirkt flexibler als ein Sensor, darf jedoch nicht als gefahrlos biegsamer Film behandelt werden."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Film ist unbiegsam, CCD/CMOS flexibel, PSP kann unbeschränkt gebogen werden.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Film ist unbiegsam, CCD/CMOS flexibel, PSP kann unbeschränkt gebogen werden."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Film ist biegbar; CCD/CMOS sind starr und voluminös; PSP passt in viele Filmhalter, kann durch Biegen aber irreversibel beschädigt werden.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Film ist biegbar; CCD/CMOS sind starr und voluminös; PSP passt in viele Filmhalter, kann durch Biegen aber irreversibel beschädigt werden."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Alle drei Materialien dürfen stark gebogen werden, nur Film bleibt dabei unverändert.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Alle drei Materialien dürfen stark gebogen werden, nur Film bleibt dabei unverändert."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Film und CCD/CMOS können gebogen werden; PSP ist ein dickes völlig starres Gehäuse.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Film und CCD/CMOS können gebogen werden; PSP ist ein dickes völlig starres Gehäuse."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:36:13.306Z"
+      }
+    },
+    {
+      "id": "question:29254",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "29254",
+      "sourceStepId": null,
+      "sourceProgress": "width: 21.4286%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Weshalb ist es methodisch falsch, einen subjektiv schöner wirkenden Film generell als diagnostisch überlegen einzustufen?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Weshalb ist es methodisch falsch, einen subjektiv schöner wirkenden Film generell als diagnostisch überlegen einzustufen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Film besitzt niemals eine besonders gute subjektive Qualität, auch nicht bei optimaler Entwicklung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die subjektiv gute Filmqualität erfordert optimale Exposition und Entwicklung; bei üblichen diagnostischen Aufgaben sind Film und Digitaltechnik häufig vergleichbar."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Filmqualität ist diagnostisch generell höher, nur die Patientendosis ist ein Gegenargument."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die subjektive Filmüberlegenheit gilt ausschließlich für die extraorale Aufnahme."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Film besitzt niemals eine besonders gute subjektive Qualität, auch nicht bei optimaler Entwicklung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Film besitzt niemals eine besonders gute subjektive Qualität, auch nicht bei optimaler Entwicklung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die subjektiv gute Filmqualität erfordert optimale Exposition und Entwicklung; bei üblichen diagnostischen Aufgaben sind Film und Digitaltechnik häufig vergleichbar.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die subjektiv gute Filmqualität erfordert optimale Exposition und Entwicklung; bei üblichen diagnostischen Aufgaben sind Film und Digitaltechnik häufig vergleichbar."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Die Filmqualität ist diagnostisch generell höher, nur die Patientendosis ist ein Gegenargument.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Filmqualität ist diagnostisch generell höher, nur die Patientendosis ist ein Gegenargument."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Die subjektive Filmüberlegenheit gilt ausschließlich für die extraorale Aufnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die subjektive Filmüberlegenheit gilt ausschließlich für die extraorale Aufnahme."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "0844fc0e4a8b162e1e40729c0ada057ebbca666119e0e8ebde0ce821760454de"
+        ],
+        "correctOptionTexts": [
+          "Die subjektiv gute Filmqualität erfordert optimale Exposition und Entwicklung; bei üblichen diagnostischen Aufgaben sind Film und Digitaltechnik häufig vergleichbar."
+        ],
+        "explanation": "Ästhetischer Bildeindruck und diagnostische Trefferleistung sind unterschiedliche Endpunkte.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ästhetischer Bildeindruck und diagnostische Trefferleistung sind unterschiedliche Endpunkte."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Film besitzt niemals eine besonders gute subjektive Qualität, auch nicht bei optimaler Entwicklung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Film besitzt niemals eine besonders gute subjektive Qualität, auch nicht bei optimaler Entwicklung."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die subjektiv gute Filmqualität erfordert optimale Exposition und Entwicklung; bei üblichen diagnostischen Aufgaben sind Film und Digitaltechnik häufig vergleichbar.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die subjektiv gute Filmqualität erfordert optimale Exposition und Entwicklung; bei üblichen diagnostischen Aufgaben sind Film und Digitaltechnik häufig vergleichbar."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Die Filmqualität ist diagnostisch generell höher, nur die Patientendosis ist ein Gegenargument.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Filmqualität ist diagnostisch generell höher, nur die Patientendosis ist ein Gegenargument."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Die subjektive Filmüberlegenheit gilt ausschließlich für die extraorale Aufnahme.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die subjektive Filmüberlegenheit gilt ausschließlich für die extraorale Aufnahme."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:36:19.800Z"
+      }
+    },
+    {
+      "id": "question:29255",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "29255",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Welche Reihenfolge beim Expositionsbedarf beschreibt die historische Quelle?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Reihenfolge beim Expositionsbedarf beschreibt die historische Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "F-Speed-Film benötigt weniger Exposition als alle digitalen Systeme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "PSP benötigt weniger als Festkörper; Festkörper benötigt ungefähr 50 % weniger als Film."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Festkörpersensoren benötigen am wenigsten, PSP ungefähr 50 % weniger als F-Speed-Film, und Film benötigt am meisten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei Film, PSP und Festkörpersensoren ist der Expositionsbedarf grundsätzlich identisch."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "F-Speed-Film benötigt weniger Exposition als alle digitalen Systeme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "F-Speed-Film benötigt weniger Exposition als alle digitalen Systeme."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "PSP benötigt weniger als Festkörper; Festkörper benötigt ungefähr 50 % weniger als Film.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "PSP benötigt weniger als Festkörper; Festkörper benötigt ungefähr 50 % weniger als Film."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Festkörpersensoren benötigen am wenigsten, PSP ungefähr 50 % weniger als F-Speed-Film, und Film benötigt am meisten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Festkörpersensoren benötigen am wenigsten, PSP ungefähr 50 % weniger als F-Speed-Film, und Film benötigt am meisten."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Bei Film, PSP und Festkörpersensoren ist der Expositionsbedarf grundsätzlich identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei Film, PSP und Festkörpersensoren ist der Expositionsbedarf grundsätzlich identisch."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "f2badfd4544bc13785b5af25b1dd08bdc697ea2f46adce283fad7a512ac9f921"
+        ],
+        "correctOptionTexts": [
+          "Festkörpersensoren benötigen am wenigsten, PSP ungefähr 50 % weniger als F-Speed-Film, und Film benötigt am meisten."
+        ],
+        "explanation": "PSP hat einen Dosisvorteil gegenüber F-Speed-Film; CCD/CMOS benötigen in der dargestellten Auswertung noch weniger.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "PSP hat einen Dosisvorteil gegenüber F-Speed-Film; CCD/CMOS benötigen in der dargestellten Auswertung noch weniger."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "F-Speed-Film benötigt weniger Exposition als alle digitalen Systeme.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "F-Speed-Film benötigt weniger Exposition als alle digitalen Systeme."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "PSP benötigt weniger als Festkörper; Festkörper benötigt ungefähr 50 % weniger als Film.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "PSP benötigt weniger als Festkörper; Festkörper benötigt ungefähr 50 % weniger als Film."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Festkörpersensoren benötigen am wenigsten, PSP ungefähr 50 % weniger als F-Speed-Film, und Film benötigt am meisten.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Festkörpersensoren benötigen am wenigsten, PSP ungefähr 50 % weniger als F-Speed-Film, und Film benötigt am meisten."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Bei Film, PSP und Festkörpersensoren ist der Expositionsbedarf grundsätzlich identisch.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Bei Film, PSP und Festkörpersensoren ist der Expositionsbedarf grundsätzlich identisch."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:36:26.167Z"
+      }
+    },
+    {
+      "id": "question:29258",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "29258",
+      "sourceStepId": null,
+      "sourceProgress": "width: 35.7143%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Wie verhalten sich Ladungspakete und Pixel in einem CCD?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie verhalten sich Ladungspakete und Pixel in einem CCD?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jedes Pixel erzeugt mehrere separate Ladungspakete, deren Anzahl allein den Grauwert bestimmt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein einziges Ladungspaket entspricht jeweils einer ganzen Pixelreihe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Ladungen sammeln sich in einem Zentralpunkt; das Bild entsteht ausschließlich aus der Ankunftszeit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jedes Ladungspaket entspricht einem Pixel; ihre räumliche Anordnung in der Matrix bildet das latente Bild."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Jedes Pixel erzeugt mehrere separate Ladungspakete, deren Anzahl allein den Grauwert bestimmt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jedes Pixel erzeugt mehrere separate Ladungspakete, deren Anzahl allein den Grauwert bestimmt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Ein einziges Ladungspaket entspricht jeweils einer ganzen Pixelreihe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein einziges Ladungspaket entspricht jeweils einer ganzen Pixelreihe."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Alle Ladungen sammeln sich in einem Zentralpunkt; das Bild entsteht ausschließlich aus der Ankunftszeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Ladungen sammeln sich in einem Zentralpunkt; das Bild entsteht ausschließlich aus der Ankunftszeit."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Jedes Ladungspaket entspricht einem Pixel; ihre räumliche Anordnung in der Matrix bildet das latente Bild.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jedes Ladungspaket entspricht einem Pixel; ihre räumliche Anordnung in der Matrix bildet das latente Bild."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "442ba3774912f8c8963ee866d44fe6e489b632562e99633c92cc8077773cb1de"
+        ],
+        "correctOptionTexts": [
+          "Jedes Ladungspaket entspricht einem Pixel; ihre räumliche Anordnung in der Matrix bildet das latente Bild."
+        ],
+        "explanation": "Die Zahl der Elektron-Loch-Paare pro Pixel hängt vom lokalen Strahlensignal ab.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Zahl der Elektron-Loch-Paare pro Pixel hängt vom lokalen Strahlensignal ab."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Jedes Pixel erzeugt mehrere separate Ladungspakete, deren Anzahl allein den Grauwert bestimmt.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Jedes Pixel erzeugt mehrere separate Ladungspakete, deren Anzahl allein den Grauwert bestimmt."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Ein einziges Ladungspaket entspricht jeweils einer ganzen Pixelreihe.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Ein einziges Ladungspaket entspricht jeweils einer ganzen Pixelreihe."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Alle Ladungen sammeln sich in einem Zentralpunkt; das Bild entsteht ausschließlich aus der Ankunftszeit.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Alle Ladungen sammeln sich in einem Zentralpunkt; das Bild entsteht ausschließlich aus der Ankunftszeit."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Jedes Ladungspaket entspricht einem Pixel; ihre räumliche Anordnung in der Matrix bildet das latente Bild.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Jedes Ladungspaket entspricht einem Pixel; ihre räumliche Anordnung in der Matrix bildet das latente Bild."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:37:43.742Z"
+      }
+    },
+    {
+      "id": "question:29263",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "29263",
+      "sourceStepId": null,
+      "sourceProgress": "width: 40%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Welche Auswirkung besitzt eine dickere Szintillatorschicht beim indirekten Flachdetektor?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Auswirkung besitzt eine dickere Szintillatorschicht beim indirekten Flachdetektor?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie senkt die Absorption und verbessert dadurch zwangsläufig die Bildschärfe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie erhöht zugleich Effizienz und Schärfe, weil jedes Photon weniger Streuung produziert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie absorbiert mehr Röntgenenergie, aber zusätzliche seitliche Lichtstreuung verringert die Schärfe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie beeinflusst nur die mechanische Lebensdauer, nicht die Expositionsempfindlichkeit."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Sie senkt die Absorption und verbessert dadurch zwangsläufig die Bildschärfe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie senkt die Absorption und verbessert dadurch zwangsläufig die Bildschärfe."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Sie erhöht zugleich Effizienz und Schärfe, weil jedes Photon weniger Streuung produziert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie erhöht zugleich Effizienz und Schärfe, weil jedes Photon weniger Streuung produziert."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Sie absorbiert mehr Röntgenenergie, aber zusätzliche seitliche Lichtstreuung verringert die Schärfe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie absorbiert mehr Röntgenenergie, aber zusätzliche seitliche Lichtstreuung verringert die Schärfe."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Sie beeinflusst nur die mechanische Lebensdauer, nicht die Expositionsempfindlichkeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie beeinflusst nur die mechanische Lebensdauer, nicht die Expositionsempfindlichkeit."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "73f90ef736032a78328e60ca204faf3d321b18ecd616bbb876471b61e57e4509"
+        ],
+        "correctOptionTexts": [
+          "Sie absorbiert mehr Röntgenenergie, aber zusätzliche seitliche Lichtstreuung verringert die Schärfe."
+        ],
+        "explanation": "Wie bei PSP-Phosphorschichten besteht der Zielkonflikt Empfindlichkeit versus laterale Lichtstreuung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Wie bei PSP-Phosphorschichten besteht der Zielkonflikt Empfindlichkeit versus laterale Lichtstreuung."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Sie senkt die Absorption und verbessert dadurch zwangsläufig die Bildschärfe.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie senkt die Absorption und verbessert dadurch zwangsläufig die Bildschärfe."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Sie erhöht zugleich Effizienz und Schärfe, weil jedes Photon weniger Streuung produziert.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie erhöht zugleich Effizienz und Schärfe, weil jedes Photon weniger Streuung produziert."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Sie absorbiert mehr Röntgenenergie, aber zusätzliche seitliche Lichtstreuung verringert die Schärfe.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie absorbiert mehr Röntgenenergie, aber zusätzliche seitliche Lichtstreuung verringert die Schärfe."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Sie beeinflusst nur die mechanische Lebensdauer, nicht die Expositionsempfindlichkeit.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie beeinflusst nur die mechanische Lebensdauer, nicht die Expositionsempfindlichkeit."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:37:47.308Z"
+      }
+    },
+    {
+      "id": "question:29266",
+      "position": 8,
+      "kind": "question",
+      "sourceQuestionId": "29266",
+      "sourceStepId": null,
+      "sourceProgress": "width: 43.75%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Welche Aussage zu Europium und F-Zentren ist richtig?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Aussage zu Europium und F-Zentren ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Europium ist zugleich Elektronenquelle und der einzige Ort für ihre dauerhafte Speicherung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Elektronen stammen ausschließlich von Barium und werden in Europiumatomen gefangen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei PSP werden überhaupt keine Elektronen eingeschlossen; die Platte leuchtet sofort ohne Laser aus."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Europium liefert die angeregten Elektronen; diese werden in Halogenleerstellen (F-Zentren) eingefangen und bei Laseranregung wieder freigesetzt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Europium ist zugleich Elektronenquelle und der einzige Ort für ihre dauerhafte Speicherung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Europium ist zugleich Elektronenquelle und der einzige Ort für ihre dauerhafte Speicherung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die Elektronen stammen ausschließlich von Barium und werden in Europiumatomen gefangen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Elektronen stammen ausschließlich von Barium und werden in Europiumatomen gefangen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Bei PSP werden überhaupt keine Elektronen eingeschlossen; die Platte leuchtet sofort ohne Laser aus.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei PSP werden überhaupt keine Elektronen eingeschlossen; die Platte leuchtet sofort ohne Laser aus."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Europium liefert die angeregten Elektronen; diese werden in Halogenleerstellen (F-Zentren) eingefangen und bei Laseranregung wieder freigesetzt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Europium liefert die angeregten Elektronen; diese werden in Halogenleerstellen (F-Zentren) eingefangen und bei Laseranregung wieder freigesetzt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "3"
+        ],
+        "correctOptionHashes": [
+          "b5fcd9973fa52a398ff59158fbcf9ee09186a3861d54d40cfd22687761aeeb34"
+        ],
+        "correctOptionTexts": [
+          "Europium liefert die angeregten Elektronen; diese werden in Halogenleerstellen (F-Zentren) eingefangen und bei Laseranregung wieder freigesetzt."
+        ],
+        "explanation": "Das latente Bild ist die ortsabhängige Dichte von in F-Zentren gefangenen Elektronen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das latente Bild ist die ortsabhängige Dichte von in F-Zentren gefangenen Elektronen."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Europium ist zugleich Elektronenquelle und der einzige Ort für ihre dauerhafte Speicherung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Europium ist zugleich Elektronenquelle und der einzige Ort für ihre dauerhafte Speicherung."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die Elektronen stammen ausschließlich von Barium und werden in Europiumatomen gefangen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Elektronen stammen ausschließlich von Barium und werden in Europiumatomen gefangen."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Bei PSP werden überhaupt keine Elektronen eingeschlossen; die Platte leuchtet sofort ohne Laser aus.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Bei PSP werden überhaupt keine Elektronen eingeschlossen; die Platte leuchtet sofort ohne Laser aus."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Europium liefert die angeregten Elektronen; diese werden in Halogenleerstellen (F-Zentren) eingefangen und bei Laseranregung wieder freigesetzt.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Europium liefert die angeregten Elektronen; diese werden in Halogenleerstellen (F-Zentren) eingefangen und bei Laseranregung wieder freigesetzt."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:37:50.890Z"
+      }
+    },
+    {
+      "id": "question:29268",
+      "position": 9,
+      "kind": "question",
+      "sourceQuestionId": "29268",
+      "sourceStepId": null,
+      "sourceProgress": "width: 47.0588%;",
+      "questionType": "letter-order",
+      "jumble": {
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "v"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "e"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "s"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "n"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "i"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "t"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "n"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "r"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "e"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "i"
+          }
+        ],
+        "slotCount": 10,
+        "slotTexts": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "correctSlots": false,
+        "correctWord": ""
+      },
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Je […] das Umgebungslicht und je länger eine PSP diesem Licht ausgesetzt ist, desto stärker geht das latente Bild verloren.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Je […] das Umgebungslicht und je länger eine PSP diesem Licht ausgesetzt ist, desto stärker geht das latente Bild verloren."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "v"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "s"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "n"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "n"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "i"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "status": "observed-text",
+        "correctText": "intensiver",
+        "textEvidence": {
+          "submittedText": "intensiver",
+          "sourceRevealedWord": "",
+          "slotsMarkedCorrect": true,
+          "feedbackClass": "feedback show ok"
+        },
+        "correctOptionHashes": [],
+        "correctOptionKeys": [],
+        "correctOptionTexts": [],
+        "explanation": "Stärkere Lichtintensität oder längere Belichtungszeit kann gespeicherte Signale auf der PSP unbeabsichtigt löschen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Stärkere Lichtintensität oder längere Belichtungszeit kann gespeicherte Signale auf der PSP unbeabsichtigt löschen."
+          }
+        ],
+        "options": [],
+        "observedAt": "2026-11-17T18:37:08.551Z"
+      }
+    },
+    {
+      "id": "question:29271",
+      "position": 10,
+      "kind": "question",
+      "sourceQuestionId": "29271",
+      "sourceStepId": null,
+      "sourceProgress": "width: 52.9412%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Bei PSP wächst die räumliche Auflösung mit einem größeren Laserspot; ein breiter Strahl liest mehr Details aus.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei PSP wächst die räumliche Auflösung mit einem größeren Laserspot; ein breiter Strahl liest mehr Details aus."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "false"
+        ],
+        "correctOptionHashes": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "correctOptionTexts": [
+          "Falsch"
+        ],
+        "explanation": "Falsch. Ein **kleinerer** Laserspot ermöglicht höhere Auflösung; Vibrationen können den effektiven Spot verbreitern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch. Ein **kleinerer** Laserspot ermöglicht höhere Auflösung; Vibrationen können den effektiven Spot verbreitern."
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Richtig"
+              }
+            ]
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Falsch"
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:37:14.494Z"
+      }
+    },
+    {
+      "id": "question:29275",
+      "position": 11,
+      "kind": "question",
+      "sourceQuestionId": "29275",
+      "sourceStepId": null,
+      "sourceProgress": "width: 58.8235%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Ein Anbieter bewirbt den Wechsel von 12 auf 16 Bit als massiven klinischen Gewinn. Was sollte man entgegnen?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Anbieter bewirbt den Wechsel von 12 auf 16 Bit als massiven klinischen Gewinn. Was sollte man entgegnen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Mehr Bit garantiert proportional höhere Ortsauflösung und damit überall erkennbar feinere Strukturen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der diagnostische Zusatznutzen kann begrenzt sein, weil Rauschen, Monitor und Auge die effektiv nutzbare Kontrastabstufung einschränken."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "16 Bit sind schädlich, weil eine höhere Quantisierung zwangsläufig Detektorrauschen erzeugt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sämtliche 65 536 Grauwerte werden auf jedem klinischen Standardmonitor einzeln gleichzeitig sichtbar."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Mehr Bit garantiert proportional höhere Ortsauflösung und damit überall erkennbar feinere Strukturen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Mehr Bit garantiert proportional höhere Ortsauflösung und damit überall erkennbar feinere Strukturen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Der diagnostische Zusatznutzen kann begrenzt sein, weil Rauschen, Monitor und Auge die effektiv nutzbare Kontrastabstufung einschränken.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der diagnostische Zusatznutzen kann begrenzt sein, weil Rauschen, Monitor und Auge die effektiv nutzbare Kontrastabstufung einschränken."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "16 Bit sind schädlich, weil eine höhere Quantisierung zwangsläufig Detektorrauschen erzeugt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "16 Bit sind schädlich, weil eine höhere Quantisierung zwangsläufig Detektorrauschen erzeugt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Sämtliche 65 536 Grauwerte werden auf jedem klinischen Standardmonitor einzeln gleichzeitig sichtbar.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sämtliche 65 536 Grauwerte werden auf jedem klinischen Standardmonitor einzeln gleichzeitig sichtbar."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "154cec6dd649959217b74fd417c03ffa9139afce2b13cfd9378904bda13b1fcc"
+        ],
+        "correctOptionTexts": [
+          "Der diagnostische Zusatznutzen kann begrenzt sein, weil Rauschen, Monitor und Auge die effektiv nutzbare Kontrastabstufung einschränken."
+        ],
+        "explanation": "Die Kette vom Rohdatenempfänger zum Betrachter begrenzt den Wert rein nomineller Bit-Tiefe.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Kette vom Rohdatenempfänger zum Betrachter begrenzt den Wert rein nomineller Bit-Tiefe."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Mehr Bit garantiert proportional höhere Ortsauflösung und damit überall erkennbar feinere Strukturen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Mehr Bit garantiert proportional höhere Ortsauflösung und damit überall erkennbar feinere Strukturen."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Der diagnostische Zusatznutzen kann begrenzt sein, weil Rauschen, Monitor und Auge die effektiv nutzbare Kontrastabstufung einschränken.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Der diagnostische Zusatznutzen kann begrenzt sein, weil Rauschen, Monitor und Auge die effektiv nutzbare Kontrastabstufung einschränken."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "16 Bit sind schädlich, weil eine höhere Quantisierung zwangsläufig Detektorrauschen erzeugt.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "16 Bit sind schädlich, weil eine höhere Quantisierung zwangsläufig Detektorrauschen erzeugt."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Sämtliche 65 536 Grauwerte werden auf jedem klinischen Standardmonitor einzeln gleichzeitig sichtbar.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sämtliche 65 536 Grauwerte werden auf jedem klinischen Standardmonitor einzeln gleichzeitig sichtbar."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:37:21.223Z"
+      }
+    },
+    {
+      "id": "question:29276",
+      "position": 12,
+      "kind": "question",
+      "sourceQuestionId": "29276",
+      "sourceStepId": null,
+      "sourceProgress": "width: 64.7059%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Ein Sensor erreicht theoretisch 25 Linienpaare/mm. Welche Pixelgröße entspricht dem?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Sensor erreicht theoretisch 25 Linienpaare/mm. Welche Pixelgröße entspricht dem?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "20 µm; zwei Pixel bilden ein 40-µm-Linienpaar, das 25-mal in einen Millimeter passt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "40 µm; ein Pixel allein entspricht einem ganzen Linienpaar."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "50 µm; Ortsauflösung steigt direkt mit der Pixelweite."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "10 µm; jedes Linienpaar braucht vier vollständige Pixel."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "20 µm; zwei Pixel bilden ein 40-µm-Linienpaar, das 25-mal in einen Millimeter passt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "20 µm; zwei Pixel bilden ein 40-µm-Linienpaar, das 25-mal in einen Millimeter passt."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "40 µm; ein Pixel allein entspricht einem ganzen Linienpaar.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "40 µm; ein Pixel allein entspricht einem ganzen Linienpaar."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "50 µm; Ortsauflösung steigt direkt mit der Pixelweite.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "50 µm; Ortsauflösung steigt direkt mit der Pixelweite."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "10 µm; jedes Linienpaar braucht vier vollständige Pixel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "10 µm; jedes Linienpaar braucht vier vollständige Pixel."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "2687e81441a3c61e5d4dd39b758bebe69d05c670d7119b0047fb76e3a10ac75d"
+        ],
+        "correctOptionTexts": [
+          "20 µm; zwei Pixel bilden ein 40-µm-Linienpaar, das 25-mal in einen Millimeter passt."
+        ],
+        "explanation": "Die theoretische Nyquist-Grenze erfordert mindestens zwei Pixel je Linienpaar.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die theoretische Nyquist-Grenze erfordert mindestens zwei Pixel je Linienpaar."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "20 µm; zwei Pixel bilden ein 40-µm-Linienpaar, das 25-mal in einen Millimeter passt.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "20 µm; zwei Pixel bilden ein 40-µm-Linienpaar, das 25-mal in einen Millimeter passt."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "40 µm; ein Pixel allein entspricht einem ganzen Linienpaar.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "40 µm; ein Pixel allein entspricht einem ganzen Linienpaar."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "50 µm; Ortsauflösung steigt direkt mit der Pixelweite.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "50 µm; Ortsauflösung steigt direkt mit der Pixelweite."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "10 µm; jedes Linienpaar braucht vier vollständige Pixel.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "10 µm; jedes Linienpaar braucht vier vollständige Pixel."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:37:54.331Z"
+      }
+    },
+    {
+      "id": "question:29280",
+      "position": 13,
+      "kind": "question",
+      "sourceQuestionId": "29280",
+      "sourceStepId": null,
+      "sourceProgress": "width: 66.6667%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "In der historischen Einordnung besitzen CCD/CMOS einen etwa filmähnlichen Belichtungsspielraum, der durch digitale Fensterung besser nutzbar gemacht werden kann.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "In der historischen Einordnung besitzen CCD/CMOS einen etwa filmähnlichen Belichtungsspielraum, der durch digitale Fensterung besser nutzbar gemacht werden kann."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "true"
+        ],
+        "correctOptionHashes": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "correctOptionTexts": [
+          "Richtig"
+        ],
+        "explanation": "Richtig in der Quelldarstellung. Die aktuelle Leistungsfähigkeit hängt vom konkreten Gerät ab.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig in der Quelldarstellung. Die aktuelle Leistungsfähigkeit hängt vom konkreten Gerät ab."
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Richtig"
+              }
+            ]
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Falsch"
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:37:57.804Z"
+      }
+    },
+    {
+      "id": "question:29284",
+      "position": 14,
+      "kind": "question",
+      "sourceQuestionId": "29284",
+      "sourceStepId": null,
+      "sourceProgress": "width: 68.4211%;",
+      "questionType": "single-choice",
+      "title": "Lektion 5: Wiederholung – Digitalbildempfänger und Detektoreigenschaften",
+      "prompt": "Welche Kombination aus Bildempfängerkennzahlen ist in der historischen Übersicht korrekt?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Kombination aus Bildempfängerkennzahlen ist in der historischen Übersicht korrekt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "8–16 Bit entsprechen 256–65 536 Stufen; ältere Monitore etwa 242, das Praxisauge unter 30; zwei Pixelspalten pro Linienpaar, 20 µm ergeben 25 lp/mm, das Auge etwa 6 lp/mm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei 8–16 Bit gilt zwar 256–65 536, aber ein Linienpaar braucht nur eine Pixelspalte; 20 µm ergäben 50 lp/mm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "8–16 Bit entsprechen 64–4096 Stufen, das Auge erkennt etwa 60 lp/mm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "20-µm-Pixel ergeben 25 lp/mm, das menschliche Auge sieht ohne Vergrößerung aber rund 20 lp/mm wie ein intraoraler Film."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "8–16 Bit entsprechen 256–65 536 Stufen; ältere Monitore etwa 242, das Praxisauge unter 30; zwei Pixelspalten pro Linienpaar, 20 µm ergeben 25 lp/mm, das Auge etwa 6 lp/mm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "8–16 Bit entsprechen 256–65 536 Stufen; ältere Monitore etwa 242, das Praxisauge unter 30; zwei Pixelspalten pro Linienpaar, 20 µm ergeben 25 lp/mm, das Auge etwa 6 lp/mm."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Bei 8–16 Bit gilt zwar 256–65 536, aber ein Linienpaar braucht nur eine Pixelspalte; 20 µm ergäben 50 lp/mm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei 8–16 Bit gilt zwar 256–65 536, aber ein Linienpaar braucht nur eine Pixelspalte; 20 µm ergäben 50 lp/mm."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "8–16 Bit entsprechen 64–4096 Stufen, das Auge erkennt etwa 60 lp/mm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "8–16 Bit entsprechen 64–4096 Stufen, das Auge erkennt etwa 60 lp/mm."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "20-µm-Pixel ergeben 25 lp/mm, das menschliche Auge sieht ohne Vergrößerung aber rund 20 lp/mm wie ein intraoraler Film.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "20-µm-Pixel ergeben 25 lp/mm, das menschliche Auge sieht ohne Vergrößerung aber rund 20 lp/mm wie ein intraoraler Film."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "651384a3637d2ee4b8ea13e82417cf38308c8337575a06bbe1b249473bf025d2"
+        ],
+        "correctOptionTexts": [
+          "8–16 Bit entsprechen 256–65 536 Stufen; ältere Monitore etwa 242, das Praxisauge unter 30; zwei Pixelspalten pro Linienpaar, 20 µm ergeben 25 lp/mm, das Auge etwa 6 lp/mm."
+        ],
+        "explanation": "Entscheidend sind die Differenzen zwischen nomineller Quantisierung, Betrachtungsgerät, menschlichem Sehen und räumlicher Pixelauflösung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Entscheidend sind die Differenzen zwischen nomineller Quantisierung, Betrachtungsgerät, menschlichem Sehen und räumlicher Pixelauflösung."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "8–16 Bit entsprechen 256–65 536 Stufen; ältere Monitore etwa 242, das Praxisauge unter 30; zwei Pixelspalten pro Linienpaar, 20 µm ergeben 25 lp/mm, das Auge etwa 6 lp/mm.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "8–16 Bit entsprechen 256–65 536 Stufen; ältere Monitore etwa 242, das Praxisauge unter 30; zwei Pixelspalten pro Linienpaar, 20 µm ergeben 25 lp/mm, das Auge etwa 6 lp/mm."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Bei 8–16 Bit gilt zwar 256–65 536, aber ein Linienpaar braucht nur eine Pixelspalte; 20 µm ergäben 50 lp/mm.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Bei 8–16 Bit gilt zwar 256–65 536, aber ein Linienpaar braucht nur eine Pixelspalte; 20 µm ergäben 50 lp/mm."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "8–16 Bit entsprechen 64–4096 Stufen, das Auge erkennt etwa 60 lp/mm.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "8–16 Bit entsprechen 64–4096 Stufen, das Auge erkennt etwa 60 lp/mm."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "20-µm-Pixel ergeben 25 lp/mm, das menschliche Auge sieht ohne Vergrößerung aber rund 20 lp/mm wie ein intraoraler Film.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "20-µm-Pixel ergeben 25 lp/mm, das menschliche Auge sieht ohne Vergrößerung aber rund 20 lp/mm wie ein intraoraler Film."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T18:38:01.348Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:8cae28029f4c72235b67a8bc5f030f9f15c74e8a6d1f09f829a14ead4e2dc721",
+      "at": "2026-11-17T18:35:43.597Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:29248",
+      "at": "2026-11-17T18:35:45.225Z",
+      "progress": "width: 7.14286%;"
+    },
+    {
+      "stepId": "question:29249",
+      "at": "2026-11-17T18:36:08.506Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:29254",
+      "at": "2026-11-17T18:36:14.906Z",
+      "progress": "width: 21.4286%;"
+    },
+    {
+      "stepId": "question:29255",
+      "at": "2026-11-17T18:36:21.397Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:29258",
+      "at": "2026-11-17T18:36:27.767Z",
+      "progress": "width: 35.7143%;"
+    },
+    {
+      "stepId": "question:29263",
+      "at": "2026-11-17T18:36:33.900Z",
+      "progress": "width: 40%;"
+    },
+    {
+      "stepId": "question:29266",
+      "at": "2026-11-17T18:36:40.224Z",
+      "progress": "width: 43.75%;"
+    },
+    {
+      "stepId": "question:29268",
+      "at": "2026-11-17T18:36:46.635Z",
+      "progress": "width: 47.0588%;"
+    },
+    {
+      "stepId": "question:29271",
+      "at": "2026-11-17T18:37:10.154Z",
+      "progress": "width: 52.9412%;"
+    },
+    {
+      "stepId": "question:29275",
+      "at": "2026-11-17T18:37:16.098Z",
+      "progress": "width: 58.8235%;"
+    },
+    {
+      "stepId": "question:29276",
+      "at": "2026-11-17T18:37:22.826Z",
+      "progress": "width: 64.7059%;"
+    },
+    {
+      "stepId": "question:29280",
+      "at": "2026-11-17T18:37:29.120Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:29284",
+      "at": "2026-11-17T18:37:34.383Z",
+      "progress": "width: 68.4211%;"
+    },
+    {
+      "stepId": "question:29258",
+      "at": "2026-11-17T18:37:41.823Z",
+      "progress": "width: 70%;"
+    },
+    {
+      "stepId": "question:29263",
+      "at": "2026-11-17T18:37:45.355Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:29266",
+      "at": "2026-11-17T18:37:48.941Z",
+      "progress": "width: 80%;"
+    },
+    {
+      "stepId": "question:29276",
+      "at": "2026-11-17T18:37:52.513Z",
+      "progress": "width: 85%;"
+    },
+    {
+      "stepId": "question:29280",
+      "at": "2026-11-17T18:37:55.919Z",
+      "progress": "width: 90%;"
+    },
+    {
+      "stepId": "question:29284",
+      "at": "2026-11-17T18:37:59.436Z",
+      "progress": "width: 95%;"
+    }
+  ],
+  "warnings": [],
+  "theoryPageCount": 1,
+  "questionCount": 13,
+  "completion": {
+    "heading": "Herzlichen Glückwunsch!",
+    "at": "2026-11-17T18:38:03.268Z"
+  },
+  "validation": {
+    "issues": [],
+    "countsVerified": false,
+    "sourceFinished": true
+  }
+}

@@ -1,0 +1,2778 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1585/lesson.json",
+  "id": "1585",
+  "title": "Lektion 5: Wiederholung – MRT, Szintigraphie, SPECT/PET und Sonographie",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "331",
+    "title": "Einheit 23: Magnetresonanztomographie, Nuklearmedizin und Ultraschall",
+    "position": 23
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:85c3c69aa16de8ff6961b894bb294325c4a1012131f1c20c9209e4257c27336c",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "9030009da626a57976ce6a1641776e54bf00e11adb920cefe79e7b651a962e7f",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Vergleich der drei bildgebenden Funktionsprinzipien"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**MRT:** Nicht ionisierende **NMR von ¹H** aus Wasser/Fett. Kernspin und gyromagnetisches Verhältnis sind entscheidend; **¹²C/¹⁶O** liefern kein Resonanzsignal. Larmorformel **ν = γ × B₀**, Protonen **42,6 MHz/T** → **64 MHz bei 1,5 T**, **128 MHz bei 3 T**. **T1** ist longitudinale Rückkehr auf 63 %, **T2** transversaler Abfall auf 37 %. Fett hat eher kurze T1/T2, freie Flüssigkeit lange. **T1-Wichtung = kurze TR + kurze TE**, Fett hell. **FSE-T2** kann Fettsignal mitverstärken → CHESS (3,5 ppm/224 Hz bei 1,5 T), Dixon (In-/Out-of-Phase-Echos), STIR (180°-Inversion, TI unter 200 ms), FLAIR (Liquor-Unterdrückung). **Gadolinium verkürzt T1** und verstärkt vaskularisierte Tumoren/Entzündungen. MRT eignet sich hervorragend für **Kiefergelenkdiskus und Erguss**; MRT-Sicherheitsprüfung auf Implantate, Elektronik und Fremdkörper sowie **SAR und Gadolinium-/Nierenrisiken** notwendig. Dentaledelstahl kann starke Suszeptibilitätsartefakte erzeugen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Nuklearmedizin:** Patientengewebe sendet die im **Radiopharmakon** erzeugte Strahlung aus. **⁹⁹ᵐTc-MDP/HMDP** Knochen, **⁹⁹ᵐTc-Pertechnetat** Speicheldrüsen, **¹⁸F-FDG** hoher Glukoseumsatz. Tc99m ca. **6 h / 140 keV**; historische Beispiele **555–1110 MBq**, effektive Dosis **3–6 mSv**, Knochenbilder **3–4 h** nach Injektion. Dreiphasenuntersuchung: **30–60 s Blutfluss, bis 10 min Blutpool, 2–6 h osteoblastische Aktivität**. **SPECT** Gammakamera über 180–360°, viele Winkel (ca. 30–45 min); **PET** detektiert gegenüberliegende **511-keV-Paare** nach Positronannihilation. **¹⁸F** 109,8 min; **FDG-6-phosphat** verbleibt nach Hexokinase-Phosphorylierung intrazellulär. Hohe Knochen-Traceraktivität kann auch durch **Wachstum, Parodontitis oder Heilung einer Extraktionsalveole** entstehen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Ultraschall:** Hochfrequenter **2–20-MHz-Schall**, kein ionisierender Strahl. **Piezoelement** sendet und empfängt, **Gel** beseitigt Luftspalt. Linear **6–15 MHz** oberflächlich, konvex **1–5 MHz** tiefer, Phased Array **2–8 MHz** flexibel; CMUT verwendet kapazitive Membran. **A** Amplitude, **B** 2D-Grauwerte, **M** Bewegung, **Doppler** Blutfluss. **Impedanz Z=ρ·c**, bei gleicher Impedanz kein Grenzflächenecho; Reflexion/Brechung/Streuung erzeugen Dämpfung und Wärme. **Anechogen schwarz** (Flüssigkeit), **hyperechogen hell** (Knochen, Nadel), **hypoechogen dunkel**. In der Kopf-Hals-Diagnostik Speicheldrüsen, Lymphknoten und Gefäße beachten; Diskusdarstellung am TMJ begrenzt. **Thermische und mechanische Ultraschalleffekte** bedürfen Optimierung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Alle Zahlen und Sicherheitsformeln sind aus der historischen Lehrquelle; aktuelle klinische Schutz- und Zulassungsregeln bedürfen getrennter Verifikation."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-11-11.webp",
+              "alt": "PET-Bildgebung und Fusion mit CT",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/a6d21999bddabd3e5317939c3713cdfe174a4f36d5dc83ec01605acad013d472.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "PET-Bildgebung und Fusion mit CT"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 11.11)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28348",
+      "sourceId": "28348",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 7.14286%;",
+      "contentKey": "e5766383d83fc16f397a7073fb993447f5da9c16e995558e25f6f20c2d0c0133",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum wird für die klinische MRT bevorzugt ¹H genutzt, obwohl Kohlenstoff und Sauerstoff reichlich vorhanden sind?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum wird für die klinische MRT bevorzugt ¹H genutzt, obwohl Kohlenstoff und Sauerstoff reichlich vorhanden sind?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "¹H besitzt Kernspin und hohe Empfindlichkeit (42,6 MHz/T), ¹²C/¹⁶O haben Kernspin null."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "¹²C und ¹⁶O emittieren ständig Röntgenphotonen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Wasserstoff kommt nur in Knochen vor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Kerne sind gleich magnetisch, der Hersteller wählt willkürlich."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "80a95d63daccffb007e64a85e10aa9b61c7d5b75de07ad0289a1306790bbe5a9",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "¹H besitzt Kernspin und hohe Empfindlichkeit (42,6 MHz/T), ¹²C/¹⁶O haben Kernspin null.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "¹H besitzt Kernspin und hohe Empfindlichkeit (42,6 MHz/T), ¹²C/¹⁶O haben Kernspin null."
+            }
+          ]
+        },
+        {
+          "id": "c876b481ce7e08835608e6630b05e7c06731d6db84a4edb2a158c15107840207",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "¹²C und ¹⁶O emittieren ständig Röntgenphotonen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "¹²C und ¹⁶O emittieren ständig Röntgenphotonen."
+            }
+          ]
+        },
+        {
+          "id": "8dfc54f5a37c34996cb5e11d171df18d28885ab8e26140d05440ba50ec32621d",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Wasserstoff kommt nur in Knochen vor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wasserstoff kommt nur in Knochen vor."
+            }
+          ]
+        },
+        {
+          "id": "4c647ab60420d70bafd3304e734871055b95dda83cd8201423de29844799a70b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Alle Kerne sind gleich magnetisch, der Hersteller wählt willkürlich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Kerne sind gleich magnetisch, der Hersteller wählt willkürlich."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c876b481ce7e08835608e6630b05e7c06731d6db84a4edb2a158c15107840207"
+        ],
+        "explanation": "NMR erfordert ein nicht verschwindendes magnetisches Kernmoment.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "NMR erfordert ein nicht verschwindendes magnetisches Kernmoment."
+          }
+        ],
+        "observedAt": "2026-11-17T17:33:59.035Z"
+      }
+    },
+    {
+      "id": "question:28350",
+      "sourceId": "28350",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "90245032506c8080c3f4c79b2da58fb7ffa6692cda344b7f63d8cfc5e3376185",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche praktischen Funktionen erklärt die Larmor-Gleichung?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche praktischen Funktionen erklärt die Larmor-Gleichung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nutzbares ¹H-Signal, kernspezifische Frequenz und durch Feldgradienten ortsabhängige Schichtkodierung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur die Dauer einer CT-Exposition."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur die Einstellung der Ultraschallfrequenz."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie ist ausschließlich eine theoretische Definition ohne MRT-Anwendung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "82935ee49ede964bb5172dae2fe781b60def7e73dcfd189a53da99a4162c7825",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nutzbares ¹H-Signal, kernspezifische Frequenz und durch Feldgradienten ortsabhängige Schichtkodierung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nutzbares ¹H-Signal, kernspezifische Frequenz und durch Feldgradienten ortsabhängige Schichtkodierung."
+            }
+          ]
+        },
+        {
+          "id": "8ebf861afb8593f024f68031844ace278190341e1d0796e1677475111be2ef0f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur die Dauer einer CT-Exposition.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die Dauer einer CT-Exposition."
+            }
+          ]
+        },
+        {
+          "id": "53cbaa1b99cda0c0b20179ea961bf3ccfbd270e4f1a38e103c4bbafbd3024edc",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur die Einstellung der Ultraschallfrequenz.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die Einstellung der Ultraschallfrequenz."
+            }
+          ]
+        },
+        {
+          "id": "82d81b0cfbbb598862e3110793617cd524c1ce8accd5484fb20f3e4f162db5ce",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Sie ist ausschließlich eine theoretische Definition ohne MRT-Anwendung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie ist ausschließlich eine theoretische Definition ohne MRT-Anwendung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "82935ee49ede964bb5172dae2fe781b60def7e73dcfd189a53da99a4162c7825"
+        ],
+        "explanation": "Die eindeutige Frequenz jeder Kernart und Lage wird für selektive Anregung und Kodierung genutzt.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die eindeutige Frequenz jeder Kernart und Lage wird für selektive Anregung und Kodierung genutzt."
+          }
+        ],
+        "observedAt": "2026-11-17T17:34:06.541Z"
+      }
+    },
+    {
+      "id": "question:28353",
+      "sourceId": "28353",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 21.4286%;",
+      "contentKey": "5f2ca2f3c7dc85746d4209c1ba7555068c55c5c0b1abd509ca44103b37f33b36",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum hat Fett kurze T1 und T2, obwohl die Mechanismen unterschiedlich sind?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum hat Fett kurze T1 und T2, obwohl die Mechanismen unterschiedlich sind?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide werden ausschließlich durch Gradienten bestimmt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Wasser hat stets höhere Dichte als Fett."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kurze T1 kommt ausschließlich durch weniger Protonen zustande."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "T1 hängt von günstiger Spin-Gitter-Energieabgabe ab, T2 von stärkerer lokaler Dephasierung benachbarter Spins im Fett."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "549293cb4103b2b0b73481164d29e9d94e474df4c793fed4fe4b38a5a324973e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Beide werden ausschließlich durch Gradienten bestimmt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide werden ausschließlich durch Gradienten bestimmt."
+            }
+          ]
+        },
+        {
+          "id": "afe6ad09c4468db0841a36ca86e5367add21dc98d4b0d4dfe7f8fc497c9faed8",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Wasser hat stets höhere Dichte als Fett.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wasser hat stets höhere Dichte als Fett."
+            }
+          ]
+        },
+        {
+          "id": "1681c6475b630ff043915646e9ef9ce5fe49731a8f3f8f4044e61162562143bb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Kurze T1 kommt ausschließlich durch weniger Protonen zustande.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kurze T1 kommt ausschließlich durch weniger Protonen zustande."
+            }
+          ]
+        },
+        {
+          "id": "e16ede74b82539fcfa2f5353031ca1b02736ab7fd84e17467db44ea63b74c818",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "T1 hängt von günstiger Spin-Gitter-Energieabgabe ab, T2 von stärkerer lokaler Dephasierung benachbarter Spins im Fett.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "T1 hängt von günstiger Spin-Gitter-Energieabgabe ab, T2 von stärkerer lokaler Dephasierung benachbarter Spins im Fett."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e16ede74b82539fcfa2f5353031ca1b02736ab7fd84e17467db44ea63b74c818"
+        ],
+        "explanation": "T1 und T2 beschreiben unterschiedliche Relaxationsvorgänge.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "T1 und T2 beschreiben unterschiedliche Relaxationsvorgänge."
+          }
+        ],
+        "observedAt": "2026-11-17T17:35:27.114Z"
+      }
+    },
+    {
+      "id": "question:28357",
+      "sourceId": "28357",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 26.6667%;",
+      "contentKey": "453793e2109c04c645611fc4ca9f0b4011e77f0685c3b0c7276e74d1f0b787a8",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum ist Fettsuppression bei T2-gewichteter FSE besonders relevant?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum ist Fettsuppression bei T2-gewichteter FSE besonders relevant?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil FSE kein Wasser abbildet."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil alle T2-Sequenzen ausschließlich schwarzes Fett liefern."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Fett in FSE-T2 selbst signalreich erscheinen und entzündliche Details überdecken kann."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil nur Gadolinium Fett entfernen kann."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "c34fb9e02204aadb093cdd10bef9eb3da057bf091d91c1c139afd5867c08044f",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil FSE kein Wasser abbildet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil FSE kein Wasser abbildet."
+            }
+          ]
+        },
+        {
+          "id": "05fd4c9f0a512a5805d76b117ba0c73d40a46293256d70fc4700ad510c675052",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil alle T2-Sequenzen ausschließlich schwarzes Fett liefern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil alle T2-Sequenzen ausschließlich schwarzes Fett liefern."
+            }
+          ]
+        },
+        {
+          "id": "b7132e9218a250ea91dcfa376c146a384e9b4f722fb0f8e4202c869a15ecb462",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil Fett in FSE-T2 selbst signalreich erscheinen und entzündliche Details überdecken kann.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Fett in FSE-T2 selbst signalreich erscheinen und entzündliche Details überdecken kann."
+            }
+          ]
+        },
+        {
+          "id": "c4fd8f1218523cae9e7dfe04681be5b69f627e85b7fe27161414e04cd7329620",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil nur Gadolinium Fett entfernen kann.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil nur Gadolinium Fett entfernen kann."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "b7132e9218a250ea91dcfa376c146a384e9b4f722fb0f8e4202c869a15ecb462"
+        ],
+        "explanation": "Fettsuppression verbessert die Unterscheidung von pathologischer Flüssigkeit und Fett.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Fettsuppression verbessert die Unterscheidung von pathologischer Flüssigkeit und Fett."
+          }
+        ],
+        "observedAt": "2026-11-17T17:35:30.679Z"
+      }
+    },
+    {
+      "id": "question:28360",
+      "sourceId": "28360",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 31.25%;",
+      "contentKey": "683c30f9003bad500ed89b5782d407e42125f8df7e1d59a5e95d1bef5142f8d5",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Vor- und Nachteile der MRT treffen zu?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Vor- und Nachteile der MRT treffen zu?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Keine ionisierende Strahlung und hervorragender Weichteilkontrast; dennoch lange Aufnahme, Klaustrophobie, Metall-/Implantatsicherheitsfragen und Suszeptibilitätsartefakte."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Keine Sicherheitsrisiken irgendeiner Art."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hohe Röntgendosis und geringe Weichteilkontrastauflösung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur koronale Bilder ohne andere Sequenzkontraste."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "04c04730564f7143806452507cf0abcc3ee30cc13d4146efa59ee820f084849c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Keine ionisierende Strahlung und hervorragender Weichteilkontrast; dennoch lange Aufnahme, Klaustrophobie, Metall-/Implantatsicherheitsfragen und Suszeptibilitätsartefakte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keine ionisierende Strahlung und hervorragender Weichteilkontrast; dennoch lange Aufnahme, Klaustrophobie, Metall-/Implantatsicherheitsfragen und Suszeptibilitätsartefakte."
+            }
+          ]
+        },
+        {
+          "id": "aa5b8d386180e14ccab9eb45cffda84bbe73740c4a5561c0363cda5671c4edb8",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Keine Sicherheitsrisiken irgendeiner Art.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keine Sicherheitsrisiken irgendeiner Art."
+            }
+          ]
+        },
+        {
+          "id": "65fb20fbf2845197d2a34ab7efd4f0743397e0a3eeaeda9b768e5c74441c577f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Hohe Röntgendosis und geringe Weichteilkontrastauflösung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hohe Röntgendosis und geringe Weichteilkontrastauflösung."
+            }
+          ]
+        },
+        {
+          "id": "6148067486e3406b95d5f9916bd71d53b7dff343b7ab89ae50a759531d91e9d5",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur koronale Bilder ohne andere Sequenzkontraste.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur koronale Bilder ohne andere Sequenzkontraste."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "04c04730564f7143806452507cf0abcc3ee30cc13d4146efa59ee820f084849c"
+        ],
+        "explanation": "Nicht ionisierende MRT ist nicht frei von magnetischen, thermischen oder kontrastmittelbezogenen Risiken.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Nicht ionisierende MRT ist nicht frei von magnetischen, thermischen oder kontrastmittelbezogenen Risiken."
+          }
+        ],
+        "observedAt": "2026-11-17T17:34:26.728Z"
+      }
+    },
+    {
+      "id": "question:28363",
+      "sourceId": "28363",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 37.5%;",
+      "contentKey": "4da01ce15a20f72173874e23048acf2a40028ed83e28e61d05205f3b5d7b3fdd",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Patient mit Gelenkdiskusbeschwerden und Nierenfunktionsstörung benötigt MRT. Was ist wichtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Patient mit Gelenkdiskusbeschwerden und Nierenfunktionsstörung benötigt MRT. Was ist wichtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gadolinium ist bei jeder Nierenfunktion immer risikofrei."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zur Diskusdarstellung ist CT in jedem Fall besser."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MRT ist Referenz für Diskuslage, T2 zeigt Erguss; die Wahl eines gadoliniumhaltigen Präparats erfordert Prüfung von eGFR und agentenspezifischem NSF-Risiko."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Jedes Metallimplantat verbietet die Untersuchung grundsätzlich."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7121edad6140decbbc9601f2d5eec3b034c5ae5bcf1f08b223b136c0bdd2ace2",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Gadolinium ist bei jeder Nierenfunktion immer risikofrei.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gadolinium ist bei jeder Nierenfunktion immer risikofrei."
+            }
+          ]
+        },
+        {
+          "id": "3d76b225912a4e5c4a975c296b714d6b76a3ca138eef62ed6b2838d1930409ac",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zur Diskusdarstellung ist CT in jedem Fall besser.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zur Diskusdarstellung ist CT in jedem Fall besser."
+            }
+          ]
+        },
+        {
+          "id": "5fd54fc74fb1b32de4a3e77bd6600921a295034968112cbbef1133b62c77ae06",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "MRT ist Referenz für Diskuslage, T2 zeigt Erguss; die Wahl eines gadoliniumhaltigen Präparats erfordert Prüfung von eGFR und agentenspezifischem NSF-Risiko.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MRT ist Referenz für Diskuslage, T2 zeigt Erguss; die Wahl eines gadoliniumhaltigen Präparats erfordert Prüfung von eGFR und agentenspezifischem NSF-Risiko."
+            }
+          ]
+        },
+        {
+          "id": "e2b98c77cce15832bb8774053ac6b5415c9921244e2a5da4ed80d972ab2f7f0a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Jedes Metallimplantat verbietet die Untersuchung grundsätzlich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jedes Metallimplantat verbietet die Untersuchung grundsätzlich."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "5fd54fc74fb1b32de4a3e77bd6600921a295034968112cbbef1133b62c77ae06"
+        ],
+        "explanation": "Eine native MRT kann für den Diskus unter Umständen ohne Kontrastmittel genügen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Eine native MRT kann für den Diskus unter Umständen ohne Kontrastmittel genügen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:34:33.826Z"
+      }
+    },
+    {
+      "id": "question:28364",
+      "sourceId": "28364",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 43.75%;",
+      "contentKey": "e1ce3c876d28749feeb8b0c302d73a7232d58fe188fe8854e9b7d185c4f64b30",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Woher kommt die ionisierende Strahlung während der Knochenszintigraphie?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Woher kommt die ionisierende Strahlung während der Knochenszintigraphie?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das Radiopharmakon ist im Patientengewebe verteilt; Lage und Intensität der Aktivität werden detektiert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aus einer äußeren Röntgenröhre wie bei DVT."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aus einem piezoelektrischen Schallkopf."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Aus dem MRI-Magneten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "320b8e6bb4cd58e96b185bba272fe45a993f162cb7a2acae000b712adef152da",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Das Radiopharmakon ist im Patientengewebe verteilt; Lage und Intensität der Aktivität werden detektiert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das Radiopharmakon ist im Patientengewebe verteilt; Lage und Intensität der Aktivität werden detektiert."
+            }
+          ]
+        },
+        {
+          "id": "602d18b4b3704d0d3b854497ad271676202cdb340e7b2702898fa7b32e4df939",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Aus einer äußeren Röntgenröhre wie bei DVT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aus einer äußeren Röntgenröhre wie bei DVT."
+            }
+          ]
+        },
+        {
+          "id": "802a78983837b11d936f48cf1b2615f0d96a799087f22ff787b0869328a97901",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Aus einem piezoelektrischen Schallkopf.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aus einem piezoelektrischen Schallkopf."
+            }
+          ]
+        },
+        {
+          "id": "f970bda4ceede6738c78912f0e491cdbc814d673d869006bbe81edae2095a9ab",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Aus dem MRI-Magneten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Aus dem MRI-Magneten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "320b8e6bb4cd58e96b185bba272fe45a993f162cb7a2acae000b712adef152da"
+        ],
+        "explanation": "Radiopharmaka werden im Körper verteilt und senden detektierbare Strahlung aus.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Radiopharmaka werden im Körper verteilt und senden detektierbare Strahlung aus."
+          }
+        ],
+        "observedAt": "2026-11-17T17:34:40.327Z"
+      }
+    },
+    {
+      "id": "question:28368",
+      "sourceId": "28368",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "9481f350d691b34fd396208f8af1d9af7b3af289757734e82f987f9e4097079b",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche zeitliche Reihenfolge gilt für dreiphasige Knochenszintigraphie?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche zeitliche Reihenfolge gilt für dreiphasige Knochenszintigraphie?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur eine Spätaufnahme innerhalb der ersten Minute."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Blutpool nach 2–6 h, Blutfluss nach 10 min."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Phasen erst nach 3–4 h."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Perfusion 30–60 s, Blutpool innerhalb 10 min, Spätphase 2–6 h für Osteoblastenaktivität."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "cebf7e205c7718cda74ca30e6a2652d8288734131b17c2b3c5e590497349ff70",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur eine Spätaufnahme innerhalb der ersten Minute.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur eine Spätaufnahme innerhalb der ersten Minute."
+            }
+          ]
+        },
+        {
+          "id": "016a35e8220a5ea10f5e67abed2b6ee8ea0c5c2e068ac9f990a9f3b331fdfc33",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Blutpool nach 2–6 h, Blutfluss nach 10 min.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Blutpool nach 2–6 h, Blutfluss nach 10 min."
+            }
+          ]
+        },
+        {
+          "id": "fadcd65cd6bd3fc8d2e8a42efede7a2225ee1dc4b434320838d68571cbbe41f4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle Phasen erst nach 3–4 h.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Phasen erst nach 3–4 h."
+            }
+          ]
+        },
+        {
+          "id": "426895e70b84b8d8f2f935816fc1dcfc9f2b7dcb18f2eccad1389f4ce302953f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Perfusion 30–60 s, Blutpool innerhalb 10 min, Spätphase 2–6 h für Osteoblastenaktivität.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Perfusion 30–60 s, Blutpool innerhalb 10 min, Spätphase 2–6 h für Osteoblastenaktivität."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "426895e70b84b8d8f2f935816fc1dcfc9f2b7dcb18f2eccad1389f4ce302953f"
+        ],
+        "explanation": "Die Phasen unterscheiden Blutversorgung, Weichteilpool und Knochenumbau.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Phasen unterscheiden Blutversorgung, Weichteilpool und Knochenumbau."
+          }
+        ],
+        "observedAt": "2026-11-17T17:34:47.468Z"
+      }
+    },
+    {
+      "id": "question:28370",
+      "sourceId": "28370",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 56.25%;",
+      "contentKey": "e2feb83e14e392673d3ac318c8bec7b24a795778b42bffc527710bc53e1fbc11",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie wird SPECT gewonnen und warum ist Unruhe problematisch?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie wird SPECT gewonnen und warum ist Unruhe problematisch?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Gammakamera nimmt viele Projektionen über 180–360° während insgesamt häufig 30–45 min auf; Bewegung beeinträchtigt räumliche Registrierung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Einzelbild ohne Rotation genügt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Eine MRT-Spule registriert T1/T2 ohne Photonen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es ist ein kurzer Pulsschall ohne bewegungsabhängige Artefakte."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "a405240738e8c863355d714ab3985d11421667658998d03efdba7165770ad608",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Gammakamera nimmt viele Projektionen über 180–360° während insgesamt häufig 30–45 min auf; Bewegung beeinträchtigt räumliche Registrierung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Gammakamera nimmt viele Projektionen über 180–360° während insgesamt häufig 30–45 min auf; Bewegung beeinträchtigt räumliche Registrierung."
+            }
+          ]
+        },
+        {
+          "id": "dfc536f545716def7f7fa612d7244ffc529dceeb70cd2d91351543253f4bc699",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ein Einzelbild ohne Rotation genügt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Einzelbild ohne Rotation genügt."
+            }
+          ]
+        },
+        {
+          "id": "dccb0222ecfee8c8aba97f82cec0c33ed26d49451a8026e553646899c70cc53a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Eine MRT-Spule registriert T1/T2 ohne Photonen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Eine MRT-Spule registriert T1/T2 ohne Photonen."
+            }
+          ]
+        },
+        {
+          "id": "8c335d22dea4bd7b67c28aac940dc50a045ed566e6abd8369763f28bcec529b3",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Es ist ein kurzer Pulsschall ohne bewegungsabhängige Artefakte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es ist ein kurzer Pulsschall ohne bewegungsabhängige Artefakte."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "a405240738e8c863355d714ab3985d11421667658998d03efdba7165770ad608"
+        ],
+        "explanation": "SPECT rekonstruiert aus zeitlich nacheinander gemessenen Gamma-Projektionen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "SPECT rekonstruiert aus zeitlich nacheinander gemessenen Gamma-Projektionen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:35:34.222Z"
+      }
+    },
+    {
+      "id": "question:28374",
+      "sourceId": "28374",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 58.8235%;",
+      "contentKey": "987369d0b344c4560e718c84d8568eb9f1c7390387c790e1a957e08577333256",
+      "position": 11,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was macht ein Piezokristall und wozu dient Gel?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was macht ein Piezokristall und wozu dient Gel?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Kristall ionisiert das Gewebe, Gel schützt vor Strahlung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Gel dient nur der Hautbetäubung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Schallkopf nutzt CT-Photonen, Gel erhöht Jodkonzentration."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Piezokristall setzt Spannung in mechanischen Schall und Echos in elektrische Signale um; Gel entfernt die Luftlücke."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "0885fc2eb4e4256ad16b7cc99c55b908f3945972da88ed7078691c70062dda7c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Der Kristall ionisiert das Gewebe, Gel schützt vor Strahlung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Kristall ionisiert das Gewebe, Gel schützt vor Strahlung."
+            }
+          ]
+        },
+        {
+          "id": "535f6e757f107cd71cea0637536d6df8351579df4340e804252b41ca028fda89",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Gel dient nur der Hautbetäubung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Gel dient nur der Hautbetäubung."
+            }
+          ]
+        },
+        {
+          "id": "a66e47cad327ecd9b5fad19bc05b1dc093d213d4320f88dfebe0d839b2537f18",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Der Schallkopf nutzt CT-Photonen, Gel erhöht Jodkonzentration.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Schallkopf nutzt CT-Photonen, Gel erhöht Jodkonzentration."
+            }
+          ]
+        },
+        {
+          "id": "005faf608c989fde8ef6f8f7fb1192e172ddaefcb860916d4456f39c1a24a3aa",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Piezokristall setzt Spannung in mechanischen Schall und Echos in elektrische Signale um; Gel entfernt die Luftlücke.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Piezokristall setzt Spannung in mechanischen Schall und Echos in elektrische Signale um; Gel entfernt die Luftlücke."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "005faf608c989fde8ef6f8f7fb1192e172ddaefcb860916d4456f39c1a24a3aa"
+        ],
+        "explanation": "Beide Effekte sind für die Impuls-Echo-Messung notwendig.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Beide Effekte sind für die Impuls-Echo-Messung notwendig."
+          }
+        ],
+        "observedAt": "2026-11-17T17:35:37.847Z"
+      }
+    },
+    {
+      "id": "question:28378",
+      "sourceId": "28378",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 61.1111%;",
+      "contentKey": "e56e0c72049dd506fabde2f3e67b072584d91d128763fbf85365a7f2f8da0ce8",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Abschwächungsmechanismen und Begriffe für Schallleistung sind richtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Abschwächungsmechanismen und Begriffe für Schallleistung sind richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Röntgenphotoeffekt und Comptonionisation; Intensität ist stets unabhängig von Fläche."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich Reflexion; die Gewebe erwärmen sich nie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Keine Abschwächung in biologischen Strukturen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Reflexion, Brechung und Streuung; Schallleistung = Energie pro Zeit, Intensität = Leistung pro Fläche, absorbierte Energie kann Wärme erzeugen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "411c78f537566a4161ae9458fe2835cf461bf481fba6226374ce1c2085e4a1e5",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Röntgenphotoeffekt und Comptonionisation; Intensität ist stets unabhängig von Fläche.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Röntgenphotoeffekt und Comptonionisation; Intensität ist stets unabhängig von Fläche."
+            }
+          ]
+        },
+        {
+          "id": "3ba232a027bc022e11471f886e5bad86958314742f918222ac622eb027c72777",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ausschließlich Reflexion; die Gewebe erwärmen sich nie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich Reflexion; die Gewebe erwärmen sich nie."
+            }
+          ]
+        },
+        {
+          "id": "101bf73eb427bf9b03fbea8fbe9ff3e2893b9d3cec84a6fea7d35da9d16178c3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Keine Abschwächung in biologischen Strukturen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keine Abschwächung in biologischen Strukturen."
+            }
+          ]
+        },
+        {
+          "id": "8d43e6db903a25bc7bf24529ab58b3ccd9e2f5cb70d2706db825a9424cb14109",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Reflexion, Brechung und Streuung; Schallleistung = Energie pro Zeit, Intensität = Leistung pro Fläche, absorbierte Energie kann Wärme erzeugen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Reflexion, Brechung und Streuung; Schallleistung = Energie pro Zeit, Intensität = Leistung pro Fläche, absorbierte Energie kann Wärme erzeugen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "8d43e6db903a25bc7bf24529ab58b3ccd9e2f5cb70d2706db825a9424cb14109"
+        ],
+        "explanation": "Hohe Intensität kann thermische und mechanische Effekte begünstigen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Hohe Intensität kann thermische und mechanische Effekte begünstigen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:35:08.241Z"
+      }
+    },
+    {
+      "id": "question:28379",
+      "sourceId": "28379",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 66.6667%;",
+      "contentKey": "b79692243b844f932f185de875bf9e1e9ad65ce7e74c9efc0e0ce4bbbb4ff1c9",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was bedeutet eine „anechogene Läsion“ in der Parotis?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was bedeutet eine „anechogene Läsion“ in der Parotis?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Anechogen hell, hyperechogen schwarz, hypoechogen vollständig reflektierend."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Anechogen ohne Echo/schwarz, hyperechogen stark reflektierend/hell, hypoechogen schwächer reflektierend/dunkel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei bezeichnen identische Grauwerte."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Anechogen ist nur auf CT sichtbar, nicht im Ultraschall."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e441c81ece90c3af2a1404780708c743e17336f92e1880e8a3b6071b8f1f6854",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Anechogen hell, hyperechogen schwarz, hypoechogen vollständig reflektierend.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Anechogen hell, hyperechogen schwarz, hypoechogen vollständig reflektierend."
+            }
+          ]
+        },
+        {
+          "id": "68af1619dcd7af47ab62b98efebefbfd08d5f80e460fcaae42b6f6c2c1ef2003",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Anechogen ohne Echo/schwarz, hyperechogen stark reflektierend/hell, hypoechogen schwächer reflektierend/dunkel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Anechogen ohne Echo/schwarz, hyperechogen stark reflektierend/hell, hypoechogen schwächer reflektierend/dunkel."
+            }
+          ]
+        },
+        {
+          "id": "4f9fdb99f0e0df5870f1b90d0fc75f4b0d91d7a839e48bcea443c9ef2b9ef5a3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle drei bezeichnen identische Grauwerte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei bezeichnen identische Grauwerte."
+            }
+          ]
+        },
+        {
+          "id": "423af63b900d81789abdc1b9312056f0282b12bb4be6338d0706c095b0202d53",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Anechogen ist nur auf CT sichtbar, nicht im Ultraschall.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Anechogen ist nur auf CT sichtbar, nicht im Ultraschall."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "68af1619dcd7af47ab62b98efebefbfd08d5f80e460fcaae42b6f6c2c1ef2003"
+        ],
+        "explanation": "Eine flüssigkeitsgefüllte Zyste kann anechogen erscheinen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Eine flüssigkeitsgefüllte Zyste kann anechogen erscheinen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:35:15.358Z"
+      }
+    },
+    {
+      "id": "question:28383",
+      "sourceId": "28383",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 72.2222%;",
+      "contentKey": "bf787af4aef90ced791c02b640ea7ed96f0b3b2e16e171d4ebe624c3369a829b",
+      "position": 14,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche sicherheitsbezogene Zuordnung der drei Modalitäten ist korrekt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche sicherheitsbezogene Zuordnung der drei Modalitäten ist korrekt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MRT und Ultraschall verwenden ionisierende Röntgenstrahlung, Nuklearmedizin nicht."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Keine der Methoden erfordert Sicherheitsprüfung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MRT und Ultraschall sind nicht ionisierend, besitzen aber magnetische/RF- beziehungsweise mechanisch-thermische Risiken; Nuklearmedizin nutzt ionisierende Emission aus dem Patienten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle drei besitzen dieselben Dosisgrenzen in mSv."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "74c3f29fe1c120b534f43e16328831922374e4c2f8c321c994b1548d82600b46",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "MRT und Ultraschall verwenden ionisierende Röntgenstrahlung, Nuklearmedizin nicht.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MRT und Ultraschall verwenden ionisierende Röntgenstrahlung, Nuklearmedizin nicht."
+            }
+          ]
+        },
+        {
+          "id": "9818f22e07a60507c73d1546e052d3afa8bfa36caf9ad35b9a3aa63744429bf2",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Keine der Methoden erfordert Sicherheitsprüfung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Keine der Methoden erfordert Sicherheitsprüfung."
+            }
+          ]
+        },
+        {
+          "id": "5c9e0e042aa2f1071d72408c8be65a1ff04dbfe72756bb54b35728e0aa504b32",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "MRT und Ultraschall sind nicht ionisierend, besitzen aber magnetische/RF- beziehungsweise mechanisch-thermische Risiken; Nuklearmedizin nutzt ionisierende Emission aus dem Patienten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MRT und Ultraschall sind nicht ionisierend, besitzen aber magnetische/RF- beziehungsweise mechanisch-thermische Risiken; Nuklearmedizin nutzt ionisierende Emission aus dem Patienten."
+            }
+          ]
+        },
+        {
+          "id": "71eab1240d684ef2a84ab4266a503b4c07fdc82fbdf3397a795dd4f0c2cf2df1",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Alle drei besitzen dieselben Dosisgrenzen in mSv.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle drei besitzen dieselben Dosisgrenzen in mSv."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "5c9e0e042aa2f1071d72408c8be65a1ff04dbfe72756bb54b35728e0aa504b32"
+        ],
+        "explanation": "Die Arten potenzieller Gefährdung müssen verfahrensspezifisch unterschieden werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Arten potenzieller Gefährdung müssen verfahrensspezifisch unterschieden werden."
+          }
+        ],
+        "observedAt": "2026-11-17T17:35:23.554Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:85c3c69aa16de8ff6961b894bb294325c4a1012131f1c20c9209e4257c27336c",
+      "at": "2026-11-17T17:33:33.796Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:28348",
+      "at": "2026-11-17T17:33:35.402Z",
+      "progress": "width: 7.14286%;"
+    },
+    {
+      "stepId": "question:28350",
+      "at": "2026-11-17T17:34:00.652Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28353",
+      "at": "2026-11-17T17:34:08.012Z",
+      "progress": "width: 21.4286%;"
+    },
+    {
+      "stepId": "question:28357",
+      "at": "2026-11-17T17:34:14.861Z",
+      "progress": "width: 26.6667%;"
+    },
+    {
+      "stepId": "question:28360",
+      "at": "2026-11-17T17:34:21.493Z",
+      "progress": "width: 31.25%;"
+    },
+    {
+      "stepId": "question:28363",
+      "at": "2026-11-17T17:34:28.343Z",
+      "progress": "width: 37.5%;"
+    },
+    {
+      "stepId": "question:28364",
+      "at": "2026-11-17T17:34:35.460Z",
+      "progress": "width: 43.75%;"
+    },
+    {
+      "stepId": "question:28368",
+      "at": "2026-11-17T17:34:41.929Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:28370",
+      "at": "2026-11-17T17:34:49.091Z",
+      "progress": "width: 56.25%;"
+    },
+    {
+      "stepId": "question:28374",
+      "at": "2026-11-17T17:34:56.183Z",
+      "progress": "width: 58.8235%;"
+    },
+    {
+      "stepId": "question:28378",
+      "at": "2026-11-17T17:35:03.067Z",
+      "progress": "width: 61.1111%;"
+    },
+    {
+      "stepId": "question:28379",
+      "at": "2026-11-17T17:35:09.860Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:28383",
+      "at": "2026-11-17T17:35:16.971Z",
+      "progress": "width: 72.2222%;"
+    },
+    {
+      "stepId": "question:28353",
+      "at": "2026-11-17T17:35:25.156Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:28357",
+      "at": "2026-11-17T17:35:28.733Z",
+      "progress": "width: 83.3333%;"
+    },
+    {
+      "stepId": "question:28370",
+      "at": "2026-11-17T17:35:32.290Z",
+      "progress": "width: 88.8889%;"
+    },
+    {
+      "stepId": "question:28374",
+      "at": "2026-11-17T17:35:35.827Z",
+      "progress": "width: 94.4444%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

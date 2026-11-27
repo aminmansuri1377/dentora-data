@@ -1,0 +1,1283 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/2443/lesson.json",
+  "id": "2443",
+  "title": "Lektion 4: Scanpfad, Umgebungslicht und Hilfsmaterial – Evidenz richtig lesen",
+  "specialtyKey": "4ed2aa7d30e2a50c",
+  "chapter": {
+    "id": "495",
+    "title": "Über den Scan hinaus – digitale Kieferrelation, wissenschaftliche Evidenz und AI-Mock-up",
+    "position": 43
+  },
+  "position": 4,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:38f5cf2be4df4a8f7355b5c20908f37eb865955649a6e234f273ed6d39f2cd4c",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "f438cfd9a236ac3dda2dcd19c426546f9ca43e3197ab20bacc7bf002dba55a88",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "S-förmig oder linear: kein eindeutiger Sieger"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Quellmetaanalyse zeigte beim Vergleich von Scanmustern "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "keine absolute Überlegenheit eines S-förmigen Scans"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ":"
+            }
+          ]
+        },
+        {
+          "tag": "ul",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "S-Muster:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " stärker auseinanderliegende Wiederholungsmessungen, also "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "schlechtere Precision"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Lineares Muster:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " größere Abweichung von der Referenzgeometrie, also "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "schlechtere Trueness"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Effekte waren relativ klein und stark "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "scanner-/softwareabhängig"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Eine Strategie, die mit einem bestimmten Gerät funktioniert, muss nicht bei einem anderen identisch sein. Eine Einzelstudie zeigte die beste Trueness und Precision bei einer "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "herstellerempfohlenen Scanstrategie"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Praktischer Hinweis der Quelle: "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Den Scanpfad des eigenen Herstellers erlernen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " und "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "langsam, kontinuierlich, mit kontrollierter Kopfbewegung"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " folgen. Schnelle Bewegung oder abrupte Richtungsänderungen können die Bildzusammenführung ("
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Stitching"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ") stören. Zur optimalen "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Startposition"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " liegen widersprüchliche Befunde vor; eine allgemeine Startregel lässt sich aus der Metaanalyse nicht ableiten."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein wichtiger methodischer Warnhinweis: "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Das Abstract der zitierten Metaanalyse war zur S-Form mit dem Ergebnisteil nicht konsistent"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Das Abstract behauptete Verbesserungen beider Maße, während "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Resultate, Diskussion und Diagramme"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " den widersprüchlichen Trade-off zeigten. Deshalb beim Zitieren nicht nur die Zusammenfassung übernehmen."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:e5856238a47d36b52839187a4b44848154fc876d99927232c19c6791dffb8d92",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "4b73eef8c4f892cb5ea78877763c1964e0671df329b28459e0f8b53074cd6c0f",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Beleuchtung, Scanspray und Grenzen der Übertragbarkeit"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Raumlicht versus Dunkelheit:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " In der quantitativen Gegenüberstellung fand sich kein signifikanter Unterschied in Trueness oder Precision. Dies gilt nur für diese "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "beiden"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " geprüften Bedingungen. Weitere Einzelstudien lieferten "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "widersprechende Beleuchtungsempfehlungen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", etwa "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "500 Lux bei 3900 K"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", andere "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "1000 Lux"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " oder die Vermeidung direkten Lichts der Behandlungslampe. Die Einstellungen sollten "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "gerätebezogen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " gewählt werden; eine generelle vollständige Abdunkelung ist nicht belegt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Scan-Hilfsmaterialien"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " verbesserten der Quelle zufolge "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Precision"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", nicht jedoch "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Trueness"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ". Das bedeutet "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ähnlichere Wiederholungsmessungen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", nicht zwangsläufig genauere reale Geometrie. Ein einzelner Versuch fand bei "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "pinselapplizierten flüssigen Hilfsmaterialien"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " dünnere und homogenere Schichten als bei Puderspray, dessen Schichtdicke von Speichel, Bedienung und Platz abhängt. Solche Materialien sind hauptsächlich für "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "glänzende, stark reflektierende Flächen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", nicht als allgemeines Routinehilfsmittel auf natürlichem Zahnschmelz gedacht."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Evidenzgrenzen:"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " Alle eingeschlossenen Daten waren "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "In vitro"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": "; viele Studien zeigten "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "mittleres bis hohes Verzerrungsrisiko"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", lediglich "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "drei"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " hatten niedrigen Risk of Bias. Häufige Probleme waren fehlende Bedienerverblindung, unbekannte Operatorenzahl und fehlende Stichprobengrößenplanung. Scanner, Auswertesoftware und sogar Definitionen der Pfade variierten."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Empfohlene Reihenfolge als "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "klinische Ableitung"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ": "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Oberfläche gründlich trocknen"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": ", herstellerbezogenen Scanpfad "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "ruhig"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " abfahren, bei vollständiger Zahnlosigkeit Landmarken erwägen und "
+            },
+            {
+              "tag": "strong",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "direktes Behandlungslicht"
+                }
+              ]
+            },
+            {
+              "tag": "text",
+              "text": " aus dem Aufnahmewinkel entfernen."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:41344",
+      "sourceId": "41344",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "cb2cd41c7dd26dd13e659e47fd8aca06e4765af42dd29a0a5d300e26249448eb",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Kollege behauptet, S-förmiges Scannen sei der unbestritten beste Pfad. Was ist falsch?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Kollege behauptet, S-förmiges Scannen sei der unbestritten beste Pfad. Was ist falsch?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Das S-Muster war in jeder Studie beiden Accuracy-Komponenten überlegen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Es gab keinen generellen Sieger: das S-Muster verschlechterte eher Precision, das lineare eher Trueness; Geräteabhängigkeit ist wichtig."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Nur das lineare Muster gewann stets beide Komponenten."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "S-Form und linear sind exakt dasselbe Scanmuster."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "92cad72d331effd9a010d6f0aa63020c219e5d66f0118e0519e89118e05770b2",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Das S-Muster war in jeder Studie beiden Accuracy-Komponenten überlegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das S-Muster war in jeder Studie beiden Accuracy-Komponenten überlegen."
+            }
+          ]
+        },
+        {
+          "id": "afbd4b0fd70aad6c937261aae5abb202a0a1717ede0d4bf7362514c3970edf77",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Es gab keinen generellen Sieger: das S-Muster verschlechterte eher Precision, das lineare eher Trueness; Geräteabhängigkeit ist wichtig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es gab keinen generellen Sieger: das S-Muster verschlechterte eher Precision, das lineare eher Trueness; Geräteabhängigkeit ist wichtig."
+            }
+          ]
+        },
+        {
+          "id": "5eb9ec08eea588e6cd70e38408d6b5335cf285104ad7ec9c136ee3e8b6d967fb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur das lineare Muster gewann stets beide Komponenten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur das lineare Muster gewann stets beide Komponenten."
+            }
+          ]
+        },
+        {
+          "id": "e5ef578dff5650966267a8e07837c199ad985230080a34dc143e10b3235eb5ad",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "S-Form und linear sind exakt dasselbe Scanmuster.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "S-Form und linear sind exakt dasselbe Scanmuster."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "afbd4b0fd70aad6c937261aae5abb202a0a1717ede0d4bf7362514c3970edf77"
+        ],
+        "explanation": "Die Studie zeigt einen Trade-off, keine universelle Pfadregel.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Studie zeigt einen Trade-off, keine universelle Pfadregel."
+          }
+        ],
+        "observedAt": "2026-11-18T15:56:43.958Z"
+      }
+    },
+    {
+      "id": "question:41345",
+      "sourceId": "41345",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "b90e1136e7a4d256fa51f5ee0f4d5b754c048372cac6241b05fed59038234507",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie sollte ein Scanmuster in der Praxis gewählt werden?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie sollte ein Scanmuster in der Praxis gewählt werden?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Den empfohlenen Pfad des eigenen Scannerherstellers beherrschen und ruhig/kontrolliert durchführen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Den Pfad eines anderen Herstellers unverändert übernehmen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Bei allen Scannern immer S-förmig scannen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Jedes Mal einen spontanen neuen Pfad ausprobieren; Herstellerempfehlungen sind wertlos."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1c8c919e965d71a1e652a255ca751b5e603a1bccb9593dd4f7a7e3b6e2422623",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Den empfohlenen Pfad des eigenen Scannerherstellers beherrschen und ruhig/kontrolliert durchführen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Den empfohlenen Pfad des eigenen Scannerherstellers beherrschen und ruhig/kontrolliert durchführen."
+            }
+          ]
+        },
+        {
+          "id": "eb1477ffdf269c8df62c23aaf431897a7bd0288b31f329b1e168427160f5457b",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Den Pfad eines anderen Herstellers unverändert übernehmen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Den Pfad eines anderen Herstellers unverändert übernehmen."
+            }
+          ]
+        },
+        {
+          "id": "9ce03c53098d41f6886cae6991beb0e82d17940e9e160d80d9d30ea9c6bdb840",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Bei allen Scannern immer S-förmig scannen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei allen Scannern immer S-förmig scannen."
+            }
+          ]
+        },
+        {
+          "id": "fc8a8fae12a715ff649de10437089fb61c3e22b0f51c570a90f0d9b6c63fc6b9",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Jedes Mal einen spontanen neuen Pfad ausprobieren; Herstellerempfehlungen sind wertlos.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Jedes Mal einen spontanen neuen Pfad ausprobieren; Herstellerempfehlungen sind wertlos."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1c8c919e965d71a1e652a255ca751b5e603a1bccb9593dd4f7a7e3b6e2422623"
+        ],
+        "explanation": "Scanpfad und Software sind gerätespezifisch.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Scanpfad und Software sind gerätespezifisch."
+          }
+        ],
+        "observedAt": "2026-11-18T15:57:09.904Z"
+      }
+    },
+    {
+      "id": "question:41349",
+      "sourceId": "41349",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "041fe60a6ef00f1bb63893e56a87ad907c77b0a78faa1785c7f0b894ae38dabe",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Der Vergleich normalen Raumlichts mit völliger Dunkelheit zeigte in der zitierten Auswertung keinen signifikanten Unterschied bei Trueness oder Precision.",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Vergleich normalen Raumlichts mit völliger Dunkelheit zeigte in der zitierten Auswertung keinen signifikanten Unterschied bei Trueness oder Precision."
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Richtig"
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Falsch"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig, allerdings nur für die genau untersuchten Lichtbedingungen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig, allerdings nur für die genau untersuchten Lichtbedingungen."
+          }
+        ],
+        "observedAt": "2026-11-18T15:56:54.533Z"
+      }
+    },
+    {
+      "id": "question:41351",
+      "sourceId": "41351",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "e2b17b2f4c657e66f74868932d17ad603926505fa62df3543ed8edaba44f3109",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Auswirkung hatten Scan-Hilfsmittel auf Trueness und Precision?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Auswirkung hatten Scan-Hilfsmittel auf Trueness und Precision?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sie verbesserten Precision, nicht aber Trueness: Wiederholungen wurden ähnlicher, nicht zwingend wahrheitsnäher."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sie verbesserten beide Werte eindeutig."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sie verbesserten nur Trueness und verschlechterten Precision."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Sie hatten keine Wirkung, sollten aber wegen sicher verbesserter Trueness generell auf alle Zähne aufgetragen werden."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "58cd0a0b6f170accd87d0def5af13719428898c9fafe2e17aed8b37ac659d088",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie verbesserten Precision, nicht aber Trueness: Wiederholungen wurden ähnlicher, nicht zwingend wahrheitsnäher.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie verbesserten Precision, nicht aber Trueness: Wiederholungen wurden ähnlicher, nicht zwingend wahrheitsnäher."
+            }
+          ]
+        },
+        {
+          "id": "795fb13bc7372f34260f1499c26b45478bf5049154eaac5af2c1a6d97aef0a6d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie verbesserten beide Werte eindeutig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie verbesserten beide Werte eindeutig."
+            }
+          ]
+        },
+        {
+          "id": "1132d70cdde1f5393a3b835e523cbac1e555558a5ed730713b318a97558f782a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie verbesserten nur Trueness und verschlechterten Precision.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie verbesserten nur Trueness und verschlechterten Precision."
+            }
+          ]
+        },
+        {
+          "id": "e73d6e237c5926fa8af55b1fe0af405e283bdf8fae2cb84dc02f0387193677a7",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Sie hatten keine Wirkung, sollten aber wegen sicher verbesserter Trueness generell auf alle Zähne aufgetragen werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie hatten keine Wirkung, sollten aber wegen sicher verbesserter Trueness generell auf alle Zähne aufgetragen werden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "58cd0a0b6f170accd87d0def5af13719428898c9fafe2e17aed8b37ac659d088"
+        ],
+        "explanation": "Reproduzierbarkeit und Richtigkeit sind verschiedene Größen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Reproduzierbarkeit und Richtigkeit sind verschiedene Größen."
+          }
+        ],
+        "observedAt": "2026-11-18T15:57:00.150Z"
+      }
+    },
+    {
+      "id": "question:41354",
+      "sourceId": "41354",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "0a3169cffce4b392320b58b871fc48aea1ee82eaa02686b208f291120edf56da",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche praktische Reihenfolge folgt der stärksten Evidenz dieser Metaanalyse?",
+      "sourceContent": [
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche praktische Reihenfolge folgt der stärksten Evidenz dieser Metaanalyse?"
+            }
+          ]
+        },
+        {
+          "tag": "ol",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Virale Scanmuster, starke Behandlungsleuchte, nasse Oberfläche und Landmarken nur bei bezahnten Kiefern."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "S-Muster, Raum vollständig abdunkeln, sämtliche Zahnflächen pudern und auf Trocknung verzichten."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zuerst Hilfsspray, schnell scannen und Marker an alle bezahnten Kiefer setzen."
+                }
+              ]
+            },
+            {
+              "tag": "li",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Zunächst trocknen, dann herstellerbezogenen Weg ruhig scannen, bei Zahnlosigkeit Landmarken erwägen und direkte Leuchte vermeiden."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7cfc061d05d120bd0c15a4d15c39885d7cbc901611f7836199a778555bdd3017",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Virale Scanmuster, starke Behandlungsleuchte, nasse Oberfläche und Landmarken nur bei bezahnten Kiefern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Virale Scanmuster, starke Behandlungsleuchte, nasse Oberfläche und Landmarken nur bei bezahnten Kiefern."
+            }
+          ]
+        },
+        {
+          "id": "ad3fa0294333fbaf63404c18952646bd8986e0745dc904475b691ca74875ad54",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "S-Muster, Raum vollständig abdunkeln, sämtliche Zahnflächen pudern und auf Trocknung verzichten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "S-Muster, Raum vollständig abdunkeln, sämtliche Zahnflächen pudern und auf Trocknung verzichten."
+            }
+          ]
+        },
+        {
+          "id": "2a30e0ffcc28728c61b15e50fd312c1bbea9227da0f009cce5d0afd5d6455266",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Zuerst Hilfsspray, schnell scannen und Marker an alle bezahnten Kiefer setzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zuerst Hilfsspray, schnell scannen und Marker an alle bezahnten Kiefer setzen."
+            }
+          ]
+        },
+        {
+          "id": "72858f1551960e70bf6fc69fd3d81f9acd7e3a5856aea43351db985569cd47eb",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Zunächst trocknen, dann herstellerbezogenen Weg ruhig scannen, bei Zahnlosigkeit Landmarken erwägen und direkte Leuchte vermeiden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zunächst trocknen, dann herstellerbezogenen Weg ruhig scannen, bei Zahnlosigkeit Landmarken erwägen und direkte Leuchte vermeiden."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "72858f1551960e70bf6fc69fd3d81f9acd7e3a5856aea43351db985569cd47eb"
+        ],
+        "explanation": "Trockenheit war der einzige starke gleichgerichtete Effekt der untersuchten Faktoren.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Trockenheit war der einzige starke gleichgerichtete Effekt der untersuchten Faktoren."
+          }
+        ],
+        "observedAt": "2026-11-18T15:57:06.389Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:38f5cf2be4df4a8f7355b5c20908f37eb865955649a6e234f273ed6d39f2cd4c",
+      "at": "2026-11-18T15:56:31.384Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:e5856238a47d36b52839187a4b44848154fc876d99927232c19c6791dffb8d92",
+      "at": "2026-11-18T15:56:33.000Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:41344",
+      "at": "2026-11-18T15:56:34.620Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:41345",
+      "at": "2026-11-18T15:56:45.545Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:41349",
+      "at": "2026-11-18T15:56:51.173Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:41351",
+      "at": "2026-11-18T15:56:56.133Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:41354",
+      "at": "2026-11-18T15:57:01.753Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:41345",
+      "at": "2026-11-18T15:57:08.002Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

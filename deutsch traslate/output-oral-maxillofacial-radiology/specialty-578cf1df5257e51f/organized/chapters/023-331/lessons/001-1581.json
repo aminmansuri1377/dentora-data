@@ -1,0 +1,1255 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1581/lesson.json",
+  "id": "1581",
+  "title": "Lektion 1: Grundlagen der MRT – NMR, Präzession, Larmor-Frequenz, T1 und T2",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "331",
+    "title": "Einheit 23: Magnetresonanztomographie, Nuklearmedizin und Ultraschall",
+    "position": 23
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:eb3aac9f0f328be197850caf50fc10df39ad17ba0536c540a2f0f1a332e0b353",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "c934c34eae0bf501ff27393e982cc8832691f082fd9578534d38d460d948da2f",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Magnetresonanz statt Röntgenstrahlung"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die **Magnetresonanztomographie (MRT/MRI)** erzeugt Schnittbilder mithilfe von **Kernspinresonanz (Nuclear Magnetic Resonance, NMR)**. Im Gegensatz zu CT, DVT und konventionellem Röntgen wird **keine ionisierende Strahlung** verwendet. Ein bewegtes geladenes Teilchen erzeugt ein magnetisches Moment. Atomkerne mit **Kernspin ungleich null** präzedieren im statischen äußeren Magnetfeld; die **Präzessionsfrequenz ist proportional zur Feldstärke**. Trifft ein **Radiofrequenzpuls (RF)** exakt auf die Resonanzfrequenz, wird Energie absorbiert. Bei fehlender Übereinstimmung kommt es nicht zur entsprechenden resonanten Anregung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Historische Stationen:** **1946 Felix Bloch und Edward Mills Purcell** zeigten NMR in Flüssigkeiten/Festkörpern; beide erhielten **1952 den Nobelpreis für Physik**. **1971** berichtete **Raymond Damadian** über unterschiedliche Relaxationszeiten von Tumoren und gesundem Gewebe. **1973 Paul Lauterbur** schlug räumliche Kodierung durch Magnetfeldgradienten vor. **Peter Mansfield** entwickelte Verfahren der Schichtselektion und **Richard Ernst** mathematische Bildrekonstruktion mittels **zweidimensionaler Fourier-Transformation**; nach Quellenüberblick erhielten die genannten drei später Nobelpreise, Damadian nicht."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Klinisch ist **Wasserstoff-1 (Proton)** am geeignetsten: hohe **gyromagnetische Konstante ca. 42,6 MHz/T** und große Menge in **Wasser und Fett**. Andere Kerne sind prinzipiell messbar: **¹⁹F etwa 40,0 MHz/T**, **²³Na 11,3**, **³¹P 17,2**. **¹²C und ¹⁶O** besitzen Kernspin 0 und daher **keine nutzbare NMR-Resonanz trotz hoher Häufigkeit**. Die historische Tabelle nennt Wasserstoff etwa **99 %**, Kohlenstoff-12 etwa **98 %**, Sauerstoff-16 etwa **99 %** Isotopenhäufigkeit."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-10-8.webp",
+              "alt": "Referenzkoordinaten bei der Magnetresonanztomographie",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/db784e01ef7116fe7376c4d0e78a268763efedff1a672e1e3d864a391f1e111c.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Referenzkoordinaten bei der Magnetresonanztomographie"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 10.8)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:4240bc8bf85139e8ceb5c581172e6ad730946e69d1835fbe8ce7d7146bc18297",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "0d784e022b110c678d84e5b5baa3b9b9b75ad981dc2dd2782237b60f64fa1e71",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Gleichgewichtsmagnetisierung, Relaxation und das Larmor-Gesetz"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Klinische MRT nutzt statische Magnetfelder von historisch **0,1–7 Tesla**, besonders verbreitet **1,5 und 3 T**. Ein Proton kann bezüglich des äußeren Feldes energetisch **parallel (energieärmer)** beziehungsweise **antiparallel (energiereicher)** ausgerichtet sein; geringfügig mehr Protonen befinden sich im energieärmeren Zustand. Ihre magnetischen Momente ergeben eine **longitudinale Nettomagnetisierung** entlang des Feldes, die mit zunehmender Feldstärke steigt."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die kreiselartige **Präzession** folgt der **Larmor-Gleichung ν = γ × B₀**: ν ist die Resonanzfrequenz, γ das kernspezifische gyromagnetische Verhältnis und B₀ das äußere Magnetfeld. Protonen präzedieren bei **1,5 T ungefähr 64 MHz**, bei **3 T etwa 128 MHz**. Weil γ von der Kernart abhängt, können einzelne Kerne selektiv angeregt werden. **Magnetfeldgradienten** erzeugen ortsabhängige Resonanzfrequenzen und damit **Schichtselektion und räumliche Kodierung**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Nach einem resonanten RF-Puls verlieren zuvor kohärent präzedierende Protonen ihre Anregung auf zwei Wegen:"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "- **T1 – Spin-Gitter-Relaxation:** Wiederherstellung der **longitudinalen Magnetisierung** durch Energieabgabe an die Umgebung; T1 ist die Zeit bis ungefähr **63 %** der Gleichgewichtsmagnetisierung erreicht sind. Flüssiges Wasser besitzt typischerweise **lange T1**, Fett **kurze T1**. - **T2 – Spin-Spin-Relaxation:** Verlust der **transversalen Magnetisierung** durch Dephasierung, definiert als Abfall auf ungefähr **37 %**. Dicht gepackte Fettmoleküle dephasieren schneller (**kurze T2**); frei bewegliche Wasserprotonen haben **längere T2**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Historische Referenzwerte bei 1,5 T für **T1/T2 (ms)**: Fett **240–250/60–80**, Knochenmark **550/50**, weiße Hirnsubstanz **780/90**, graue **920/100**, Muskel **860–900/50**, Liquor **2200–2400/500–1400**. T1 ist gewöhnlich länger als T2, im Ausgangstext grob fünfmal. Nach RF-Anregung erzeugt die präzedierende Magnetisierung gemäß **Faraday-Induktion** ein Signal in der Empfangsspule; die Stärke hängt unter anderem von der **Protonendichte** ab. Zahlen sind orientierende historische Werte."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-10-10.webp",
+              "alt": "Befüllung des k-Raums zur Erzeugung einer MR-Bildmatrix",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/f5a5d25c6bf6fdd775c7da2ae70d347f396ba12381c248f101c33d73401d4719.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Befüllung des k-Raums zur Erzeugung einer MR-Bildmatrix"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 10.10)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28120",
+      "sourceId": "28120",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "0c338ade109998798690d8f36cf70b1ad0ef276810665b74c065625045f0be4b",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum ist Wasserstoff der klinische Standardkern und warum liefern ¹²C sowie ¹⁶O keine MRT-Signale?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum ist Wasserstoff der klinische Standardkern und warum liefern ¹²C sowie ¹⁶O keine MRT-Signale?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "¹H ist häufig in Wasser/Fett und hat eine hohe gyromagnetische Konstante; ¹²C/¹⁶O besitzen Kernspin null."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "¹H ist der einzige im Menschen vorkommende Kern."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "¹²C und ¹⁶O sind zu selten im Körper."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "¹H ist das einzige Atom mit elektrischer Ladung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "91b21bdd4c29f764f4b155727b211c56fcdfdf53851b664a1ca8057e4ffb68c6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "¹H ist häufig in Wasser/Fett und hat eine hohe gyromagnetische Konstante; ¹²C/¹⁶O besitzen Kernspin null.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "¹H ist häufig in Wasser/Fett und hat eine hohe gyromagnetische Konstante; ¹²C/¹⁶O besitzen Kernspin null."
+            }
+          ]
+        },
+        {
+          "id": "d697e4fcf25aa8c34eb5c8d89346693c816cc9e3d9315dc1d632cf62d0fb050a",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "¹H ist der einzige im Menschen vorkommende Kern.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "¹H ist der einzige im Menschen vorkommende Kern."
+            }
+          ]
+        },
+        {
+          "id": "9aba62d7341657e6d77bba2dc8dffeb070e9f9aa141d071b5020533b7b710f24",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "¹²C und ¹⁶O sind zu selten im Körper.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "¹²C und ¹⁶O sind zu selten im Körper."
+            }
+          ]
+        },
+        {
+          "id": "27393cb26169726d1e12799d58d391547ca7e569c46bddcb3fd8ae472f525c9a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "¹H ist das einzige Atom mit elektrischer Ladung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "¹H ist das einzige Atom mit elektrischer Ladung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "91b21bdd4c29f764f4b155727b211c56fcdfdf53851b664a1ca8057e4ffb68c6"
+        ],
+        "explanation": "NMR erfordert einen Kernspin ungleich null; Protonen sind besonders reichlich und empfindlich.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "NMR erfordert einen Kernspin ungleich null; Protonen sind besonders reichlich und empfindlich."
+          }
+        ],
+        "observedAt": "2026-11-17T17:29:20.160Z"
+      }
+    },
+    {
+      "id": "question:28123",
+      "sourceId": "28123",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "369d47a2398414db1831bfbdc6dc3364eada28b45f100d20463b1a9cf2e921c0",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Woran erinnert die Präzession des Protons und wie heißt ihre Frequenz?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Woran erinnert die Präzession des Protons und wie heißt ihre Frequenz?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "An eine mechanische lineare Translation; Geschwindigkeit in m/s."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "An die kegelnde Bewegung eines Kreisels; Larmor- oder Resonanzfrequenz."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "An ein rotierendes Röntgenrohr; Expositionsfrequenz."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "An Lichtstreuung; Compton-Frequenz."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "03117d2692aedfad6e4ce00d83b9126c09520ac590a724019ab48b74abe78a5b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "An eine mechanische lineare Translation; Geschwindigkeit in m/s.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "An eine mechanische lineare Translation; Geschwindigkeit in m/s."
+            }
+          ]
+        },
+        {
+          "id": "e94b9cb3bc1ba439dd7f131dd27a0c89de10a75b2ade14c7f173b45b7521e1e7",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "An die kegelnde Bewegung eines Kreisels; Larmor- oder Resonanzfrequenz.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "An die kegelnde Bewegung eines Kreisels; Larmor- oder Resonanzfrequenz."
+            }
+          ]
+        },
+        {
+          "id": "3c8d051958f3a6d4f30e81b08cdc5bed57a29ea3fe27628aec67da67fe55af39",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "An ein rotierendes Röntgenrohr; Expositionsfrequenz.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "An ein rotierendes Röntgenrohr; Expositionsfrequenz."
+            }
+          ]
+        },
+        {
+          "id": "377842e68770cddcfd2523f5f9654a92643dc7ad4e28e0782134d90aa8369a73",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "An Lichtstreuung; Compton-Frequenz.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "An Lichtstreuung; Compton-Frequenz."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "e94b9cb3bc1ba439dd7f131dd27a0c89de10a75b2ade14c7f173b45b7521e1e7"
+        ],
+        "explanation": "Das magnetische Moment präzediert um die Achse des äußeren Feldes.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das magnetische Moment präzediert um die Achse des äußeren Feldes."
+          }
+        ],
+        "observedAt": "2026-11-17T17:29:27.040Z"
+      }
+    },
+    {
+      "id": "question:28124",
+      "sourceId": "28124",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "bc8db3e8d6c19c07e0469f9f563629acfe069a3cb72e14411feb3c5d70d03063",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Gleichung und Variablen definieren die Protonenpräzession?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Gleichung und Variablen definieren die Protonenpräzession?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ν = B₀ / γ; γ ist die Dichte."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ν = γ + B₀; B₀ ist die Protonenzahl."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ν = γ × T1; T1 die longitudinale Relaxationszeit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "ν = γ × B₀; γ gyromagnetisches Verhältnis, B₀ Magnetfeldstärke."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "7cca77e20cd8b81f37971e9bff55d27baccc7ceb72965b27d6975723c965edb1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "ν = B₀ / γ; γ ist die Dichte.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ν = B₀ / γ; γ ist die Dichte."
+            }
+          ]
+        },
+        {
+          "id": "579bb7d3cf93418b4e695549936f72f39c8e12674aabc0d7a4f6436341c70f13",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "ν = γ + B₀; B₀ ist die Protonenzahl.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ν = γ + B₀; B₀ ist die Protonenzahl."
+            }
+          ]
+        },
+        {
+          "id": "c5ab811c693acc9a16e51acab92b1e75d9fbb515463ee26466990549c72f3df5",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "ν = γ × T1; T1 die longitudinale Relaxationszeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ν = γ × T1; T1 die longitudinale Relaxationszeit."
+            }
+          ]
+        },
+        {
+          "id": "9e3df546b164982057173389207c5035c369585c992e6d633ba8889c0c82013a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "ν = γ × B₀; γ gyromagnetisches Verhältnis, B₀ Magnetfeldstärke.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "ν = γ × B₀; γ gyromagnetisches Verhältnis, B₀ Magnetfeldstärke."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "9e3df546b164982057173389207c5035c369585c992e6d633ba8889c0c82013a"
+        ],
+        "explanation": "Bei 3 T und Protonen beträgt die Frequenz ungefähr 128 MHz.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bei 3 T und Protonen beträgt die Frequenz ungefähr 128 MHz."
+          }
+        ],
+        "observedAt": "2026-11-17T17:29:33.483Z"
+      }
+    },
+    {
+      "id": "question:28128",
+      "sourceId": "28128",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "0a525821d4f410279981a6f262fa4a6a9dd59dca10aa62374db07ba8abab8935",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum haben wasserreiche Gewebe häufig eine lange T1 und fettige Gewebe eine kurze T1?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum haben wasserreiche Gewebe häufig eine lange T1 und fettige Gewebe eine kurze T1?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Energieübertragung von angeregten Spins auf die Molekülumgebung ist bei freiem Wasser weniger effizient, bei Fett günstiger."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Wasserprotonen befinden sich stets in höherer Protonenkonzentration als Fett."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "T1 ist nur von der Gewebedichte in g/cm³ abhängig."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei Wasser endet jede Präzession unmittelbar, bei Fett nie."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "892a1a727d8dc648eb79dbc1b02c126e5977acb4a2e1109c4f29d6ab4fc36d8a",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die Energieübertragung von angeregten Spins auf die Molekülumgebung ist bei freiem Wasser weniger effizient, bei Fett günstiger.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Energieübertragung von angeregten Spins auf die Molekülumgebung ist bei freiem Wasser weniger effizient, bei Fett günstiger."
+            }
+          ]
+        },
+        {
+          "id": "a8e05ff8af4ea09eb173f217e7fb198c0b199984c54ab648b1e18177c4f54c70",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Wasserprotonen befinden sich stets in höherer Protonenkonzentration als Fett.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wasserprotonen befinden sich stets in höherer Protonenkonzentration als Fett."
+            }
+          ]
+        },
+        {
+          "id": "6f93c5ba75189194aed4e3e2cb059dfb68ccf4d2b7fc475bdff058d58685af23",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "T1 ist nur von der Gewebedichte in g/cm³ abhängig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "T1 ist nur von der Gewebedichte in g/cm³ abhängig."
+            }
+          ]
+        },
+        {
+          "id": "695e9186cfcc020dce8c6f627a6054f483d4e8d27692b21dba3619c2e67fcc59",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Bei Wasser endet jede Präzession unmittelbar, bei Fett nie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei Wasser endet jede Präzession unmittelbar, bei Fett nie."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "892a1a727d8dc648eb79dbc1b02c126e5977acb4a2e1109c4f29d6ab4fc36d8a"
+        ],
+        "explanation": "T1 misst die Rückgewinnung longitudinaler Magnetisierung durch Energieabgabe an die Umgebung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "T1 misst die Rückgewinnung longitudinaler Magnetisierung durch Energieabgabe an die Umgebung."
+          }
+        ],
+        "observedAt": "2026-11-17T17:29:40.513Z"
+      }
+    },
+    {
+      "id": "question:28131",
+      "sourceId": "28131",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "79c862e9fcf4c23e6ec8fbd6212f39bcdb0c7b472146dc569cc02a80e4b8f014",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum besitzt Fett meist eine kürzere T2 und flüssiges Wasser eine längere T2?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum besitzt Fett meist eine kürzere T2 und flüssiges Wasser eine längere T2?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil T1-Ladungstransfer T2 vollständig bestimmt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stärkere lokale Spin-Spin-Wechselwirkungen und Dephasierung in dichter gepacktem Fett, weniger Dephasierung in freier Flüssigkeit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Fett immer eine höhere absolute Protonenanzahl besitzt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil Fettprotonen außerhalb des Magnetfeldes nicht präzedieren."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4a47705c8663fc45569033110838f902f9f2bcf17fb63ae0bd1c8c87ddd6e6cf",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil T1-Ladungstransfer T2 vollständig bestimmt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil T1-Ladungstransfer T2 vollständig bestimmt."
+            }
+          ]
+        },
+        {
+          "id": "81b04eefc2712e955ca9ef6f645162e6bf4d49999bbc6382668006efcfa67564",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Stärkere lokale Spin-Spin-Wechselwirkungen und Dephasierung in dichter gepacktem Fett, weniger Dephasierung in freier Flüssigkeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Stärkere lokale Spin-Spin-Wechselwirkungen und Dephasierung in dichter gepacktem Fett, weniger Dephasierung in freier Flüssigkeit."
+            }
+          ]
+        },
+        {
+          "id": "7d52f20674f8bfd95fe18aabeb11507fe83785a537e54d1caa26090523cfaffb",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil Fett immer eine höhere absolute Protonenanzahl besitzt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Fett immer eine höhere absolute Protonenanzahl besitzt."
+            }
+          ]
+        },
+        {
+          "id": "7bb0ee5aeab4669494ac1eb8236b4c4d99b5dececd420e35a1e30e41d64d9236",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil Fettprotonen außerhalb des Magnetfeldes nicht präzedieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil Fettprotonen außerhalb des Magnetfeldes nicht präzedieren."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "81b04eefc2712e955ca9ef6f645162e6bf4d49999bbc6382668006efcfa67564"
+        ],
+        "explanation": "T2 betrifft Verlust der transversalen Phasenkohärenz.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "T2 betrifft Verlust der transversalen Phasenkohärenz."
+          }
+        ],
+        "observedAt": "2026-11-17T17:29:51.250Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:eb3aac9f0f328be197850caf50fc10df39ad17ba0536c540a2f0f1a332e0b353",
+      "at": "2026-11-17T17:28:45.676Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:4240bc8bf85139e8ceb5c581172e6ad730946e69d1835fbe8ce7d7146bc18297",
+      "at": "2026-11-17T17:28:47.777Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28120",
+      "at": "2026-11-17T17:28:49.393Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28123",
+      "at": "2026-11-17T17:29:21.739Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28124",
+      "at": "2026-11-17T17:29:28.649Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28128",
+      "at": "2026-11-17T17:29:35.104Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28131",
+      "at": "2026-11-17T17:29:42.126Z",
+      "progress": "width: 85.7143%;"
+    },
+    {
+      "stepId": "question:28131",
+      "at": "2026-11-17T17:29:49.327Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

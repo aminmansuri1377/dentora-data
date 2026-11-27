@@ -1,0 +1,1616 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1707/lesson.json",
+  "id": "1707",
+  "title": "Lektion 2: Tubulusflüssigkeit, Randspalt und hydrodynamische Theorie",
+  "specialtyKey": "019606470d1aa4da",
+  "chapter": {
+    "id": "356",
+    "title": "Postoperative Überempfindlichkeit und systematische Fehlersuche",
+    "position": 8
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:a1578946c24d07e6cc8a406d53677c11aad1ca3dfd93d18a9e42948ef047b9de",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "9cf4e6582ff2f436041d59785e779fe8548af71cc60a3d0ccc30a67aee4d9982",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Zwei gleiche Restaurationen, ein unzufriedener Patient"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zwei gleich tiefe Amalgamrestaurationen in zwei Quadranten, gleiches Material und gleiche Technik."
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Eine bleibt symptomlos, die andere zeigt Kälteschmerzen. Wäre die Kälteübertragung durch das Material zur Pulpa ausschlaggebend, müssten beide gleich reagieren. Das tun sie jedoch nicht."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es wirkt somit ein weiterer Faktor, der nicht durch Material und Isolationsdicke erklärt wird."
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Dieser Faktor ist die Qualität der "
+                },
+                {
+                  "tag": "em",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Versiegelung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zwei Theorien, zwei unterschiedliche Lösungen:"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "ul",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Theorie des thermischen Schocks"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": ": Sensibilität entsteht durch unmittelbare Temperaturübertragung aus dem Mund über das Restaurationsmaterial zur Pulpa, besonders bei dünnem Restdentin. Lösung: ausreichende Dicke eines "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Isolators mit geringer thermischer Diffusivität"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": "."
+                    }
+                  ]
+                },
+                {
+                  "tag": "li",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Pulpale hydrodynamische Theorie"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": ": Sensibilität entsteht durch die "
+                    },
+                    {
+                      "tag": "strong",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Bewegung der Tubulusflüssigkeit"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "text",
+                      "text": ". Lösung: Tubuli versiegeln."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "warning"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Unmittelbare Folgerung der ersten Theorie:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Komposit besitzt eine so geringe thermische Diffusivität, dass eine "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "thermisch isolierende Unterfüllung darunter nicht erforderlich ist"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Thermischer Schutz wird nur unter stärker wärmeleitenden metallischen Restaurationen eingesetzt."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:802843fc31d520628dc6ce0b62c9c1a206d586c4551cba6bb9f20028ec491249",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "0baeabd15c595b262076f5f398982f6e4eeea72996d94b3fdb37977bd9fafd26",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h1",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum erzeugt die Flüssigkeitssäule Schmerzen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die eher anerkannte Theorie lautet:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Zwischen Kavitätenwand und Material verbleibt bei den meisten Restaurationen ein "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Spalt"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ", durch den Dentinflüssigkeit langsam nach außen fließt. "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kälte bewirkt eine plötzliche Kontraktion dieser Flüssigkeit"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "; der Fluss beschleunigt sich, was der Patient als "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Schmerz"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " wahrnimmt."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Warum sind tiefere Restaurationen problematischer?"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Zur Pulpa hin nehmen "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Tubulusdichte und -durchmesser"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " und damit die "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Permeabilität"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " des Dentins zu. An der Schmelz-Dentin-Grenze nehmen Tubuli etwa "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "1%"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " der Oberfläche ein, pulpennah etwa "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "22%"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Es steht mehr Flüssigkeit für schnelleren Fluss zur Verfügung. Daher wird im tiefen Dentin meist eine "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "geringere"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Haftfestigkeit als im oberflächlichen Dentin beschrieben."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Logische Konsequenz:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Tubulusverschluss beendet den Flüssigkeitsfluss, sodass Kälte keinen Schmerz mehr verursacht. Thermische Sensibilität wird somit durch eine "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "wirksame Versiegelung der Dentintubuli"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " vermindert, nicht durch eine bestimmte Isolationsdicke. Elektronenmikroskopisch ist bestätigt, dass empfindliches Dentin "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "signifikant mehr offene Tubulusmündungen aufweist"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "warning"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dieser Befund veränderte die restaurative Zahnheilkunde:"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " von "
+                },
+                {
+                  "tag": "em",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "thermischer Isolation"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " zur "
+                },
+                {
+                  "tag": "em",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Dentinversiegelung"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": ". Damit rückte ein früher nebensächlich erscheinender Aspekt in den Mittelpunkt: die "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Integrität der Grenzfläche zwischen Restaurationsmaterial und präpariertem Zahn"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            },
+            {
+              "tag": "p",
+              "attributes": {
+                "tone": "note"
+              },
+              "children": [
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei einer Unterfüllung unter Amalgam: "
+                    }
+                  ]
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "0,50 bis 0,75 Millimeter"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " Unterfüllungsmaterial genügen zur Verringerung der Wärmeübertragung. Die Dicke soll daher "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "0,75 Millimeter"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": " nicht überschreiten, weil dickere Unterfüllung die darüberliegende Amalgamrestauration schwächt. Entscheidend für die Amalgamabstützung durch Unterfüllung oder Liner ist der "
+                },
+                {
+                  "tag": "strong",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Elastizitätsmodul"
+                    }
+                  ]
+                },
+                {
+                  "tag": "text",
+                  "text": "."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:32352",
+      "sourceId": "32352",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "0e248a9f79586a36417a3067bb5d82cf428603efab4f8488d89b1dba4a5a3dc1",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Die meisten Restaurationen besitzen einen Spalt zwischen Kavitätenwand und Material, der einen langsamen Auswärtsfluss von Dentinflüssigkeit ermöglicht.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die meisten Restaurationen besitzen einen Spalt zwischen Kavitätenwand und Material, der einen langsamen Auswärtsfluss von Dentinflüssigkeit ermöglicht."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a"
+        ],
+        "explanation": "Richtig. Dadurch wird die Versiegelungsqualität von einem ästhetischen Ideal zu einem entscheidenden Schmerzparameter.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Dadurch wird die Versiegelungsqualität von einem ästhetischen Ideal zu einem "
+          },
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "entscheidenden Schmerzparameter"
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "."
+          }
+        ],
+        "observedAt": "2026-11-14T19:57:11.327Z"
+      }
+    },
+    {
+      "id": "question:32355",
+      "sourceId": "32355",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "89aca6030e26f9d10c01612248adda40275c02ce32d14ddbe2e254beb4df793a",
+      "position": 4,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "An der Schmelz-Dentin-Grenze machen Tubuli nur etwa 1 Prozent der Dentinoberfläche aus, nahe der ............ dagegen etwa 22 Prozent.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "An der Schmelz-Dentin-Grenze machen Tubuli nur etwa 1 Prozent der Dentinoberfläche aus, nahe der ............ dagegen etwa 22 Prozent."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Tippen Sie die Buchstaben in der richtigen Reihenfolge an."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "P"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "p"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "l"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "u"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "Pulpa",
+        "explanation": "Dieser deutliche Anstieg erhöht in tiefen Kavitäten verfügbare Flüssigkeitsmenge und mögliche Flussgeschwindigkeit.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Dieser deutliche Anstieg erhöht in tiefen Kavitäten verfügbare Flüssigkeitsmenge und mögliche Flussgeschwindigkeit."
+          }
+        ],
+        "observedAt": "2026-11-14T19:57:19.238Z"
+      },
+      "letterLayout": {
+        "unit": "letter",
+        "slotCount": 5,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "P"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "p"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "l"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "u"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:32359",
+      "sourceId": "32359",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "b7d17dde02331d330a9482f7d9b71f3c45d99c761981ab949508805b178d5b39",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welcher Faktor wird durch die hydrodynamische Theorie für die Verringerung thermischer Sensibilität wichtiger?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Faktor wird durch die hydrodynamische Theorie für die Verringerung thermischer Sensibilität wichtiger?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "So wenig präparieren, dass am Kavitätenboden überhaupt keine Dentintubuli freiliegen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Isolationsschicht maximal verdicken und die Grenzfläche zwischen Zahn und Restauration außer Acht lassen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Material mit maximaler Wärmeübertragung für schnelleren Temperaturausgleich wählen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Hin zu wirksamem Dentintubulusverschluss, weg von einer festgelegten Isolationsschichtdicke."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "1d58786cb04e6336d04a86d9a0c9f4cf8114f10703f163a5b6b762ef552712b0",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "So wenig präparieren, dass am Kavitätenboden überhaupt keine Dentintubuli freiliegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "So wenig präparieren, dass am Kavitätenboden überhaupt keine Dentintubuli freiliegen."
+            }
+          ]
+        },
+        {
+          "id": "5fe08d205992d3e615e25994f43615fd29f6d6e746199a6569524b1eff418496",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die Isolationsschicht maximal verdicken und die Grenzfläche zwischen Zahn und Restauration außer Acht lassen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Isolationsschicht maximal verdicken und die Grenzfläche zwischen Zahn und Restauration außer Acht lassen."
+            }
+          ]
+        },
+        {
+          "id": "5ce2c7f9943b5e57047ffac1b0c0f5a91f8c768d67f67f5c5ac1daea3a4e2e3f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ein Material mit maximaler Wärmeübertragung für schnelleren Temperaturausgleich wählen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Material mit maximaler Wärmeübertragung für schnelleren Temperaturausgleich wählen."
+            }
+          ]
+        },
+        {
+          "id": "d7adca6bf1d6a13cb039dcbc4b6d068f2b7a3e2841a0cf6094ff6a9ed409ffce",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Hin zu wirksamem Dentintubulusverschluss, weg von einer festgelegten Isolationsschichtdicke.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Hin zu wirksamem Dentintubulusverschluss, weg von einer festgelegten Isolationsschichtdicke."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d7adca6bf1d6a13cb039dcbc4b6d068f2b7a3e2841a0cf6094ff6a9ed409ffce"
+        ],
+        "explanation": "Dieser Wandel führte von thermischer Isolation zur Dentinversiegelung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Dieser Wandel führte von "
+          },
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "thermischer Isolation"
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " zur "
+          },
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "Dentinversiegelung"
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "."
+          }
+        ],
+        "observedAt": "2026-11-14T19:57:25.275Z"
+      }
+    },
+    {
+      "id": "question:32360",
+      "sourceId": "32360",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "bf25c01f040c8aaefdb1d8002d9af79db2d319bf27331d5c6e8875eed0356148",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum muss eine zur thermischen Sensibilitätskontrolle unter Amalgam gelegte Unterfüllung dünn bleiben?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum muss eine zur thermischen Sensibilitätskontrolle unter Amalgam gelegte Unterfüllung dünn bleiben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil dickere Unterfüllung beim Kondensieren die Amalgamhaftung am Boden verhindert und die Kraft die Unterfüllung statt der Legierung eindrückt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil eine dickere Unterfüllung die darüberliegende Amalgamrestauration schwächt und 0,5 bis 0,75 Millimeter Unterfüllung zur Verringerung der Wärmeübertragung genügen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil dickere Unterfüllung Amalgam ästhetisch unakzeptabel aufhellt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weil dickere Unterfüllung Korrosionsprodukte verhindert und Korrosion der einzige Retentionsmechanismus ist."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "daf33378bbcfe166e113c7f9ed033623b41fb446cb4494d3caf7c17a431850cd",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Weil dickere Unterfüllung beim Kondensieren die Amalgamhaftung am Boden verhindert und die Kraft die Unterfüllung statt der Legierung eindrückt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil dickere Unterfüllung beim Kondensieren die Amalgamhaftung am Boden verhindert und die Kraft die Unterfüllung statt der Legierung eindrückt."
+            }
+          ]
+        },
+        {
+          "id": "aa96977279c08333a1b29ffd167d7c070272a7d6f80dbea88c50ab875051035f",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Weil eine dickere Unterfüllung die darüberliegende Amalgamrestauration schwächt und 0,5 bis 0,75 Millimeter Unterfüllung zur Verringerung der Wärmeübertragung genügen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil eine dickere Unterfüllung die darüberliegende Amalgamrestauration schwächt und 0,5 bis 0,75 Millimeter Unterfüllung zur Verringerung der Wärmeübertragung genügen."
+            }
+          ]
+        },
+        {
+          "id": "ae22ad2d62db10569799c27043258c09673ed532d78ca667763367d12a5bc4af",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Weil dickere Unterfüllung Amalgam ästhetisch unakzeptabel aufhellt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil dickere Unterfüllung Amalgam ästhetisch unakzeptabel aufhellt."
+            }
+          ]
+        },
+        {
+          "id": "ee452670aae6eac5b7011b74e8076257aa4655622125c959d69f3fa60e91c7c0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weil dickere Unterfüllung Korrosionsprodukte verhindert und Korrosion der einzige Retentionsmechanismus ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weil dickere Unterfüllung Korrosionsprodukte verhindert und Korrosion der einzige Retentionsmechanismus ist."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "aa96977279c08333a1b29ffd167d7c070272a7d6f80dbea88c50ab875051035f"
+        ],
+        "explanation": "Richtig. 0,50 bis 0,75 Millimeter Unterfüllung vermindern die Temperaturübertragung durch Amalgam wirksam; mehr als 0,75 Millimeter sollen daher nicht verwendet werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Die Temperaturübertragung durch Amalgam wird mit "
+          },
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "0,50 bis 0,75 Millimeter"
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " Unterfüllungsmaterial wirksam vermindert. Seine Dicke soll daher "
+          },
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "0,75 Millimeter"
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": " nicht überschreiten."
+          }
+        ],
+        "observedAt": "2026-11-14T19:57:30.979Z"
+      }
+    },
+    {
+      "id": "question:32365",
+      "sourceId": "32365",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "5a99f7ea9d42462eba8d5dd3b6a84d6d072cf709e4250d35a801be8789f90055",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Parodontalpatient mit Rezession und freiliegender Wurzel berichtet Kälteempfindlichkeit ohne neue Restauration. Was verbindet dies mit postoperativer Sensibilität?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Parodontalpatient mit Rezession und freiliegender Wurzel berichtet Kälteempfindlichkeit ohne neue Restauration. Was verbindet dies mit postoperativer Sensibilität?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Bei beiden hängt Sensibilität mit offenen Dentintubuli zusammen; deren Verschluss verringert sie."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beides beruht auf irreversibler Pulpitis und endet mit Wurzelkanalbehandlung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es besteht keine Verbindung, da Wurzeldentinempfindlichkeit parodontal verursacht und nicht hydrodynamisch erklärbar ist."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beides lässt sich ausschließlich durch Ernährungsumstellung und Verzicht auf kalte saure Getränke beheben."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "542095aa6e1c4593ef184d2a884d59ae6de6428c7d2051e7ab6e848b85c9fbb1",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Bei beiden hängt Sensibilität mit offenen Dentintubuli zusammen; deren Verschluss verringert sie.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Bei beiden hängt Sensibilität mit offenen Dentintubuli zusammen; deren Verschluss verringert sie."
+            }
+          ]
+        },
+        {
+          "id": "80e6b1fb7ca2b6d99e3d8cc3f5f87e089ae6cbb83065cd1045de7506ec4ce127",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Beides beruht auf irreversibler Pulpitis und endet mit Wurzelkanalbehandlung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beides beruht auf irreversibler Pulpitis und endet mit Wurzelkanalbehandlung."
+            }
+          ]
+        },
+        {
+          "id": "7fa8ea9bf7d12ccf2cd9dc7fbb4a23adfa55d8f556158544d424029687be9934",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Es besteht keine Verbindung, da Wurzeldentinempfindlichkeit parodontal verursacht und nicht hydrodynamisch erklärbar ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es besteht keine Verbindung, da Wurzeldentinempfindlichkeit parodontal verursacht und nicht hydrodynamisch erklärbar ist."
+            }
+          ]
+        },
+        {
+          "id": "53f6f8851a0035569b07cfc6f3cd670f0b29d01e42a4c41cf89c8e4f1d9c99ee",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beides lässt sich ausschließlich durch Ernährungsumstellung und Verzicht auf kalte saure Getränke beheben.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beides lässt sich ausschließlich durch Ernährungsumstellung und Verzicht auf kalte saure Getränke beheben."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "542095aa6e1c4593ef184d2a884d59ae6de6428c7d2051e7ab6e848b85c9fbb1"
+        ],
+        "explanation": "Richtig. Die hydrodynamische Theorie erklärt beide Formen der Dentinsensibilität. Deshalb wirken Dentinadhäsive auch an empfindlichen Wurzeloberflächen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Richtig. Die hydrodynamische Theorie erklärt beide Formen der Dentinsensibilität. Deshalb "
+          },
+          {
+            "tag": "strong",
+            "attributes": {},
+            "children": [
+              {
+                "tag": "text",
+                "text": "wirken Dentinadhäsive auch an empfindlichen Wurzeloberflächen"
+              }
+            ]
+          },
+          {
+            "tag": "text",
+            "text": "."
+          }
+        ],
+        "observedAt": "2026-11-14T19:57:37.180Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:a1578946c24d07e6cc8a406d53677c11aad1ca3dfd93d18a9e42948ef047b9de",
+      "at": "2026-11-14T19:57:00.951Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:802843fc31d520628dc6ce0b62c9c1a206d586c4551cba6bb9f20028ec491249",
+      "at": "2026-11-14T19:57:02.568Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:32352",
+      "at": "2026-11-14T19:57:04.139Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:32355",
+      "at": "2026-11-14T19:57:12.926Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:32359",
+      "at": "2026-11-14T19:57:20.863Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:32360",
+      "at": "2026-11-14T19:57:26.878Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:32365",
+      "at": "2026-11-14T19:57:32.542Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

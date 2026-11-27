@@ -1,0 +1,1364 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1611/lesson.json",
+  "id": "1611",
+  "title": "Lektion 1: Der Aufbau einer dentalen Röntgenröhre",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "337",
+    "title": "Einheit 29: Röntgenphysik und die Röntgenröhre",
+    "position": 29
+  },
+  "position": 1,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:3b89342fe4f96d144ff66acc2b67aa259d86d0e693cfe8328685583fb3930901",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "680cdb3ed79e870cd3e6b93afbee035968d9fa4ff785b417784fdd57b614f79e",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Röhrenkopf, Kathode und Anode"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein intraorales Röntgengerät enthält den **evakuierten Röntgenkolben**, elektrische Hochspannungs- und Heizstromkreise, Isolation sowie eine strahlungsabschirmende Umhüllung. Der Kolben liegt in **elektrisch isolierendem Öl**, das gleichzeitig Wärme ableiten kann. Die **versenkte Lage der Röntgenröhre im Tubuskopf** vergrößert den **Fokus-Objekt-Abstand**; dies vermindert geometrische Verzerrungen/Vergrößerung im Vergleich zu einer näher liegenden Punktquelle."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Kathode:** Die historische Beschreibung nennt ein **Wolframfilament**, das durch einen **Niederspannungs-Heizkreis** zur Glut erwärmt wird. Die **thermionische Emission** hängt insbesondere von der **Filamenttemperatur** ab. Eine **negativ geladene, konkave Fokussierungsschale (Focusing Cup), häufig aus Molybdän**, bündelt die freigesetzten Elektronen auf eine kleine Anodenfläche."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Anode:** Die positiv geladene Anode trägt ein **Wolframtarget**, das in einem massiven **Kupferblock** montiert wird. Wolfram besitzt hohe Ordnungszahl, hohen Schmelzpunkt und geringen Dampfdruck bei Arbeitstemperatur. Kupfer besitzt hohe **Wärmeleitfähigkeit** und verhindert durch rasche Wärmeabfuhr eine lokale Überhitzung/Schmelze. Die Elektronen werden durch eine hohe Potentialdifferenz beschleunigt und treffen auf das Wolframtarget."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die Röntgenstrahlenerzeugung ist sehr ineffizient: Der weitaus größere Teil der Elektronenenergie wird beim Auftreffen als **Wärme**, nur ein kleiner Teil als **Röntgenphotonen** abgegeben."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-4.webp",
+              "alt": "Wandgerät für intraorale Röntgenaufnahmen und handgehaltenes Gerät",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/5fedce07635e4a8f30b18a9a63cd110d29f62ef9fa62cded9102aea761cf2e0b.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Wandgerät für intraorale Röntgenaufnahmen und handgehaltenes Gerät"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.4)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:0697bd005dd9c13d7dcfe126d17f940e07eb0abf9d261f694d9bf1bede963ac3",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "f34c199bd951e09fea951fd395f24eb86750337a383b334e59ee283272d24528",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Linienfokusprinzip und rotierende Anode"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Im **stationären Target** ist die Wolframfläche um ungefähr **20°** zur Austrittsrichtung geneigt. Die tatsächlich elektronisch getroffene Fläche kann historisch ungefähr **1 × 3 mm**, ihre in Richtung Nutzstrahl **wirksame Brennfleckgröße** aber ungefähr **1 × 1 mm** betragen. Dies ist das **Line-Focus-Prinzip**: **große tatsächliche Fläche zur Wärmeabfuhr bei kleinem projizierten Quellpunkt** für höhere geometrische Bildschärfe."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei höherer Leistung werden **Drehanoden** verwendet: Während der Belichtung wandert der Treffpunkt der Elektronen über eine **rotierende Wolframscheibe**, sodass die Wärme über eine ausgedehnte Ringfläche verteilt wird. **Zu jedem Zeitpunkt entstehen die Röntgenphotonen dennoch an einer kleinen aktuellen Trefferfläche**. Eine rotierende Anode bedeutet daher nicht zwangsläufig einen größeren effektiven Brennfleck oder schlechtere Bildschärfe. Das zugrunde liegende Problem ist immer die **Konzentration großer Wärmemengen** an einem kleinen Fokusbereich."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Schädigt Überhitzung das Target, können rauere Oberfläche oder größerer Fokus zu **verminderter Bildschärfe** führen. Gerätekennwerte und Brennfleckgrößen sind vom konkreten Anodentyp abhängig."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-1-7.webp",
+              "alt": "Stationäre Röntgenröhre: Kathode links und Kupferanode rechts",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/d087287cdc3228c901cf29ce26606a1a6fbea8b719e25cc4f0c6be852dc9e8fe.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Stationäre Röntgenröhre: Kathode links und Kupferanode rechts"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 1.7)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28988",
+      "sourceId": "28988",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "958e7c604cade2aa5078e649d4ee13ee7678f586a7ae58c002dfc718c93bb601",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welches Medium umgibt die Röntgenröhre im intraoralen Röhrenkopf und warum ist die Röhre im Gehäuse zurückversetzt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welches Medium umgibt die Röntgenröhre im intraoralen Röhrenkopf und warum ist die Röhre im Gehäuse zurückversetzt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Elektrisch isolierendes Öl; die Versenkung vergrößert den Fokus-Objekt-Abstand und vermindert geometrische Verzerrung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Luft, weil Öl den Elektronenstrom unterbrechen würde."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Wasser als Leuchtstoff zur Verstärkung des Bildes."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Versenkung verkleinert den Fokus-Objekt-Abstand und erhöht deshalb die Verzerrung."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "98e2205935a99f5296e532327b6af1107876976097aa61f61bc0695c7034aa53",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Elektrisch isolierendes Öl; die Versenkung vergrößert den Fokus-Objekt-Abstand und vermindert geometrische Verzerrung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Elektrisch isolierendes Öl; die Versenkung vergrößert den Fokus-Objekt-Abstand und vermindert geometrische Verzerrung."
+            }
+          ]
+        },
+        {
+          "id": "f179a7fc8f72be470fdbace89864145ad30002be181002c384a92492834ef1f5",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur Luft, weil Öl den Elektronenstrom unterbrechen würde.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Luft, weil Öl den Elektronenstrom unterbrechen würde."
+            }
+          ]
+        },
+        {
+          "id": "7093223802d28cf21dd80ffbac38d041b797d62f63daa8f6cedc8a96a81ed8e3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Wasser als Leuchtstoff zur Verstärkung des Bildes.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Wasser als Leuchtstoff zur Verstärkung des Bildes."
+            }
+          ]
+        },
+        {
+          "id": "8e4389f01771fa797abb0b06c0a5776653f59d4c70ad6dcf9f3031fae7cae36f",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Die Versenkung verkleinert den Fokus-Objekt-Abstand und erhöht deshalb die Verzerrung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Versenkung verkleinert den Fokus-Objekt-Abstand und erhöht deshalb die Verzerrung."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "98e2205935a99f5296e532327b6af1107876976097aa61f61bc0695c7034aa53"
+        ],
+        "explanation": "Öl dient der Isolation und Wärmeabfuhr; Quellgeometrie beeinflusst Vergrößerung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Öl dient der Isolation und Wärmeabfuhr; Quellgeometrie beeinflusst Vergrößerung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:11:35.146Z"
+      }
+    },
+    {
+      "id": "question:28992",
+      "sourceId": "28992",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "0a1198d360dfec6c15ceca18cf138bcea2032eed7d0e931c2d3c83100247bd91",
+      "position": 4,
+      "kind": "question",
+      "type": "letter-order",
+      "prompt": "Der Glühfaden wird mit Niederspannung erwärmt. Die thermionische Elektronenemission steigt besonders mit der Filament-[…].",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Der Glühfaden wird mit Niederspannung erwärmt. Die thermionische Elektronenemission steigt besonders mit der Filament-[…]."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Berühren Sie die Buchstaben in der richtigen Reihenfolge."
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "T"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "a"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "e"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "u"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "m"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "p"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "t"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "r"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": {
+        "verification": "observed-text",
+        "correctOptionIds": [],
+        "correctText": "Temperatur",
+        "explanation": "Die Glühkathode emittiert bei höherer Temperatur mehr Elektronen; Heizspannung ist niedriger als die Beschleunigungsspannung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Glühkathode emittiert bei höherer Temperatur mehr Elektronen; Heizspannung ist niedriger als die Beschleunigungsspannung."
+          }
+        ],
+        "observedAt": "2026-11-17T18:12:32.256Z"
+      },
+      "letterLayout": {
+        "unit": "word",
+        "slotCount": 10,
+        "tiles": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "e"
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "T"
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "a"
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "r"
+          },
+          {
+            "key": "4",
+            "position": 5,
+            "text": "e"
+          },
+          {
+            "key": "5",
+            "position": 6,
+            "text": "u"
+          },
+          {
+            "key": "6",
+            "position": 7,
+            "text": "m"
+          },
+          {
+            "key": "7",
+            "position": 8,
+            "text": "p"
+          },
+          {
+            "key": "8",
+            "position": 9,
+            "text": "t"
+          },
+          {
+            "key": "9",
+            "position": 10,
+            "text": "r"
+          }
+        ]
+      }
+    },
+    {
+      "id": "question:28996",
+      "sourceId": "28996",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 50%;",
+      "contentKey": "59a54780ca4949518cf74b69d5a78991fead82504adc8de79362513f3a284722",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum befindet sich das Wolframtarget in einem massiven Kupferblock?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum befindet sich das Wolframtarget in einem massiven Kupferblock?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kupfer bündelt die Elektronen allein durch seine elektrische Strahlung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kupfer ersetzt die Vakuumhülle der Röntgenröhre."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Kupferblock soll die Wärme am Wolframtarget speichern und die Temperatur erhöhen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kupfer leitet die Wärme vom Target ab und reduziert das Risiko des Schmelzens."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e25b1f44f032f67fc00a8d599d92be7b445c3aae058967d8c0661568bb29373f",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Kupfer bündelt die Elektronen allein durch seine elektrische Strahlung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kupfer bündelt die Elektronen allein durch seine elektrische Strahlung."
+            }
+          ]
+        },
+        {
+          "id": "061c4967b8502b7cf3f49127a134780bf5e369109eab4591590c4e31bf36fd61",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Kupfer ersetzt die Vakuumhülle der Röntgenröhre.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kupfer ersetzt die Vakuumhülle der Röntgenröhre."
+            }
+          ]
+        },
+        {
+          "id": "813d694568051e47e1e93ac74ae9f9a94517cc5569e8a7aa988c1757274cb666",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Der Kupferblock soll die Wärme am Wolframtarget speichern und die Temperatur erhöhen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Kupferblock soll die Wärme am Wolframtarget speichern und die Temperatur erhöhen."
+            }
+          ]
+        },
+        {
+          "id": "2d233e04ae95823c49f80c86519315825d74b77bdc7aff251ea45e7141109fd6",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Kupfer leitet die Wärme vom Target ab und reduziert das Risiko des Schmelzens.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kupfer leitet die Wärme vom Target ab und reduziert das Risiko des Schmelzens."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "2d233e04ae95823c49f80c86519315825d74b77bdc7aff251ea45e7141109fd6"
+        ],
+        "explanation": "Die besondere Wärmeleitfähigkeit von Kupfer schützt das Target.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die besondere Wärmeleitfähigkeit von Kupfer schützt das Target."
+          }
+        ],
+        "observedAt": "2026-11-17T18:12:14.197Z"
+      }
+    },
+    {
+      "id": "question:28999",
+      "sourceId": "28999",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "80d694c52144497b72fede3c153e07e1ce624251198ff8ce5ed95ba829b6b2fa",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie verbessert ein schräg angeordnetes stationäres Anodentarget die Schärfe?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie verbessert ein schräg angeordnetes stationäres Anodentarget die Schärfe?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die reale Anodenfläche wird durch die Neigung auf null verkleinert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein größerer tatsächlicher Brennfleck (z. B. 1 × 3 mm) projiziert sich als kleinerer effektiver Brennfleck (z. B. 1 × 1 mm), während die Wärme auf der größeren Fläche verteilt wird."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die schräge Fläche senkt die Temperatur, ohne den effektiven Brennfleck zu beeinflussen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der effektive Fokus ist immer größer als die tatsächliche Elektronenauftrefffläche."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "3f1783e3d9f5224e11b0672d8155bf3e2527359a1a58736d25f7685eccdc1030",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Die reale Anodenfläche wird durch die Neigung auf null verkleinert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die reale Anodenfläche wird durch die Neigung auf null verkleinert."
+            }
+          ]
+        },
+        {
+          "id": "d1f47e40fdd0c57a7b930d8db584192360b61416124cdd6a8eb5aed3bfd56b38",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ein größerer tatsächlicher Brennfleck (z. B. 1 × 3 mm) projiziert sich als kleinerer effektiver Brennfleck (z. B. 1 × 1 mm), während die Wärme auf der größeren Fläche verteilt wird.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein größerer tatsächlicher Brennfleck (z. B. 1 × 3 mm) projiziert sich als kleinerer effektiver Brennfleck (z. B. 1 × 1 mm), während die Wärme auf der größeren Fläche verteilt wird."
+            }
+          ]
+        },
+        {
+          "id": "893373d3b968d20ecdc8953448072a5be4fea29947a837a03c61c94d3b073374",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die schräge Fläche senkt die Temperatur, ohne den effektiven Brennfleck zu beeinflussen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die schräge Fläche senkt die Temperatur, ohne den effektiven Brennfleck zu beeinflussen."
+            }
+          ]
+        },
+        {
+          "id": "c7bb005ab65821b80e24c51c182afcc34f21c22d79b519a472071f8aa581badc",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Der effektive Fokus ist immer größer als die tatsächliche Elektronenauftrefffläche.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der effektive Fokus ist immer größer als die tatsächliche Elektronenauftrefffläche."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d1f47e40fdd0c57a7b930d8db584192360b61416124cdd6a8eb5aed3bfd56b38"
+        ],
+        "explanation": "Das Linienfokusprinzip kombiniert wirksame kleine Quelle und große Wärmeaufnahmefläche.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das Linienfokusprinzip kombiniert wirksame kleine Quelle und große Wärmeaufnahmefläche."
+          }
+        ],
+        "observedAt": "2026-11-17T18:12:21.261Z"
+      }
+    },
+    {
+      "id": "question:29002",
+      "sourceId": "29002",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "f404b7221645799bb690664504c49f8a5c5ceb08cff9893782faa7c3d4e5d2dc",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Muss eine Drehanode aufgrund der Rotation zwangsläufig unschärfer als eine stationäre Anode abbilden?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Muss eine Drehanode aufgrund der Rotation zwangsläufig unschärfer als eine stationäre Anode abbilden?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ja, der Röntgenquellpunkt muss während der Aufnahme so groß wie die gesamte Scheibe sein."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ja, die Rotation erzeugt generell eine zweite geometrische Quelle."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nein, weil Drehanoden überhaupt keine Wärme erzeugen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nein. Bei jedem Zeitpunkt entstehen Photonen von einem kleinen Fleck; die Rotation verteilt lediglich Wärme über ein größeres Targetareal."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ee70808adc7f8380f0d67bbb9d154bdcfda9c554104238f051856053379bcf36",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ja, der Röntgenquellpunkt muss während der Aufnahme so groß wie die gesamte Scheibe sein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ja, der Röntgenquellpunkt muss während der Aufnahme so groß wie die gesamte Scheibe sein."
+            }
+          ]
+        },
+        {
+          "id": "86cf7a59116a03607d25e5976b0068549063e74455eb4ab8546e2cb2531ffe78",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ja, die Rotation erzeugt generell eine zweite geometrische Quelle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ja, die Rotation erzeugt generell eine zweite geometrische Quelle."
+            }
+          ]
+        },
+        {
+          "id": "0dacd0ba76c122a16acd14e9cbfc38922529cf729396265d21997226f615f214",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nein, weil Drehanoden überhaupt keine Wärme erzeugen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nein, weil Drehanoden überhaupt keine Wärme erzeugen."
+            }
+          ]
+        },
+        {
+          "id": "fd22a679b70d9193ed20144f11abb581782aaa1aeac39cc314e8d61814431cda",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nein. Bei jedem Zeitpunkt entstehen Photonen von einem kleinen Fleck; die Rotation verteilt lediglich Wärme über ein größeres Targetareal.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nein. Bei jedem Zeitpunkt entstehen Photonen von einem kleinen Fleck; die Rotation verteilt lediglich Wärme über ein größeres Targetareal."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "fd22a679b70d9193ed20144f11abb581782aaa1aeac39cc314e8d61814431cda"
+        ],
+        "explanation": "Die Rotation verteilt die thermische Last, ohne zwingend den effektiven Brennfleck zu vergrößern.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Rotation verteilt die thermische Last, ohne zwingend den effektiven Brennfleck zu vergrößern."
+          }
+        ],
+        "observedAt": "2026-11-17T18:12:35.649Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:3b89342fe4f96d144ff66acc2b67aa259d86d0e693cfe8328685583fb3930901",
+      "at": "2026-11-17T18:11:00.881Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:0697bd005dd9c13d7dcfe126d17f940e07eb0abf9d261f694d9bf1bede963ac3",
+      "at": "2026-11-17T18:11:02.996Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28988",
+      "at": "2026-11-17T18:11:04.615Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28992",
+      "at": "2026-11-17T18:11:36.763Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28996",
+      "at": "2026-11-17T18:12:08.734Z",
+      "progress": "width: 50%;"
+    },
+    {
+      "stepId": "question:28999",
+      "at": "2026-11-17T18:12:15.824Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:29002",
+      "at": "2026-11-17T18:12:22.879Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:28992",
+      "at": "2026-11-17T18:12:30.228Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:29002",
+      "at": "2026-11-17T18:12:33.894Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

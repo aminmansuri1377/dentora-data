@@ -1,0 +1,1240 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1598/lesson.json",
+  "id": "1598",
+  "title": "Lektion 3: Patientendosis durch Indikationsstellung und Technik vermindern",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "334",
+    "title": "Einheit 26: Strahlenschutz und Dosimetrie",
+    "position": 26
+  },
+  "position": 3,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:d0320de3f0866be6d337b14f3733270f733b4ca935ba66e6b9232bb350127669",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "ca0f2051593a5942dcac5a235aeb6a5eaa9f4b66e2e272ccc34d1195c5823387",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Drei grundlegende Strahlenschutzprinzipien"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Rechtfertigung:** Der erwartete diagnostische **Nutzen muss potenzielle Schäden überwiegen**. **Optimierung (ALARA):** Unnötige Expositionen bei Patienten und Personal durch vernünftige Maßnahmen vermeiden; diagnostisch ausreichende Bildqualität beibehalten. **Dosisbegrenzung:** Schützt **beruflich exponierte Personen und Öffentlichkeit**, nicht die individuell gerechtfertigte medizinische Diagnostik durch einen allgemeinen Patientenjahreswert."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die günstigste und wirksamste Strahlenschutzmaßnahme ist eine **klinisch begründete Auswahl der Untersuchungen**; unnötige Aufnahmen nicht durchführen und verfügbare Voraufnahmen berücksichtigen. Bei konventionellem Film ist **E-/F-Speed** etwa **zweimal empfindlicher** als **D-Speed** und benötigt im historischen Vergleich ungefähr die **halbe Exposition** bei geeigneter diagnostischer Qualität. Langsame D-Filme sollten nach der Quelle nicht mehr routinemäßig verwendet werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Rechteckkollimation** beschränkt den Röntgenstrahl geometrisch näher auf die Rezeptorfläche. Der Text vergleicht bei Rundkollimation einen zulässigen maximalen Felddurchmesser von **7 cm an der Haut** mit einem Film der Größe **2 (3,2 × 4,1 cm)**: Der kreisförmige Bereich ist etwa **dreimal so groß**. Rechteckkollimation vermindert nach der Quelle die Exposition bis zu **fünffach**, die bestrahlte Hautfläche ungefähr **60 %**, Streustrahlung und Bildschleier und teils die Schilddrüsenexposition. Alle relativen Werte sind protokollabhängig."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-3-5.webp",
+              "alt": "Einfluss von Fokus-Haut-Abstand und Kollimation auf das exponierte Gewebevolumen",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/c09c342c1d5f8a0a1fbf28599f7d159c6bbeaedd7f3fb66719033f7f184fd5e3.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Einfluss von Fokus-Haut-Abstand und Kollimation auf das exponierte Gewebevolumen"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 3.5)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:d0408dec556fe4cab00f6755460714c43701eec498d26d0571cd39857e60fa8d",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "1d33e8a5decc6ca5716fd1d3804ac714e3ffa0feb7d00dceab3fae8078567fe8",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Rezeptorhalter, kVp, Wiederholungsaufnahmen und digitale Technik"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Rezeptorhalter mit externen Ausrichthilfen** erleichtern parallele Technik, Zentrierung und korrekte Strahlenrichtung. Sie können **Cone Cuts**, geometrische Verzerrung und Wiederholungsaufnahmen verringern. Bei der Paralleltechnik kann der Rezeptor weiter vom Zahn entfernt liegen; daher kann ein längerer Fokus-Rezeptor-Abstand zur Geometrie erforderlich sein."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Röhrenspannung:** Die Quelle nennt für viele intraorale Geräte **60–70 kVp**. Unter sonst vergleichbaren Bedingungen erzeugt niedrigeres kVp **mehr Bildkontrast, aber häufig höhere benötigte Hautdosis**; höheres kVp erhöht Durchdringung und kann die benötigte Belichtung senken, führt aber zu geringerem Subjektkontrast. Zu niedrige Spannung ist keine allgemeine Dosisoptimierung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Belichtungstechnik** muss auf den verwendeten Sensor/Film abgestimmt sein: Unter- und Überbelichtung, Cone Cuts, falsche Ausrichtung, Bildfehler und mangelnde Betrachtungsbedingungen erhöhen die Wiederholungsrate; **jede Wiederholung verursacht zusätzliche Dosis**. Auch chemische Filmverarbeitung und digitaler Empfängerdynamikbereich können Fehler maskieren oder neue Probleme hervorrufen. Bei CBCT müssen Indikation, **Field of View**, Auflösung und Untersuchungsprotokoll auf die diagnostische Aufgabe beschränkt bleiben."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Vermeidung unnötiger Wiederholungen ist oft ebenso wichtig wie die Verringerung der Dosis einer einzelnen Aufnahme."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-3-6.webp",
+              "alt": "Rechteckkollimation und Verringerung der bestrahlten Fläche",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/8474006877a1f4046e0129ee4b117388be1c65efdf0a06ca471d4e9a6df8c174.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Rechteckkollimation und Verringerung der bestrahlten Fläche"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 3.6)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28721",
+      "sourceId": "28721",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "284750b73cbbf9323da1ba560972c9755bc169e7b33523d48ae48fa5be4a6829",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche drei Grundprinzipien des Strahlenschutzes nennt die Quelle?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche drei Grundprinzipien des Strahlenschutzes nennt die Quelle?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Rechtfertigung der Untersuchung, Optimierung nach ALARA und Dosisbegrenzung für Beruf/Öffentlichkeit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Kollimation, Filtration und Bildnachverarbeitung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Patientenwahl, Gerätewahl und Aufnahmezeit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich getrennte Schutzpflichten für Patient, Personal und Öffentlichkeit."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "32a14004e9dbf941dfc366d2f33a721ab8f09bd621d1cb8bc45f85b69c9ddf58",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Rechtfertigung der Untersuchung, Optimierung nach ALARA und Dosisbegrenzung für Beruf/Öffentlichkeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Rechtfertigung der Untersuchung, Optimierung nach ALARA und Dosisbegrenzung für Beruf/Öffentlichkeit."
+            }
+          ]
+        },
+        {
+          "id": "9dce37e5931718cb7284e1e2b5fd0da05b2603f2f1663c7b9ad48ed0a38e218e",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur Kollimation, Filtration und Bildnachverarbeitung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Kollimation, Filtration und Bildnachverarbeitung."
+            }
+          ]
+        },
+        {
+          "id": "7a3982c506c2d2b3601e38a5fe7c2dd57f546f6baa1b318efb41ac06e44454f5",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur Patientenwahl, Gerätewahl und Aufnahmezeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Patientenwahl, Gerätewahl und Aufnahmezeit."
+            }
+          ]
+        },
+        {
+          "id": "fad0154330c31cdead39ed5bcb3fae03863c9b1f9073b67ed063886f3a69ccc9",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ausschließlich getrennte Schutzpflichten für Patient, Personal und Öffentlichkeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich getrennte Schutzpflichten für Patient, Personal und Öffentlichkeit."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "32a14004e9dbf941dfc366d2f33a721ab8f09bd621d1cb8bc45f85b69c9ddf58"
+        ],
+        "explanation": "Zuerst fragen, ob die Aufnahme nötig ist, dann die Durchführung optimieren und rechtliche Grenzwerte für nichtmedizinische Exposition berücksichtigen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Zuerst fragen, ob die Aufnahme nötig ist, dann die Durchführung optimieren und rechtliche Grenzwerte für nichtmedizinische Exposition berücksichtigen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:52:22.673Z"
+      }
+    },
+    {
+      "id": "question:28724",
+      "sourceId": "28724",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "41eaaefacca14c944613afba1b9252f23bcb9cf79df8f35b2d7ee178531145d1",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welchen Vorteil besitzt E-/F-Speed-Film gegenüber D-Speed-Film?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welchen Vorteil besitzt E-/F-Speed-Film gegenüber D-Speed-Film?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide Filmgeschwindigkeiten sind identisch."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "D-Speed benötigt nur die halbe Exposition von E-/F-Speed."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Er ist ungefähr doppelt so empfindlich und benötigt ungefähr die halbe Exposition bei vergleichbarer Bildqualität."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "E-/F-Speed verliert grundsätzlich so viel Kontrast, dass er nur zum Screening geeignet ist."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "caf8599652b3df56f9db97c6d8d9425140ecffe2ceeabbf4560baa3d5eae9678",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Beide Filmgeschwindigkeiten sind identisch.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide Filmgeschwindigkeiten sind identisch."
+            }
+          ]
+        },
+        {
+          "id": "44af8d4f70a0ff4c63e46ac68384c6ccbc95e460bd9885cab76247acebdbc26d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "D-Speed benötigt nur die halbe Exposition von E-/F-Speed.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "D-Speed benötigt nur die halbe Exposition von E-/F-Speed."
+            }
+          ]
+        },
+        {
+          "id": "55880e4d4ec807d2f5d12704711612ab77f5d4ed1a06afecff9ade36b9dabc9e",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Er ist ungefähr doppelt so empfindlich und benötigt ungefähr die halbe Exposition bei vergleichbarer Bildqualität.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Er ist ungefähr doppelt so empfindlich und benötigt ungefähr die halbe Exposition bei vergleichbarer Bildqualität."
+            }
+          ]
+        },
+        {
+          "id": "f495afecc5fab7fed939dbaecfbb1198da6faabe0c6e36cc026bb7ad32bbe36b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "E-/F-Speed verliert grundsätzlich so viel Kontrast, dass er nur zum Screening geeignet ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "E-/F-Speed verliert grundsätzlich so viel Kontrast, dass er nur zum Screening geeignet ist."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "55880e4d4ec807d2f5d12704711612ab77f5d4ed1a06afecff9ade36b9dabc9e"
+        ],
+        "explanation": "Der alte langsamere D-Film sollte nach Quelle nicht routinemäßig eingesetzt werden.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der alte langsamere D-Film sollte nach Quelle nicht routinemäßig eingesetzt werden."
+          }
+        ],
+        "observedAt": "2026-11-17T17:52:29.809Z"
+      }
+    },
+    {
+      "id": "question:28729",
+      "sourceId": "28729",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "18c98e98cc8db84aee6596bc4fd194669cafa01f4bef6ecdf83468763ae25398",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was ist geometrisch problematisch an einem runden intraoralen Strahlenfeld?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was ist geometrisch problematisch an einem runden intraoralen Strahlenfeld?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein rundes Strahlenfeld deckt immer exakt die Sensorfläche ab."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Rundfeld von maximal 7 cm Hautdurchmesser hat ungefähr dreimal die Fläche eines Rezeptors der Größe 2 (3,2 × 4,1 cm)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es ist kleiner als das rechteckige Bildempfängerfeld."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Es vermindert durch die größere Fläche automatisch die Patientendosis."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "c5ee878ee334e485e16629bf4a92e139985cecece007c2630a5e841161e3e004",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ein rundes Strahlenfeld deckt immer exakt die Sensorfläche ab.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein rundes Strahlenfeld deckt immer exakt die Sensorfläche ab."
+            }
+          ]
+        },
+        {
+          "id": "b8d0f11199c5cd5c6e7c657c276b78f1567044725008def1f9698dea90116d64",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ein Rundfeld von maximal 7 cm Hautdurchmesser hat ungefähr dreimal die Fläche eines Rezeptors der Größe 2 (3,2 × 4,1 cm).",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Rundfeld von maximal 7 cm Hautdurchmesser hat ungefähr dreimal die Fläche eines Rezeptors der Größe 2 (3,2 × 4,1 cm)."
+            }
+          ]
+        },
+        {
+          "id": "608c248b6e544540468047b071bcff78aac6beb6d57b9b1ae3bb218066721666",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Es ist kleiner als das rechteckige Bildempfängerfeld.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es ist kleiner als das rechteckige Bildempfängerfeld."
+            }
+          ]
+        },
+        {
+          "id": "cba904c8342a4cc5505f2cb23046687999cba305b51f3f02887ab195909dcdff",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Es vermindert durch die größere Fläche automatisch die Patientendosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Es vermindert durch die größere Fläche automatisch die Patientendosis."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "cba904c8342a4cc5505f2cb23046687999cba305b51f3f02887ab195909dcdff"
+        ],
+        "explanation": "Die unnötig große bestrahlte Fläche lässt sich durch Rechteckkollimation begrenzen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die unnötig große bestrahlte Fläche lässt sich durch Rechteckkollimation begrenzen."
+          }
+        ],
+        "observedAt": "2026-11-17T17:52:36.989Z"
+      }
+    },
+    {
+      "id": "question:28731",
+      "sourceId": "28731",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 71.4286%;",
+      "contentKey": "1fb3d3ec69a64b698b8e2fccf1e6ba38337dbd1f98b3160f9f2a02cec9045aec",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Vorteile bieten Rezeptorhalter mit Ausrichthilfen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Vorteile bieten Rezeptorhalter mit Ausrichthilfen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie erhöhen zwangsläufig die Anzahl unbrauchbarer Aufnahmen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie machen einen korrekt gerichteten Zentralstrahl unnötig."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie können nur bei digitaler Bildgebung genutzt werden und haben keinen geometrischen Vorteil."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weniger Cone Cuts, geometrische Verzerrungen und vermeidbare Wiederholungen; bessere Ausrichtung bei paralleler Technik."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8f10165796c2175d00d9b85a1ac36fc54b9231387e90ac4f9d17d5404e6b3423",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie erhöhen zwangsläufig die Anzahl unbrauchbarer Aufnahmen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie erhöhen zwangsläufig die Anzahl unbrauchbarer Aufnahmen."
+            }
+          ]
+        },
+        {
+          "id": "9b8382e81c6d410908b86686f1f3808b0832b8fbdc7371964b4c7e38da0355ac",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie machen einen korrekt gerichteten Zentralstrahl unnötig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie machen einen korrekt gerichteten Zentralstrahl unnötig."
+            }
+          ]
+        },
+        {
+          "id": "4ef89ba50285fc7764ab32b3e2be3da3b2ea0055a29a3935adad0e2cbb57fce6",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Sie können nur bei digitaler Bildgebung genutzt werden und haben keinen geometrischen Vorteil.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie können nur bei digitaler Bildgebung genutzt werden und haben keinen geometrischen Vorteil."
+            }
+          ]
+        },
+        {
+          "id": "7e3b743333b73d7734b2c1d5fe26dd9f120a58a64449d93f60c14f36af3785e0",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weniger Cone Cuts, geometrische Verzerrungen und vermeidbare Wiederholungen; bessere Ausrichtung bei paralleler Technik.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weniger Cone Cuts, geometrische Verzerrungen und vermeidbare Wiederholungen; bessere Ausrichtung bei paralleler Technik."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "9b8382e81c6d410908b86686f1f3808b0832b8fbdc7371964b4c7e38da0355ac"
+        ],
+        "explanation": "Bessere Positionierung senkt die Wiederholungsrate.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bessere Positionierung senkt die Wiederholungsrate."
+          }
+        ],
+        "observedAt": "2026-11-17T17:52:44.224Z"
+      }
+    },
+    {
+      "id": "question:28733",
+      "sourceId": "28733",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 85.7143%;",
+      "contentKey": "1c13a5971a93fad1d0d6b70303c6d954973f946fb8e08e13361997988596f294",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie beschreibt die Quelle das Verhältnis zwischen kVp, Patientendosis und Bildkontrast?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie beschreibt die Quelle das Verhältnis zwischen kVp, Patientendosis und Bildkontrast?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Niedrigeres kVp: höherer Kontrast, aber oft höhere Patientendosis; höheres kVp: geringerer Kontrast und geringere erforderliche Exposition; oft 60–70 kVp intraoral."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Geringeres kVp senkt stets gleichzeitig Dosis und Kontrast."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Höheres kVp erhöht in jedem Fall die Dosis und zugleich den Kontrast."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "kVp beeinflusst nur Schärfe, nicht Dosis oder Kontrast."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "57e6645909f188261a78fe1d0eca6eeed21e9bda7f9e845f70c2e505a284bffd",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Niedrigeres kVp: höherer Kontrast, aber oft höhere Patientendosis; höheres kVp: geringerer Kontrast und geringere erforderliche Exposition; oft 60–70 kVp intraoral.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Niedrigeres kVp: höherer Kontrast, aber oft höhere Patientendosis; höheres kVp: geringerer Kontrast und geringere erforderliche Exposition; oft 60–70 kVp intraoral."
+            }
+          ]
+        },
+        {
+          "id": "c95b959e9eaae62ce04455b7aa30ac3ea30a496c8788f5a17f80e1dab0050968",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Geringeres kVp senkt stets gleichzeitig Dosis und Kontrast.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Geringeres kVp senkt stets gleichzeitig Dosis und Kontrast."
+            }
+          ]
+        },
+        {
+          "id": "b2107318247d07ed7f44df457877d3c03f738204a199cc4afcec1f7169593a5e",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Höheres kVp erhöht in jedem Fall die Dosis und zugleich den Kontrast.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Höheres kVp erhöht in jedem Fall die Dosis und zugleich den Kontrast."
+            }
+          ]
+        },
+        {
+          "id": "a72d5462f222b20c92ecf4ca2c9d5db13b005f315e0f4209f51f1d0296fbfd2c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "kVp beeinflusst nur Schärfe, nicht Dosis oder Kontrast.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "kVp beeinflusst nur Schärfe, nicht Dosis oder Kontrast."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "c95b959e9eaae62ce04455b7aa30ac3ea30a496c8788f5a17f80e1dab0050968"
+        ],
+        "explanation": "Die Belichtungssteuerung benötigt einen indikationsgerechten Kompromiss.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Belichtungssteuerung benötigt einen indikationsgerechten Kompromiss."
+          }
+        ],
+        "observedAt": "2026-11-17T17:52:51.399Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:d0320de3f0866be6d337b14f3733270f733b4ca935ba66e6b9232bb350127669",
+      "at": "2026-11-17T17:51:43.949Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:d0408dec556fe4cab00f6755460714c43701eec498d26d0571cd39857e60fa8d",
+      "at": "2026-11-17T17:51:46.057Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:28721",
+      "at": "2026-11-17T17:51:47.675Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:28724",
+      "at": "2026-11-17T17:52:24.293Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:28729",
+      "at": "2026-11-17T17:52:31.425Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:28731",
+      "at": "2026-11-17T17:52:38.608Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:28733",
+      "at": "2026-11-17T17:52:45.840Z",
+      "progress": "width: 85.7143%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

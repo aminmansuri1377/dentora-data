@@ -1,0 +1,2965 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/1575/lesson.json",
+  "id": "1575",
+  "title": "Lektion 5: Gesamtwiederholung – DVT-Hardware, Artefakte und indikationsgerechte Auswahl",
+  "specialtyKey": "578cf1df5257e51f",
+  "chapter": {
+    "id": "329",
+    "title": "Einheit 22: DVT/CBCT – Artefakte und Modalitätswahl",
+    "position": 22
+  },
+  "position": 5,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:0d1a3265210ae1ea35d42dd5028a4571e057eb78526e0463aa3884a88294db24",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "bdf2668c793ce67b63ae058312d9b8b8ed8e4b61afd7d730c3fd812bdc20d015",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# DVT- und MDCT-Vergleich im Prüfungsschema"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Entstehung:** DVT aus angiographischen Anwendungen ab den 1980ern; dentale Produkte ab Ende der 1990er. **DVT:** stationärer Patient, **C-Bogen** mit gegensätzlicher Röhre/Flachpanel, **Kegelstrahl** für das Gesamtvolumen, mehrere Hundert Basisbilder über **180–360°**, ideales Vollkreissampling **360°**. Mehr Bilder verbessern Qualität, können aber Dosis erhöhen. **Scanzeit** (erste bis letzte Projektion) ist nicht **Expositionszeit**; gepulste Strahlung spart aktive Belichtung. Historische Lagerung: **80 % stehend, 17 % sitzend, 3 % liegend**. Kopfbewegungen vermeiden. Quelle **80–120 kVp**, **1–32 mA**, Festanode, kleiner Brennfleck; Flatpanel aus **CsI und a-Si-TFT**, meist **14 bit**."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**FOV/Optimierung:** Zylindrisch oder zahnformangepasstes Reuleaux-FOV. **Stitching** verdoppelt Bestrahlung in überlappenden Abschnitten; **Detektoroffset** kann periphere Qualität beeinträchtigen; **elektronisches Cropping** ersetzt nicht mechanische Kollimation. Kleineres FOV reduziert Streuung und meist Dosis; die historische Quelle nennt **25–66 %**. Voxelverkleinerung verbessert Details, führt aber zu weniger Photonen pro Voxel und eventuell höherem Dosisbedarf. **mA** wirkt annähernd proportional auf Dosis, **kVp** deutlich; im Ausgangstext etwa **Dosisverdopplung pro zusätzlichen 10 kVp** bei sonst gleichen Einstellungen. **Teilwinkel und weniger Projektionen** sparen Zeit/Dosis, können Aliasing und Rauschen steigern; **MAR/MAC** sind ergänzende Korrekturansätze."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Artefaktgruppen:** Intrinsisch **Streustrahlung, Partial-Volume, Kegelstrahleffekt**; verfahrensbedingt **Moiré durch Unterabtastung, Ringartefakte durch Detektorkalibrierung, Doppelkonturen durch Geometriefehler**; induziert **Beam Hardening, Cupping, metallbedingte dunkle Bänder**; patientenbedingt **Doppelkonturen durch Bewegung**. Gegenmaßnahmen: echte Akquisitionsvoxelgröße prüfen, Ziel zentral positionieren, Detektor kalibrieren, störendes Metall entfernen, Kopf stabilisieren und ausreichend kurze Scans auswählen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**MDCT gegenüber DVT:** MDCT ist größer/teurer, meist schneller, mit besserem **Weichteilkontrast**, weniger Rauschen und typischerweise höherer Dosis; DVT eignet sich besonders für **feine zahn-/knochenbezogene Details**. Historische Beispiele: MDCT **0,65 mSv** (Standard), **0,18** (Low-dose); DVT begrenzt **0,05**, maxillofazial **0,10**, kraniofazial **0,12–0,15 mSv**. Solche Zahlen sind **geräte- und protokollabhängig**. **Spezielle diagnostische Indikation** und **kleinstes ausreichendes FOV** haben Vorrang vor pauschaler Gerätepräferenz. **Schädelbasis axial entlang Frankfurter Horizontalebene**, dentoalveoläre Region entlang Okklusionsebene, Einzelzähne entlang der Zahnachse rekonstruieren."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/rad-fig-9-16.webp",
+              "alt": "Scannerbedingte ring- und kreisförmige Artefakte",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/29b00535cc99fbc43ccc35fded78c7f86477e194a60ec98b54abd26e79fcba80.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Scannerbedingte ring- und kreisförmige Artefakte"
+                },
+                {
+                  "tag": "span",
+                  "attributes": {
+                    "dir": "ltr"
+                  },
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "(White & Pharoah. Oral Radiology, 9th ed. — Fig. 9.16)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:28080",
+      "sourceId": "28080",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 6.66667%;",
+      "contentKey": "006b0a17fe9635a326d90fc381a397cbec2fbb5360e867021c255bf1fdb3b928",
+      "position": 2,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche CBCT-Geometrie und Patientenbewegung stimmen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche CBCT-Geometrie und Patientenbewegung stimmen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein pyramiden-/kegelförmig divergierender Strahl, jedoch weder Gerät noch Patient bewegen sich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Fächerstrahl mit Patiententischbewegung wie beim Spiral-MDCT."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Parallelstrahl mit rotierendem Patienten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ein Kegelstrahl auf gegenüberliegendes Flachpanel; Patient bleibt fest, Röhre/Detektor drehen um das Zentrum des Volumens."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4cf28b4e547a289a408cca8d9fa2203202d5a72785fad8f8ee0c8bb93714dbdd",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ein pyramiden-/kegelförmig divergierender Strahl, jedoch weder Gerät noch Patient bewegen sich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein pyramiden-/kegelförmig divergierender Strahl, jedoch weder Gerät noch Patient bewegen sich."
+            }
+          ]
+        },
+        {
+          "id": "cefe4c15956f527977f39433ce05358e633a7532c56a82bbcb929c40052e5454",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ein Fächerstrahl mit Patiententischbewegung wie beim Spiral-MDCT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Fächerstrahl mit Patiententischbewegung wie beim Spiral-MDCT."
+            }
+          ]
+        },
+        {
+          "id": "333e223acfc0e6afb5a3afef93259d43f6a90a7d2bf898b5854f7a5276b1335a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Ein Parallelstrahl mit rotierendem Patienten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Parallelstrahl mit rotierendem Patienten."
+            }
+          ]
+        },
+        {
+          "id": "160bdb970634a9ea05addc08910e8a6962c7d22bc5ebf157d5004bd009a78738",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Ein Kegelstrahl auf gegenüberliegendes Flachpanel; Patient bleibt fest, Röhre/Detektor drehen um das Zentrum des Volumens.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ein Kegelstrahl auf gegenüberliegendes Flachpanel; Patient bleibt fest, Röhre/Detektor drehen um das Zentrum des Volumens."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "160bdb970634a9ea05addc08910e8a6962c7d22bc5ebf157d5004bd009a78738"
+        ],
+        "explanation": "Der Patient wird während der Drehprojektionen nicht kontinuierlich durch eine Gantry verschoben.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der Patient wird während der Drehprojektionen nicht kontinuierlich durch eine Gantry verschoben."
+          }
+        ],
+        "observedAt": "2026-11-17T17:27:47.394Z"
+      }
+    },
+    {
+      "id": "question:28082",
+      "sourceId": "28082",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 13.3333%;",
+      "contentKey": "0b55eb3884ea0182b84a8f6dc02010d6240d171f9cc86c2ca8ab5f321e35408e",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welchen Rotationswinkel und welche Änderung durch Stitching nennt die Quellübersicht?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welchen Rotationswinkel und welche Änderung durch Stitching nennt die Quellübersicht?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Immer exakt 360°, Stitching gleichzeitig ohne Zusatzrotation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stets 90°, beim Stitching 180°."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Idealerweise 360°, Teilrotation ungefähr 180–270°; mehrere Stitching-Scans zusammen bis 720° oder mehr."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Rotationswinkel bleibt beim Stitching stets unverändert."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8b67e850b9b4a747065f1ea16a0d9845016e745572669b8fc3225767b1c1d09b",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Immer exakt 360°, Stitching gleichzeitig ohne Zusatzrotation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Immer exakt 360°, Stitching gleichzeitig ohne Zusatzrotation."
+            }
+          ]
+        },
+        {
+          "id": "2a048f9707a0c5915abfb6128d820c6fd0925ba2625c8b6cd251ffd6e5703ed6",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Stets 90°, beim Stitching 180°.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Stets 90°, beim Stitching 180°."
+            }
+          ]
+        },
+        {
+          "id": "fb83a62ed6ecf839b0deaeab50cbb4916e4b8abe7f5d0fa21ac7168ed750cce3",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Idealerweise 360°, Teilrotation ungefähr 180–270°; mehrere Stitching-Scans zusammen bis 720° oder mehr.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Idealerweise 360°, Teilrotation ungefähr 180–270°; mehrere Stitching-Scans zusammen bis 720° oder mehr."
+            }
+          ]
+        },
+        {
+          "id": "60b7302d5ea1afaa1153feba7e44057a0e02e557d46eacd296bf11a629136618",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Der Rotationswinkel bleibt beim Stitching stets unverändert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Rotationswinkel bleibt beim Stitching stets unverändert."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "fb83a62ed6ecf839b0deaeab50cbb4916e4b8abe7f5d0fa21ac7168ed750cce3"
+        ],
+        "explanation": "Zwei volle Rotationen können zusammen 720° ergeben.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Zwei volle Rotationen können zusammen 720° ergeben."
+          }
+        ],
+        "observedAt": "2026-11-17T17:27:50.914Z"
+      }
+    },
+    {
+      "id": "question:28087",
+      "sourceId": "28087",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 20%;",
+      "contentKey": "f5b78fa96cc562f0f464db0a1e67bb220900e0564e474c820950e6343f94db64",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Weshalb wird die DVT-Röntgenquelle häufig gepulst?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Weshalb wird die DVT-Röntgenquelle häufig gepulst?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur zur Röhrenchonung, ohne Einfluss auf Belichtungszeit."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Zur Synchronisation mit der Detektorauslesung; tatsächliche Expositionszeit kann deutlich kürzer als gesamte Scanzeit sein."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Um jedes Photon in monoenergetische Strahlung umzuwandeln."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DVT muss immer kontinuierlich bestrahlen, Pulse sind unmöglich."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "4ab51c78928d0e32b608e0dfd8c7f50609364db36fcf427f8f9c9128d430dc87",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur zur Röhrenchonung, ohne Einfluss auf Belichtungszeit.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur zur Röhrenchonung, ohne Einfluss auf Belichtungszeit."
+            }
+          ]
+        },
+        {
+          "id": "0ebf15fb63386d7a8f3b03599ff896dae549ef63e03508aca764f92abfccedef",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Zur Synchronisation mit der Detektorauslesung; tatsächliche Expositionszeit kann deutlich kürzer als gesamte Scanzeit sein.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Zur Synchronisation mit der Detektorauslesung; tatsächliche Expositionszeit kann deutlich kürzer als gesamte Scanzeit sein."
+            }
+          ]
+        },
+        {
+          "id": "be22ec3f51b8816e5b01f2502521578617841234e21b627745fd643a798058b0",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Um jedes Photon in monoenergetische Strahlung umzuwandeln.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Um jedes Photon in monoenergetische Strahlung umzuwandeln."
+            }
+          ]
+        },
+        {
+          "id": "5711d239ad7b9545eda50b61cc18a112c21ccb5ad680483673da55ea5b185615",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "DVT muss immer kontinuierlich bestrahlen, Pulse sind unmöglich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DVT muss immer kontinuierlich bestrahlen, Pulse sind unmöglich."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "0ebf15fb63386d7a8f3b03599ff896dae549ef63e03508aca764f92abfccedef"
+        ],
+        "explanation": "Pausen zwischen Belichtungsimpulsen reduzieren die aktive Strahlenexposition.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Pausen zwischen Belichtungsimpulsen reduzieren die aktive Strahlenexposition."
+          }
+        ],
+        "observedAt": "2026-11-17T17:27:54.467Z"
+      }
+    },
+    {
+      "id": "question:28089",
+      "sourceId": "28089",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 26.6667%;",
+      "contentKey": "55c1629b2f13e391565ca863b8b791421c83ef719508d8deffbdca2681628493",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie erweitern Stitching und lateraler Offset das FOV und welche Nachteile haben sie?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie erweitern Stitching und lateraler Offset das FOV und welche Nachteile haben sie?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie ändern nur die Monitoransicht ohne echte Akquisition."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stitching nutzt parallele Detektoren ohne höhere Dosis, Offset nur Softwareextrapolation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide erzeugen ohne Nachteile beliebig große einheitliche Volumina."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Stitching verbindet mehrere überlappende Volumina mit doppelter Exposition im Übergang; Offset verschiebt Detektor/Strahl asymmetrisch und kann ungleichmäßige zentrale/periphere Bildqualität erzeugen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8504c1cbfd1d60aee9e1e666a6d845c252bec96ae6c1dd06d687b002eea62075",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Sie ändern nur die Monitoransicht ohne echte Akquisition.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie ändern nur die Monitoransicht ohne echte Akquisition."
+            }
+          ]
+        },
+        {
+          "id": "bd684e92aeec0663af549c4a9cc57f2c596e785917108e6f5750993c89145bea",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Stitching nutzt parallele Detektoren ohne höhere Dosis, Offset nur Softwareextrapolation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Stitching nutzt parallele Detektoren ohne höhere Dosis, Offset nur Softwareextrapolation."
+            }
+          ]
+        },
+        {
+          "id": "675839f541b866e99812402f13598dcf591d4911859292094eac2d8766c525f4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide erzeugen ohne Nachteile beliebig große einheitliche Volumina.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide erzeugen ohne Nachteile beliebig große einheitliche Volumina."
+            }
+          ]
+        },
+        {
+          "id": "ed65c36ed09f50497cbfa7d9ecc567e3a6bd7319796498ad09b19b7027c5206b",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Stitching verbindet mehrere überlappende Volumina mit doppelter Exposition im Übergang; Offset verschiebt Detektor/Strahl asymmetrisch und kann ungleichmäßige zentrale/periphere Bildqualität erzeugen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Stitching verbindet mehrere überlappende Volumina mit doppelter Exposition im Übergang; Offset verschiebt Detektor/Strahl asymmetrisch und kann ungleichmäßige zentrale/periphere Bildqualität erzeugen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ed65c36ed09f50497cbfa7d9ecc567e3a6bd7319796498ad09b19b7027c5206b"
+        ],
+        "explanation": "Die Verfahren haben unterschiedliche anatomische und dosimetrische Nachteile.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Verfahren haben unterschiedliche anatomische und dosimetrische Nachteile."
+          }
+        ],
+        "observedAt": "2026-11-17T17:27:58.016Z"
+      }
+    },
+    {
+      "id": "question:28092",
+      "sourceId": "28092",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 33.3333%;",
+      "contentKey": "face10aa7e8fdec054718065721aff2a7f6b80990038fd69fa397541f70a2963",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Folgen können kleinere Dixel auf DVT-Rauschen und Dosis haben?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Folgen können kleinere Dixel auf DVT-Rauschen und Dosis haben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Kleinere Dixel sammeln immer mehr Photonen und senken die Dosis."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie beeinflussen ausschließlich Dateigröße."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Der Detektorbezug hat keine Wirkung auf die Auflösung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Weniger Photonen pro Element führen zu mehr Rauschen, sodass höhere Ortsauflösung eventuell mehr Exposition benötigt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ea58fe3f65ef0e85be542d46affe5a81b0103365f77ad365f58ecd244fd25e21",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Kleinere Dixel sammeln immer mehr Photonen und senken die Dosis.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Kleinere Dixel sammeln immer mehr Photonen und senken die Dosis."
+            }
+          ]
+        },
+        {
+          "id": "d18c85e0d7ae71450a5d47162dbd55ce696e6843950bd1adc7db78feeca290b7",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Sie beeinflussen ausschließlich Dateigröße.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie beeinflussen ausschließlich Dateigröße."
+            }
+          ]
+        },
+        {
+          "id": "5f67a59092e818607feeac3d1b2776e0384cc92fed2f44df8cf4f784d5465107",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Der Detektorbezug hat keine Wirkung auf die Auflösung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Der Detektorbezug hat keine Wirkung auf die Auflösung."
+            }
+          ]
+        },
+        {
+          "id": "0a0fe42f6fc1d843b368a89b201a00fa42aacd7e6bd0dc38fb8672a33129f884",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Weniger Photonen pro Element führen zu mehr Rauschen, sodass höhere Ortsauflösung eventuell mehr Exposition benötigt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Weniger Photonen pro Element führen zu mehr Rauschen, sodass höhere Ortsauflösung eventuell mehr Exposition benötigt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "0a0fe42f6fc1d843b368a89b201a00fa42aacd7e6bd0dc38fb8672a33129f884"
+        ],
+        "explanation": "Nominelle Auflösung ist nicht automatisch bessere diagnostische Bildqualität.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Nominelle Auflösung ist nicht automatisch bessere diagnostische Bildqualität."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:01.559Z"
+      }
+    },
+    {
+      "id": "question:28096",
+      "sourceId": "28096",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 40%;",
+      "contentKey": "ef70314a4772c2331a6bc938fb54394dcec849d00d47fb4268de8d90e5e811b2",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Wege zu kürzerer Aufnahmezeit und welcher Qualitätsunterschied werden beschrieben?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Wege zu kürzerer Aufnahmezeit und welcher Qualitätsunterschied werden beschrieben?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur mA und kVp senken, immer ohne Qualitätsverlust."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur Projektionszahl vermindern, Qualität bleibt gleich."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur schneller rotieren, ohne andere Auswirkungen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Frame Rate erhöhen, Projektionszahl verringern oder Rotationsbogen verkürzen; die höhere Frame Rate liefert im Quellvergleich die beste Bildqualität, die beiden anderen können Rauschen erhöhen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "6d9d2483cb4453079b543ed1ba391fc346f5544ea21ff73a6931508ee8f8a09e",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Nur mA und kVp senken, immer ohne Qualitätsverlust.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur mA und kVp senken, immer ohne Qualitätsverlust."
+            }
+          ]
+        },
+        {
+          "id": "8076be5ef8c747a3e599a1aab41aaa4ae6ac222c9211859af9023f1e5887d220",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Nur Projektionszahl vermindern, Qualität bleibt gleich.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur Projektionszahl vermindern, Qualität bleibt gleich."
+            }
+          ]
+        },
+        {
+          "id": "b166aa186196045ecdabd252649d61b3e807de6a213ba67cfd438f618a923bd7",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Nur schneller rotieren, ohne andere Auswirkungen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur schneller rotieren, ohne andere Auswirkungen."
+            }
+          ]
+        },
+        {
+          "id": "d2e76d6164fcad2d94d2c47772fec4f23bb01f04cc053167765b26db89859f4e",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Frame Rate erhöhen, Projektionszahl verringern oder Rotationsbogen verkürzen; die höhere Frame Rate liefert im Quellvergleich die beste Bildqualität, die beiden anderen können Rauschen erhöhen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Frame Rate erhöhen, Projektionszahl verringern oder Rotationsbogen verkürzen; die höhere Frame Rate liefert im Quellvergleich die beste Bildqualität, die beiden anderen können Rauschen erhöhen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d2e76d6164fcad2d94d2c47772fec4f23bb01f04cc053167765b26db89859f4e"
+        ],
+        "explanation": "Der niedrigdosisorientierte Zeitgewinn hat häufig eine Gegenleistung in Samplingdichte.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Der niedrigdosisorientierte Zeitgewinn hat häufig eine Gegenleistung in Samplingdichte."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:05.211Z"
+      }
+    },
+    {
+      "id": "question:28097",
+      "sourceId": "28097",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 46.6667%;",
+      "contentKey": "bb326c8129c734220b604a5c60efa041c368a341a40e7f4daa8b22e1f5f9bd7c",
+      "position": 8,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Artefakte entstehen auch bei ruhigem Patienten ohne Metall und ohne Gerätefehler?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Artefakte entstehen auch bei ruhigem Patienten ohne Metall und ohne Gerätefehler?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Strahlenaufhärtung, Bewegung und Ringartefakt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Streustrahlung, Partial-Volume-Effekt und Kegelstrahleffekt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Fehlausrichtung und metallbedingtes Cupping."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Defekte DICOM-Datei und dead pixels."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ff87f35050963d4883749378708ed44cfdf09c2f8060f1c9e69cea8a4066ac33",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Strahlenaufhärtung, Bewegung und Ringartefakt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Strahlenaufhärtung, Bewegung und Ringartefakt."
+            }
+          ]
+        },
+        {
+          "id": "296e8b17c28b4524093b6c260c0684e2db402c6505cc07c8918565b6e114930c",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Streustrahlung, Partial-Volume-Effekt und Kegelstrahleffekt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Streustrahlung, Partial-Volume-Effekt und Kegelstrahleffekt."
+            }
+          ]
+        },
+        {
+          "id": "e553667a6f05e856487fd32e6bad298477a177107e1f63ef06351889a23f9291",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Fehlausrichtung und metallbedingtes Cupping.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Fehlausrichtung und metallbedingtes Cupping."
+            }
+          ]
+        },
+        {
+          "id": "46572e081399a77d12a34f4d365b55f1e997f60179bf30c06a51eadb5caf0c45",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Defekte DICOM-Datei und dead pixels.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Defekte DICOM-Datei und dead pixels."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "296e8b17c28b4524093b6c260c0684e2db402c6505cc07c8918565b6e114930c"
+        ],
+        "explanation": "Die intrinsischen Effekte hängen an Geometrie und Detektion.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die intrinsischen Effekte hängen an Geometrie und Detektion."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:08.749Z"
+      }
+    },
+    {
+      "id": "question:28101",
+      "sourceId": "28101",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 53.3333%;",
+      "contentKey": "4efd3f8dc8652cb9fd8341706035d6f4fd9db22b8af0609ee8f5719be056a6d4",
+      "position": 9,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was verursacht Ringartefakte bzw. scannerbedingte Doppelkonturen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was verursacht Ringartefakte bzw. scannerbedingte Doppelkonturen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ringartefakte durch Kopfrotation, Doppelkonturen ausschließlich durch Metall."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ringe durch Detektordefekte/Kalibrierung, Doppelkonturen durch Fehljustierung von Röhre und Detektor."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beides ausschließlich durch Unterabtastung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beides ausschließlich durch zu große Voxel."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "e32c216f7eddf5d683ac0e6624d7c480d30396eeee42b4fe2588025ab9b296c3",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ringartefakte durch Kopfrotation, Doppelkonturen ausschließlich durch Metall.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ringartefakte durch Kopfrotation, Doppelkonturen ausschließlich durch Metall."
+            }
+          ]
+        },
+        {
+          "id": "735eb9256cd600885b8287fbd6ac1988ec6303427540b19f359124acb367597b",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Ringe durch Detektordefekte/Kalibrierung, Doppelkonturen durch Fehljustierung von Röhre und Detektor.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ringe durch Detektordefekte/Kalibrierung, Doppelkonturen durch Fehljustierung von Röhre und Detektor."
+            }
+          ]
+        },
+        {
+          "id": "41abec490b4cc62149e267f589a5cc5552706f12daa4f30576e3ab716084e880",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beides ausschließlich durch Unterabtastung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beides ausschließlich durch Unterabtastung."
+            }
+          ]
+        },
+        {
+          "id": "bd481772e1e9dc93e62daafddc917dee0c9dec2af1114ebc9c01322c769b829c",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Beides ausschließlich durch zu große Voxel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beides ausschließlich durch zu große Voxel."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "735eb9256cd600885b8287fbd6ac1988ec6303427540b19f359124acb367597b"
+        ],
+        "explanation": "Ein an mehreren Patienten gleich auftretender Fehler spricht für Wartungsbedarf.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Ein an mehreren Patienten gleich auftretender Fehler spricht für Wartungsbedarf."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:12.305Z"
+      }
+    },
+    {
+      "id": "question:28104",
+      "sourceId": "28104",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 60%;",
+      "contentKey": "9599337657b2eb34c15080dcac47f7c53f2b830fa3eb4d2abc78360e17af2d51",
+      "position": 10,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Was hilft gegen Strahlenaufhärtung, auch wenn Metall außerhalb der rekonstruierten Zielregion liegt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was hilft gegen Strahlenaufhärtung, auch wenn Metall außerhalb der rekonstruierten Zielregion liegt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Ausschließlich Kernelwechsel nach dem Scan."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Größeres FOV, Schmuck behalten und Zahnreihen geschlossen halten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "kVp so weit wie möglich reduzieren, jede Kollimation unnötig."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "FOV und Lagerung optimieren, Zahnreihen trennen und entfernbares Metall abnehmen; außerhalb des dargestellten Volumens gelegene Metalle können trotzdem im Strahlenweg liegen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8a0b7c298178edeff373f6c8ccce5ebc4ac282a261ac59ded0ffc1705596ad49",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Ausschließlich Kernelwechsel nach dem Scan.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Ausschließlich Kernelwechsel nach dem Scan."
+            }
+          ]
+        },
+        {
+          "id": "d288b958534554c93922cbe942ab185b954f9f47d6cca393584665c13c53802c",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Größeres FOV, Schmuck behalten und Zahnreihen geschlossen halten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Größeres FOV, Schmuck behalten und Zahnreihen geschlossen halten."
+            }
+          ]
+        },
+        {
+          "id": "9758603cc1dce4208f9a1bfb313b77f70d23ac52e6fb4b5dc0e610670a0a7480",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "kVp so weit wie möglich reduzieren, jede Kollimation unnötig.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "kVp so weit wie möglich reduzieren, jede Kollimation unnötig."
+            }
+          ]
+        },
+        {
+          "id": "2897fca0e07541a3b81fcb889a2fe7f07698776bce00919dfffe36d2a4ef9e04",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "FOV und Lagerung optimieren, Zahnreihen trennen und entfernbares Metall abnehmen; außerhalb des dargestellten Volumens gelegene Metalle können trotzdem im Strahlenweg liegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "FOV und Lagerung optimieren, Zahnreihen trennen und entfernbares Metall abnehmen; außerhalb des dargestellten Volumens gelegene Metalle können trotzdem im Strahlenweg liegen."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "2897fca0e07541a3b81fcb889a2fe7f07698776bce00919dfffe36d2a4ef9e04"
+        ],
+        "explanation": "Die Rekonstruktionsgrenze ist nicht identisch mit dem gesamten Strahlenweg.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Rekonstruktionsgrenze ist nicht identisch mit dem gesamten Strahlenweg."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:15.835Z"
+      }
+    },
+    {
+      "id": "question:28106",
+      "sourceId": "28106",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 66.6667%;",
+      "contentKey": "a252bd0afea2c2901a9264f1bf82205d067b7a93aa0edff5e2ef5e83ad2d1fa5",
+      "position": 11,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Warum ist DVT praxistauglicher als klassische MDCT?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Warum ist DVT praxistauglicher als klassische MDCT?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DVT hat größere Hochleistungsgeneratoren und braucht mehr Raum."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MDCT ist größer und historisch 10–20-mal teurer, benötigt hohe Röhrenleistung und Spiralmechanik; DVT besitzt oft einen einfacheren panoramaröntgenähnlichen Generator."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide benötigen stets gleiche Räumlichkeiten und Generatoren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DVT ist wegen einer Drehanode und hoher Röhrenleistung aufwändiger als MDCT."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "b3fd346bf476602fce6d8646308115b5eb1e8eb162bbc7ae81381af701db5b08",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "DVT hat größere Hochleistungsgeneratoren und braucht mehr Raum.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DVT hat größere Hochleistungsgeneratoren und braucht mehr Raum."
+            }
+          ]
+        },
+        {
+          "id": "782533b27c3a290e90c2ae37b804f5a3ba5c36bfe4952411c8ee66ae3cdfa6bb",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "MDCT ist größer und historisch 10–20-mal teurer, benötigt hohe Röhrenleistung und Spiralmechanik; DVT besitzt oft einen einfacheren panoramaröntgenähnlichen Generator.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MDCT ist größer und historisch 10–20-mal teurer, benötigt hohe Röhrenleistung und Spiralmechanik; DVT besitzt oft einen einfacheren panoramaröntgenähnlichen Generator."
+            }
+          ]
+        },
+        {
+          "id": "f9a12489e5afcf0452eb8e2dab1547ed64b9be618d2f7b7b0f6ae12c8725562f",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide benötigen stets gleiche Räumlichkeiten und Generatoren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide benötigen stets gleiche Räumlichkeiten und Generatoren."
+            }
+          ]
+        },
+        {
+          "id": "9ce9437eb2db2c4f08aef1b09d18e6d4bb6a2e8d6d12d95bb99ce596ce1ec960",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "DVT ist wegen einer Drehanode und hoher Röhrenleistung aufwändiger als MDCT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DVT ist wegen einer Drehanode und hoher Röhrenleistung aufwändiger als MDCT."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "782533b27c3a290e90c2ae37b804f5a3ba5c36bfe4952411c8ee66ae3cdfa6bb"
+        ],
+        "explanation": "Dies sind historische Markt- und Gerätebeispiele, keine aktuelle Kostentabelle.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Dies sind historische Markt- und Gerätebeispiele, keine aktuelle Kostentabelle."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:19.398Z"
+      }
+    },
+    {
+      "id": "question:28110",
+      "sourceId": "28110",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 73.3333%;",
+      "contentKey": "aefb73e035bbe20e721811b9778642203e309918520d90300f300c4d54efbeee",
+      "position": 12,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche nominellen räumlichen Auflösungen und Anwendungsfälle werden genannt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche nominellen räumlichen Auflösungen und Anwendungsfälle werden genannt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide hängen allein von der Monitorauflösung ab."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MDCT 0,076 mm, DVT kann niemals unter 0,4 mm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Beide sind immer auf 1 mm begrenzt."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MDCT etwa 0,5 mm, DVT bei großem FOV 0,4 mm, hochauflösend 0,076–0,125 mm für PDL, Wurzelkanalmorphologie, Resorption, Ankylose und Fraktur."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "12cd0bdd558ac62ecc9a9c86666492d32b1d129b915e8b23c59a3c7be23bf0b0",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Beide hängen allein von der Monitorauflösung ab.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide hängen allein von der Monitorauflösung ab."
+            }
+          ]
+        },
+        {
+          "id": "991ba9c7283b7394a0627a75f6cc59ce7ca512d69bbf0f563965da0426b853e3",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "MDCT 0,076 mm, DVT kann niemals unter 0,4 mm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MDCT 0,076 mm, DVT kann niemals unter 0,4 mm."
+            }
+          ]
+        },
+        {
+          "id": "d536a07b6a23e82fcfd8e38ec26c68aec46af893cc2554d3587480dde0c9d22a",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Beide sind immer auf 1 mm begrenzt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Beide sind immer auf 1 mm begrenzt."
+            }
+          ]
+        },
+        {
+          "id": "f7ef96037badbb86db1be4fdc662a8a7714d6a8562c8a000dd3746fa16de86df",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "MDCT etwa 0,5 mm, DVT bei großem FOV 0,4 mm, hochauflösend 0,076–0,125 mm für PDL, Wurzelkanalmorphologie, Resorption, Ankylose und Fraktur.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MDCT etwa 0,5 mm, DVT bei großem FOV 0,4 mm, hochauflösend 0,076–0,125 mm für PDL, Wurzelkanalmorphologie, Resorption, Ankylose und Fraktur."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "f7ef96037badbb86db1be4fdc662a8a7714d6a8562c8a000dd3746fa16de86df"
+        ],
+        "explanation": "DVT kann für feine dentale Details im geeigneten FOV überlegen sein.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "DVT kann für feine dentale Details im geeigneten FOV überlegen sein."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:22.937Z"
+      }
+    },
+    {
+      "id": "question:28112",
+      "sourceId": "28112",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 80%;",
+      "contentKey": "625a42b0e8b35c2d6f01310899bbbdacfc94073722396b82f482698e89c5aaf8",
+      "position": 13,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein Patient hat eine intraossäre Läsion, der Kollege empfiehlt grundsätzlich MDCT. Was ist richtig?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Patient hat eine intraossäre Läsion, der Kollege empfiehlt grundsätzlich MDCT. Was ist richtig?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Allein das Patientenalter entscheidet."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "MDCT ist bei jeder Läsion grundsätzlich überlegen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Modalität richtet sich nach dem diagnostischen Ziel: für viele intraossäre Fragen DVT, bei möglicher Weichteilbeteiligung MDCT für Kontrastauflösung und gegebenenfalls Kontrastmittel."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Nur die anatomische Größe entscheidet und kleine Regionen erfordern MDCT."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "ec65e9c8e60769c828eaa34e8facc80521f9b6ba4787f5da65a65e4c3bc7db4a",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Allein das Patientenalter entscheidet.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Allein das Patientenalter entscheidet."
+            }
+          ]
+        },
+        {
+          "id": "fa9838145aa3c4ddfc8338fb40a913ee5a50c2654ea2afeae433be9c7294b55d",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "MDCT ist bei jeder Läsion grundsätzlich überlegen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "MDCT ist bei jeder Läsion grundsätzlich überlegen."
+            }
+          ]
+        },
+        {
+          "id": "75c52f410420f8227bc67d4c1345afcce3a6bf9986d04ea30e6da1eb5eac2634",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die Modalität richtet sich nach dem diagnostischen Ziel: für viele intraossäre Fragen DVT, bei möglicher Weichteilbeteiligung MDCT für Kontrastauflösung und gegebenenfalls Kontrastmittel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Modalität richtet sich nach dem diagnostischen Ziel: für viele intraossäre Fragen DVT, bei möglicher Weichteilbeteiligung MDCT für Kontrastauflösung und gegebenenfalls Kontrastmittel."
+            }
+          ]
+        },
+        {
+          "id": "8592cba899d053f576d885e6210fd34e9b61a9a7bf6f8c00ae16684b00f49e31",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Nur die anatomische Größe entscheidet und kleine Regionen erfordern MDCT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Nur die anatomische Größe entscheidet und kleine Regionen erfordern MDCT."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "75c52f410420f8227bc67d4c1345afcce3a6bf9986d04ea30e6da1eb5eac2634"
+        ],
+        "explanation": "Hoher Weichteilkontrast und hohe räumliche Detailauflösung sind unterschiedliche Stärken.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Hoher Weichteilkontrast und hohe räumliche Detailauflösung sind unterschiedliche Stärken."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:26.295Z"
+      }
+    },
+    {
+      "id": "question:28115",
+      "sourceId": "28115",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 86.6667%;",
+      "contentKey": "5eb81bcd7775a8f255e10a1ccc646fe262dc7afb482e3174c33e8d811a999936",
+      "position": 14,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Zuordnung Artefakt – Zeichen – Maßnahme ist korrekt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Zuordnung Artefakt – Zeichen – Maßnahme ist korrekt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Partial Volume → Stufen/dünne Kortikalislücken → kleinere echte Voxel; Kegelstrahl → peripheres V → Ziel zentral; Unterabtastung → Moiré → mehr Winkel; Ringe → Kalibration; Bewegung → Doppelkonturen → Kopffixation/kurzer Scan."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Partial Volume → Doppelkonturen; Kegelstrahl → zentrale Moiré; Ringe → peripheres V."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Artefakte haben dasselbe Bildzeichen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Alle Artefakte benötigen einen Scannerwechsel."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "172766a9a15e5245906ade11e08394933e04c2fa33804a473bc6e42b43851988",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Partial Volume → Stufen/dünne Kortikalislücken → kleinere echte Voxel; Kegelstrahl → peripheres V → Ziel zentral; Unterabtastung → Moiré → mehr Winkel; Ringe → Kalibration; Bewegung → Doppelkonturen → Kopffixation/kurzer Scan.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Partial Volume → Stufen/dünne Kortikalislücken → kleinere echte Voxel; Kegelstrahl → peripheres V → Ziel zentral; Unterabtastung → Moiré → mehr Winkel; Ringe → Kalibration; Bewegung → Doppelkonturen → Kopffixation/kurzer Scan."
+            }
+          ]
+        },
+        {
+          "id": "518497afd3334ad41310b959ee18ddf6bccd71037a57681689d8a867b2392d0c",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Partial Volume → Doppelkonturen; Kegelstrahl → zentrale Moiré; Ringe → peripheres V.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Partial Volume → Doppelkonturen; Kegelstrahl → zentrale Moiré; Ringe → peripheres V."
+            }
+          ]
+        },
+        {
+          "id": "03475a0540da0131b3711e4aded97b8c4acffe1f3b7990021456e6dee297d166",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Alle Artefakte haben dasselbe Bildzeichen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Artefakte haben dasselbe Bildzeichen."
+            }
+          ]
+        },
+        {
+          "id": "e3582a08135d6246dc2958ddb1f9dbb4ba9b55aa646c1432282cfca3fc1d297a",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Alle Artefakte benötigen einen Scannerwechsel.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Alle Artefakte benötigen einen Scannerwechsel."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "172766a9a15e5245906ade11e08394933e04c2fa33804a473bc6e42b43851988"
+        ],
+        "explanation": "Scannerfehljustierung kann ebenfalls Doppelkonturen erzeugen, bei mehreren Patienten wäre sie wiederholt sichtbar.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Scannerfehljustierung kann ebenfalls Doppelkonturen erzeugen, bei mehreren Patienten wäre sie wiederholt sichtbar."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:30.360Z"
+      }
+    },
+    {
+      "id": "question:21499",
+      "sourceId": "21499",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 93.3333%;",
+      "contentKey": "55b0c44fbd08c0d26622ca3410c57c29122ad2703682d73a1bed6b0da7477159",
+      "position": 15,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Wie wird die axiale MPR zur Untersuchung der Schädelbasis ausgerichtet?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Wie wird die axiale MPR zur Untersuchung der Schädelbasis ausgerichtet?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Parallel zur Okklusionsebene."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Parallel zur Frankfurter Horizontalebene."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Entlang der Zahnwurzelachsen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Senkrecht zum posterioren Alveolarkamm."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "05ed715c39f5940076bfafab5d5d2d0a101f4fb2def3303863dbaf1fa9e74ae3",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Parallel zur Okklusionsebene.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Parallel zur Okklusionsebene."
+            }
+          ]
+        },
+        {
+          "id": "ac9fdb349a890763b6ee79a5d8a7fe0d772bd87add92d7141cc339548894ce98",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Parallel zur Frankfurter Horizontalebene.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Parallel zur Frankfurter Horizontalebene."
+            }
+          ]
+        },
+        {
+          "id": "c5d93bef5944984503e282d43716b2d5f11d2af348007b16bf57a25127380092",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Entlang der Zahnwurzelachsen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Entlang der Zahnwurzelachsen."
+            }
+          ]
+        },
+        {
+          "id": "ed809684e28f6c6e280361388b3bd55b1253c2f7ef583decebb6084f83cf9efe",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Senkrecht zum posterioren Alveolarkamm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Senkrecht zum posterioren Alveolarkamm."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "ac9fdb349a890763b6ee79a5d8a7fe0d772bd87add92d7141cc339548894ce98"
+        ],
+        "explanation": "Die Zielstruktur bestimmt die Referenzebene: Schädelbasis – Frankfurter Horizontale.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Die Zielstruktur bestimmt die Referenzebene: Schädelbasis – Frankfurter Horizontale."
+          }
+        ],
+        "observedAt": "2026-11-17T17:28:37.985Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:0d1a3265210ae1ea35d42dd5028a4571e057eb78526e0463aa3884a88294db24",
+      "at": "2026-11-17T17:27:43.829Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "question:28080",
+      "at": "2026-11-17T17:27:45.469Z",
+      "progress": "width: 6.66667%;"
+    },
+    {
+      "stepId": "question:28082",
+      "at": "2026-11-17T17:27:48.998Z",
+      "progress": "width: 13.3333%;"
+    },
+    {
+      "stepId": "question:28087",
+      "at": "2026-11-17T17:27:52.534Z",
+      "progress": "width: 20%;"
+    },
+    {
+      "stepId": "question:28089",
+      "at": "2026-11-17T17:27:56.086Z",
+      "progress": "width: 26.6667%;"
+    },
+    {
+      "stepId": "question:28092",
+      "at": "2026-11-17T17:27:59.625Z",
+      "progress": "width: 33.3333%;"
+    },
+    {
+      "stepId": "question:28096",
+      "at": "2026-11-17T17:28:03.196Z",
+      "progress": "width: 40%;"
+    },
+    {
+      "stepId": "question:28097",
+      "at": "2026-11-17T17:28:06.830Z",
+      "progress": "width: 46.6667%;"
+    },
+    {
+      "stepId": "question:28101",
+      "at": "2026-11-17T17:28:10.366Z",
+      "progress": "width: 53.3333%;"
+    },
+    {
+      "stepId": "question:28104",
+      "at": "2026-11-17T17:28:13.943Z",
+      "progress": "width: 60%;"
+    },
+    {
+      "stepId": "question:28106",
+      "at": "2026-11-17T17:28:17.465Z",
+      "progress": "width: 66.6667%;"
+    },
+    {
+      "stepId": "question:28110",
+      "at": "2026-11-17T17:28:21.001Z",
+      "progress": "width: 73.3333%;"
+    },
+    {
+      "stepId": "question:28112",
+      "at": "2026-11-17T17:28:24.400Z",
+      "progress": "width: 80%;"
+    },
+    {
+      "stepId": "question:28115",
+      "at": "2026-11-17T17:28:27.919Z",
+      "progress": "width: 86.6667%;"
+    },
+    {
+      "stepId": "question:21499",
+      "at": "2026-11-17T17:28:31.999Z",
+      "progress": "width: 93.3333%;"
+    },
+    {
+      "stepId": "question:21499",
+      "at": "2026-11-17T17:28:36.094Z",
+      "progress": "width: 93.75%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}

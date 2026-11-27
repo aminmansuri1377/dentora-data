@@ -1,0 +1,1435 @@
+{
+  "schemaVersion": 3,
+  "id": "825",
+  "sourceUrl": "https://app.dentigoapp.com/fa/lesson/825",
+  "title": "Lektion 2: DVT/CBCT – Voxel, Gesichtsfeld, Dosis und Artefakte",
+  "specialtyKey": "78ca0ae0dc2a400f",
+  "specialtyName": "Implantatchirurgie",
+  "chapterId": "180",
+  "chapterTitle": "Kapitel 4: Radiologische Diagnostik und DVT/CBCT",
+  "chapterPosition": 4,
+  "lessonPosition": 2,
+  "runId": "2026-11-17T05-56-36-484Z",
+  "startedAt": "2026-11-17T06:13:55.095Z",
+  "updatedAt": "2026-11-17T06:14:51.936Z",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "theory:8b142fa492ce60eaf926a6a1526060a0b8473cee255f1626ea5db4fbd000986a",
+      "position": 1,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 0%;",
+      "questionType": "unknown",
+      "title": "Lektion 2: DVT/CBCT – Voxel, Gesichtsfeld, Dosis und Artefakte",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Voxel und Field of View – zwei Entscheidungen vor der Aufnahme"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "DVT/CBCT-Daten bestehen aus **Voxel (Volumenpixeln)**. Ein **isotropes Voxel** hat in drei Achsen die gleiche Ausdehnung und erlaubt räumlich gleichskalierte Rekonstruktionen; bei **anisotropen** Voxeln variieren die Abmessungen nach Richtung."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Voxelwert repräsentiert Bildabschwächung bzw. einen **Grauwert**, bei klinischer CT meist mit **Hounsfield Units (HU)** ausgedrückt, wobei **Wasser = 0 HU** ist. **CBCT-Grauwerte sind jedoch nicht notwendigerweise mit den standardisierten HU einer medizinischen Mehrzeilen-CT gleichzusetzen.** Knochendichteangaben aus CBCT müssen geräte- und artefaktabhängig interpretiert werden."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Das **Field of View (FOV)** ist das untersuchte Volumen und hängt unter anderem von Detektorgröße, Strahlengeometrie und Kollimation ab. Geräte bieten kleine, mittlere und große FOVs. Je größer der Bereich, desto mehr Anatomie und mögliche **Zufallsbefunde** müssen diagnostisch beurteilt werden, häufig bei zusätzlicher Strahlenexposition. Deshalb ist das **kleinste klinisch ausreichende Gesichtsfeld** zu wählen."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/if27-4cc9e0ce7f6e2ec7.webp",
+              "alt": "Vergleich isotroper und anisotroper Voxel und Volumendaten",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/6a5e917ea7d294fb7533134b8b6e2ac8c231435ef2dec1edbc018d90277f4e1a.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Isotrope Voxel (links) versus anisotrope (rechts): bei isotropen Voxeln sind die Abmessungen in drei Richtungen gleich. Quelle: Misch’s Contemporary Implant Dentistry, 4. Aufl., Kap. 11, Abb. 11.12"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:c9d619af9af34bb97e94eadc78a78b3c3e6592ce349d6ece8f77c49cf29dc04b",
+      "position": 2,
+      "kind": "theory",
+      "sourceQuestionId": null,
+      "sourceStepId": null,
+      "sourceProgress": "width: 14.2857%;",
+      "questionType": "unknown",
+      "title": "Lektion 2: DVT/CBCT – Voxel, Gesichtsfeld, Dosis und Artefakte",
+      "prompt": "",
+      "content": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Dosisoptimierung und vier typische Artefakte"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die **effektive Dosis (µSv)** dient als strahlenbiologisches Risikomaß. Der Operateur kann die Exposition durch vier Parameter beeinflussen: **FOV, Röhrenspannung (kVp), Röhrenstrom (mA)** und **Scanzeit** bzw. Aufnahmeprotokoll. Die Bildhelligkeit im Viewer nach der Aufnahme ändert die bereits applizierte Dosis nicht."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Zu den wichtigen DVT-Artefakten gehören: **Beam Hardening** (Strahlenaufhärtung) mit scheinbaren Radioluzenzen nahe Metall/Implantat, **Streak-Artefakte** durch metallische Restaurationen, **Bewegungsartefakte** bei Patientenbewegung und **Rauschen** mit körnigem Bildeindruck."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine in 3D gerenderte **Knochendehiszenz** kann durch Segmentierung oder Artefaktbildung vorgetäuscht sein. Ein anschauliches 3D-Bild ist keine Garantie für morphologische Wahrheit. Jede DVT benötigt eine **rechtfertigende klinische Indikation**; „geringe Dosis“ bedeutet nicht „kein Risiko“. Befunde sollen im diagnostisch relevanten Roh-/Schnittdatenkontext bestätigt werden."
+            }
+          ]
+        },
+        {
+          "tag": "figure",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "img",
+              "src": "https://app.dentigoapp.com/storage/slides/attachments/if28-b7b36281e63ae952.webp",
+              "alt": "Axialschnitt mit ausgeprägten Streak-Artefakten durch Metallrestaurationen",
+              "attributes": {
+                "width": "",
+                "height": ""
+              },
+              "assetPath": "assets/d8f6f19663a25094469d572a2e750e7d85211ff6bf26ac5b3a1c14a296ced8ca.webp"
+            },
+            {
+              "tag": "figcaption",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "text",
+                  "text": "Streak-Artefakte durch Metall können Bildregionen uninterpretierbar machen. Quelle: Misch’s Contemporary Implant Dentistry, 4. Aufl., Kap. 11, Abb. 11.16 und 11.17"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:10921",
+      "position": 3,
+      "kind": "question",
+      "sourceQuestionId": "10921",
+      "sourceStepId": null,
+      "sourceProgress": "width: 28.5714%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT/CBCT – Voxel, Gesichtsfeld, Dosis und Artefakte",
+      "prompt": "Was zeichnet isotrope Voxel aus und weshalb sind sie vorteilhaft?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was zeichnet isotrope Voxel aus und weshalb sind sie vorteilhaft?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "In allen drei Richtungen gleiche Ausdehnung, wodurch Rekonstruktionen in unterschiedlichen Ebenen maßstabsgetreu möglich sind."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie sind vertikal gestreckt, damit Nervenabstände genauer werden."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie sind farbig und kodieren Dichte durch Farbe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Sie entstehen ausschließlich bei sehr großem FOV."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "In allen drei Richtungen gleiche Ausdehnung, wodurch Rekonstruktionen in unterschiedlichen Ebenen maßstabsgetreu möglich sind.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "In allen drei Richtungen gleiche Ausdehnung, wodurch Rekonstruktionen in unterschiedlichen Ebenen maßstabsgetreu möglich sind."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Sie sind vertikal gestreckt, damit Nervenabstände genauer werden.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie sind vertikal gestreckt, damit Nervenabstände genauer werden."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Sie sind farbig und kodieren Dichte durch Farbe.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie sind farbig und kodieren Dichte durch Farbe."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Sie entstehen ausschließlich bei sehr großem FOV.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Sie entstehen ausschließlich bei sehr großem FOV."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "0"
+        ],
+        "correctOptionHashes": [
+          "de48a701ac0bcdcdd03740b87cfcac6f7b1f16b686fb90c490980ef812f9ea35"
+        ],
+        "correctOptionTexts": [
+          "In allen drei Richtungen gleiche Ausdehnung, wodurch Rekonstruktionen in unterschiedlichen Ebenen maßstabsgetreu möglich sind."
+        ],
+        "explanation": "Isotrop bedeutet gleiche Voxelabmessungen in x-, y- und z-Richtung.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Isotrop bedeutet gleiche Voxelabmessungen in x-, y- und z-Richtung."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "In allen drei Richtungen gleiche Ausdehnung, wodurch Rekonstruktionen in unterschiedlichen Ebenen maßstabsgetreu möglich sind.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "In allen drei Richtungen gleiche Ausdehnung, wodurch Rekonstruktionen in unterschiedlichen Ebenen maßstabsgetreu möglich sind."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Sie sind vertikal gestreckt, damit Nervenabstände genauer werden.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie sind vertikal gestreckt, damit Nervenabstände genauer werden."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Sie sind farbig und kodieren Dichte durch Farbe.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie sind farbig und kodieren Dichte durch Farbe."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Sie entstehen ausschließlich bei sehr großem FOV.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Sie entstehen ausschließlich bei sehr großem FOV."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T06:14:22.307Z"
+      }
+    },
+    {
+      "id": "question:10924",
+      "position": 4,
+      "kind": "question",
+      "sourceQuestionId": "10924",
+      "sourceStepId": null,
+      "sourceProgress": "width: 42.8571%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT/CBCT – Voxel, Gesichtsfeld, Dosis und Artefakte",
+      "prompt": "Was beschreibt das Field of View (FOV) bei der DVT?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Was beschreibt das Field of View (FOV) bei der DVT?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Zahl der vom Viewer erzeugten Schichten."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Helligkeit im Betrachtungsprogramm."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Das aufgenommene Volumen, abhängig unter anderem von Detektor und Kollimation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die kortikale Dicke des Patienten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Die Zahl der vom Viewer erzeugten Schichten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Zahl der vom Viewer erzeugten Schichten."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Die Helligkeit im Betrachtungsprogramm.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Helligkeit im Betrachtungsprogramm."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Das aufgenommene Volumen, abhängig unter anderem von Detektor und Kollimation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Das aufgenommene Volumen, abhängig unter anderem von Detektor und Kollimation."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Die kortikale Dicke des Patienten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die kortikale Dicke des Patienten."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "1d87b707576b45cbb9e596102848ecc25db60dfdfc87f46ce812ce80064f50cd"
+        ],
+        "correctOptionTexts": [
+          "Das aufgenommene Volumen, abhängig unter anderem von Detektor und Kollimation."
+        ],
+        "explanation": "Das Gesichtsfeld bestimmt, welche Region untersucht wird und beeinflusst die Dosis.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Das Gesichtsfeld bestimmt, welche Region untersucht wird und beeinflusst die Dosis."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Die Zahl der vom Viewer erzeugten Schichten.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Zahl der vom Viewer erzeugten Schichten."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Die Helligkeit im Betrachtungsprogramm.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Helligkeit im Betrachtungsprogramm."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Das aufgenommene Volumen, abhängig unter anderem von Detektor und Kollimation.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Das aufgenommene Volumen, abhängig unter anderem von Detektor und Kollimation."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Die kortikale Dicke des Patienten.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die kortikale Dicke des Patienten."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T06:14:28.521Z"
+      }
+    },
+    {
+      "id": "question:10928",
+      "position": 5,
+      "kind": "question",
+      "sourceQuestionId": "10928",
+      "sourceStepId": null,
+      "sourceProgress": "width: 57.1429%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT/CBCT – Voxel, Gesichtsfeld, Dosis und Artefakte",
+      "prompt": "Eine Knochen-Dehiszenz, die in einer 3D-DVT-Rekonstruktion zu sehen ist, ist immer ein realer anatomischer Defekt.",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Knochen-Dehiszenz, die in einer 3D-DVT-Rekonstruktion zu sehen ist, ist immer ein realer anatomischer Defekt."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "false"
+        ],
+        "correctOptionHashes": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "correctOptionTexts": [
+          "Falsch"
+        ],
+        "explanation": "Falsch: Artefakte und fehlerhafte Segmentierung können scheinbare Defekte erzeugen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Artefakte und fehlerhafte Segmentierung können scheinbare Defekte erzeugen."
+          }
+        ],
+        "options": [
+          {
+            "key": "true",
+            "position": 1,
+            "text": "Richtig",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Richtig"
+              }
+            ]
+          },
+          {
+            "key": "false",
+            "position": 2,
+            "text": "Falsch",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Falsch"
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T06:14:34.141Z"
+      }
+    },
+    {
+      "id": "question:10932",
+      "position": 6,
+      "kind": "question",
+      "sourceQuestionId": "10932",
+      "sourceStepId": null,
+      "sourceProgress": "width: 71.4286%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT/CBCT – Voxel, Gesichtsfeld, Dosis und Artefakte",
+      "prompt": "Ein Kollege hält beliebig häufige DVT-Aufnahmen für unproblematisch, weil die Dosis gering sei. Was ist daran falsch?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein Kollege hält beliebig häufige DVT-Aufnahmen für unproblematisch, weil die Dosis gering sei. Was ist daran falsch?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DVT besitzt grundsätzlich keine etablierte Rolle in der Implantatplanung."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Niedrige Dosis ist nicht Null; jede Untersuchung benötigt eine konkrete rechtfertigende Indikation."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "DVT hat stets eine höhere Dosis als jede medizinische CT."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Zahl der Aufnahmen spielt wegen der geringen Dosis niemals eine Rolle."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "DVT besitzt grundsätzlich keine etablierte Rolle in der Implantatplanung.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DVT besitzt grundsätzlich keine etablierte Rolle in der Implantatplanung."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Niedrige Dosis ist nicht Null; jede Untersuchung benötigt eine konkrete rechtfertigende Indikation.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Niedrige Dosis ist nicht Null; jede Untersuchung benötigt eine konkrete rechtfertigende Indikation."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "DVT hat stets eine höhere Dosis als jede medizinische CT.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "DVT hat stets eine höhere Dosis als jede medizinische CT."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Die Zahl der Aufnahmen spielt wegen der geringen Dosis niemals eine Rolle.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Zahl der Aufnahmen spielt wegen der geringen Dosis niemals eine Rolle."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "1"
+        ],
+        "correctOptionHashes": [
+          "d6e7682255b2b89a8916a73cb338eed04ef423f56c0627bb1e758871405eb39a"
+        ],
+        "correctOptionTexts": [
+          "Niedrige Dosis ist nicht Null; jede Untersuchung benötigt eine konkrete rechtfertigende Indikation."
+        ],
+        "explanation": "Auch eine kleine ionisierende Strahlenexposition ist abzuwägen und zu optimieren.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Auch eine kleine ionisierende Strahlenexposition ist abzuwägen und zu optimieren."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "DVT besitzt grundsätzlich keine etablierte Rolle in der Implantatplanung.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "DVT besitzt grundsätzlich keine etablierte Rolle in der Implantatplanung."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Niedrige Dosis ist nicht Null; jede Untersuchung benötigt eine konkrete rechtfertigende Indikation.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Niedrige Dosis ist nicht Null; jede Untersuchung benötigt eine konkrete rechtfertigende Indikation."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "DVT hat stets eine höhere Dosis als jede medizinische CT.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "DVT hat stets eine höhere Dosis als jede medizinische CT."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Die Zahl der Aufnahmen spielt wegen der geringen Dosis niemals eine Rolle.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Die Zahl der Aufnahmen spielt wegen der geringen Dosis niemals eine Rolle."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T06:14:40.524Z"
+      }
+    },
+    {
+      "id": "question:10933",
+      "position": 7,
+      "kind": "question",
+      "sourceQuestionId": "10933",
+      "sourceStepId": null,
+      "sourceProgress": "width: 85.7143%;",
+      "questionType": "single-choice",
+      "title": "Lektion 2: DVT/CBCT – Voxel, Gesichtsfeld, Dosis und Artefakte",
+      "prompt": "Welcher Parameter gehört **nicht** zu den vier Aufnahme-Einstellungen zur Dosisbeeinflussung?",
+      "content": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welcher Parameter gehört **nicht** zu den vier Aufnahme-Einstellungen zur Dosisbeeinflussung?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Röhrenspannung kVp."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Vor der Aufnahme festgelegtes FOV."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Helligkeit und Kontrast im Viewer nach der Aufnahme."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Scanzeit und Anzahl der Projektionen."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "0",
+          "position": 1,
+          "text": "Röhrenspannung kVp.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Röhrenspannung kVp."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "1",
+          "position": 2,
+          "text": "Vor der Aufnahme festgelegtes FOV.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Vor der Aufnahme festgelegtes FOV."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "2",
+          "position": 3,
+          "text": "Helligkeit und Kontrast im Viewer nach der Aufnahme.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Helligkeit und Kontrast im Viewer nach der Aufnahme."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        },
+        {
+          "key": "3",
+          "position": 4,
+          "text": "Scanzeit und Anzahl der Projektionen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Scanzeit und Anzahl der Projektionen."
+            }
+          ],
+          "correctMarked": false,
+          "wrongMarked": false,
+          "selected": false
+        }
+      ],
+      "answer": {
+        "status": "observed-single-key",
+        "correctOptionKeys": [
+          "2"
+        ],
+        "correctOptionHashes": [
+          "ad33ac65e9f92cd60bd3310408339f86a83d9ab98fdaaec8001569ab0431d499"
+        ],
+        "correctOptionTexts": [
+          "Helligkeit und Kontrast im Viewer nach der Aufnahme."
+        ],
+        "explanation": "Nur FOV, kVp, mA und Belichtungs-/Scanprotokoll verändern die Strahlenexposition unmittelbar.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Nur FOV, kVp, mA und Belichtungs-/Scanprotokoll verändern die Strahlenexposition unmittelbar."
+          }
+        ],
+        "options": [
+          {
+            "key": "0",
+            "position": 1,
+            "text": "Röhrenspannung kVp.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Röhrenspannung kVp."
+              }
+            ]
+          },
+          {
+            "key": "1",
+            "position": 2,
+            "text": "Vor der Aufnahme festgelegtes FOV.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Vor der Aufnahme festgelegtes FOV."
+              }
+            ]
+          },
+          {
+            "key": "2",
+            "position": 3,
+            "text": "Helligkeit und Kontrast im Viewer nach der Aufnahme.",
+            "isCorrect": true,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Helligkeit und Kontrast im Viewer nach der Aufnahme."
+              }
+            ]
+          },
+          {
+            "key": "3",
+            "position": 4,
+            "text": "Scanzeit und Anzahl der Projektionen.",
+            "isCorrect": false,
+            "content": [
+              {
+                "tag": "text",
+                "text": "Scanzeit und Anzahl der Projektionen."
+              }
+            ]
+          }
+        ],
+        "observedAt": "2026-11-17T06:14:50.014Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:8b142fa492ce60eaf926a6a1526060a0b8473cee255f1626ea5db4fbd000986a",
+      "at": "2026-11-17T06:13:56.872Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:c9d619af9af34bb97e94eadc78a78b3c3e6592ce349d6ece8f77c49cf29dc04b",
+      "at": "2026-11-17T06:13:58.942Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:10921",
+      "at": "2026-11-17T06:14:00.385Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:10924",
+      "at": "2026-11-17T06:14:23.923Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:10928",
+      "at": "2026-11-17T06:14:30.122Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:10932",
+      "at": "2026-11-17T06:14:35.755Z",
+      "progress": "width: 71.4286%;"
+    },
+    {
+      "stepId": "question:10933",
+      "at": "2026-11-17T06:14:42.138Z",
+      "progress": "width: 85.7143%;"
+    },
+    {
+      "stepId": "question:10933",
+      "at": "2026-11-17T06:14:48.133Z",
+      "progress": "width: 87.5%;"
+    }
+  ],
+  "warnings": [],
+  "theoryPageCount": 2,
+  "questionCount": 5,
+  "completion": {
+    "heading": "Herzlichen Glückwunsch!",
+    "at": "2026-11-17T06:14:51.935Z"
+  },
+  "validation": {
+    "issues": [],
+    "countsVerified": false,
+    "sourceFinished": true
+  }
+}

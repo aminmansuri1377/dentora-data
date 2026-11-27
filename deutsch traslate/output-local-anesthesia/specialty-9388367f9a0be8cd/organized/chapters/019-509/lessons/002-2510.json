@@ -1,0 +1,1302 @@
+{
+  "schemaVersion": 1,
+  "assetPathsRelativeTo": "specialty-root",
+  "sourceDataPath": "lessons/2510/lesson.json",
+  "id": "2510",
+  "title": "Lektion 2: Maximale Dosierung nach Körpergewicht und absolutem Grenzwert",
+  "specialtyKey": "9388367f9a0be8cd",
+  "chapter": {
+    "id": "509",
+    "title": "Einheit 19: Maximaldosis und Arzneimittelauswahl",
+    "position": 19
+  },
+  "position": 2,
+  "importReady": true,
+  "countsComparedWithConfiguredExpectation": false,
+  "sourceSessionFinished": true,
+  "entireSourceQuestionBankProven": false,
+  "order": "first-encounter-with-remediation-visits-preserved",
+  "steps": [
+    {
+      "id": "theory:c55c1cab315d04e6d267957562825d140cb224be2be24ebec792251ed7126511",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 0%;",
+      "contentKey": "736243ca004c4aa266658fc62ad815ce4a96f5f162a5e3951ae38d052f6f52ce",
+      "position": 1,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Die maximale verabreichte Menge hängt von mehreren Obergrenzen ab"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein 65 kg schwerer Patient hat bei einem parodontalchirurgischen Eingriff bereits **sechs Ampullen 4 % Articain** erhalten; die Assistenz bereitet die siebte vor. Die richtige Frage ist nicht allein „Wie viele Ampullen?“, sondern **„Wie viele Milligramm, welche mg/kg-Grenze und welcher eventuelle absolute Höchstwert?“**"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Die historischen Lehrwerte des Quellentextes lauten:"
+            }
+          ]
+        },
+        {
+          "tag": "table",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "thead",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Wirkstoff"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "mg/kg"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "th",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "absolute Grenze"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "tbody",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---:"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "---:"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Lidocain mit/ohne Adrenalin"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**7**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**500 mg**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Mepivacain"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**6,6**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**400 mg**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Prilocain"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**8**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**600 mg**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Articain mit Adrenalin"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**7**"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "in dieser Quelle **keine absolute Obergrenze**"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "tr",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "Bupivacain mit Adrenalin"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "nur Gesamtgrenze genannt"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "td",
+                      "attributes": {},
+                      "children": [
+                        {
+                          "tag": "text",
+                          "text": "**90 mg**"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Dreistufiges Rechenschema:** (1) **kg × mg/kg** ausrechnen; mit der absoluten Obergrenze vergleichen und den **kleineren Wert** wählen. (2) Durch **mg/Ampulle** teilen und die zulässige ganze Ampullenzahl **abrunden**. (3) Bei vasokonstriktorhaltigen Produkten zusätzlich den Grenzwert des **Adrenalins** prüfen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Beispiel aus der Quelle: 50 kg × 7 mg/kg Lidocain = **350 mg**; geteilt durch **36 mg** pro Ampulle ergibt 9,7, also **höchstens neun volle Ampullen** nach dieser historischen Modellrechnung. Bei einer Person um 72 kg überschreitet 7 mg/kg rechnerisch bereits die absolute 500-mg-Grenze. Die Zahlen sind nicht ohne aktuelle Fachinformation auf die konkrete Behandlung zu übertragen."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "theory:3d0ef56cdb494228c13ce39b831691a1ee7002247d1967e4e3dee42faea14047",
+      "sourceId": null,
+      "identityOrigin": "local-step",
+      "sourceProgress": "width: 14.2857%;",
+      "contentKey": "bbad5114bfce25eb956b7bfc512888b408dd32e49a2cf1058be27e3a06c53719",
+      "position": 2,
+      "kind": "theory",
+      "type": "unknown",
+      "prompt": "",
+      "sourceContent": [
+        {
+          "tag": "h2",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "# Dosisreduktion, Mischinjektionen und Injektionsgeschwindigkeit"
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Höchstdosis ist **keine Schwelle, unterhalb der jede Vergiftung unmöglich und oberhalb der sie sicher wäre**. Sie beschreibt einen konservativen Dosisrahmen für üblicherweise gesunde Personen. Die Toxizität wird zusätzlich durch Gefäßnähe, Injektionsgeschwindigkeit, individuelle Empfindlichkeit und Stoffwechsel beeinflusst."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Bei **hochbetagten und gebrechlichen Patienten**, **ASA III/IV**, schwerer **Leberfunktionsstörung** (reduzierte Amidmetabolisierung) oder erheblicher **Nierenerkrankung** soll die insgesamt verwendete Menge nach der historischen Quelle **reduziert** werden. Ein fixes prozentuales Reduktionsschema nennt sie nicht; die Behandlung ist so zu planen, dass wenige Ampullen ausreichen."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Zwei Lokalanästhetika in einer Sitzung:** Die Quelle illustriert eine vereinfachende additive Berechnung: **Gesamte Dosis beider Arzneien** gegenüber dem **kleineren berechneten Höchstwert** prüfen. Beispiel: 45-kg-Patient mit zwei Ampullen 2 % Mepivacain (**72 mg**), Mepivacain-Höchstwert 45 × 6,6 = **297 mg**, Articain-Höchstwert 45 × 7 = **315 mg**. Der kleinere Wert ist 297 mg; nach Abzug der 72 mg bleiben rechnerisch **225 mg**, etwa drei 4%-Articainampullen. Dieses mathematische Unterrichtsbeispiel ersetzt keine pharmakologisch korrekte Bewertung kumulativer relativer Toxizität nach geltendem Protokoll."
+            }
+          ]
+        },
+        {
+          "tag": "p",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "**Langsame, zeitlich verteilte Gabe** kann niedrigere kurzfristige Blutspitzen erzeugen als dieselbe Gesamtmenge auf einmal. Nach der Vorlage genügen für viele typische Eingriffe **drei bis vier Ampullen**, und durch geeignete Nervenblockaden kann eine weitgehende Anästhesie mit ungefähr sechs Ampullen erreichbar sein. **Immer die geringste wirksame Dosis**, nicht den rechnerischen Maximalwert, anstreben."
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "answer": null
+    },
+    {
+      "id": "question:42570",
+      "sourceId": "42570",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 28.5714%;",
+      "contentKey": "8bee0a28f9a0cfdd061902dab17107258fa9df0aabfd3e5277efb0e1760343a6",
+      "position": 3,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine Überschreitung der rechnerischen Höchstdosis um ein Milligramm führt zwangsläufig zu Vergiftungssymptomen.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine Überschreitung der rechnerischen Höchstdosis um ein Milligramm führt zwangsläufig zu Vergiftungssymptomen."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Falsch: Das Risiko nimmt zu, aber die Reaktion ist nicht deterministisch; ebenso können unterhalb der Grenze Symptome entstehen.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Das Risiko nimmt zu, aber die Reaktion ist nicht deterministisch; ebenso können unterhalb der Grenze Symptome entstehen."
+          }
+        ],
+        "observedAt": "2026-11-19T11:42:20.390Z"
+      }
+    },
+    {
+      "id": "question:42572",
+      "sourceId": "42572",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 42.8571%;",
+      "contentKey": "deca73c3388e38569711e3995d66074c26db4cbf0247596ede009bcba5fd3168",
+      "position": 4,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Welche Prilocain-Grenze nennt der historische Quellentext für einen gesunden Erwachsenen?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Welche Prilocain-Grenze nennt der historische Quellentext für einen gesunden Erwachsenen?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "6,6 mg/kg bis maximal 400 mg."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "7 mg/kg bis maximal 500 mg."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "8 mg/kg bis maximal 600 mg."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "2 mg/kg bis maximal 200 mg."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "8822048fa739732d5f041d18f9cc4f4ebdb265772d8840b85fe7a11cf287bde6",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "6,6 mg/kg bis maximal 400 mg.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "6,6 mg/kg bis maximal 400 mg."
+            }
+          ]
+        },
+        {
+          "id": "7ba962edb93077548589f805c4e2664e7465754a8b8f39b0a0c3c9c98b520ebf",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "7 mg/kg bis maximal 500 mg.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "7 mg/kg bis maximal 500 mg."
+            }
+          ]
+        },
+        {
+          "id": "22f6558cd1294c50ded5c1c1e8e9fe990146cd40c94bf47e58fe420f79b32c76",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "8 mg/kg bis maximal 600 mg.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "8 mg/kg bis maximal 600 mg."
+            }
+          ]
+        },
+        {
+          "id": "1c5754af4655b0a6c35462ff28e58cd67b45126912eb17acf83fe877653b444e",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "2 mg/kg bis maximal 200 mg.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "2 mg/kg bis maximal 200 mg."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "22f6558cd1294c50ded5c1c1e8e9fe990146cd40c94bf47e58fe420f79b32c76"
+        ],
+        "explanation": "Prilocain hat in der historischen Tabelle mit 8 mg/kg den größten gewichtsbezogenen Zahlenwert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Prilocain hat in der historischen Tabelle mit 8 mg/kg den größten gewichtsbezogenen Zahlenwert."
+          }
+        ],
+        "observedAt": "2026-11-19T11:42:25.848Z"
+      }
+    },
+    {
+      "id": "question:42575",
+      "sourceId": "42575",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 57.1429%;",
+      "contentKey": "a76c9b12e8eeab03fb137cabf5513ca0df5ec794b7cf51adf6560abdb9dae5e1",
+      "position": 5,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein 90 kg schwerer Patient erhält Lidocain 2 %. Welche absolute Unterrichtsobergrenze gilt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein 90 kg schwerer Patient erhält Lidocain 2 %. Welche absolute Unterrichtsobergrenze gilt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "720 mg, weil 8 × 90."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "630 mg, weil 7 × 90 und eine absolute Grenze nicht existiert."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "400 mg, weil dies immer die Lidocaingrenze ist."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "500 mg, weil der absolute Grenzwert unter den errechneten 630 mg liegt."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "fafd31e687e2c8c903b4764e7f2a56ac2507f321b9ff99d17b85070d61ed3a82",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "720 mg, weil 8 × 90.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "720 mg, weil 8 × 90."
+            }
+          ]
+        },
+        {
+          "id": "8d4f84c80a0d9423aa72614728903a126a155d9b6bf128a778bc08aaa49e54c5",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "630 mg, weil 7 × 90 und eine absolute Grenze nicht existiert.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "630 mg, weil 7 × 90 und eine absolute Grenze nicht existiert."
+            }
+          ]
+        },
+        {
+          "id": "be9ba8ddcd682352a31efe7fc1ae21bd8dae3e411143af1c90884ad9426b1737",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "400 mg, weil dies immer die Lidocaingrenze ist.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "400 mg, weil dies immer die Lidocaingrenze ist."
+            }
+          ]
+        },
+        {
+          "id": "d5a62b98e80744e900561721000347945e8d67f3f5deae90f03ae763026d3b80",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "500 mg, weil der absolute Grenzwert unter den errechneten 630 mg liegt.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "500 mg, weil der absolute Grenzwert unter den errechneten 630 mg liegt."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "d5a62b98e80744e900561721000347945e8d67f3f5deae90f03ae763026d3b80"
+        ],
+        "explanation": "Beim Vorhandensein einer mg/kg- und einer absoluten Grenze gilt der kleinere Wert.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Beim Vorhandensein einer mg/kg- und einer absoluten Grenze gilt der kleinere Wert."
+          }
+        ],
+        "observedAt": "2026-11-19T11:42:45.653Z"
+      }
+    },
+    {
+      "id": "question:42580",
+      "sourceId": "42580",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 62.5%;",
+      "contentKey": "3d30a834c81c7575a22359c7f5981d139a19b086c8ce620bd4ec88196cd48bcc",
+      "position": 6,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Eine 80-jährige gebrechliche Patientin mit Herzinsuffizienz benötigt eine Extraktion. Wie wird die Dosis gewählt?",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Eine 80-jährige gebrechliche Patientin mit Herzinsuffizienz benötigt eine Extraktion. Wie wird die Dosis gewählt?"
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Den gewichtsbezogenen Maximalwert vorsorglich vermindern und die geringste wirksame Menge einsetzen."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die komplette rechnerische Höchstdosis unabhängig vom Gesundheitszustand injizieren."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "03"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Die Dosis bei älteren Patienten verdoppeln."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "04"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Grundsätzlich auf jede Lokalanästhesie verzichten."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "9f4adac5f3bd64e63d0feea12eff0ee3471bec4ff70f5c2b51cefc86a24d727c",
+          "sourceKey": "0",
+          "position": 1,
+          "text": "Den gewichtsbezogenen Maximalwert vorsorglich vermindern und die geringste wirksame Menge einsetzen.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Den gewichtsbezogenen Maximalwert vorsorglich vermindern und die geringste wirksame Menge einsetzen."
+            }
+          ]
+        },
+        {
+          "id": "1fb97b0f14b568d7ce69cc117313ed5ab026a5ab215fbf2ae7548ca11c300999",
+          "sourceKey": "1",
+          "position": 2,
+          "text": "Die komplette rechnerische Höchstdosis unabhängig vom Gesundheitszustand injizieren.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die komplette rechnerische Höchstdosis unabhängig vom Gesundheitszustand injizieren."
+            }
+          ]
+        },
+        {
+          "id": "14d2958e5ea104bdbba13f14e538b558a556f5eaea1a96f202a4e886d00afbd4",
+          "sourceKey": "2",
+          "position": 3,
+          "text": "Die Dosis bei älteren Patienten verdoppeln.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Die Dosis bei älteren Patienten verdoppeln."
+            }
+          ]
+        },
+        {
+          "id": "0b97c8ee53d5d114b4aec689e8f5d9aaccc82232c148df69e047d059253674e6",
+          "sourceKey": "3",
+          "position": 4,
+          "text": "Grundsätzlich auf jede Lokalanästhesie verzichten.",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Grundsätzlich auf jede Lokalanästhesie verzichten."
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "9f4adac5f3bd64e63d0feea12eff0ee3471bec4ff70f5c2b51cefc86a24d727c"
+        ],
+        "explanation": "Bei fortgeschrittener Gebrechlichkeit und höherem ASA-Risiko kann Dosisreduktion erforderlich sein.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Bei fortgeschrittener Gebrechlichkeit und höherem ASA-Risiko kann Dosisreduktion erforderlich sein."
+          }
+        ],
+        "observedAt": "2026-11-19T11:42:36.977Z"
+      }
+    },
+    {
+      "id": "question:42582",
+      "sourceId": "42582",
+      "identityOrigin": "source-question-id",
+      "sourceProgress": "width: 75%;",
+      "contentKey": "6fb1aca7d320ec9692316bcb216a759387d6d00dcf9e8d33279ae52b48546ca6",
+      "position": 7,
+      "kind": "question",
+      "type": "single-choice",
+      "prompt": "Ein gesunder 100-kg-Patient darf nach der historischen Lidocaintabelle 700 mg erhalten, weil 7 mg/kg über jedem anderen Grenzwert steht.",
+      "sourceContent": [
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "text",
+              "text": "Ein gesunder 100-kg-Patient darf nach der historischen Lidocaintabelle 700 mg erhalten, weil 7 mg/kg über jedem anderen Grenzwert steht."
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "attributes": {},
+          "children": [
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "01"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Richtig"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "attributes": {},
+              "children": [
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "02"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "attributes": {},
+                  "children": [
+                    {
+                      "tag": "text",
+                      "text": "Falsch"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "id": "affe59d2e38b2ac86486fe5ad75271ae52dc06e0c8580e17b1f432780dca273a",
+          "sourceKey": "true",
+          "position": 1,
+          "text": "Richtig",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Richtig"
+            }
+          ]
+        },
+        {
+          "id": "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3",
+          "sourceKey": "false",
+          "position": 2,
+          "text": "Falsch",
+          "content": [
+            {
+              "tag": "text",
+              "text": "Falsch"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "verification": "observed-single-key",
+        "correctOptionIds": [
+          "1daadb599f1c182f30f28db782535ef99dbd1068c33ee21b4a2e7eddb645fec3"
+        ],
+        "explanation": "Falsch: Die absolute Grenze der Tabelle beträgt 500 mg.",
+        "content": [
+          {
+            "tag": "text",
+            "text": "Falsch: Die absolute Grenze der Tabelle beträgt 500 mg."
+          }
+        ],
+        "observedAt": "2026-11-19T11:42:49.193Z"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "stepId": "theory:c55c1cab315d04e6d267957562825d140cb224be2be24ebec792251ed7126511",
+      "at": "2026-11-19T11:42:09.921Z",
+      "progress": "width: 0%;"
+    },
+    {
+      "stepId": "theory:3d0ef56cdb494228c13ce39b831691a1ee7002247d1967e4e3dee42faea14047",
+      "at": "2026-11-19T11:42:11.555Z",
+      "progress": "width: 14.2857%;"
+    },
+    {
+      "stepId": "question:42570",
+      "at": "2026-11-19T11:42:13.185Z",
+      "progress": "width: 28.5714%;"
+    },
+    {
+      "stepId": "question:42572",
+      "at": "2026-11-19T11:42:22.033Z",
+      "progress": "width: 42.8571%;"
+    },
+    {
+      "stepId": "question:42575",
+      "at": "2026-11-19T11:42:27.507Z",
+      "progress": "width: 57.1429%;"
+    },
+    {
+      "stepId": "question:42580",
+      "at": "2026-11-19T11:42:33.096Z",
+      "progress": "width: 62.5%;"
+    },
+    {
+      "stepId": "question:42582",
+      "at": "2026-11-19T11:42:38.575Z",
+      "progress": "width: 75%;"
+    },
+    {
+      "stepId": "question:42575",
+      "at": "2026-11-19T11:42:43.760Z",
+      "progress": "width: 77.7778%;"
+    },
+    {
+      "stepId": "question:42582",
+      "at": "2026-11-19T11:42:47.266Z",
+      "progress": "width: 88.8889%;"
+    }
+  ],
+  "extraVerifiedQuestions": []
+}
